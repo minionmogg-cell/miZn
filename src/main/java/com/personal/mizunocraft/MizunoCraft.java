@@ -1952,7 +1952,7 @@ public final class MizunoCraft {
         public LeafBlock(BlockBehaviour.Properties properties) { super(properties.noOcclusion().isSuffocating((s,g,p)->false).isViewBlocking((s,g,p)->false)); }
         @Override public BlockState getStateForPlacement(BlockPlaceContext ctx) {
             // Decorative foliage is only placeable from above; walls and ceilings are rejected.
-            return ctx.getClickedFace().getAxis().isVertical() && ctx.getClickedFace().getStep().getY() > 0 ? super.getStateForPlacement(ctx) : null;
+            return ctx.getClickedFace() == net.minecraft.core.Direction.UP ? super.getStateForPlacement(ctx) : null;
         }
     }
     public static class FoliageBlock extends Block {
