@@ -2,7 +2,10 @@ package com.personal.mizunocraft;
 
 import java.util.function.Supplier;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.BlockGetter;
@@ -17,6 +20,7 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredItem;
+import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 @Mod(MizunoCraft.MODID)
@@ -24,6 +28,7 @@ public final class MizunoCraft {
     public static final String MODID = "mizunocraft";
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(MODID);
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(MODID);
+    public static final DeferredRegister<CreativeModeTab> CREATIVE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MODID);
     public static final DeferredBlock<Block> ACACIA_FENCE_0 = BLOCKS.register("acacia_fence_0", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK)));
     public static final DeferredBlock<Block> ACACIA_FENCE_1 = BLOCKS.register("acacia_fence_1", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK)));
     public static final DeferredBlock<Block> ACACIA_SIGN_ARMORER = BLOCKS.register("acacia_sign_armorer", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK)));
@@ -1942,9 +1947,15 @@ public final class MizunoCraft {
     public static final DeferredItem<BlockItem> YELLOW_CARPET_0_ITEM = ITEMS.register("yellow_carpet_0", () -> new BlockItem(YELLOW_CARPET_0.get(), new Item.Properties()));
     public static final DeferredItem<BlockItem> YELLOW_CARPET_0A_ITEM = ITEMS.register("yellow_carpet_0a", () -> new BlockItem(YELLOW_CARPET_0A.get(), new Item.Properties()));
     public static final DeferredItem<BlockItem> YELLOW_WOOL_0_ITEM = ITEMS.register("yellow_wool_0", () -> new BlockItem(YELLOW_WOOL_0.get(), new Item.Properties()));
+    public static final DeferredHolder<CreativeModeTab, CreativeModeTab> CREATIVE_TAB = CREATIVE_TABS.register("blocks", () -> CreativeModeTab.builder()
+            .title(Component.translatable("itemGroup.mizunocraft"))
+            .icon(() -> OAK_LEAVES_2_ITEM.get().getDefaultInstance())
+            .displayItems((parameters, output) -> ITEMS.getEntries().forEach(entry -> output.accept(entry.get())))
+            .build());
     public MizunoCraft(IEventBus bus) {
         BLOCKS.register(bus);
         ITEMS.register(bus);
+        CREATIVE_TABS.register(bus);
     }
 
     /** Leaves keep vanilla's cutout and decay behavior while using the exact CIT textures. */

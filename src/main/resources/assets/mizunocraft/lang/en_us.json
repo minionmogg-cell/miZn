@@ -1916,5 +1916,6 @@
   "item.mizunocraft.wooden_sword_1": "Wooden Sword 1",
   "item.mizunocraft.yellow_carpet_0": "Yellow Carpet 0",
   "item.mizunocraft.yellow_carpet_0a": "Yellow Carpet 0A",
-  "item.mizunocraft.yellow_wool_0": "Yellow Wool 0"
+  "item.mizunocraft.yellow_wool_0": "Yellow Wool 0",
+  "itemGroup.mizunocraft": "MizunoCraft Blocks"
 }
