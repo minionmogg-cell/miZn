@@ -3,5 +3,6 @@
   "textures": {
     "plate": "mizunocraft:cit/plate_green",
     "bowl_5": "mizunocraft:cit/bowl_5a"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

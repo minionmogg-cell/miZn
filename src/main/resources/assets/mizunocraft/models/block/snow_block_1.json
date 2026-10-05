@@ -3,7 +3,7 @@
   "parent": "mizunocraft:block/cit_item",
   "textures": {
     "0": "block/snow",
-    "1": "block/red_wool_side",
+    "1": "minecraft:block/red_wool",
     "2": "block/black_wool",
     "3": "mizunocraft:cit/snow_block_1"
   },
@@ -659,5 +659,6 @@
         0.4
       ]
     }
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

@@ -3,5 +3,6 @@
   "textures": {
     "sign": "mizunocraft:cit/jungle_sign_base",
     "text": "mizunocraft:cit/jungle_sign_text_cleric"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

@@ -1,3 +1,6 @@
 {
-  "parent": "mizunocraft:block/iron_battle_staff"
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mizunocraft:cit/iron_battle_staff"
+  }
 }

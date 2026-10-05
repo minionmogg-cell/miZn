@@ -3,5 +3,6 @@
   "textures": {
     "sign": "mizunocraft:cit/acacia_sign_base",
     "text": "mizunocraft:cit/acacia_sign_text_stonemason"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

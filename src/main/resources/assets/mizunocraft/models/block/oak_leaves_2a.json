@@ -5,5 +5,6 @@
     "leaves": "mizunocraft:cit/oak_leaves_2a",
     "leaves_a": "mizunocraft:cit/oak_leaves_2a_01",
     "leaves_b": "mizunocraft:cit/oak_leaves_2a_02"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

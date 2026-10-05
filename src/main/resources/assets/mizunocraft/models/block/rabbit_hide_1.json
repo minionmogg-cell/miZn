@@ -2,5 +2,6 @@
   "parent": "mizunocraft:block/template_rabbit_hide_1",
   "textures": {
     "rabbit_hide": "mizunocraft:cit/rabbit_hide_1"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

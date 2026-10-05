@@ -2,5 +2,6 @@
   "parent": "mizunocraft:block/cit_generated",
   "textures": {
     "layer0": "mizunocraft:cit/painting_decor_11a"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

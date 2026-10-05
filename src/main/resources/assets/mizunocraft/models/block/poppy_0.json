@@ -4,5 +4,6 @@
     "flower_pot": "mizunocraft:cit/flower_pot_2a",
     "flower": "mizunocraft:cit/poppy_0",
     "flower_01": "mizunocraft:cit/poppy_0_01"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

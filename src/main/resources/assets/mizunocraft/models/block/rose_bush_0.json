@@ -4,5 +4,6 @@
     "bottom": "block/rose_bush_bottom",
     "top": "block/rose_bush_top",
     "flower_pot": "mizunocraft:cit/flower_pot_l_0b"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

@@ -4,5 +4,6 @@
   "textures": {
     "painting": "mizunocraft:cit/painting_4b",
     "back": "mizunocraft:cit/cit_back"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

@@ -2,5 +2,6 @@
   "parent": "mizunocraft:block/template_leather_0_wall",
   "textures": {
     "leather": "mizunocraft:cit/leather_0"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

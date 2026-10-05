@@ -7,5 +7,6 @@
     "side": "block/cake_side_1",
     "inner": "block/cake_inner_1",
     "cutlery": "mizunocraft:cit/cutlery"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

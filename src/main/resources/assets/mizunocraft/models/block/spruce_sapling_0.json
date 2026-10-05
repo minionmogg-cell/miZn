@@ -1,7 +1,7 @@
 {
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "flowerpot": "block/flower_pot_1",
+    "flowerpot": "mizunocraft:cit/flower_pot_1",
     "plant": "mizunocraft:cit/spruce_sapling_0",
     "dirt": "block/dirt"
   },
@@ -363,5 +363,6 @@
         }
       }
     }
-  ]
+  ],
+  "render_type": "minecraft:cutout"
 }

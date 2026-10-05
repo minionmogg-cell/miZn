@@ -3,5 +3,6 @@
   "textures": {
     "flower": "mizunocraft:cit/blue_orchid_0",
     "flower_01": "mizunocraft:cit/blue_orchid_0_01"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

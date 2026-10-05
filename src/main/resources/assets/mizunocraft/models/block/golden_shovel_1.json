@@ -2,5 +2,6 @@
   "parent": "mizunocraft:block/cit_item_tool",
   "textures": {
     "layer0": "item/golden_shovel"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

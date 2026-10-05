@@ -242,5 +242,6 @@
         0.525
       ]
     }
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

@@ -2,5 +2,6 @@
   "parent": "mizunocraft:block/cit_handheld",
   "textures": {
     "layer0": "item/crossbow_standby"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

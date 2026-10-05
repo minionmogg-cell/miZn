@@ -332,5 +332,6 @@
         2.01
       ]
     }
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

@@ -265,7 +265,7 @@
             0,
             0
           ],
-          "texture": "#missing"
+          "texture": "#0"
         },
         "down": {
           "uv": [
@@ -333,7 +333,7 @@
             0,
             0
           ],
-          "texture": "#missing"
+          "texture": "#0"
         },
         "down": {
           "uv": [
@@ -374,7 +374,7 @@
             0,
             0
           ],
-          "texture": "#missing"
+          "texture": "#0"
         },
         "south": {
           "uv": [
@@ -392,7 +392,7 @@
             0,
             0
           ],
-          "texture": "#missing"
+          "texture": "#0"
         },
         "up": {
           "uv": [
@@ -511,7 +511,7 @@
             0,
             0
           ],
-          "texture": "#missing"
+          "texture": "#0"
         },
         "south": {
           "uv": [
@@ -609,7 +609,7 @@
             0,
             0
           ],
-          "texture": "#missing"
+          "texture": "#0"
         },
         "down": {
           "uv": [
@@ -618,7 +618,7 @@
             0,
             0
           ],
-          "texture": "#missing"
+          "texture": "#0"
         }
       }
     },
@@ -719,7 +719,7 @@
             0,
             0
           ],
-          "texture": "#missing"
+          "texture": "#0"
         },
         "south": {
           "uv": [
@@ -737,7 +737,7 @@
             0,
             0
           ],
-          "texture": "#missing"
+          "texture": "#0"
         },
         "up": {
           "uv": [
@@ -746,7 +746,7 @@
             0,
             0
           ],
-          "texture": "#missing"
+          "texture": "#0"
         },
         "down": {
           "uv": [
@@ -755,7 +755,7 @@
             0,
             0
           ],
-          "texture": "#missing"
+          "texture": "#0"
         }
       }
     }
@@ -792,5 +792,6 @@
         10
       ]
     }
-  ]
+  ],
+  "render_type": "minecraft:cutout"
 }

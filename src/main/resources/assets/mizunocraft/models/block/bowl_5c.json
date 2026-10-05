@@ -3,5 +3,6 @@
   "textures": {
     "plate": "mizunocraft:cit/plate_gold",
     "bowl_5": "mizunocraft:cit/cutlery_gold"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

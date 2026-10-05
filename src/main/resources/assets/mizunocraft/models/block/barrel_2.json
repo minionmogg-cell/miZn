@@ -781,5 +781,6 @@
     10,
     11,
     12
-  ]
+  ],
+  "render_type": "minecraft:cutout"
 }

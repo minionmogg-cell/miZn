@@ -3,5 +3,6 @@
   "textures": {
     "sign": "mizunocraft:cit/spruce_sign_base",
     "text": "mizunocraft:cit/spruce_sign_text_cleric"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

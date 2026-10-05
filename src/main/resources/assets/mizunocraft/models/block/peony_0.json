@@ -4,5 +4,6 @@
     "bottom": "block/peony_bottom",
     "top": "block/peony_top",
     "flower_pot": "mizunocraft:cit/flower_pot_l_0"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

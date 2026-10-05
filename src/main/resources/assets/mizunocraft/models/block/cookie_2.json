@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "minecraft:block/cross",
   "textures": {
-    "all": "mizunocraft:cit/cookie_2"
-  }
+    "cross": "mizunocraft:cit/cookie_2"
+  },
+  "render_type": "minecraft:cutout"
 }

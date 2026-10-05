@@ -3,5 +3,6 @@
   "textures": {
     "tulip_0": "block/orange_tulip",
     "tulip_1": "block/pink_tulip"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

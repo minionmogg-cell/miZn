@@ -3,5 +3,6 @@
   "textures": {
     "planter": "block/spruce_planks",
     "crop": "block/beetroots_stage3"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

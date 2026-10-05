@@ -2,5 +2,6 @@
   "parent": "mizunocraft:block/cit_handheld",
   "textures": {
     "layer0": "item/netherite_shovel"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

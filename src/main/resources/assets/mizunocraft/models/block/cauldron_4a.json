@@ -2,5 +2,6 @@
   "parent": "mizunocraft:block/template_cauldron_4",
   "textures": {
     "kettle": "mizunocraft:cit/kettle_0a"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

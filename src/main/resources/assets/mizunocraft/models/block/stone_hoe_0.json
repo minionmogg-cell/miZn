@@ -2,5 +2,6 @@
   "parent": "mizunocraft:block/cit_handheld",
   "textures": {
     "layer0": "item/stone_hoe"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

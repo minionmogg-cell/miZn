@@ -3,5 +3,6 @@
   "parent": "mizunocraft:block/template_painting_thin",
   "textures": {
     "painting": "mizunocraft:cit/painting_decor_10a"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

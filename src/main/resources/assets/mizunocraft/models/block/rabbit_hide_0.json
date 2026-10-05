@@ -2,5 +2,6 @@
   "parent": "mizunocraft:block/template_leather_0",
   "textures": {
     "leather": "mizunocraft:cit/rabbit_hide_0"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

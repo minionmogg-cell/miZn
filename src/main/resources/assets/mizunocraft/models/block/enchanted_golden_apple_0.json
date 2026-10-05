@@ -1,3 +1,4 @@
 {
-  "parent": "mizunocraft:block/golden_apple_0"
+  "parent": "mizunocraft:block/golden_apple_0",
+  "render_type": "minecraft:cutout"
 }

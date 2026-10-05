@@ -3,5 +3,6 @@
   "parent": "mizunocraft:block/template_leaves_0",
   "textures": {
     "leaves_0": "mizunocraft:cit/oak_leaves_0"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

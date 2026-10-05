@@ -3,5 +3,6 @@
   "parent": "mizunocraft:block/template_torch_3",
   "textures": {
     "torch_3": "mizunocraft:cit/torch_3b"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

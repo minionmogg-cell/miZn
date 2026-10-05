@@ -3,5 +3,6 @@
   "textures": {
     "cabinet": "mizunocraft:cit/stripped_jungle_log_0",
     "handle": "mizunocraft:cit/handle_light"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

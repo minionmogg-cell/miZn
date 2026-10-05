@@ -3,5 +3,6 @@
   "textures": {
     "sign": "mizunocraft:cit/birch_sign_base",
     "text": "mizunocraft:cit/birch_sign_text_potion"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

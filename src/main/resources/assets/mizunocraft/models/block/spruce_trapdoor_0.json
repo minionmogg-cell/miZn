@@ -2,5 +2,6 @@
   "parent": "mizunocraft:block/template_trapdoor_0",
   "textures": {
     "trapdoor": "mizunocraft:cit/spruce_trapdoor_0"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

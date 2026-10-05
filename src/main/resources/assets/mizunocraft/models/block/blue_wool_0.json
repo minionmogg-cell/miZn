@@ -4,5 +4,6 @@
   "textures": {
     "sheep": "mizunocraft:cit/sheep_0",
     "wool": "block/blue_wool"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

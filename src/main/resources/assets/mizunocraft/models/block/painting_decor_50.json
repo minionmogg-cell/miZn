@@ -3,5 +3,6 @@
   "textures": {
     "cabinet": "block/stripped_oak_log",
     "handle": "mizunocraft:cit/handle"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }

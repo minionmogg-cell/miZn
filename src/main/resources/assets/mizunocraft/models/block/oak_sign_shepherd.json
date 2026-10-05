@@ -3,5 +3,6 @@
   "textures": {
     "sign": "mizunocraft:cit/oak_sign_base",
     "text": "mizunocraft:cit/oak_sign_text_shepherd"
-  }
+  },
+  "render_type": "minecraft:cutout"
 }
