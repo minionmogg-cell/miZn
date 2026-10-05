@@ -1,0 +1,9 @@
+{
+  "credit": "Made with Blockbench",
+  "parent": "mizunocraft:block/template_leaves_2",
+  "textures": {
+    "leaves": "mizunocraft:cit/birch_leaves_2",
+    "leaves_a": "mizunocraft:cit/birch_leaves_2_01",
+    "leaves_b": "mizunocraft:cit/birch_leaves_2_02"
+  }
+}

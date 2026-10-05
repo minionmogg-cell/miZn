@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "mizunocraft:cit/heavy_weighted_pressure_plate_0"
+  }
+}

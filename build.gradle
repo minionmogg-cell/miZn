@@ -1,0 +1,28 @@
+plugins {
+    id 'net.neoforged.moddev' version '2.0.107'
+}
+
+version = '1.0.0'
+group = 'com.personal.mizunocraft'
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = '21.1.233'
+    parchment {
+        minecraftVersion = '1.21.1'
+        mappingsVersion = '2024.11.17'
+    }
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui' }
+    }
+    mods {
+        mizunocraft { sourceSet sourceSets.main }
+    }
+}
+
+// The original archive is a private input and is intentionally not copied into the distributable jar.
+jar {
+    manifest { attributes('Implementation-Title': 'MizunoCraft', 'Implementation-Version': project.version) }
+}

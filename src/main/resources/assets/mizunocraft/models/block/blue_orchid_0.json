@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "mizunocraft:cit/blue_orchid_0"
+  }
+}

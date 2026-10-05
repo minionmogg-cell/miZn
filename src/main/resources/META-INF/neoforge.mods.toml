@@ -1,0 +1,9 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Personal use only; original CIT pack license applies"
+[[mods]]
+modId="mizunocraft"
+version="1.0.0"
+displayName="MizunoCraft CIT Conversion"
+authors="Personal use"
+description="Private conversion of the supplied Mizuno CIT pack for NeoForge 1.21.1."
