@@ -1,6 +1,25 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunocraft:block/cit_item_tool",
   "textures": {
-    "all": "mizunocraft:cit/missing"
+    "layer0": "item/fishing_rod"
+  },
+  "display": {
+    "fixed": {
+      "rotation": [
+        90,
+        0,
+        180
+      ],
+      "translation": [
+        0,
+        0,
+        -12
+      ],
+      "scale": [
+        2,
+        2,
+        2
+      ]
+    }
   }
 }

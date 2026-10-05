@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunocraft:block/template_crop_2",
   "textures": {
-    "all": "mizunocraft:cit/missing"
+    "planter": "block/spruce_planks",
+    "crop": "block/potatoes_stage3"
   }
 }

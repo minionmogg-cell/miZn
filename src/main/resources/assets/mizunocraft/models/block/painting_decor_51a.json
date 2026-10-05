@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunocraft:block/template_painting_decor_51",
   "textures": {
-    "all": "mizunocraft:cit/missing"
+    "cabinet": "block/stripped_spruce_log",
+    "handle": "mizunocraft:cit/handle_dark"
   }
 }

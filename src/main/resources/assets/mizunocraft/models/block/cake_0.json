@@ -1,6 +1,11 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "credit": "Made with Blockbench",
+  "parent": "mizunocraft:block/template_cake_0",
   "textures": {
-    "all": "mizunocraft:cit/missing"
+    "plate": "mizunocraft:cit/plate_white",
+    "top": "block/cake_top",
+    "side": "block/cake_side",
+    "inner": "block/cake_inner",
+    "cutlery": "mizunocraft:cit/cutlery"
   }
 }

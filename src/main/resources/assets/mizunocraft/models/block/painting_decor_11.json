@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunocraft:block/cit_generated",
   "textures": {
-    "all": "mizunocraft:cit/painting_decor_11"
+    "layer0": "mizunocraft:cit/painting_decor_11"
   }
 }

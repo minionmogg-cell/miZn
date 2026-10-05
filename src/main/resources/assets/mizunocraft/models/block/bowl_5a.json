@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunocraft:block/template_bowl_5",
   "textures": {
-    "all": "mizunocraft:cit/bowl_5a"
+    "plate": "mizunocraft:cit/plate_green",
+    "bowl_5": "mizunocraft:cit/bowl_5a"
   }
 }

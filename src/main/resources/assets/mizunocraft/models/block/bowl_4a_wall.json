@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunocraft:block/template_bowl_4_wall",
   "textures": {
-    "all": "mizunocraft:cit/missing"
+    "plate": "mizunocraft:cit/bowl_4a"
   }
 }

@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunocraft:block/template_rabbit_hide_1",
   "textures": {
-    "all": "mizunocraft:cit/rabbit_hide_1b"
+    "rabbit_hide": "mizunocraft:cit/rabbit_hide_1b"
   }
 }

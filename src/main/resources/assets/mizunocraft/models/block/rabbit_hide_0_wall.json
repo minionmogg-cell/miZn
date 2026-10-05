@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunocraft:block/template_leather_0_wall",
   "textures": {
-    "all": "mizunocraft:cit/missing"
+    "leather": "mizunocraft:cit/rabbit_hide_0"
   }
 }

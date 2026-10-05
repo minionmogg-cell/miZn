@@ -1,6 +1,3 @@
 {
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "mizunocraft:cit/missing"
-  }
+  "parent": "mizunocraft:block/golden_apple_0_wall"
 }

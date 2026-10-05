@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunocraft:block/template_flower_0_top",
   "textures": {
-    "all": "mizunocraft:cit/missing"
+    "flower": "mizunocraft:cit/oxeye_daisy_0",
+    "flower_01": "mizunocraft:cit/oxeye_daisy_0_01"
   }
 }

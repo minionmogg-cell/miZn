@@ -1,6 +1,8 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "credit": "Made with Blockbench",
+  "parent": "mizunocraft:block/template_wool_0",
   "textures": {
-    "all": "mizunocraft:cit/missing"
+    "sheep": "mizunocraft:cit/sheep_0",
+    "wool": "block/orange_wool"
   }
 }

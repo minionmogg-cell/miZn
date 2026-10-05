@@ -1,6 +1,8 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "credit": "Made with Blockbench",
+  "parent": "mizunocraft:block/template_carpet_0",
   "textures": {
-    "all": "mizunocraft:cit/missing"
+    "color0": "block/light_blue_wool",
+    "rod": "block/dark_oak_planks"
   }
 }

@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunocraft:block/template_sign_normal",
   "textures": {
-    "all": "mizunocraft:cit/missing"
+    "sign": "mizunocraft:cit/dark_oak_sign_base",
+    "text": "mizunocraft:cit/dark_oak_sign_text_bar"
   }
 }

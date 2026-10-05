@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunocraft:block/template_sign_long",
   "textures": {
-    "all": "mizunocraft:cit/missing"
+    "sign": "mizunocraft:cit/acacia_sign_base",
+    "text": "mizunocraft:cit/acacia_sign_text_stonemason"
   }
 }

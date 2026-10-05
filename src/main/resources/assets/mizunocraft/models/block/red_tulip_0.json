@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunocraft:block/template_tulip_0",
   "textures": {
-    "all": "mizunocraft:cit/missing"
+    "tulip_0": "block/red_tulip",
+    "tulip_1": "block/red_tulip"
   }
 }

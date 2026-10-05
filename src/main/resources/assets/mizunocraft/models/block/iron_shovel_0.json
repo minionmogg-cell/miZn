@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunocraft:block/cit_handheld",
   "textures": {
-    "all": "mizunocraft:cit/missing"
+    "layer0": "item/iron_shovel"
   }
 }

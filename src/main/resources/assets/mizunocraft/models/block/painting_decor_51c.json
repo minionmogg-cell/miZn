@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunocraft:block/template_painting_decor_51",
   "textures": {
-    "all": "mizunocraft:cit/missing"
+    "cabinet": "mizunocraft:cit/stripped_jungle_log_0",
+    "handle": "mizunocraft:cit/handle_light"
   }
 }

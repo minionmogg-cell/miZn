@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunocraft:block/template_trapdoor_2",
   "textures": {
-    "all": "mizunocraft:cit/missing"
+    "trapdoor": "mizunocraft:cit/spruce_trapdoor_1"
   }
 }

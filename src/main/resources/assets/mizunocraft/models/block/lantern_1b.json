@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunocraft:block/template_lantern_1",
   "textures": {
-    "all": "mizunocraft:cit/lantern_1b"
+    "led": "mizunocraft:cit/lantern_1b"
   }
 }

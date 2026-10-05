@@ -1,6 +1,8 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "credit": "Made with Blockbench",
+  "parent": "mizunocraft:block/template_painting_6",
   "textures": {
-    "all": "mizunocraft:cit/painting_6"
+    "painting": "mizunocraft:cit/painting_6",
+    "back": "mizunocraft:cit/cit_back"
   }
 }

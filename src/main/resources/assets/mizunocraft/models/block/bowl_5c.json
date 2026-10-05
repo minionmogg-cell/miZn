@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunocraft:block/template_bowl_5",
   "textures": {
-    "all": "mizunocraft:cit/missing"
+    "plate": "mizunocraft:cit/plate_gold",
+    "bowl_5": "mizunocraft:cit/cutlery_gold"
   }
 }

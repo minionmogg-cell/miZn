@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunocraft:block/template_sign_normal",
   "textures": {
-    "all": "mizunocraft:cit/missing"
+    "sign": "mizunocraft:cit/spruce_sign_base",
+    "text": "mizunocraft:cit/spruce_sign_text_potion"
   }
 }

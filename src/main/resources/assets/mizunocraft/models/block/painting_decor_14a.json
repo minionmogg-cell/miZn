@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunocraft:block/cit_generated",
   "textures": {
-    "all": "mizunocraft:cit/missing"
+    "layer0": "mizunocraft:cit/party_flaga"
   }
 }

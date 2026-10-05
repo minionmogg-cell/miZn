@@ -1,6 +1,25 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunocraft:block/cit_item_tool",
   "textures": {
-    "all": "mizunocraft:cit/missing"
+    "layer0": "item/iron_axe"
+  },
+  "display": {
+    "fixed": {
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        -10
+      ],
+      "scale": [
+        2,
+        2,
+        2
+      ]
+    }
   }
 }
