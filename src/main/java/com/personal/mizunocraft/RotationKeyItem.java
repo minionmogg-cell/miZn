@@ -48,6 +48,9 @@ public final class RotationKeyItem extends Item {
             int step = player.getPersistentData().getBoolean(MODE_TAG) ? 1 : 2;
             rotated = state.setValue(ModelShapeBlock.YAW, (state.getValue(ModelShapeBlock.YAW) + step) & 7);
         } else if (state.hasProperty(AttachmentModelShapeBlock.ATTACHMENT)) {
+            AttachmentModelShapeBlock.Attachment[] values = AttachmentModelShapeBlock.Attachment.values();
+            AttachmentModelShapeBlock.Attachment current = state.getValue(AttachmentModelShapeBlock.ATTACHMENT);
+            rotated = state.setValue(AttachmentModelShapeBlock.ATTACHMENT, values[(current.ordinal() + 1) % values.length]);
         } else if (state.hasProperty(SmallModelShapeBlock.FACE)
                 && (player.isShiftKeyDown() || context.getClickedFace().getAxis().isVertical())) {
             SmallModelShapeBlock.Face[] values = SmallModelShapeBlock.Face.values();
