@@ -24,6 +24,8 @@ def resize_png(path):
     horizontal_strip = width >= height * 3 and width % height == 0
     frame = min(width, height)
     animated = path.with_name(path.name + '.mcmeta').is_file()
+    if animated and vertical_strip and width in ALLOWED_SIZES and height // width <= 16:
+        return None
     if animated and vertical_strip:
         # Preserve every animation frame. Minecraft uses a vertical strip
         # whose frame width equals the texture width.
