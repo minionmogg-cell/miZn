@@ -407,4 +407,5 @@ public final class HANANACRAFT_REG_0 {
     public static final DeferredItem<BlockItem> HANANACRAFT_OAK_LEAVES_5_FLOWERINGLEAVES_ITEM = MizunoCraft.ITEMS.register("hananacraft_oak_leaves_5_floweringleaves", () -> new BlockItem(HANANACRAFT_OAK_LEAVES_5_FLOWERINGLEAVES.get(), new Item.Properties()));
     public static final DeferredBlock<Block> HANANACRAFT_OAK_LEAVES_6_FLOWERINGLEAVES = MizunoCraft.BLOCKS.register("hananacraft_oak_leaves_6_floweringleaves", () -> new ModelShapeBlock("hananacraft_oak_leaves_6_floweringleaves", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((s,l,p)->false).isViewBlocking((s,l,p)->false)));
     public static final DeferredItem<BlockItem> HANANACRAFT_OAK_LEAVES_6_FLOWERINGLEAVES_ITEM = MizunoCraft.ITEMS.register("hananacraft_oak_leaves_6_floweringleaves", () -> new BlockItem(HANANACRAFT_OAK_LEAVES_6_FLOWERINGLEAVES.get(), new Item.Properties()));
+    public static void register() {}
 }

@@ -67,4 +67,5 @@ public final class HANANACRAFT_REG_4 {
     public static final DeferredItem<BlockItem> HANANACRAFT_LEATHER_BOOTS_2_SHOES_ITEM = MizunoCraft.ITEMS.register("hananacraft_leather_boots_2_shoes", () -> new BlockItem(HANANACRAFT_LEATHER_BOOTS_2_SHOES.get(), new Item.Properties()));
     public static final DeferredBlock<Block> HANANACRAFT_LEATHER_BOOTS_3_SHOES = MizunoCraft.BLOCKS.register("hananacraft_leather_boots_3_shoes", () -> new ModelShapeBlock("hananacraft_leather_boots_3_shoes", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((s,l,p)->false).isViewBlocking((s,l,p)->false)));
     public static final DeferredItem<BlockItem> HANANACRAFT_LEATHER_BOOTS_3_SHOES_ITEM = MizunoCraft.ITEMS.register("hananacraft_leather_boots_3_shoes", () -> new BlockItem(HANANACRAFT_LEATHER_BOOTS_3_SHOES.get(), new Item.Properties()));
+    public static void register() {}
 }

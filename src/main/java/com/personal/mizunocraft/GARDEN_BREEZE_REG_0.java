@@ -407,4 +407,5 @@ public final class GARDEN_BREEZE_REG_0 {
     public static final DeferredItem<BlockItem> GARDEN_BREEZE_HANGING_HYDRANGEABLUE_TOP_ITEM = MizunoCraft.ITEMS.register("garden_breeze_hanging_hydrangeablue_top", () -> new BlockItem(GARDEN_BREEZE_HANGING_HYDRANGEABLUE_TOP.get(), new Item.Properties()));
     public static final DeferredBlock<Block> GARDEN_BREEZE_HANGING_HYDRANGEABLUE_WALL = MizunoCraft.BLOCKS.register("garden_breeze_hanging_hydrangeablue_wall", () -> new ModelShapeBlock("garden_breeze_hanging_hydrangeablue_wall", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((s,l,p)->false).isViewBlocking((s,l,p)->false)));
     public static final DeferredItem<BlockItem> GARDEN_BREEZE_HANGING_HYDRANGEABLUE_WALL_ITEM = MizunoCraft.ITEMS.register("garden_breeze_hanging_hydrangeablue_wall", () -> new BlockItem(GARDEN_BREEZE_HANGING_HYDRANGEABLUE_WALL.get(), new Item.Properties()));
+    public static void register() {}
 }

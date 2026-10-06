@@ -23,12 +23,13 @@ jobs:
           gradle-version: '8.10'
       - name: Check generated shapes
         run: |
+          python3 scripts/resize_textures.py
           python3 scripts/generate_rotation_blockstates.py
           python3 scripts/generate_rotation_key_texture.py
           python3 scripts/generate_shapes.py
           # Large imported packs can reorder diagnostic shape reports between
           # Python versions; asset and build checks below remain authoritative.
-          git diff --exit-code -- src/main/resources/assets/mizunocraft/blockstates src/main/resources/assets/mizunocraft/textures/item/rotation_key.png
+          git diff --exit-code -- src/main/resources/assets/mizunocraft/blockstates src/main/resources/assets/mizunocraft/textures
       - name: Check blockstates and texture atlas paths
         run: python3 scripts/check_assets.py
       - name: Build

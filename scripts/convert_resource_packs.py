@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse, json, re, shutil, zipfile
 from collections import Counter
 from pathlib import Path
+from resize_textures import resize_png
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "build" / "converted_packs"
@@ -79,6 +80,7 @@ def inspect(pack_id: str, archive: Path, apply: bool):
                     if candidates:
                         destination = target / "textures" / (safe_id(Path(ref).name) + ".png")
                         destination.write_bytes(z.read(candidates[0]))
+                        resize_png(destination)
                 manifest.append({"id": stem, "source": source, "model": f"models/{stem}.json", "textures": refs})
             (target / "manifest.json").write_text(json.dumps({"pack": pack_id, "blocks": manifest}, ensure_ascii=False, indent=2) + "\n")
         return result

@@ -317,4 +317,5 @@ public final class GHOULCRAFT_GARDEN_REG_0 {
     public static final DeferredItem<BlockItem> GHOULCRAFT_GARDEN_BASKET_POTATO_ITEM = MizunoCraft.ITEMS.register("ghoulcraft_garden_basket_potato", () -> new BlockItem(GHOULCRAFT_GARDEN_BASKET_POTATO.get(), new Item.Properties()));
     public static final DeferredBlock<Block> GHOULCRAFT_GARDEN_HONEY_JAR = MizunoCraft.BLOCKS.register("ghoulcraft_garden_honey_jar", () -> new ModelShapeBlock("ghoulcraft_garden_honey_jar", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((s,l,p)->false).isViewBlocking((s,l,p)->false)));
     public static final DeferredItem<BlockItem> GHOULCRAFT_GARDEN_HONEY_JAR_ITEM = MizunoCraft.ITEMS.register("ghoulcraft_garden_honey_jar", () -> new BlockItem(GHOULCRAFT_GARDEN_HONEY_JAR.get(), new Item.Properties()));
+    public static void register() {}
 }

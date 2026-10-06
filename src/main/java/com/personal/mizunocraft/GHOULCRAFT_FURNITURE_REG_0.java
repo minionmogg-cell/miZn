@@ -407,4 +407,5 @@ public final class GHOULCRAFT_FURNITURE_REG_0 {
     public static final DeferredItem<BlockItem> GHOULCRAFT_FURNITURE_CANOPY_BIRCH_BLUE_ITEM = MizunoCraft.ITEMS.register("ghoulcraft_furniture_canopy_birch_blue", () -> new BlockItem(GHOULCRAFT_FURNITURE_CANOPY_BIRCH_BLUE.get(), new Item.Properties()));
     public static final DeferredBlock<Block> GHOULCRAFT_FURNITURE_CANOPY_BIRCH_BROWN = MizunoCraft.BLOCKS.register("ghoulcraft_furniture_canopy_birch_brown", () -> new ModelShapeBlock("ghoulcraft_furniture_canopy_birch_brown", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((s,l,p)->false).isViewBlocking((s,l,p)->false)));
     public static final DeferredItem<BlockItem> GHOULCRAFT_FURNITURE_CANOPY_BIRCH_BROWN_ITEM = MizunoCraft.ITEMS.register("ghoulcraft_furniture_canopy_birch_brown", () -> new BlockItem(GHOULCRAFT_FURNITURE_CANOPY_BIRCH_BROWN.get(), new Item.Properties()));
+    public static void register() {}
 }

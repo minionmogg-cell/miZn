@@ -13,6 +13,14 @@ errors = []
 if set(block_ids) != set(item_ids) - {'rotation_key'}:
     errors.append('Registered blocks and items differ, excluding rotation key')
 
+main_java = (root / 'src/main/java/com/personal/mizunocraft/MizunoCraft.java').read_text()
+tabs_java = (root / 'src/main/java/com/personal/mizunocraft/ImportedPackTabs.java').read_text()
+if main_java.find('ImportedPackTabs.register();') < 0 or main_java.find('ImportedPackTabs.register();') > main_java.find('BLOCKS.register(bus);'):
+    errors.append('Imported pack registrations must initialize before registries attach to the bus')
+for chunk in (root / 'src/main/java/com/personal/mizunocraft').glob('*_REG_*.java'):
+    if f'{chunk.stem}.register();' not in tabs_java:
+        errors.append(f'Imported registration class is never initialized: {chunk.stem}')
+
 for block_id in block_ids:
     state_path = assets / 'blockstates' / f'{block_id}.json'
     model_path = assets / 'models/block' / f'{block_id}.json'

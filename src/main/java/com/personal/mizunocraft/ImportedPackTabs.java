@@ -18,5 +18,19 @@ public final class ImportedPackTabs {
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> HANANACRAFT_TAB = MizunoCraft.CREATIVE_TABS.register("hananacraft", () -> CreativeModeTab.builder().title(Component.literal("Hananacraft")).icon(() -> Items.STICK.getDefaultInstance()).displayItems((p,o) -> {
         MizunoCraft.ITEMS.getEntries().stream().filter(e -> e.getId().getPath().startsWith("hananacraft_")).forEach(e -> o.accept(e.get()));
     }).build());
-    public static void register() {}
+    public static void register() {
+        GHOULCRAFT_FURNITURE_REG_0.register();
+        GHOULCRAFT_FURNITURE_REG_1.register();
+        GHOULCRAFT_FURNITURE_REG_2.register();
+        GHOULCRAFT_FURNITURE_REG_3.register();
+        GHOULCRAFT_FURNITURE_REG_4.register();
+        GHOULCRAFT_GARDEN_REG_0.register();
+        GARDEN_BREEZE_REG_0.register();
+        GARDEN_BREEZE_REG_1.register();
+        HANANACRAFT_REG_0.register();
+        HANANACRAFT_REG_1.register();
+        HANANACRAFT_REG_2.register();
+        HANANACRAFT_REG_3.register();
+        HANANACRAFT_REG_4.register();
+    }
 }

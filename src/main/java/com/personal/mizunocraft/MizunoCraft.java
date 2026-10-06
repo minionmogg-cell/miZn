@@ -1767,13 +1767,18 @@ public final class MizunoCraft {
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> CREATIVE_TAB = CREATIVE_TABS.register("blocks", () -> CreativeModeTab.builder()
             .title(Component.translatable("itemGroup.mizunocraft"))
             .icon(() -> OAK_LEAVES_2_ITEM.get().getDefaultInstance())
-            .displayItems((parameters, output) -> ITEMS.getEntries().forEach(entry -> output.accept(entry.get())))
+            .displayItems((parameters, output) -> ITEMS.getEntries().stream()
+                    .filter(entry -> !entry.getId().getPath().startsWith("ghoulcraft_furniture_"))
+                    .filter(entry -> !entry.getId().getPath().startsWith("ghoulcraft_garden_"))
+                    .filter(entry -> !entry.getId().getPath().startsWith("garden_breeze_"))
+                    .filter(entry -> !entry.getId().getPath().startsWith("hananacraft_"))
+                    .forEach(entry -> output.accept(entry.get())))
             .build());
     public MizunoCraft(IEventBus bus) {
+        ImportedPackTabs.register();
         BLOCKS.register(bus);
         ITEMS.register(bus);
         CREATIVE_TABS.register(bus);
-        ImportedPackTabs.register();
     }
 
     /** Leaves keep vanilla's cutout and decay behavior while using the exact CIT textures. */

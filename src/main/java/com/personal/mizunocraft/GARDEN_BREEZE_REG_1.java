@@ -395,4 +395,5 @@ public final class GARDEN_BREEZE_REG_1 {
     public static final DeferredItem<BlockItem> GARDEN_BREEZE_WOODEN_BORDER_1_ITEM = MizunoCraft.ITEMS.register("garden_breeze_wooden_border_1", () -> new BlockItem(GARDEN_BREEZE_WOODEN_BORDER_1.get(), new Item.Properties()));
     public static final DeferredBlock<Block> GARDEN_BREEZE_WOODEN_BORDER_2 = MizunoCraft.BLOCKS.register("garden_breeze_wooden_border_2", () -> new ModelShapeBlock("garden_breeze_wooden_border_2", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((s,l,p)->false).isViewBlocking((s,l,p)->false)));
     public static final DeferredItem<BlockItem> GARDEN_BREEZE_WOODEN_BORDER_2_ITEM = MizunoCraft.ITEMS.register("garden_breeze_wooden_border_2", () -> new BlockItem(GARDEN_BREEZE_WOODEN_BORDER_2.get(), new Item.Properties()));
+    public static void register() {}
 }

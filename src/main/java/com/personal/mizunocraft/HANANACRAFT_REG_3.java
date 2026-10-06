@@ -407,4 +407,5 @@ public final class HANANACRAFT_REG_3 {
     public static final DeferredItem<BlockItem> HANANACRAFT_GREEN_WOOL_2_TABLECLOTH_ITEM = MizunoCraft.ITEMS.register("hananacraft_green_wool_2_tablecloth", () -> new BlockItem(HANANACRAFT_GREEN_WOOL_2_TABLECLOTH.get(), new Item.Properties()));
     public static final DeferredBlock<Block> HANANACRAFT_LIGHT_BLUE_WOOL_2_TABLECLOTH = MizunoCraft.BLOCKS.register("hananacraft_light_blue_wool_2_tablecloth", () -> new ModelShapeBlock("hananacraft_light_blue_wool_2_tablecloth", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((s,l,p)->false).isViewBlocking((s,l,p)->false)));
     public static final DeferredItem<BlockItem> HANANACRAFT_LIGHT_BLUE_WOOL_2_TABLECLOTH_ITEM = MizunoCraft.ITEMS.register("hananacraft_light_blue_wool_2_tablecloth", () -> new BlockItem(HANANACRAFT_LIGHT_BLUE_WOOL_2_TABLECLOTH.get(), new Item.Properties()));
+    public static void register() {}
 }

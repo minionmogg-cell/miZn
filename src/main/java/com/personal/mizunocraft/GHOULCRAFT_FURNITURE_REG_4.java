@@ -383,4 +383,5 @@ public final class GHOULCRAFT_FURNITURE_REG_4 {
     public static final DeferredItem<BlockItem> GHOULCRAFT_FURNITURE_ACACIA_FENCE_A04_ITEM = MizunoCraft.ITEMS.register("ghoulcraft_furniture_acacia_fence_a04", () -> new BlockItem(GHOULCRAFT_FURNITURE_ACACIA_FENCE_A04.get(), new Item.Properties()));
     public static final DeferredBlock<Block> GHOULCRAFT_FURNITURE_ACACIA_FENCE_A05 = MizunoCraft.BLOCKS.register("ghoulcraft_furniture_acacia_fence_a05", () -> new ModelShapeBlock("ghoulcraft_furniture_acacia_fence_a05", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((s,l,p)->false).isViewBlocking((s,l,p)->false)));
     public static final DeferredItem<BlockItem> GHOULCRAFT_FURNITURE_ACACIA_FENCE_A05_ITEM = MizunoCraft.ITEMS.register("ghoulcraft_furniture_acacia_fence_a05", () -> new BlockItem(GHOULCRAFT_FURNITURE_ACACIA_FENCE_A05.get(), new Item.Properties()));
+    public static void register() {}
 }
