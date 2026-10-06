@@ -150,7 +150,7 @@ def main():
         rotation_y = int(variant.get('y', 0))
         if rotation_x % 90 or rotation_y % 90:
             uncertain.append((block_id, f'non-quarter-turn blockstate rotation x={rotation_x}, y={rotation_y}'))
-        passable = bool(re.search(r'(^|_)(carpet|painting|banner)(_|$)', block_id))
+        passable = bool(re.search(r'(^|_)(carpet|painting|banner|bed)(_|$)', block_id))
         result[block_id] = {
             'boxes': reduced,
             'x': rotation_x,

@@ -1,7 +1,5 @@
-Generated non-foliage shapes: 753
-Simplified models (> 12 elements): 63
-  apple_1: 15 -> 12 boxes
-  apple_1_top: 17 -> 12 boxes
+Generated non-foliage shapes: 736
+Simplified models (> 12 elements): 59
   barrel_2: 13 -> 12 boxes
   bed_1: 19 -> 12 boxes
   bed_2: 17 -> 12 boxes
@@ -28,8 +26,6 @@ Simplified models (> 12 elements): 63
   crafting_table_7: 14 -> 12 boxes
   crafting_table_7a: 14 -> 12 boxes
   glass_bottle_8: 24 -> 12 boxes
-  golden_apple_1: 15 -> 12 boxes
-  golden_apple_1_top: 17 -> 12 boxes
   lantern_3: 15 -> 12 boxes
   lantern_3a: 15 -> 12 boxes
   lantern_3b: 15 -> 12 boxes
@@ -86,11 +82,9 @@ Models without explicit elements (fallback): 21
   painting_decor_91: builtin/generated has no explicit elements
   snowball_0: builtin/generated has no explicit elements
 Full-cube generated shapes: 0
-Element rotations approximated by axis-aligned bounds: 236
+Element rotations approximated by axis-aligned bounds: 232
   acacia_fence_0
   acacia_fence_1
-  apple_1
-  apple_1_top
   barrel_0d
   barrel_1d
   bed_2
@@ -178,8 +172,6 @@ Element rotations approximated by axis-aligned bounds: 236
   glowstone_dust_0
   gold_block_0
   gold_block_1
-  golden_apple_1
-  golden_apple_1_top
   golden_carrot_0
   gray_carpet_0
   gray_carpet_0a

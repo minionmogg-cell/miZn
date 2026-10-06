@@ -1,3 +1,23 @@
 {
-  "itemGroup.mizunocraft": "Блоки MizunoCraft"
+  "itemGroup.mizunocraft": "Блоки MizunoCraft",
+  "block.mizunocraft.acacia_trapdoor_0": "Подставка для кровати (акация, вариант 0)",
+  "item.mizunocraft.acacia_trapdoor_0": "Подставка для кровати (акация, вариант 0)",
+  "block.mizunocraft.birch_trapdoor_0": "Подставка для кровати (берёза, вариант 0)",
+  "item.mizunocraft.birch_trapdoor_0": "Подставка для кровати (берёза, вариант 0)",
+  "block.mizunocraft.birch_trapdoor_1": "Подставка для кровати (берёза, вариант 1)",
+  "item.mizunocraft.birch_trapdoor_1": "Подставка для кровати (берёза, вариант 1)",
+  "block.mizunocraft.birch_trapdoor_2": "Подставка для кровати (берёза, вариант 2)",
+  "item.mizunocraft.birch_trapdoor_2": "Подставка для кровати (берёза, вариант 2)",
+  "block.mizunocraft.oak_trapdoor_0": "Подставка для кровати (дуб, вариант 0)",
+  "item.mizunocraft.oak_trapdoor_0": "Подставка для кровати (дуб, вариант 0)",
+  "block.mizunocraft.oak_trapdoor_1": "Подставка для кровати (дуб, вариант 1)",
+  "item.mizunocraft.oak_trapdoor_1": "Подставка для кровати (дуб, вариант 1)",
+  "block.mizunocraft.oak_trapdoor_2": "Подставка для кровати (дуб, вариант 2)",
+  "item.mizunocraft.oak_trapdoor_2": "Подставка для кровати (дуб, вариант 2)",
+  "block.mizunocraft.spruce_trapdoor_0": "Подставка для кровати (ель, вариант 0)",
+  "item.mizunocraft.spruce_trapdoor_0": "Подставка для кровати (ель, вариант 0)",
+  "block.mizunocraft.spruce_trapdoor_1": "Подставка для кровати (ель, вариант 1)",
+  "item.mizunocraft.spruce_trapdoor_1": "Подставка для кровати (ель, вариант 1)",
+  "block.mizunocraft.spruce_trapdoor_2": "Подставка для кровати (ель, вариант 2)",
+  "item.mizunocraft.spruce_trapdoor_2": "Подставка для кровати (ель, вариант 2)"
 }
