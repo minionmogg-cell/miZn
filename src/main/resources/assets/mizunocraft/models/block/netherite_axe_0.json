@@ -1,7 +1,0 @@
-{
-  "parent": "mizunocraft:block/cit_handheld",
-  "textures": {
-    "layer0": "item/netherite_axe"
-  },
-  "render_type": "minecraft:cutout"
-}

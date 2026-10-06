@@ -10,4 +10,6 @@ CIT entries are registered as namespaced blocks/items. Entries containing leaves
 
 All registered items are available in the `MizunoCraft Blocks` creative inventory tab. Decorative models use cutout rendering and do not occlude the surface beneath them.
 
+Weapon and tool CIT variants are omitted from the registry. The chest variants are decorative blocks; a working inventory would require a block entity and separate behavior.
+
 Textures are stored under `textures/block`, where the Minecraft block atlas discovers them. The original CIT ZIP is only an input to this private project and is not included in the jar.

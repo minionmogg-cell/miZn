@@ -1,7 +1,0 @@
-{
-  "parent": "mizunocraft:block/cit_item_tool",
-  "textures": {
-    "layer0": "item/iron_sword"
-  },
-  "render_type": "minecraft:cutout"
-}

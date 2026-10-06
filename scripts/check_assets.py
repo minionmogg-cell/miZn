@@ -1,0 +1,64 @@
+"""Check the model, blockstate, and atlas paths used by registered blocks."""
+import json
+import re
+from pathlib import Path
+
+root = Path(__file__).resolve().parents[1]
+assets = root / 'src/main/resources/assets/mizunocraft'
+source = (root / 'src/main/java/com/personal/mizunocraft/MizunoCraft.java').read_text()
+block_ids = re.findall(r'BLOCKS\.register\("([^"]+)"', source)
+item_ids = re.findall(r'ITEMS\.register\("([^"]+)"', source)
+errors = []
+
+if set(block_ids) != set(item_ids):
+    errors.append('Registered blocks and items differ')
+
+for block_id in block_ids:
+    state_path = assets / 'blockstates' / f'{block_id}.json'
+    model_path = assets / 'models/block' / f'{block_id}.json'
+    item_path = assets / 'models/item' / f'{block_id}.json'
+    for path in (state_path, model_path, item_path):
+        if not path.is_file():
+            errors.append(f'Missing {path.relative_to(root)}')
+    if state_path.is_file():
+        state = json.loads(state_path.read_text())
+        expected = f'mizunocraft:block/{block_id}'
+        if state.get('variants', {}).get('', {}).get('model') != expected:
+            errors.append(f'Bad blockstate model: {block_id}')
+    if item_path.is_file():
+        item = json.loads(item_path.read_text())
+        if item.get('parent') != f'mizunocraft:block/{block_id}' and 'textures' not in item:
+            errors.append(f'Bad item model: {block_id}')
+
+models = list((assets / 'models').rglob('*.json'))
+for path in models:
+    model = json.loads(path.read_text())
+    parent = model.get('parent', '')
+    if parent.startswith('mizunocraft:block/'):
+        target = assets / 'models/block' / (parent.split('/', 1)[1] + '.json')
+        if not target.is_file():
+            errors.append(f'Missing parent {parent} in {path.name}')
+    for texture in model.get('textures', {}).values():
+        if texture.startswith('#'):
+            continue
+        if texture != texture.strip():
+            errors.append(f'Invalid whitespace in {path.name}: {texture!r}')
+        if texture.startswith('mizunocraft:'):
+            rel = texture.split(':', 1)[1]
+            if not rel.startswith(('block/', 'item/')):
+                errors.append(f'Texture outside block/item atlas: {path.name}: {texture}')
+            if not (assets / 'textures' / (rel + '.png')).is_file():
+                errors.append(f'Missing texture {path.name}: {texture}')
+        elif ':' in texture and not re.fullmatch(r'[a-z0-9_.-]+:[a-z0-9/._-]+', texture):
+            errors.append(f'Invalid texture location {path.name}: {texture}')
+
+leaves = set(re.findall(r'BLOCKS\.register\("([^"]+)", \(\) -> new LeafBlock', source))
+tag_path = root / 'src/main/resources/data/minecraft/tags/block/leaves.json'
+tag = json.loads(tag_path.read_text())
+tag_ids = {value.split(':', 1)[1] for value in tag['values']}
+if leaves != tag_ids:
+    errors.append('Leaf block registrations and Minecraft leaves tag differ')
+
+if errors:
+    raise SystemExit('\n'.join(errors[:50]) + f'\nTotal errors: {len(errors)}')
+print(f'Checked {len(block_ids)} blocks, {len(models)} models, and {len(leaves)} leaves')
