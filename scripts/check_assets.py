@@ -5,7 +5,7 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
 assets = root / 'src/main/resources/assets/mizunocraft'
-source = (root / 'src/main/java/com/personal/mizunocraft/MizunoCraft.java').read_text()
+source = '\n'.join(p.read_text() for p in (root / 'src/main/java/com/personal/mizunocraft').glob('*.java'))
 block_ids = re.findall(r'BLOCKS\.register\("([^"]+)"', source)
 item_ids = re.findall(r'ITEMS\.register\("([^"]+)"', source)
 errors = []

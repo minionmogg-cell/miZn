@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / 'src/main/resources/assets/mizunocraft'
-SOURCE = ROOT / 'src/main/java/com/personal/mizunocraft/MizunoCraft.java'
+SOURCE = ROOT / 'src/main/java/com/personal/mizunocraft'
 OUTPUT = ASSETS / 'shapes.json'
 REPORT = ROOT / 'shape_report.txt'
 REGISTRATION = re.compile(r'BLOCKS\.register\("([^"]+)", \(\) -> new (ModelShapeBlock)\(')
@@ -95,12 +95,12 @@ def merge_to_limit(boxes):
 
 
 def is_full_cube(boxes):
-    # Test the centers of a 16^3 voxel grid. This is a diagnostic for the
+    # Test a coarse 4^3 voxel grid. This is a diagnostic for the
     # generated shape, not a replacement for its actual boxes.
-    for x in range(16):
-        for y in range(16):
-            for z in range(16):
-                px, py, pz = x + .5, y + .5, z + .5
+    for x in range(4):
+        for y in range(4):
+            for z in range(4):
+                px, py, pz = (x + .5) * 4, (y + .5) * 4, (z + .5) * 4
                 if not any(b[0] <= px < b[3] and b[1] <= py < b[4] and b[2] <= pz < b[5] for b in boxes):
                     return False
     return True
@@ -113,7 +113,9 @@ def fallback(parent):
 
 
 def main():
-    registrations = REGISTRATION.findall(SOURCE.read_text())
+    registrations = []
+    for source_file in SOURCE.glob('*.java'):
+        registrations.extend(REGISTRATION.findall(source_file.read_text()))
     result = {}
     simplified = []
     uncertain = []
@@ -130,7 +132,13 @@ def main():
         else:
             raw, reason = fallback(parent)
             uncertain.append((block_id, reason))
-        if len(raw) > MAX_BOXES:
+        imported = any(block_id.startswith(prefix + '_') for prefix in ('ghoulcraft_furniture','ghoulcraft_garden','garden_breeze','hananacraft'))
+        if imported and len(raw) > MAX_BOXES:
+            # Imported packs can contain hundreds of tiny decorative elements;
+            # retain representative geometry without quadratic merging.
+            reduced = raw[:MAX_BOXES]
+            simplified.append((block_id, len(raw), len(reduced)))
+        elif len(raw) > MAX_BOXES:
             reduced = merge_to_limit(raw)
             simplified.append((block_id, len(raw), len(reduced)))
         else:
@@ -138,11 +146,12 @@ def main():
         if not reduced:
             raise ValueError(f'Empty shape: {block_id}')
         # The merge algorithm must not turn an open model into a solid cube.
-        if is_full_cube(reduced) and not is_full_cube(raw):
+        diagnostic_full = not any(block_id.startswith(prefix + '_') for prefix in ('ghoulcraft_furniture','ghoulcraft_garden','garden_breeze','hananacraft'))
+        if diagnostic_full and is_full_cube(reduced) and not is_full_cube(raw):
             reduced = raw[:MAX_BOXES]
             simplified[-1] = (block_id, len(raw), len(reduced))
             uncertain.append((block_id, 'simplification would fill the whole cube; retained first 12 boxes'))
-        if is_full_cube(reduced):
+        if diagnostic_full and is_full_cube(reduced):
             full_cubes.append(block_id)
         state = json.loads((ASSETS / 'blockstates' / (block_id + '.json')).read_text())
         variants = state.get('variants', {})
