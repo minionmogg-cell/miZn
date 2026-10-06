@@ -1,13 +1,5 @@
 package com.personal.mizunocraft;
 
-import com.google.gson.JsonArray;
-import com.google.gson.JsonElement;
-import com.google.gson.JsonObject;
-import com.google.gson.JsonParser;
-import java.io.InputStream;
-import java.io.InputStreamReader;
-import java.nio.charset.StandardCharsets;
-import java.util.HashMap;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 import net.minecraft.core.BlockPos;
@@ -33,12 +25,11 @@ import org.joml.Vector3f;
 public final class ModelShapeBlock extends Block {
     public static final IntegerProperty ORIENTATION = IntegerProperty.create("orientation", 0, 23);
     public static final BooleanProperty DIAGONAL = BooleanProperty.create("diagonal");
-    private static final Map<String, ShapeSpec> SHAPES = loadShapes();
     private final ShapeSpec shape;
 
     public ModelShapeBlock(String id, BlockBehaviour.Properties properties) {
         super(properties.noOcclusion().sound(SoundType.WOOD));
-        this.shape = SHAPES.get(id);
+        this.shape = ShapeCatalog.find(id);
         if (this.shape == null) {
             throw new IllegalStateException("No generated shape for " + id);
         }
@@ -73,28 +64,7 @@ public final class ModelShapeBlock extends Block {
         return shape.passable ? Shapes.empty() : shape.forState(state);
     }
 
-    private static Map<String, ShapeSpec> loadShapes() {
-        Map<String, ShapeSpec> result = new HashMap<>();
-        try (InputStream stream = ModelShapeBlock.class.getClassLoader().getResourceAsStream("assets/mizunocraft/shapes.json")) {
-            if (stream == null) throw new IllegalStateException("Missing generated shapes.json");
-            JsonObject root = JsonParser.parseReader(new InputStreamReader(stream, StandardCharsets.UTF_8)).getAsJsonObject();
-            for (Map.Entry<String, JsonElement> entry : root.entrySet()) {
-                JsonObject data = entry.getValue().getAsJsonObject();
-                JsonArray allBoxes = data.getAsJsonArray("boxes");
-                double[][] boxes = new double[allBoxes.size()][6];
-                for (int i = 0; i < allBoxes.size(); i++) {
-                    JsonArray box = allBoxes.get(i).getAsJsonArray();
-                    for (int j = 0; j < 6; j++) boxes[i][j] = box.get(j).getAsDouble();
-                }
-                result.put(entry.getKey(), new ShapeSpec(boxes, data.get("x").getAsInt(), data.get("y").getAsInt(), data.get("passable").getAsBoolean()));
-            }
-        } catch (Exception e) {
-            throw new IllegalStateException("Failed to read generated block shapes", e);
-        }
-        return Map.copyOf(result);
-    }
-
-    private static final class ShapeSpec {
+    static final class ShapeSpec {
         private final double[][] boxes;
         private final int modelX;
         private final int modelY;
@@ -102,7 +72,7 @@ public final class ModelShapeBlock extends Block {
         // Rotation key -> baked VoxelShape. Never recompute boxes during a shape query.
         private final Map<Integer, VoxelShape> rotated = new ConcurrentHashMap<>();
 
-        private ShapeSpec(double[][] boxes, int modelX, int modelY, boolean passable) {
+        ShapeSpec(double[][] boxes, int modelX, int modelY, boolean passable) {
             this.boxes = boxes;
             this.modelX = modelX;
             this.modelY = modelY;

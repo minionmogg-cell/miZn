@@ -49,6 +49,17 @@ for block_id in block_ids:
 models = list((assets / 'models').rglob('*.json'))
 for path in models:
     model = json.loads(path.read_text())
+    if path.parent.name == 'block' and path.stem in imported_ids:
+        if model.get('render_type') != 'minecraft:cutout':
+            errors.append(f'Missing cutout render type: {path.name}')
+        if not model.get('elements') and not model.get('parent'):
+            errors.append(f'Empty imported block model: {path.name}')
+        textures = model.get('textures', {})
+        for element in model.get('elements', []):
+            for face in element.get('faces', {}).values():
+                slot = face.get('texture', '')
+                if slot.startswith('#') and slot[1:] not in textures:
+                    errors.append(f'Undefined texture slot: {path.name}: {slot}')
     parent = model.get('parent', '')
     if parent.startswith('mizunocraft:block/'):
         target = assets / 'models/block' / (parent.split('/', 1)[1] + '.json')

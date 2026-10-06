@@ -1,5 +1,5 @@
 Generated non-foliage shapes: 3103
-Simplified models (> 12 elements): 1323
+Simplified models (> 12 elements): 1749
   barrel_2: 13 -> 12 boxes
   bed_1: 19 -> 12 boxes
   bed_2: 17 -> 12 boxes
@@ -1274,15 +1274,66 @@ Simplified models (> 12 elements): 1323
   hananacraft_iron_ingot_1_recordplayer: 22 -> 12 boxes
   hananacraft_iron_ingot_1_tableclock: 17 -> 12 boxes
   hananacraft_iron_ingot_2_phone: 15 -> 12 boxes
+  hananacraft_iron_ingot_2_recordplayer: 22 -> 12 boxes
   hananacraft_iron_ingot_2_tableclock: 17 -> 12 boxes
   hananacraft_iron_ingot_3_phone: 13 -> 12 boxes
+  hananacraft_iron_ingot_3_recordplayer: 22 -> 12 boxes
   hananacraft_iron_ingot_pcamera: 13 -> 12 boxes
+  hananacraft_acacia_planks_cabinet3: 15 -> 12 boxes
+  hananacraft_birch_planks_cabinet3: 15 -> 12 boxes
   hananacraft_cabinet3: 15 -> 12 boxes
+  hananacraft_oak_planks_cabinet3: 15 -> 12 boxes
+  hananacraft_spruce_planks_cabinet3: 15 -> 12 boxes
+  hananacraft_acacia_planks_drawer0: 15 -> 12 boxes
+  hananacraft_acacia_planks_gdrawer0: 15 -> 12 boxes
+  hananacraft_birch_planks_drawer0: 15 -> 12 boxes
+  hananacraft_birch_planks_wdrawer0: 15 -> 12 boxes
+  hananacraft_darkoak_planks_bdrawer0: 15 -> 12 boxes
+  hananacraft_darkoak_planks_drawer0: 15 -> 12 boxes
   hananacraft_drawer0: 15 -> 12 boxes
+  hananacraft_jungle_planks_drawer0: 15 -> 12 boxes
+  hananacraft_oak_planks_drawer0: 15 -> 12 boxes
+  hananacraft_spruce_planks_drawer0: 15 -> 12 boxes
+  hananacraft_acacia_planks_drawer3: 20 -> 12 boxes
+  hananacraft_acacia_planks_gdrawer3: 20 -> 12 boxes
+  hananacraft_birch_planks_drawer3: 20 -> 12 boxes
+  hananacraft_birch_planks_wdrawer3: 20 -> 12 boxes
+  hananacraft_darkoak_planks_bdrawer3: 20 -> 12 boxes
+  hananacraft_darkoak_planks_drawer3: 20 -> 12 boxes
   hananacraft_drawer3: 20 -> 12 boxes
+  hananacraft_jungle_planks_drawer3: 20 -> 12 boxes
+  hananacraft_oak_planks_drawer3: 20 -> 12 boxes
+  hananacraft_spruce_planks_drawer3: 20 -> 12 boxes
+  hananacraft_acacia_planks_drawer4: 20 -> 12 boxes
+  hananacraft_acacia_planks_gdrawer4: 20 -> 12 boxes
+  hananacraft_birch_planks_drawer4: 20 -> 12 boxes
+  hananacraft_birch_planks_wdrawer4: 20 -> 12 boxes
+  hananacraft_darkoak_planks_bdrawer4: 20 -> 12 boxes
+  hananacraft_darkoak_planks_drawer4: 20 -> 12 boxes
   hananacraft_drawer4: 20 -> 12 boxes
+  hananacraft_jungle_planks_drawer4: 20 -> 12 boxes
+  hananacraft_oak_planks_drawer4: 20 -> 12 boxes
+  hananacraft_spruce_planks_drawer4: 20 -> 12 boxes
+  hananacraft_acacia_planks_drawer7: 19 -> 12 boxes
+  hananacraft_acacia_planks_gdrawer7: 19 -> 12 boxes
+  hananacraft_birch_planks_drawer7: 19 -> 12 boxes
+  hananacraft_birch_planks_wdrawer7: 19 -> 12 boxes
+  hananacraft_darkoak_planks_bdrawer7: 19 -> 12 boxes
+  hananacraft_darkoak_planks_drawer7: 19 -> 12 boxes
   hananacraft_drawer7: 19 -> 12 boxes
+  hananacraft_jungle_planks_drawer7: 19 -> 12 boxes
+  hananacraft_oak_planks_drawer7: 19 -> 12 boxes
+  hananacraft_spruce_planks_drawer7: 19 -> 12 boxes
+  hananacraft_acacia_planks_drawer9: 15 -> 12 boxes
+  hananacraft_acacia_planks_gdrawer9: 15 -> 12 boxes
+  hananacraft_birch_planks_drawer9: 15 -> 12 boxes
+  hananacraft_birch_planks_wdrawer9: 15 -> 12 boxes
+  hananacraft_darkoak_planks_bdrawer9: 15 -> 12 boxes
+  hananacraft_darkoak_planks_drawer9: 15 -> 12 boxes
   hananacraft_drawer9: 15 -> 12 boxes
+  hananacraft_jungle_planks_drawer9: 15 -> 12 boxes
+  hananacraft_oak_planks_drawer9: 15 -> 12 boxes
+  hananacraft_spruce_planks_drawer9: 15 -> 12 boxes
   hananacraft_stick_hanger1: 13 -> 12 boxes
   hananacraft_stick_hanger2: 20 -> 12 boxes
   hananacraft_string_clothesline_blue: 20 -> 12 boxes
@@ -1292,6 +1343,7 @@ Simplified models (> 12 elements): 1323
   hananacraft_string_clothesline_floatingsheet: 13 -> 12 boxes
   hananacraft_string_clothesline_sheet: 17 -> 12 boxes
   hananacraft_oak_leaves_2_wisteria: 16 -> 12 boxes
+  hananacraft_oak_leaves_4_wisteria: 16 -> 12 boxes
   hananacraft_barrel_1_picnicbox: 26 -> 12 boxes
   hananacraft_flower_pot_1_plant: 14 -> 12 boxes
   hananacraft_flower_pot_1_pot: 14 -> 12 boxes
@@ -1302,28 +1354,402 @@ Simplified models (> 12 elements): 1323
   hananacraft_glass_bottle_perfumesmall: 15 -> 12 boxes
   hananacraft_oak_planks_1_bench: 23 -> 12 boxes
   hananacraft_oak_planks_2_bench: 28 -> 12 boxes
+  hananacraft_brown_wool_2_rug: 18 -> 12 boxes
+  hananacraft_brown_wool_4_rug: 18 -> 12 boxes
+  hananacraft_green_wool_2_rug: 18 -> 12 boxes
+  hananacraft_green_wool_4_rug: 18 -> 12 boxes
   hananacraft_red_wool_2_rug: 18 -> 12 boxes
+  hananacraft_red_wool_4_rug: 18 -> 12 boxes
+  hananacraft_acacia_planks_3_floorshelf: 14 -> 12 boxes
+  hananacraft_acacia_planks_3_gfloorshelf: 14 -> 12 boxes
+  hananacraft_birch_planks_3_floorshelf: 14 -> 12 boxes
+  hananacraft_birch_planks_3_wfloorshelf: 14 -> 12 boxes
+  hananacraft_darkoak_planks_3_bfloorshelf: 14 -> 12 boxes
+  hananacraft_darkoak_planks_3_floorshelf: 14 -> 12 boxes
   hananacraft_doublefloorshelf1: 14 -> 12 boxes
+  hananacraft_jungle_planks_3_floorshelf: 14 -> 12 boxes
+  hananacraft_oak_planks_3_floorshelf: 14 -> 12 boxes
+  hananacraft_spruce_planks_3_floorshelf: 14 -> 12 boxes
+  hananacraft_acacia_planks_3_gwallshelf: 14 -> 12 boxes
+  hananacraft_acacia_planks_3_wallshelf: 14 -> 12 boxes
+  hananacraft_birch_planks_3_wallshelf: 14 -> 12 boxes
+  hananacraft_birch_planks_3_wwallshelf: 14 -> 12 boxes
+  hananacraft_darkoak_planks_3_bwallshelf: 14 -> 12 boxes
+  hananacraft_darkoak_planks_3_wallshelf: 14 -> 12 boxes
   hananacraft_doublewallshelf1: 14 -> 12 boxes
+  hananacraft_jungle_planks_3_wallshelf: 14 -> 12 boxes
+  hananacraft_oak_planks_3_wallshelf: 14 -> 12 boxes
+  hananacraft_spruce_planks_3_wallshelf: 14 -> 12 boxes
+  hananacraft_black_wool_1_birchcsofa: 19 -> 12 boxes
+  hananacraft_black_wool_1_oakcsofa: 19 -> 12 boxes
+  hananacraft_black_wool_1_sprucecsofa: 19 -> 12 boxes
+  hananacraft_blue_wool_1_birchcsofa: 19 -> 12 boxes
+  hananacraft_blue_wool_1_oakcsofa: 19 -> 12 boxes
+  hananacraft_blue_wool_1_sprucecsofa: 19 -> 12 boxes
+  hananacraft_brown_wool_1_birchcsofa: 19 -> 12 boxes
+  hananacraft_brown_wool_1_oakcsofa: 19 -> 12 boxes
+  hananacraft_brown_wool_1_sprucecsofa: 19 -> 12 boxes
+  hananacraft_cyan_wool_1_birchcsofa: 19 -> 12 boxes
+  hananacraft_cyan_wool_1_oakcsofa: 19 -> 12 boxes
+  hananacraft_cyan_wool_1_sprucecsofa: 19 -> 12 boxes
+  hananacraft_gray_wool_1_birchcsofa: 19 -> 12 boxes
+  hananacraft_gray_wool_1_oakcsofa: 19 -> 12 boxes
+  hananacraft_gray_wool_1_sprucecsofa: 19 -> 12 boxes
+  hananacraft_green_wool_1_birchcsofa: 19 -> 12 boxes
+  hananacraft_green_wool_1_oakcsofa: 19 -> 12 boxes
+  hananacraft_green_wool_1_sprucecsofa: 19 -> 12 boxes
+  hananacraft_light_blue_wool_1_birchcsofa: 19 -> 12 boxes
+  hananacraft_light_blue_wool_1_oakcsofa: 19 -> 12 boxes
+  hananacraft_light_blue_wool_1_sprucecsofa: 19 -> 12 boxes
+  hananacraft_light_gray_wool_1_birchcsofa: 19 -> 12 boxes
+  hananacraft_light_gray_wool_1_oakcsofa: 19 -> 12 boxes
+  hananacraft_light_gray_wool_1_sprucecsofa: 19 -> 12 boxes
+  hananacraft_lime_wool_1_birchcsofa: 19 -> 12 boxes
+  hananacraft_lime_wool_1_oakcsofa: 19 -> 12 boxes
+  hananacraft_lime_wool_1_sprucecsofa: 19 -> 12 boxes
+  hananacraft_magenta_wool_1_birchcsofa: 19 -> 12 boxes
+  hananacraft_magenta_wool_1_oakcsofa: 19 -> 12 boxes
+  hananacraft_magenta_wool_1_sprucecsofa: 19 -> 12 boxes
+  hananacraft_orange_wool_1_birchcsofa: 19 -> 12 boxes
+  hananacraft_orange_wool_1_oakcsofa: 19 -> 12 boxes
+  hananacraft_orange_wool_1_sprucecsofa: 19 -> 12 boxes
+  hananacraft_pink_wool_1_birchcsofa: 19 -> 12 boxes
+  hananacraft_pink_wool_1_oakcsofa: 19 -> 12 boxes
+  hananacraft_pink_wool_1_sprucecsofa: 19 -> 12 boxes
+  hananacraft_purple_wool_1_birchcsofa: 19 -> 12 boxes
+  hananacraft_purple_wool_1_oakcsofa: 19 -> 12 boxes
+  hananacraft_purple_wool_1_sprucecsofa: 19 -> 12 boxes
+  hananacraft_red_wool_1_birchcsofa: 19 -> 12 boxes
+  hananacraft_red_wool_1_oakcsofa: 19 -> 12 boxes
+  hananacraft_red_wool_1_sprucecsofa: 19 -> 12 boxes
+  hananacraft_white_wool_1_birchcsofa: 19 -> 12 boxes
   hananacraft_white_wool_1_oakcsofa: 19 -> 12 boxes
+  hananacraft_white_wool_1_sprucecsofa: 19 -> 12 boxes
+  hananacraft_yellow_wool_1_birchcsofa: 19 -> 12 boxes
+  hananacraft_yellow_wool_1_oakcsofa: 19 -> 12 boxes
+  hananacraft_yellow_wool_1_sprucecsofa: 19 -> 12 boxes
+  hananacraft_black_wool_1_birchlsofa: 18 -> 12 boxes
+  hananacraft_black_wool_1_oaklsofa: 18 -> 12 boxes
+  hananacraft_black_wool_1_sprucelsofa: 18 -> 12 boxes
+  hananacraft_blue_wool_1_birchlsofa: 18 -> 12 boxes
+  hananacraft_blue_wool_1_oaklsofa: 18 -> 12 boxes
+  hananacraft_blue_wool_1_sprucelsofa: 18 -> 12 boxes
+  hananacraft_brown_wool_1_birchlsofa: 18 -> 12 boxes
+  hananacraft_brown_wool_1_oaklsofa: 18 -> 12 boxes
+  hananacraft_brown_wool_1_sprucelsofa: 18 -> 12 boxes
+  hananacraft_cyan_wool_1_birchlsofa: 18 -> 12 boxes
+  hananacraft_cyan_wool_1_oaklsofa: 18 -> 12 boxes
+  hananacraft_cyan_wool_1_sprucelsofa: 18 -> 12 boxes
+  hananacraft_gray_wool_1_birchlsofa: 18 -> 12 boxes
+  hananacraft_gray_wool_1_oaklsofa: 18 -> 12 boxes
+  hananacraft_gray_wool_1_sprucelsofa: 18 -> 12 boxes
+  hananacraft_green_wool_1_birchlsofa: 18 -> 12 boxes
+  hananacraft_green_wool_1_oaklsofa: 18 -> 12 boxes
+  hananacraft_green_wool_1_sprucelsofa: 18 -> 12 boxes
+  hananacraft_light_blue_wool_1_birchlsofa: 18 -> 12 boxes
+  hananacraft_light_blue_wool_1_oaklsofa: 18 -> 12 boxes
+  hananacraft_light_blue_wool_1_sprucelsofa: 18 -> 12 boxes
+  hananacraft_light_gray_wool_1_birchlsofa: 18 -> 12 boxes
+  hananacraft_light_gray_wool_1_oaklsofa: 18 -> 12 boxes
+  hananacraft_light_gray_wool_1_sprucelsofa: 18 -> 12 boxes
+  hananacraft_lime_wool_1_birchlsofa: 18 -> 12 boxes
+  hananacraft_lime_wool_1_oaklsofa: 18 -> 12 boxes
+  hananacraft_lime_wool_1_sprucelsofa: 18 -> 12 boxes
+  hananacraft_magenta_wool_1_birchlsofa: 18 -> 12 boxes
+  hananacraft_magenta_wool_1_oaklsofa: 18 -> 12 boxes
+  hananacraft_magenta_wool_1_sprucelsofa: 18 -> 12 boxes
+  hananacraft_orange_wool_1_birchlsofa: 18 -> 12 boxes
+  hananacraft_orange_wool_1_oaklsofa: 18 -> 12 boxes
+  hananacraft_orange_wool_1_sprucelsofa: 18 -> 12 boxes
+  hananacraft_pink_wool_1_birchlsofa: 18 -> 12 boxes
+  hananacraft_pink_wool_1_oaklsofa: 18 -> 12 boxes
+  hananacraft_pink_wool_1_sprucelsofa: 18 -> 12 boxes
+  hananacraft_purple_wool_1_birchlsofa: 18 -> 12 boxes
+  hananacraft_purple_wool_1_oaklsofa: 18 -> 12 boxes
+  hananacraft_purple_wool_1_sprucelsofa: 18 -> 12 boxes
+  hananacraft_red_wool_1_birchlsofa: 18 -> 12 boxes
+  hananacraft_red_wool_1_oaklsofa: 18 -> 12 boxes
+  hananacraft_red_wool_1_sprucelsofa: 18 -> 12 boxes
+  hananacraft_white_wool_1_birchlsofa: 18 -> 12 boxes
   hananacraft_white_wool_1_oaklsofa: 18 -> 12 boxes
+  hananacraft_white_wool_1_sprucelsofa: 18 -> 12 boxes
+  hananacraft_yellow_wool_1_birchlsofa: 18 -> 12 boxes
+  hananacraft_yellow_wool_1_oaklsofa: 18 -> 12 boxes
+  hananacraft_yellow_wool_1_sprucelsofa: 18 -> 12 boxes
+  hananacraft_black_wool_1_birchmsofa: 14 -> 12 boxes
+  hananacraft_black_wool_1_oakmsofa: 14 -> 12 boxes
+  hananacraft_black_wool_1_sprucemsofa: 14 -> 12 boxes
+  hananacraft_blue_wool_1_birchmsofa: 14 -> 12 boxes
+  hananacraft_blue_wool_1_oakmsofa: 14 -> 12 boxes
+  hananacraft_blue_wool_1_sprucemsofa: 14 -> 12 boxes
+  hananacraft_brown_wool_1_birchmsofa: 14 -> 12 boxes
+  hananacraft_brown_wool_1_oakmsofa: 14 -> 12 boxes
+  hananacraft_brown_wool_1_sprucemsofa: 14 -> 12 boxes
+  hananacraft_cyan_wool_1_birchmsofa: 14 -> 12 boxes
+  hananacraft_cyan_wool_1_oakmsofa: 14 -> 12 boxes
+  hananacraft_cyan_wool_1_sprucemsofa: 14 -> 12 boxes
+  hananacraft_gray_wool_1_birchmsofa: 14 -> 12 boxes
+  hananacraft_gray_wool_1_oakmsofa: 14 -> 12 boxes
+  hananacraft_gray_wool_1_sprucemsofa: 14 -> 12 boxes
+  hananacraft_green_wool_1_birchmsofa: 14 -> 12 boxes
+  hananacraft_green_wool_1_oakmsofa: 14 -> 12 boxes
+  hananacraft_green_wool_1_sprucemsofa: 14 -> 12 boxes
+  hananacraft_light_blue_wool_1_birchmsofa: 14 -> 12 boxes
+  hananacraft_light_blue_wool_1_oakmsofa: 14 -> 12 boxes
+  hananacraft_light_blue_wool_1_sprucemsofa: 14 -> 12 boxes
+  hananacraft_light_gray_wool_1_birchmsofa: 14 -> 12 boxes
+  hananacraft_light_gray_wool_1_oakmsofa: 14 -> 12 boxes
+  hananacraft_light_gray_wool_1_sprucemsofa: 14 -> 12 boxes
+  hananacraft_lime_wool_1_birchmsofa: 14 -> 12 boxes
+  hananacraft_lime_wool_1_oakmsofa: 14 -> 12 boxes
+  hananacraft_lime_wool_1_sprucemsofa: 14 -> 12 boxes
+  hananacraft_magenta_wool_1_birchmsofa: 14 -> 12 boxes
+  hananacraft_magenta_wool_1_oakmsofa: 14 -> 12 boxes
+  hananacraft_magenta_wool_1_sprucemsofa: 14 -> 12 boxes
+  hananacraft_orange_wool_1_birchmsofa: 14 -> 12 boxes
+  hananacraft_orange_wool_1_oakmsofa: 14 -> 12 boxes
+  hananacraft_orange_wool_1_sprucemsofa: 14 -> 12 boxes
+  hananacraft_pink_wool_1_birchmsofa: 14 -> 12 boxes
+  hananacraft_pink_wool_1_oakmsofa: 14 -> 12 boxes
+  hananacraft_pink_wool_1_sprucemsofa: 14 -> 12 boxes
+  hananacraft_purple_wool_1_birchmsofa: 14 -> 12 boxes
+  hananacraft_purple_wool_1_oakmsofa: 14 -> 12 boxes
+  hananacraft_purple_wool_1_sprucemsofa: 14 -> 12 boxes
+  hananacraft_red_wool_1_birchmsofa: 14 -> 12 boxes
+  hananacraft_red_wool_1_oakmsofa: 14 -> 12 boxes
+  hananacraft_red_wool_1_sprucemsofa: 14 -> 12 boxes
+  hananacraft_white_wool_1_birchmsofa: 14 -> 12 boxes
   hananacraft_white_wool_1_oakmsofa: 14 -> 12 boxes
+  hananacraft_white_wool_1_sprucemsofa: 14 -> 12 boxes
+  hananacraft_yellow_wool_1_birchmsofa: 14 -> 12 boxes
+  hananacraft_yellow_wool_1_oakmsofa: 14 -> 12 boxes
+  hananacraft_yellow_wool_1_sprucemsofa: 14 -> 12 boxes
+  hananacraft_black_wool_1_birchrsofa: 18 -> 12 boxes
+  hananacraft_black_wool_1_oakrsofa: 18 -> 12 boxes
+  hananacraft_black_wool_1_sprucersofa: 18 -> 12 boxes
+  hananacraft_blue_wool_1_birchrsofa: 18 -> 12 boxes
+  hananacraft_blue_wool_1_oakrsofa: 18 -> 12 boxes
+  hananacraft_blue_wool_1_sprucersofa: 18 -> 12 boxes
+  hananacraft_brown_wool_1_birchrsofa: 18 -> 12 boxes
+  hananacraft_brown_wool_1_oakrsofa: 18 -> 12 boxes
+  hananacraft_brown_wool_1_sprucersofa: 18 -> 12 boxes
+  hananacraft_cyan_wool_1_birchrsofa: 18 -> 12 boxes
+  hananacraft_cyan_wool_1_oakrsofa: 18 -> 12 boxes
+  hananacraft_cyan_wool_1_sprucersofa: 18 -> 12 boxes
+  hananacraft_gray_wool_1_birchrsofa: 18 -> 12 boxes
+  hananacraft_gray_wool_1_oakrsofa: 18 -> 12 boxes
+  hananacraft_gray_wool_1_sprucersofa: 18 -> 12 boxes
+  hananacraft_green_wool_1_birchrsofa: 18 -> 12 boxes
+  hananacraft_green_wool_1_oakrsofa: 18 -> 12 boxes
+  hananacraft_green_wool_1_sprucersofa: 18 -> 12 boxes
+  hananacraft_light_blue_wool_1_birchrsofa: 18 -> 12 boxes
+  hananacraft_light_blue_wool_1_oakrsofa: 18 -> 12 boxes
+  hananacraft_light_blue_wool_1_sprucersofa: 18 -> 12 boxes
+  hananacraft_light_gray_wool_1_birchrsofa: 18 -> 12 boxes
+  hananacraft_light_gray_wool_1_oakrsofa: 18 -> 12 boxes
+  hananacraft_light_gray_wool_1_sprucersofa: 18 -> 12 boxes
+  hananacraft_lime_wool_1_birchrsofa: 18 -> 12 boxes
+  hananacraft_lime_wool_1_oakrsofa: 18 -> 12 boxes
+  hananacraft_lime_wool_1_sprucersofa: 18 -> 12 boxes
+  hananacraft_magenta_wool_1_birchrsofa: 18 -> 12 boxes
+  hananacraft_magenta_wool_1_oakrsofa: 18 -> 12 boxes
+  hananacraft_magenta_wool_1_sprucersofa: 18 -> 12 boxes
+  hananacraft_orange_wool_1_birchrsofa: 18 -> 12 boxes
+  hananacraft_orange_wool_1_oakrsofa: 18 -> 12 boxes
+  hananacraft_orange_wool_1_sprucersofa: 18 -> 12 boxes
+  hananacraft_pink_wool_1_birchrsofa: 18 -> 12 boxes
+  hananacraft_pink_wool_1_oakrsofa: 18 -> 12 boxes
+  hananacraft_pink_wool_1_sprucersofa: 18 -> 12 boxes
+  hananacraft_purple_wool_1_birchrsofa: 18 -> 12 boxes
+  hananacraft_purple_wool_1_oakrsofa: 18 -> 12 boxes
+  hananacraft_purple_wool_1_sprucersofa: 18 -> 12 boxes
+  hananacraft_red_wool_1_birchrsofa: 18 -> 12 boxes
+  hananacraft_red_wool_1_oakrsofa: 18 -> 12 boxes
+  hananacraft_red_wool_1_sprucersofa: 18 -> 12 boxes
+  hananacraft_white_wool_1_birchrsofa: 18 -> 12 boxes
   hananacraft_white_wool_1_oakrsofa: 18 -> 12 boxes
+  hananacraft_white_wool_1_sprucersofa: 18 -> 12 boxes
+  hananacraft_yellow_wool_1_birchrsofa: 18 -> 12 boxes
+  hananacraft_yellow_wool_1_oakrsofa: 18 -> 12 boxes
+  hananacraft_yellow_wool_1_sprucersofa: 18 -> 12 boxes
+  hananacraft_black_wool_1_birchssofa: 22 -> 12 boxes
+  hananacraft_black_wool_1_oakssofa: 22 -> 12 boxes
+  hananacraft_black_wool_1_sprucessofa: 22 -> 12 boxes
+  hananacraft_blue_wool_1_birchssofa: 22 -> 12 boxes
+  hananacraft_blue_wool_1_oakssofa: 22 -> 12 boxes
+  hananacraft_blue_wool_1_sprucessofa: 22 -> 12 boxes
+  hananacraft_brown_wool_1_birchssofa: 22 -> 12 boxes
+  hananacraft_brown_wool_1_oakssofa: 22 -> 12 boxes
+  hananacraft_brown_wool_1_sprucessofa: 22 -> 12 boxes
+  hananacraft_cyan_wool_1_birchssofa: 22 -> 12 boxes
+  hananacraft_cyan_wool_1_oakssofa: 22 -> 12 boxes
+  hananacraft_cyan_wool_1_sprucessofa: 22 -> 12 boxes
+  hananacraft_gray_wool_1_birchssofa: 22 -> 12 boxes
+  hananacraft_gray_wool_1_oakssofa: 22 -> 12 boxes
+  hananacraft_gray_wool_1_sprucessofa: 22 -> 12 boxes
+  hananacraft_green_wool_1_birchssofa: 22 -> 12 boxes
+  hananacraft_green_wool_1_oakssofa: 22 -> 12 boxes
+  hananacraft_green_wool_1_sprucessofa: 22 -> 12 boxes
+  hananacraft_light_blue_wool_1_birchssofa: 22 -> 12 boxes
+  hananacraft_light_blue_wool_1_oakssofa: 22 -> 12 boxes
+  hananacraft_light_blue_wool_1_sprucessofa: 22 -> 12 boxes
+  hananacraft_light_gray_wool_1_birchssofa: 22 -> 12 boxes
+  hananacraft_light_gray_wool_1_oakssofa: 22 -> 12 boxes
+  hananacraft_light_gray_wool_1_sprucessofa: 22 -> 12 boxes
+  hananacraft_lime_wool_1_birchssofa: 22 -> 12 boxes
+  hananacraft_lime_wool_1_oakssofa: 22 -> 12 boxes
+  hananacraft_lime_wool_1_sprucessofa: 22 -> 12 boxes
+  hananacraft_magenta_wool_1_birchssofa: 22 -> 12 boxes
+  hananacraft_magenta_wool_1_oakssofa: 22 -> 12 boxes
+  hananacraft_magenta_wool_1_sprucessofa: 22 -> 12 boxes
+  hananacraft_orange_wool_1_birchssofa: 22 -> 12 boxes
+  hananacraft_orange_wool_1_oakssofa: 22 -> 12 boxes
+  hananacraft_orange_wool_1_sprucessofa: 22 -> 12 boxes
+  hananacraft_pink_wool_1_birchssofa: 22 -> 12 boxes
+  hananacraft_pink_wool_1_oakssofa: 22 -> 12 boxes
+  hananacraft_pink_wool_1_sprucessofa: 22 -> 12 boxes
+  hananacraft_purple_wool_1_birchssofa: 22 -> 12 boxes
+  hananacraft_purple_wool_1_oakssofa: 22 -> 12 boxes
+  hananacraft_purple_wool_1_sprucessofa: 22 -> 12 boxes
+  hananacraft_red_wool_1_birchssofa: 22 -> 12 boxes
+  hananacraft_red_wool_1_oakssofa: 22 -> 12 boxes
+  hananacraft_red_wool_1_sprucessofa: 22 -> 12 boxes
+  hananacraft_white_wool_1_birchssofa: 22 -> 12 boxes
   hananacraft_white_wool_1_oakssofa: 22 -> 12 boxes
+  hananacraft_white_wool_1_sprucessofa: 22 -> 12 boxes
+  hananacraft_yellow_wool_1_birchssofa: 22 -> 12 boxes
+  hananacraft_yellow_wool_1_oakssofa: 22 -> 12 boxes
+  hananacraft_yellow_wool_1_sprucessofa: 22 -> 12 boxes
+  hananacraft_brown_wool_2_birchcsofa: 19 -> 12 boxes
+  hananacraft_brown_wool_2_oakcsofa: 19 -> 12 boxes
+  hananacraft_brown_wool_2_sprucecsofa: 19 -> 12 boxes
+  hananacraft_green_wool_2_birchcsofa: 19 -> 12 boxes
+  hananacraft_green_wool_2_oakcsofa: 19 -> 12 boxes
+  hananacraft_green_wool_2_sprucecsofa: 19 -> 12 boxes
+  hananacraft_red_wool_2_birchcsofa: 19 -> 12 boxes
   hananacraft_red_wool_2_oakcsofa: 19 -> 12 boxes
+  hananacraft_red_wool_2_sprucecsofa: 19 -> 12 boxes
+  hananacraft_brown_wool_2_birchlsofa: 18 -> 12 boxes
+  hananacraft_brown_wool_2_oaklsofa: 18 -> 12 boxes
+  hananacraft_brown_wool_2_sprucelsofa: 18 -> 12 boxes
+  hananacraft_green_wool_2_birchlsofa: 18 -> 12 boxes
+  hananacraft_green_wool_2_oaklsofa: 18 -> 12 boxes
+  hananacraft_green_wool_2_sprucelsofa: 18 -> 12 boxes
+  hananacraft_red_wool_2_birchlsofa: 18 -> 12 boxes
   hananacraft_red_wool_2_oaklsofa: 18 -> 12 boxes
+  hananacraft_red_wool_2_sprucelsofa: 18 -> 12 boxes
+  hananacraft_brown_wool_2_birchmsofa: 14 -> 12 boxes
+  hananacraft_brown_wool_2_oakmsofa: 14 -> 12 boxes
+  hananacraft_brown_wool_2_sprucemsofa: 14 -> 12 boxes
+  hananacraft_green_wool_2_birchmsofa: 14 -> 12 boxes
+  hananacraft_green_wool_2_oakmsofa: 14 -> 12 boxes
+  hananacraft_green_wool_2_sprucemsofa: 14 -> 12 boxes
+  hananacraft_red_wool_2_birchmsofa: 14 -> 12 boxes
   hananacraft_red_wool_2_oakmsofa: 14 -> 12 boxes
+  hananacraft_red_wool_2_sprucemsofa: 14 -> 12 boxes
+  hananacraft_brown_wool_2_birchrsofa: 18 -> 12 boxes
+  hananacraft_brown_wool_2_oakrsofa: 18 -> 12 boxes
+  hananacraft_brown_wool_2_sprucersofa: 18 -> 12 boxes
+  hananacraft_green_wool_2_birchrsofa: 18 -> 12 boxes
+  hananacraft_green_wool_2_oakrsofa: 18 -> 12 boxes
+  hananacraft_green_wool_2_sprucersofa: 18 -> 12 boxes
+  hananacraft_red_wool_2_birchrsofa: 18 -> 12 boxes
   hananacraft_red_wool_2_oakrsofa: 18 -> 12 boxes
+  hananacraft_red_wool_2_sprucersofa: 18 -> 12 boxes
+  hananacraft_brown_wool_2_birchssofa: 22 -> 12 boxes
+  hananacraft_brown_wool_2_oakssofa: 22 -> 12 boxes
+  hananacraft_brown_wool_2_sprucessofa: 22 -> 12 boxes
+  hananacraft_green_wool_2_birchssofa: 22 -> 12 boxes
+  hananacraft_green_wool_2_oakssofa: 22 -> 12 boxes
+  hananacraft_green_wool_2_sprucessofa: 22 -> 12 boxes
+  hananacraft_red_wool_2_birchssofa: 22 -> 12 boxes
   hananacraft_red_wool_2_oakssofa: 22 -> 12 boxes
+  hananacraft_red_wool_2_sprucessofa: 22 -> 12 boxes
+  hananacraft_brown_wool_3_birchcsofa: 19 -> 12 boxes
+  hananacraft_brown_wool_3_oakcsofa: 19 -> 12 boxes
+  hananacraft_brown_wool_3_sprucecsofa: 19 -> 12 boxes
+  hananacraft_green_wool_3_birchcsofa: 19 -> 12 boxes
+  hananacraft_green_wool_3_oakcsofa: 19 -> 12 boxes
+  hananacraft_green_wool_3_sprucecsofa: 19 -> 12 boxes
+  hananacraft_red_wool_3_birchcsofa: 19 -> 12 boxes
   hananacraft_red_wool_3_oakcsofa: 19 -> 12 boxes
+  hananacraft_red_wool_3_sprucecsofa: 19 -> 12 boxes
+  hananacraft_brown_wool_3_birchlsofa: 18 -> 12 boxes
+  hananacraft_brown_wool_3_oaklsofa: 18 -> 12 boxes
+  hananacraft_brown_wool_3_sprucelsofa: 18 -> 12 boxes
+  hananacraft_green_wool_3_birchlsofa: 18 -> 12 boxes
+  hananacraft_green_wool_3_oaklsofa: 18 -> 12 boxes
+  hananacraft_green_wool_3_sprucelsofa: 18 -> 12 boxes
+  hananacraft_red_wool_3_birchlsofa: 18 -> 12 boxes
   hananacraft_red_wool_3_oaklsofa: 18 -> 12 boxes
+  hananacraft_red_wool_3_sprucelsofa: 18 -> 12 boxes
+  hananacraft_brown_wool_3_birchmsofa: 14 -> 12 boxes
+  hananacraft_brown_wool_3_oakmsofa: 14 -> 12 boxes
+  hananacraft_brown_wool_3_sprucemsofa: 14 -> 12 boxes
+  hananacraft_green_wool_3_birchmsofa: 14 -> 12 boxes
+  hananacraft_green_wool_3_oakmsofa: 14 -> 12 boxes
+  hananacraft_green_wool_3_sprucemsofa: 14 -> 12 boxes
+  hananacraft_red_wool_3_birchmsofa: 14 -> 12 boxes
   hananacraft_red_wool_3_oakmsofa: 14 -> 12 boxes
+  hananacraft_red_wool_3_sprucemsofa: 14 -> 12 boxes
+  hananacraft_brown_wool_3_birchrsofa: 18 -> 12 boxes
+  hananacraft_brown_wool_3_oakrsofa: 18 -> 12 boxes
+  hananacraft_brown_wool_3_sprucersofa: 18 -> 12 boxes
+  hananacraft_green_wool_3_birchrsofa: 18 -> 12 boxes
+  hananacraft_green_wool_3_oakrsofa: 18 -> 12 boxes
+  hananacraft_green_wool_3_sprucersofa: 18 -> 12 boxes
+  hananacraft_red_wool_3_birchrsofa: 18 -> 12 boxes
   hananacraft_red_wool_3_oakrsofa: 18 -> 12 boxes
+  hananacraft_red_wool_3_sprucersofa: 18 -> 12 boxes
+  hananacraft_brown_wool_3_birchssofa: 22 -> 12 boxes
+  hananacraft_brown_wool_3_oakssofa: 22 -> 12 boxes
+  hananacraft_brown_wool_3_sprucessofa: 22 -> 12 boxes
+  hananacraft_green_wool_3_birchssofa: 22 -> 12 boxes
+  hananacraft_green_wool_3_oakssofa: 22 -> 12 boxes
+  hananacraft_green_wool_3_sprucessofa: 22 -> 12 boxes
+  hananacraft_red_wool_3_birchssofa: 22 -> 12 boxes
   hananacraft_red_wool_3_oakssofa: 22 -> 12 boxes
+  hananacraft_red_wool_3_sprucessofa: 22 -> 12 boxes
+  hananacraft_black_wool_1_tablecloth: 37 -> 12 boxes
+  hananacraft_blue_wool_1_tablecloth: 37 -> 12 boxes
+  hananacraft_brown_wool_1_tablecloth: 37 -> 12 boxes
+  hananacraft_cyan_wool_1_tablecloth: 37 -> 12 boxes
+  hananacraft_gray_wool_1_tablecloth: 37 -> 12 boxes
+  hananacraft_green_wool_1_tablecloth: 37 -> 12 boxes
+  hananacraft_light_blue_wool_1_tablecloth: 37 -> 12 boxes
+  hananacraft_light_gray_wool_1_tablecloth: 37 -> 12 boxes
+  hananacraft_lime_wool_1_tablecloth: 37 -> 12 boxes
+  hananacraft_magenta_wool_1_tablecloth: 37 -> 12 boxes
+  hananacraft_orange_wool_1_tablecloth: 37 -> 12 boxes
+  hananacraft_pink_wool_1_tablecloth: 37 -> 12 boxes
+  hananacraft_purple_wool_1_tablecloth: 37 -> 12 boxes
   hananacraft_red_wool_1_tablecloth: 37 -> 12 boxes
+  hananacraft_white_wool_1_tablecloth: 37 -> 12 boxes
+  hananacraft_yellow_wool_1_tablecloth: 37 -> 12 boxes
+  hananacraft_black_wool_2_tablecloth: 33 -> 12 boxes
+  hananacraft_blue_wool_2_tablecloth: 33 -> 12 boxes
+  hananacraft_brown_wool_2_tablecloth: 33 -> 12 boxes
+  hananacraft_cyan_wool_2_tablecloth: 33 -> 12 boxes
+  hananacraft_gray_wool_2_tablecloth: 33 -> 12 boxes
+  hananacraft_green_wool_2_tablecloth: 33 -> 12 boxes
+  hananacraft_light_blue_wool_2_tablecloth: 33 -> 12 boxes
+  hananacraft_light_gray_wool_2_tablecloth: 33 -> 12 boxes
+  hananacraft_lime_wool_2_tablecloth: 33 -> 12 boxes
+  hananacraft_magenta_wool_2_tablecloth: 33 -> 12 boxes
+  hananacraft_orange_wool_2_tablecloth: 33 -> 12 boxes
+  hananacraft_pink_wool_2_tablecloth: 33 -> 12 boxes
+  hananacraft_purple_wool_2_tablecloth: 33 -> 12 boxes
   hananacraft_red_wool_2_tablecloth: 33 -> 12 boxes
+  hananacraft_white_wool_2_tablecloth: 33 -> 12 boxes
+  hananacraft_yellow_wool_2_tablecloth: 33 -> 12 boxes
+  hananacraft_brown_wool_4_tablecloth: 33 -> 12 boxes
+  hananacraft_brown_wool_5_tablecloth: 33 -> 12 boxes
+  hananacraft_green_wool_4_tablecloth: 33 -> 12 boxes
+  hananacraft_green_wool_5_tablecloth: 33 -> 12 boxes
+  hananacraft_red_wool_4_tablecloth: 33 -> 12 boxes
+  hananacraft_red_wool_5_tablecloth: 33 -> 12 boxes
   hananacraft_leather_boots_3_shoes: 16 -> 12 boxes
-Models without explicit elements (fallback): 709
+Models without explicit elements (fallback): 21
   cookie_2: cross parent has no explicit elements
   cookie_3: cross parent has no explicit elements
   painting_decor_11: builtin/generated has no explicit elements
@@ -1345,694 +1771,6 @@ Models without explicit elements (fallback): 709
   painting_decor_90: builtin/generated has no explicit elements
   painting_decor_91: builtin/generated has no explicit elements
   snowball_0: builtin/generated has no explicit elements
-  hananacraft_acacia_planks_gtiledcounter:  has no explicit elements
-  hananacraft_acacia_planks_tiledcounter:  has no explicit elements
-  hananacraft_birch_planks_tiledcounter:  has no explicit elements
-  hananacraft_birch_planks_wtiledcounter:  has no explicit elements
-  hananacraft_darkoak_planks_btiledcounter:  has no explicit elements
-  hananacraft_darkoak_planks_tiledcounter:  has no explicit elements
-  hananacraft_jungle_planks_tiledcounter:  has no explicit elements
-  hananacraft_oak_planks_tiledcounter:  has no explicit elements
-  hananacraft_spruce_planks_tiledcounter:  has no explicit elements
-  hananacraft_acacia_planks_gstonebrickcounter:  has no explicit elements
-  hananacraft_acacia_planks_stonebrickcounter:  has no explicit elements
-  hananacraft_birch_planks_stonebrickcounter:  has no explicit elements
-  hananacraft_birch_planks_wstonebrickcounter:  has no explicit elements
-  hananacraft_darkoak_planks_bstonebrickcounter:  has no explicit elements
-  hananacraft_darkoak_planks_stonebrickcounter:  has no explicit elements
-  hananacraft_jungle_planks_stonebrickcounter:  has no explicit elements
-  hananacraft_oak_planks_stonebrickcounter:  has no explicit elements
-  hananacraft_spruce_planks_stonebrickcounter:  has no explicit elements
-  hananacraft_acacia_planks_gstonecounter:  has no explicit elements
-  hananacraft_acacia_planks_stonecounter:  has no explicit elements
-  hananacraft_birch_planks_stonecounter:  has no explicit elements
-  hananacraft_birch_planks_wstonecounter:  has no explicit elements
-  hananacraft_darkoak_planks_bstonecounter:  has no explicit elements
-  hananacraft_darkoak_planks_stonecounter:  has no explicit elements
-  hananacraft_jungle_planks_stonecounter:  has no explicit elements
-  hananacraft_oak_planks_stonecounter:  has no explicit elements
-  hananacraft_spruce_planks_stonecounter:  has no explicit elements
-  hananacraft_iron_ingot_2_recordplayer:  has no explicit elements
-  hananacraft_iron_ingot_3_recordplayer:  has no explicit elements
-  hananacraft_acacia_planks_cabinet1:  has no explicit elements
-  hananacraft_birch_planks_cabinet1:  has no explicit elements
-  hananacraft_oak_planks_cabinet1:  has no explicit elements
-  hananacraft_spruce_planks_cabinet1:  has no explicit elements
-  hananacraft_acacia_planks_cabinet2:  has no explicit elements
-  hananacraft_birch_planks_cabinet2:  has no explicit elements
-  hananacraft_oak_planks_cabinet2:  has no explicit elements
-  hananacraft_spruce_planks_cabinet2:  has no explicit elements
-  hananacraft_acacia_planks_cabinet3:  has no explicit elements
-  hananacraft_birch_planks_cabinet3:  has no explicit elements
-  hananacraft_oak_planks_cabinet3:  has no explicit elements
-  hananacraft_spruce_planks_cabinet3:  has no explicit elements
-  hananacraft_acacia_planks_drawer0:  has no explicit elements
-  hananacraft_acacia_planks_gdrawer0:  has no explicit elements
-  hananacraft_birch_planks_drawer0:  has no explicit elements
-  hananacraft_birch_planks_wdrawer0:  has no explicit elements
-  hananacraft_darkoak_planks_bdrawer0:  has no explicit elements
-  hananacraft_darkoak_planks_drawer0:  has no explicit elements
-  hananacraft_jungle_planks_drawer0:  has no explicit elements
-  hananacraft_oak_planks_drawer0:  has no explicit elements
-  hananacraft_spruce_planks_drawer0:  has no explicit elements
-  hananacraft_acacia_planks_drawer1:  has no explicit elements
-  hananacraft_acacia_planks_gdrawer1:  has no explicit elements
-  hananacraft_birch_planks_drawer1:  has no explicit elements
-  hananacraft_birch_planks_wdrawer1:  has no explicit elements
-  hananacraft_darkoak_planks_bdrawer1:  has no explicit elements
-  hananacraft_darkoak_planks_drawer1:  has no explicit elements
-  hananacraft_jungle_planks_drawer1:  has no explicit elements
-  hananacraft_oak_planks_drawer1:  has no explicit elements
-  hananacraft_spruce_planks_drawer1:  has no explicit elements
-  hananacraft_acacia_planks_drawer2:  has no explicit elements
-  hananacraft_acacia_planks_gdrawer2:  has no explicit elements
-  hananacraft_birch_planks_drawer2:  has no explicit elements
-  hananacraft_birch_planks_wdrawer2:  has no explicit elements
-  hananacraft_darkoak_planks_bdrawer2:  has no explicit elements
-  hananacraft_darkoak_planks_drawer2:  has no explicit elements
-  hananacraft_jungle_planks_drawer2:  has no explicit elements
-  hananacraft_oak_planks_drawer2:  has no explicit elements
-  hananacraft_spruce_planks_drawer2:  has no explicit elements
-  hananacraft_acacia_planks_drawer3:  has no explicit elements
-  hananacraft_acacia_planks_gdrawer3:  has no explicit elements
-  hananacraft_birch_planks_drawer3:  has no explicit elements
-  hananacraft_birch_planks_wdrawer3:  has no explicit elements
-  hananacraft_darkoak_planks_bdrawer3:  has no explicit elements
-  hananacraft_darkoak_planks_drawer3:  has no explicit elements
-  hananacraft_jungle_planks_drawer3:  has no explicit elements
-  hananacraft_oak_planks_drawer3:  has no explicit elements
-  hananacraft_spruce_planks_drawer3:  has no explicit elements
-  hananacraft_acacia_planks_drawer4:  has no explicit elements
-  hananacraft_acacia_planks_gdrawer4:  has no explicit elements
-  hananacraft_birch_planks_drawer4:  has no explicit elements
-  hananacraft_birch_planks_wdrawer4:  has no explicit elements
-  hananacraft_darkoak_planks_bdrawer4:  has no explicit elements
-  hananacraft_darkoak_planks_drawer4:  has no explicit elements
-  hananacraft_jungle_planks_drawer4:  has no explicit elements
-  hananacraft_oak_planks_drawer4:  has no explicit elements
-  hananacraft_spruce_planks_drawer4:  has no explicit elements
-  hananacraft_acacia_planks_drawer5:  has no explicit elements
-  hananacraft_acacia_planks_gdrawer5:  has no explicit elements
-  hananacraft_birch_planks_drawer5:  has no explicit elements
-  hananacraft_birch_planks_wdrawer5:  has no explicit elements
-  hananacraft_darkoak_planks_bdrawer5:  has no explicit elements
-  hananacraft_darkoak_planks_drawer5:  has no explicit elements
-  hananacraft_jungle_planks_drawer5:  has no explicit elements
-  hananacraft_oak_planks_drawer5:  has no explicit elements
-  hananacraft_spruce_planks_drawer5:  has no explicit elements
-  hananacraft_acacia_planks_drawer6:  has no explicit elements
-  hananacraft_acacia_planks_gdrawer6:  has no explicit elements
-  hananacraft_birch_planks_drawer6:  has no explicit elements
-  hananacraft_birch_planks_wdrawer6:  has no explicit elements
-  hananacraft_darkoak_planks_bdrawer6:  has no explicit elements
-  hananacraft_darkoak_planks_drawer6:  has no explicit elements
-  hananacraft_jungle_planks_drawer6:  has no explicit elements
-  hananacraft_oak_planks_drawer6:  has no explicit elements
-  hananacraft_spruce_planks_drawer6:  has no explicit elements
-  hananacraft_acacia_planks_drawer7:  has no explicit elements
-  hananacraft_acacia_planks_gdrawer7:  has no explicit elements
-  hananacraft_birch_planks_drawer7:  has no explicit elements
-  hananacraft_birch_planks_wdrawer7:  has no explicit elements
-  hananacraft_darkoak_planks_bdrawer7:  has no explicit elements
-  hananacraft_darkoak_planks_drawer7:  has no explicit elements
-  hananacraft_jungle_planks_drawer7:  has no explicit elements
-  hananacraft_oak_planks_drawer7:  has no explicit elements
-  hananacraft_spruce_planks_drawer7:  has no explicit elements
-  hananacraft_acacia_planks_drawer8:  has no explicit elements
-  hananacraft_acacia_planks_gdrawer8:  has no explicit elements
-  hananacraft_birch_planks_drawer8:  has no explicit elements
-  hananacraft_birch_planks_wdrawer8:  has no explicit elements
-  hananacraft_darkoak_planks_bdrawer8:  has no explicit elements
-  hananacraft_darkoak_planks_drawer8:  has no explicit elements
-  hananacraft_jungle_planks_drawer8:  has no explicit elements
-  hananacraft_oak_planks_drawer8:  has no explicit elements
-  hananacraft_spruce_planks_drawer8:  has no explicit elements
-  hananacraft_acacia_planks_drawer9:  has no explicit elements
-  hananacraft_acacia_planks_gdrawer9:  has no explicit elements
-  hananacraft_birch_planks_drawer9:  has no explicit elements
-  hananacraft_birch_planks_wdrawer9:  has no explicit elements
-  hananacraft_darkoak_planks_bdrawer9:  has no explicit elements
-  hananacraft_darkoak_planks_drawer9:  has no explicit elements
-  hananacraft_jungle_planks_drawer9:  has no explicit elements
-  hananacraft_oak_planks_drawer9:  has no explicit elements
-  hananacraft_spruce_planks_drawer9:  has no explicit elements
-  hananacraft_oak_leaves_3_floweringleaves:  has no explicit elements
-  hananacraft_oak_leaves_3_wisteria:  has no explicit elements
-  hananacraft_oak_leaves_4_floweringleaves:  has no explicit elements
-  hananacraft_oak_leaves_4_wisteria:  has no explicit elements
-  hananacraft_oak_leaves_5_floweringleaves:  has no explicit elements
-  hananacraft_oak_leaves_6_floweringleaves:  has no explicit elements
-  hananacraft_birch_planks_1_table:  has no explicit elements
-  hananacraft_oak_planks_1_table:  has no explicit elements
-  hananacraft_smooth_stone_1_table:  has no explicit elements
-  hananacraft_spruce_planks_1_table:  has no explicit elements
-  hananacraft_bricks_1_pathedge1:  has no explicit elements
-  hananacraft_cobblestone_1_pathedge1:  has no explicit elements
-  hananacraft_mossy_cobblestone_1_pathedge1:  has no explicit elements
-  hananacraft_mossy_stone_bricks_1_pathedge1:  has no explicit elements
-  hananacraft_red_nether_bricks_1_pathedge1:  has no explicit elements
-  hananacraft_stone_1_pathedge1:  has no explicit elements
-  hananacraft_stone_bricks_1_pathedge1:  has no explicit elements
-  hananacraft_cobblestone_1_stonepath:  has no explicit elements
-  hananacraft_mossy_cobblestone_1_stonepath:  has no explicit elements
-  hananacraft_mossy_stone_bricks_1_stonepath:  has no explicit elements
-  hananacraft_stone_1_stonepath:  has no explicit elements
-  hananacraft_stone_bricks_1_stonepath:  has no explicit elements
-  hananacraft_cobblestone_2_stonepath:  has no explicit elements
-  hananacraft_mossy_cobblestone_2_stonepath:  has no explicit elements
-  hananacraft_mossy_stone_bricks_2_stonepath:  has no explicit elements
-  hananacraft_smooth_stone_2_stonepath:  has no explicit elements
-  hananacraft_stone_2_stonepath:  has no explicit elements
-  hananacraft_stone_bricks_2_stonepath:  has no explicit elements
-  hananacraft_cobblestone_3_stonepath:  has no explicit elements
-  hananacraft_mossy_cobblestone_3_stonepath:  has no explicit elements
-  hananacraft_mossy_stone_bricks_3_stonepath:  has no explicit elements
-  hananacraft_smooth_stone_3_stonepath:  has no explicit elements
-  hananacraft_stone_3_stonepath:  has no explicit elements
-  hananacraft_stone_bricks_3_stonepath:  has no explicit elements
-  hananacraft_cobblestone_4_stonepath:  has no explicit elements
-  hananacraft_mossy_cobblestone_4_stonepath:  has no explicit elements
-  hananacraft_mossy_stone_bricks_4_stonepath:  has no explicit elements
-  hananacraft_smooth_stone_4_stonepath:  has no explicit elements
-  hananacraft_stone_4_stonepath:  has no explicit elements
-  hananacraft_stone_bricks_4_stonepath:  has no explicit elements
-  hananacraft_cobblestone_5_stonepath:  has no explicit elements
-  hananacraft_mossy_cobblestone_5_stonepath:  has no explicit elements
-  hananacraft_mossy_stone_bricks_5_stonepath:  has no explicit elements
-  hananacraft_smooth_stone_5_stonepath:  has no explicit elements
-  hananacraft_stone_5_stonepath:  has no explicit elements
-  hananacraft_stone_bricks_5_stonepath:  has no explicit elements
-  hananacraft_acacia_planks_woodenpath1:  has no explicit elements
-  hananacraft_birch_planks_woodenpath1:  has no explicit elements
-  hananacraft_dark_oak_planks_woodenpath1:  has no explicit elements
-  hananacraft_oak_planks_woodenpath1:  has no explicit elements
-  hananacraft_spruce_planks_woodenpath1:  has no explicit elements
-  hananacraft_acacia_planks_woodenpath2:  has no explicit elements
-  hananacraft_birch_planks_woodenpath2:  has no explicit elements
-  hananacraft_dark_oak_planks_woodenpath2:  has no explicit elements
-  hananacraft_oak_planks_woodenpath2:  has no explicit elements
-  hananacraft_spruce_planks_woodenpath2:  has no explicit elements
-  hananacraft_acacia_planks_woodenpath3:  has no explicit elements
-  hananacraft_birch_planks_woodenpath3:  has no explicit elements
-  hananacraft_dark_oak_planks_woodenpath3:  has no explicit elements
-  hananacraft_oak_planks_woodenpath3:  has no explicit elements
-  hananacraft_spruce_planks_woodenpath3:  has no explicit elements
-  hananacraft_brown_wool_1_rug:  has no explicit elements
-  hananacraft_brown_wool_2_rug:  has no explicit elements
-  hananacraft_brown_wool_3_rug:  has no explicit elements
-  hananacraft_brown_wool_4_rug:  has no explicit elements
-  hananacraft_green_wool_1_rug:  has no explicit elements
-  hananacraft_green_wool_2_rug:  has no explicit elements
-  hananacraft_green_wool_3_rug:  has no explicit elements
-  hananacraft_green_wool_4_rug:  has no explicit elements
-  hananacraft_red_wool_3_rug:  has no explicit elements
-  hananacraft_red_wool_4_rug:  has no explicit elements
-  hananacraft_acacia_planks_3_floorshelf:  has no explicit elements
-  hananacraft_acacia_planks_3_gfloorshelf:  has no explicit elements
-  hananacraft_birch_planks_3_floorshelf:  has no explicit elements
-  hananacraft_birch_planks_3_wfloorshelf:  has no explicit elements
-  hananacraft_darkoak_planks_3_bfloorshelf:  has no explicit elements
-  hananacraft_darkoak_planks_3_floorshelf:  has no explicit elements
-  hananacraft_jungle_planks_3_floorshelf:  has no explicit elements
-  hananacraft_oak_planks_3_floorshelf:  has no explicit elements
-  hananacraft_spruce_planks_3_floorshelf:  has no explicit elements
-  hananacraft_acacia_planks_4_floorshelf:  has no explicit elements
-  hananacraft_acacia_planks_4_gfloorshelf:  has no explicit elements
-  hananacraft_birch_planks_4_floorshelf:  has no explicit elements
-  hananacraft_birch_planks_4_wfloorshelf:  has no explicit elements
-  hananacraft_darkoak_planks_4_bfloorshelf:  has no explicit elements
-  hananacraft_darkoak_planks_4_floorshelf:  has no explicit elements
-  hananacraft_jungle_planks_4_floorshelf:  has no explicit elements
-  hananacraft_oak_planks_4_floorshelf:  has no explicit elements
-  hananacraft_spruce_planks_4_floorshelf:  has no explicit elements
-  hananacraft_acacia_planks_3_gwallshelf:  has no explicit elements
-  hananacraft_acacia_planks_3_wallshelf:  has no explicit elements
-  hananacraft_birch_planks_3_wallshelf:  has no explicit elements
-  hananacraft_birch_planks_3_wwallshelf:  has no explicit elements
-  hananacraft_darkoak_planks_3_bwallshelf:  has no explicit elements
-  hananacraft_darkoak_planks_3_wallshelf:  has no explicit elements
-  hananacraft_jungle_planks_3_wallshelf:  has no explicit elements
-  hananacraft_oak_planks_3_wallshelf:  has no explicit elements
-  hananacraft_spruce_planks_3_wallshelf:  has no explicit elements
-  hananacraft_acacia_planks_4_gwallshelf:  has no explicit elements
-  hananacraft_acacia_planks_4_wallshelf:  has no explicit elements
-  hananacraft_birch_planks_4_wallshelf:  has no explicit elements
-  hananacraft_birch_planks_4_wwallshelf:  has no explicit elements
-  hananacraft_darkoak_planks_4_bwallshelf:  has no explicit elements
-  hananacraft_darkoak_planks_4_wallshelf:  has no explicit elements
-  hananacraft_jungle_planks_4_wallshelf:  has no explicit elements
-  hananacraft_oak_planks_4_wallshelf:  has no explicit elements
-  hananacraft_spruce_planks_4_wallshelf:  has no explicit elements
-  hananacraft_acacia_planks_2_floorshelf:  has no explicit elements
-  hananacraft_acacia_planks_2_gfloorshelf:  has no explicit elements
-  hananacraft_birch_planks_2_floorshelf:  has no explicit elements
-  hananacraft_birch_planks_2_wfloorshelf:  has no explicit elements
-  hananacraft_darkoak_planks_2_bfloorshelf:  has no explicit elements
-  hananacraft_darkoak_planks_2_floorshelf:  has no explicit elements
-  hananacraft_jungle_planks_2_floorshelf:  has no explicit elements
-  hananacraft_oak_planks_2_floorshelf:  has no explicit elements
-  hananacraft_spruce_planks_2_floorshelf:  has no explicit elements
-  hananacraft_acacia_planks_1_floorshelf:  has no explicit elements
-  hananacraft_acacia_planks_1_gfloorshelf:  has no explicit elements
-  hananacraft_birch_planks_1_floorshelf:  has no explicit elements
-  hananacraft_birch_planks_1_wfloorshelf:  has no explicit elements
-  hananacraft_darkoak_planks_1_bfloorshelf:  has no explicit elements
-  hananacraft_darkoak_planks_1_floorshelf:  has no explicit elements
-  hananacraft_jungle_planks_1_floorshelf:  has no explicit elements
-  hananacraft_oak_planks_1_floorshelf:  has no explicit elements
-  hananacraft_spruce_planks_1_floorshelf:  has no explicit elements
-  hananacraft_acacia_planks_2_gwallshelf:  has no explicit elements
-  hananacraft_acacia_planks_2_wallshelf:  has no explicit elements
-  hananacraft_birch_planks_2_wallshelf:  has no explicit elements
-  hananacraft_birch_planks_2_wwallshelf:  has no explicit elements
-  hananacraft_darkoak_planks_2_bwallshelf:  has no explicit elements
-  hananacraft_darkoak_planks_2_wallshelf:  has no explicit elements
-  hananacraft_jungle_planks_2_wallshelf:  has no explicit elements
-  hananacraft_oak_planks_2_wallshelf:  has no explicit elements
-  hananacraft_spruce_planks_2_wallshelf:  has no explicit elements
-  hananacraft_acacia_planks_1_gwallshelf:  has no explicit elements
-  hananacraft_acacia_planks_1_wallshelf:  has no explicit elements
-  hananacraft_birch_planks_1_wallshelf:  has no explicit elements
-  hananacraft_birch_planks_1_wwallshelf:  has no explicit elements
-  hananacraft_darkoak_planks_1_bwallshelf:  has no explicit elements
-  hananacraft_darkoak_planks_1_wallshelf:  has no explicit elements
-  hananacraft_jungle_planks_1_wallshelf:  has no explicit elements
-  hananacraft_oak_planks_1_wallshelf:  has no explicit elements
-  hananacraft_spruce_planks_1_wallshelf:  has no explicit elements
-  hananacraft_black_wool_1_birchcsofa:  has no explicit elements
-  hananacraft_black_wool_1_oakcsofa:  has no explicit elements
-  hananacraft_black_wool_1_sprucecsofa:  has no explicit elements
-  hananacraft_blue_wool_1_birchcsofa:  has no explicit elements
-  hananacraft_blue_wool_1_oakcsofa:  has no explicit elements
-  hananacraft_blue_wool_1_sprucecsofa:  has no explicit elements
-  hananacraft_brown_wool_1_birchcsofa:  has no explicit elements
-  hananacraft_brown_wool_1_oakcsofa:  has no explicit elements
-  hananacraft_brown_wool_1_sprucecsofa:  has no explicit elements
-  hananacraft_cyan_wool_1_birchcsofa:  has no explicit elements
-  hananacraft_cyan_wool_1_oakcsofa:  has no explicit elements
-  hananacraft_cyan_wool_1_sprucecsofa:  has no explicit elements
-  hananacraft_gray_wool_1_birchcsofa:  has no explicit elements
-  hananacraft_gray_wool_1_oakcsofa:  has no explicit elements
-  hananacraft_gray_wool_1_sprucecsofa:  has no explicit elements
-  hananacraft_green_wool_1_birchcsofa:  has no explicit elements
-  hananacraft_green_wool_1_oakcsofa:  has no explicit elements
-  hananacraft_green_wool_1_sprucecsofa:  has no explicit elements
-  hananacraft_light_blue_wool_1_birchcsofa:  has no explicit elements
-  hananacraft_light_blue_wool_1_oakcsofa:  has no explicit elements
-  hananacraft_light_blue_wool_1_sprucecsofa:  has no explicit elements
-  hananacraft_light_gray_wool_1_birchcsofa:  has no explicit elements
-  hananacraft_light_gray_wool_1_oakcsofa:  has no explicit elements
-  hananacraft_light_gray_wool_1_sprucecsofa:  has no explicit elements
-  hananacraft_lime_wool_1_birchcsofa:  has no explicit elements
-  hananacraft_lime_wool_1_oakcsofa:  has no explicit elements
-  hananacraft_lime_wool_1_sprucecsofa:  has no explicit elements
-  hananacraft_magenta_wool_1_birchcsofa:  has no explicit elements
-  hananacraft_magenta_wool_1_oakcsofa:  has no explicit elements
-  hananacraft_magenta_wool_1_sprucecsofa:  has no explicit elements
-  hananacraft_orange_wool_1_birchcsofa:  has no explicit elements
-  hananacraft_orange_wool_1_oakcsofa:  has no explicit elements
-  hananacraft_orange_wool_1_sprucecsofa:  has no explicit elements
-  hananacraft_pink_wool_1_birchcsofa:  has no explicit elements
-  hananacraft_pink_wool_1_oakcsofa:  has no explicit elements
-  hananacraft_pink_wool_1_sprucecsofa:  has no explicit elements
-  hananacraft_purple_wool_1_birchcsofa:  has no explicit elements
-  hananacraft_purple_wool_1_oakcsofa:  has no explicit elements
-  hananacraft_purple_wool_1_sprucecsofa:  has no explicit elements
-  hananacraft_red_wool_1_birchcsofa:  has no explicit elements
-  hananacraft_red_wool_1_oakcsofa:  has no explicit elements
-  hananacraft_red_wool_1_sprucecsofa:  has no explicit elements
-  hananacraft_white_wool_1_birchcsofa:  has no explicit elements
-  hananacraft_white_wool_1_sprucecsofa:  has no explicit elements
-  hananacraft_yellow_wool_1_birchcsofa:  has no explicit elements
-  hananacraft_yellow_wool_1_oakcsofa:  has no explicit elements
-  hananacraft_yellow_wool_1_sprucecsofa:  has no explicit elements
-  hananacraft_black_wool_1_birchlsofa:  has no explicit elements
-  hananacraft_black_wool_1_oaklsofa:  has no explicit elements
-  hananacraft_black_wool_1_sprucelsofa:  has no explicit elements
-  hananacraft_blue_wool_1_birchlsofa:  has no explicit elements
-  hananacraft_blue_wool_1_oaklsofa:  has no explicit elements
-  hananacraft_blue_wool_1_sprucelsofa:  has no explicit elements
-  hananacraft_brown_wool_1_birchlsofa:  has no explicit elements
-  hananacraft_brown_wool_1_oaklsofa:  has no explicit elements
-  hananacraft_brown_wool_1_sprucelsofa:  has no explicit elements
-  hananacraft_cyan_wool_1_birchlsofa:  has no explicit elements
-  hananacraft_cyan_wool_1_oaklsofa:  has no explicit elements
-  hananacraft_cyan_wool_1_sprucelsofa:  has no explicit elements
-  hananacraft_gray_wool_1_birchlsofa:  has no explicit elements
-  hananacraft_gray_wool_1_oaklsofa:  has no explicit elements
-  hananacraft_gray_wool_1_sprucelsofa:  has no explicit elements
-  hananacraft_green_wool_1_birchlsofa:  has no explicit elements
-  hananacraft_green_wool_1_oaklsofa:  has no explicit elements
-  hananacraft_green_wool_1_sprucelsofa:  has no explicit elements
-  hananacraft_light_blue_wool_1_birchlsofa:  has no explicit elements
-  hananacraft_light_blue_wool_1_oaklsofa:  has no explicit elements
-  hananacraft_light_blue_wool_1_sprucelsofa:  has no explicit elements
-  hananacraft_light_gray_wool_1_birchlsofa:  has no explicit elements
-  hananacraft_light_gray_wool_1_oaklsofa:  has no explicit elements
-  hananacraft_light_gray_wool_1_sprucelsofa:  has no explicit elements
-  hananacraft_lime_wool_1_birchlsofa:  has no explicit elements
-  hananacraft_lime_wool_1_oaklsofa:  has no explicit elements
-  hananacraft_lime_wool_1_sprucelsofa:  has no explicit elements
-  hananacraft_magenta_wool_1_birchlsofa:  has no explicit elements
-  hananacraft_magenta_wool_1_oaklsofa:  has no explicit elements
-  hananacraft_magenta_wool_1_sprucelsofa:  has no explicit elements
-  hananacraft_orange_wool_1_birchlsofa:  has no explicit elements
-  hananacraft_orange_wool_1_oaklsofa:  has no explicit elements
-  hananacraft_orange_wool_1_sprucelsofa:  has no explicit elements
-  hananacraft_pink_wool_1_birchlsofa:  has no explicit elements
-  hananacraft_pink_wool_1_oaklsofa:  has no explicit elements
-  hananacraft_pink_wool_1_sprucelsofa:  has no explicit elements
-  hananacraft_purple_wool_1_birchlsofa:  has no explicit elements
-  hananacraft_purple_wool_1_oaklsofa:  has no explicit elements
-  hananacraft_purple_wool_1_sprucelsofa:  has no explicit elements
-  hananacraft_red_wool_1_birchlsofa:  has no explicit elements
-  hananacraft_red_wool_1_oaklsofa:  has no explicit elements
-  hananacraft_red_wool_1_sprucelsofa:  has no explicit elements
-  hananacraft_white_wool_1_birchlsofa:  has no explicit elements
-  hananacraft_white_wool_1_sprucelsofa:  has no explicit elements
-  hananacraft_yellow_wool_1_birchlsofa:  has no explicit elements
-  hananacraft_yellow_wool_1_oaklsofa:  has no explicit elements
-  hananacraft_yellow_wool_1_sprucelsofa:  has no explicit elements
-  hananacraft_black_wool_1_birchmsofa:  has no explicit elements
-  hananacraft_black_wool_1_oakmsofa:  has no explicit elements
-  hananacraft_black_wool_1_sprucemsofa:  has no explicit elements
-  hananacraft_blue_wool_1_birchmsofa:  has no explicit elements
-  hananacraft_blue_wool_1_oakmsofa:  has no explicit elements
-  hananacraft_blue_wool_1_sprucemsofa:  has no explicit elements
-  hananacraft_brown_wool_1_birchmsofa:  has no explicit elements
-  hananacraft_brown_wool_1_oakmsofa:  has no explicit elements
-  hananacraft_brown_wool_1_sprucemsofa:  has no explicit elements
-  hananacraft_cyan_wool_1_birchmsofa:  has no explicit elements
-  hananacraft_cyan_wool_1_oakmsofa:  has no explicit elements
-  hananacraft_cyan_wool_1_sprucemsofa:  has no explicit elements
-  hananacraft_gray_wool_1_birchmsofa:  has no explicit elements
-  hananacraft_gray_wool_1_oakmsofa:  has no explicit elements
-  hananacraft_gray_wool_1_sprucemsofa:  has no explicit elements
-  hananacraft_green_wool_1_birchmsofa:  has no explicit elements
-  hananacraft_green_wool_1_oakmsofa:  has no explicit elements
-  hananacraft_green_wool_1_sprucemsofa:  has no explicit elements
-  hananacraft_light_blue_wool_1_birchmsofa:  has no explicit elements
-  hananacraft_light_blue_wool_1_oakmsofa:  has no explicit elements
-  hananacraft_light_blue_wool_1_sprucemsofa:  has no explicit elements
-  hananacraft_light_gray_wool_1_birchmsofa:  has no explicit elements
-  hananacraft_light_gray_wool_1_oakmsofa:  has no explicit elements
-  hananacraft_light_gray_wool_1_sprucemsofa:  has no explicit elements
-  hananacraft_lime_wool_1_birchmsofa:  has no explicit elements
-  hananacraft_lime_wool_1_oakmsofa:  has no explicit elements
-  hananacraft_lime_wool_1_sprucemsofa:  has no explicit elements
-  hananacraft_magenta_wool_1_birchmsofa:  has no explicit elements
-  hananacraft_magenta_wool_1_oakmsofa:  has no explicit elements
-  hananacraft_magenta_wool_1_sprucemsofa:  has no explicit elements
-  hananacraft_orange_wool_1_birchmsofa:  has no explicit elements
-  hananacraft_orange_wool_1_oakmsofa:  has no explicit elements
-  hananacraft_orange_wool_1_sprucemsofa:  has no explicit elements
-  hananacraft_pink_wool_1_birchmsofa:  has no explicit elements
-  hananacraft_pink_wool_1_oakmsofa:  has no explicit elements
-  hananacraft_pink_wool_1_sprucemsofa:  has no explicit elements
-  hananacraft_purple_wool_1_birchmsofa:  has no explicit elements
-  hananacraft_purple_wool_1_oakmsofa:  has no explicit elements
-  hananacraft_purple_wool_1_sprucemsofa:  has no explicit elements
-  hananacraft_red_wool_1_birchmsofa:  has no explicit elements
-  hananacraft_red_wool_1_oakmsofa:  has no explicit elements
-  hananacraft_red_wool_1_sprucemsofa:  has no explicit elements
-  hananacraft_white_wool_1_birchmsofa:  has no explicit elements
-  hananacraft_white_wool_1_sprucemsofa:  has no explicit elements
-  hananacraft_yellow_wool_1_birchmsofa:  has no explicit elements
-  hananacraft_yellow_wool_1_oakmsofa:  has no explicit elements
-  hananacraft_yellow_wool_1_sprucemsofa:  has no explicit elements
-  hananacraft_black_wool_1_birchrsofa:  has no explicit elements
-  hananacraft_black_wool_1_oakrsofa:  has no explicit elements
-  hananacraft_black_wool_1_sprucersofa:  has no explicit elements
-  hananacraft_blue_wool_1_birchrsofa:  has no explicit elements
-  hananacraft_blue_wool_1_oakrsofa:  has no explicit elements
-  hananacraft_blue_wool_1_sprucersofa:  has no explicit elements
-  hananacraft_brown_wool_1_birchrsofa:  has no explicit elements
-  hananacraft_brown_wool_1_oakrsofa:  has no explicit elements
-  hananacraft_brown_wool_1_sprucersofa:  has no explicit elements
-  hananacraft_cyan_wool_1_birchrsofa:  has no explicit elements
-  hananacraft_cyan_wool_1_oakrsofa:  has no explicit elements
-  hananacraft_cyan_wool_1_sprucersofa:  has no explicit elements
-  hananacraft_gray_wool_1_birchrsofa:  has no explicit elements
-  hananacraft_gray_wool_1_oakrsofa:  has no explicit elements
-  hananacraft_gray_wool_1_sprucersofa:  has no explicit elements
-  hananacraft_green_wool_1_birchrsofa:  has no explicit elements
-  hananacraft_green_wool_1_oakrsofa:  has no explicit elements
-  hananacraft_green_wool_1_sprucersofa:  has no explicit elements
-  hananacraft_light_blue_wool_1_birchrsofa:  has no explicit elements
-  hananacraft_light_blue_wool_1_oakrsofa:  has no explicit elements
-  hananacraft_light_blue_wool_1_sprucersofa:  has no explicit elements
-  hananacraft_light_gray_wool_1_birchrsofa:  has no explicit elements
-  hananacraft_light_gray_wool_1_oakrsofa:  has no explicit elements
-  hananacraft_light_gray_wool_1_sprucersofa:  has no explicit elements
-  hananacraft_lime_wool_1_birchrsofa:  has no explicit elements
-  hananacraft_lime_wool_1_oakrsofa:  has no explicit elements
-  hananacraft_lime_wool_1_sprucersofa:  has no explicit elements
-  hananacraft_magenta_wool_1_birchrsofa:  has no explicit elements
-  hananacraft_magenta_wool_1_oakrsofa:  has no explicit elements
-  hananacraft_magenta_wool_1_sprucersofa:  has no explicit elements
-  hananacraft_orange_wool_1_birchrsofa:  has no explicit elements
-  hananacraft_orange_wool_1_oakrsofa:  has no explicit elements
-  hananacraft_orange_wool_1_sprucersofa:  has no explicit elements
-  hananacraft_pink_wool_1_birchrsofa:  has no explicit elements
-  hananacraft_pink_wool_1_oakrsofa:  has no explicit elements
-  hananacraft_pink_wool_1_sprucersofa:  has no explicit elements
-  hananacraft_purple_wool_1_birchrsofa:  has no explicit elements
-  hananacraft_purple_wool_1_oakrsofa:  has no explicit elements
-  hananacraft_purple_wool_1_sprucersofa:  has no explicit elements
-  hananacraft_red_wool_1_birchrsofa:  has no explicit elements
-  hananacraft_red_wool_1_oakrsofa:  has no explicit elements
-  hananacraft_red_wool_1_sprucersofa:  has no explicit elements
-  hananacraft_white_wool_1_birchrsofa:  has no explicit elements
-  hananacraft_white_wool_1_sprucersofa:  has no explicit elements
-  hananacraft_yellow_wool_1_birchrsofa:  has no explicit elements
-  hananacraft_yellow_wool_1_oakrsofa:  has no explicit elements
-  hananacraft_yellow_wool_1_sprucersofa:  has no explicit elements
-  hananacraft_black_wool_1_birchssofa:  has no explicit elements
-  hananacraft_black_wool_1_oakssofa:  has no explicit elements
-  hananacraft_black_wool_1_sprucessofa:  has no explicit elements
-  hananacraft_blue_wool_1_birchssofa:  has no explicit elements
-  hananacraft_blue_wool_1_oakssofa:  has no explicit elements
-  hananacraft_blue_wool_1_sprucessofa:  has no explicit elements
-  hananacraft_brown_wool_1_birchssofa:  has no explicit elements
-  hananacraft_brown_wool_1_oakssofa:  has no explicit elements
-  hananacraft_brown_wool_1_sprucessofa:  has no explicit elements
-  hananacraft_cyan_wool_1_birchssofa:  has no explicit elements
-  hananacraft_cyan_wool_1_oakssofa:  has no explicit elements
-  hananacraft_cyan_wool_1_sprucessofa:  has no explicit elements
-  hananacraft_gray_wool_1_birchssofa:  has no explicit elements
-  hananacraft_gray_wool_1_oakssofa:  has no explicit elements
-  hananacraft_gray_wool_1_sprucessofa:  has no explicit elements
-  hananacraft_green_wool_1_birchssofa:  has no explicit elements
-  hananacraft_green_wool_1_oakssofa:  has no explicit elements
-  hananacraft_green_wool_1_sprucessofa:  has no explicit elements
-  hananacraft_light_blue_wool_1_birchssofa:  has no explicit elements
-  hananacraft_light_blue_wool_1_oakssofa:  has no explicit elements
-  hananacraft_light_blue_wool_1_sprucessofa:  has no explicit elements
-  hananacraft_light_gray_wool_1_birchssofa:  has no explicit elements
-  hananacraft_light_gray_wool_1_oakssofa:  has no explicit elements
-  hananacraft_light_gray_wool_1_sprucessofa:  has no explicit elements
-  hananacraft_lime_wool_1_birchssofa:  has no explicit elements
-  hananacraft_lime_wool_1_oakssofa:  has no explicit elements
-  hananacraft_lime_wool_1_sprucessofa:  has no explicit elements
-  hananacraft_magenta_wool_1_birchssofa:  has no explicit elements
-  hananacraft_magenta_wool_1_oakssofa:  has no explicit elements
-  hananacraft_magenta_wool_1_sprucessofa:  has no explicit elements
-  hananacraft_orange_wool_1_birchssofa:  has no explicit elements
-  hananacraft_orange_wool_1_oakssofa:  has no explicit elements
-  hananacraft_orange_wool_1_sprucessofa:  has no explicit elements
-  hananacraft_pink_wool_1_birchssofa:  has no explicit elements
-  hananacraft_pink_wool_1_oakssofa:  has no explicit elements
-  hananacraft_pink_wool_1_sprucessofa:  has no explicit elements
-  hananacraft_purple_wool_1_birchssofa:  has no explicit elements
-  hananacraft_purple_wool_1_oakssofa:  has no explicit elements
-  hananacraft_purple_wool_1_sprucessofa:  has no explicit elements
-  hananacraft_red_wool_1_birchssofa:  has no explicit elements
-  hananacraft_red_wool_1_oakssofa:  has no explicit elements
-  hananacraft_red_wool_1_sprucessofa:  has no explicit elements
-  hananacraft_white_wool_1_birchssofa:  has no explicit elements
-  hananacraft_white_wool_1_sprucessofa:  has no explicit elements
-  hananacraft_yellow_wool_1_birchssofa:  has no explicit elements
-  hananacraft_yellow_wool_1_oakssofa:  has no explicit elements
-  hananacraft_yellow_wool_1_sprucessofa:  has no explicit elements
-  hananacraft_brown_wool_2_birchcsofa:  has no explicit elements
-  hananacraft_brown_wool_2_oakcsofa:  has no explicit elements
-  hananacraft_brown_wool_2_sprucecsofa:  has no explicit elements
-  hananacraft_green_wool_2_birchcsofa:  has no explicit elements
-  hananacraft_green_wool_2_oakcsofa:  has no explicit elements
-  hananacraft_green_wool_2_sprucecsofa:  has no explicit elements
-  hananacraft_red_wool_2_birchcsofa:  has no explicit elements
-  hananacraft_red_wool_2_sprucecsofa:  has no explicit elements
-  hananacraft_brown_wool_2_birchlsofa:  has no explicit elements
-  hananacraft_brown_wool_2_oaklsofa:  has no explicit elements
-  hananacraft_brown_wool_2_sprucelsofa:  has no explicit elements
-  hananacraft_green_wool_2_birchlsofa:  has no explicit elements
-  hananacraft_green_wool_2_oaklsofa:  has no explicit elements
-  hananacraft_green_wool_2_sprucelsofa:  has no explicit elements
-  hananacraft_red_wool_2_birchlsofa:  has no explicit elements
-  hananacraft_red_wool_2_sprucelsofa:  has no explicit elements
-  hananacraft_brown_wool_2_birchmsofa:  has no explicit elements
-  hananacraft_brown_wool_2_oakmsofa:  has no explicit elements
-  hananacraft_brown_wool_2_sprucemsofa:  has no explicit elements
-  hananacraft_green_wool_2_birchmsofa:  has no explicit elements
-  hananacraft_green_wool_2_oakmsofa:  has no explicit elements
-  hananacraft_green_wool_2_sprucemsofa:  has no explicit elements
-  hananacraft_red_wool_2_birchmsofa:  has no explicit elements
-  hananacraft_red_wool_2_sprucemsofa:  has no explicit elements
-  hananacraft_brown_wool_2_birchrsofa:  has no explicit elements
-  hananacraft_brown_wool_2_oakrsofa:  has no explicit elements
-  hananacraft_brown_wool_2_sprucersofa:  has no explicit elements
-  hananacraft_green_wool_2_birchrsofa:  has no explicit elements
-  hananacraft_green_wool_2_oakrsofa:  has no explicit elements
-  hananacraft_green_wool_2_sprucersofa:  has no explicit elements
-  hananacraft_red_wool_2_birchrsofa:  has no explicit elements
-  hananacraft_red_wool_2_sprucersofa:  has no explicit elements
-  hananacraft_brown_wool_2_birchssofa:  has no explicit elements
-  hananacraft_brown_wool_2_oakssofa:  has no explicit elements
-  hananacraft_brown_wool_2_sprucessofa:  has no explicit elements
-  hananacraft_green_wool_2_birchssofa:  has no explicit elements
-  hananacraft_green_wool_2_oakssofa:  has no explicit elements
-  hananacraft_green_wool_2_sprucessofa:  has no explicit elements
-  hananacraft_red_wool_2_birchssofa:  has no explicit elements
-  hananacraft_red_wool_2_sprucessofa:  has no explicit elements
-  hananacraft_brown_wool_3_birchcsofa:  has no explicit elements
-  hananacraft_brown_wool_3_oakcsofa:  has no explicit elements
-  hananacraft_brown_wool_3_sprucecsofa:  has no explicit elements
-  hananacraft_green_wool_3_birchcsofa:  has no explicit elements
-  hananacraft_green_wool_3_oakcsofa:  has no explicit elements
-  hananacraft_green_wool_3_sprucecsofa:  has no explicit elements
-  hananacraft_red_wool_3_birchcsofa:  has no explicit elements
-  hananacraft_red_wool_3_sprucecsofa:  has no explicit elements
-  hananacraft_brown_wool_3_birchlsofa:  has no explicit elements
-  hananacraft_brown_wool_3_oaklsofa:  has no explicit elements
-  hananacraft_brown_wool_3_sprucelsofa:  has no explicit elements
-  hananacraft_green_wool_3_birchlsofa:  has no explicit elements
-  hananacraft_green_wool_3_oaklsofa:  has no explicit elements
-  hananacraft_green_wool_3_sprucelsofa:  has no explicit elements
-  hananacraft_red_wool_3_birchlsofa:  has no explicit elements
-  hananacraft_red_wool_3_sprucelsofa:  has no explicit elements
-  hananacraft_brown_wool_3_birchmsofa:  has no explicit elements
-  hananacraft_brown_wool_3_oakmsofa:  has no explicit elements
-  hananacraft_brown_wool_3_sprucemsofa:  has no explicit elements
-  hananacraft_green_wool_3_birchmsofa:  has no explicit elements
-  hananacraft_green_wool_3_oakmsofa:  has no explicit elements
-  hananacraft_green_wool_3_sprucemsofa:  has no explicit elements
-  hananacraft_red_wool_3_birchmsofa:  has no explicit elements
-  hananacraft_red_wool_3_sprucemsofa:  has no explicit elements
-  hananacraft_brown_wool_3_birchrsofa:  has no explicit elements
-  hananacraft_brown_wool_3_oakrsofa:  has no explicit elements
-  hananacraft_brown_wool_3_sprucersofa:  has no explicit elements
-  hananacraft_green_wool_3_birchrsofa:  has no explicit elements
-  hananacraft_green_wool_3_oakrsofa:  has no explicit elements
-  hananacraft_green_wool_3_sprucersofa:  has no explicit elements
-  hananacraft_red_wool_3_birchrsofa:  has no explicit elements
-  hananacraft_red_wool_3_sprucersofa:  has no explicit elements
-  hananacraft_brown_wool_3_birchssofa:  has no explicit elements
-  hananacraft_brown_wool_3_oakssofa:  has no explicit elements
-  hananacraft_brown_wool_3_sprucessofa:  has no explicit elements
-  hananacraft_green_wool_3_birchssofa:  has no explicit elements
-  hananacraft_green_wool_3_oakssofa:  has no explicit elements
-  hananacraft_green_wool_3_sprucessofa:  has no explicit elements
-  hananacraft_red_wool_3_birchssofa:  has no explicit elements
-  hananacraft_red_wool_3_sprucessofa:  has no explicit elements
-  hananacraft_acacia_planks_stairs1:  has no explicit elements
-  hananacraft_birch_planks_stairs1:  has no explicit elements
-  hananacraft_oak_planks_stairs1:  has no explicit elements
-  hananacraft_spruce_planks_stairs1:  has no explicit elements
-  hananacraft_acacia_planks_stairs2:  has no explicit elements
-  hananacraft_birch_planks_stairs2:  has no explicit elements
-  hananacraft_spruce_planks_stairs2:  has no explicit elements
-  hananacraft_black_carpet_1_stairs:  has no explicit elements
-  hananacraft_blue_carpet_1_stairs:  has no explicit elements
-  hananacraft_brown_carpet_1_stairs:  has no explicit elements
-  hananacraft_cyan_carpet_1_stairs:  has no explicit elements
-  hananacraft_gray_carpet_1_stairs:  has no explicit elements
-  hananacraft_green_carpet_1_stairs:  has no explicit elements
-  hananacraft_light_blue_carpet_1_stairs:  has no explicit elements
-  hananacraft_light_gray_carpet_1_stairs:  has no explicit elements
-  hananacraft_lime_carpet_1_stairs:  has no explicit elements
-  hananacraft_magenta_carpet_1_stairs:  has no explicit elements
-  hananacraft_orange_carpet_1_stairs:  has no explicit elements
-  hananacraft_pink_carpet_1_stairs:  has no explicit elements
-  hananacraft_purple_carpet_1_stairs:  has no explicit elements
-  hananacraft_red_carpet_1_stairs:  has no explicit elements
-  hananacraft_yellow_carpet_1_stairs:  has no explicit elements
-  hananacraft_acacia_planks_gstool1:  has no explicit elements
-  hananacraft_acacia_planks_stool1:  has no explicit elements
-  hananacraft_birch_planks_stool1:  has no explicit elements
-  hananacraft_birch_planks_wstool1:  has no explicit elements
-  hananacraft_darkoak_planks_bstool1:  has no explicit elements
-  hananacraft_darkoak_planks_stool1:  has no explicit elements
-  hananacraft_jungle_planks_stool1:  has no explicit elements
-  hananacraft_oak_planks_stool1:  has no explicit elements
-  hananacraft_spruce_planks_stool1:  has no explicit elements
-  hananacraft_acacia_planks_gstool2:  has no explicit elements
-  hananacraft_acacia_planks_stool2:  has no explicit elements
-  hananacraft_birch_planks_stool2:  has no explicit elements
-  hananacraft_birch_planks_wstool2:  has no explicit elements
-  hananacraft_darkoak_planks_bstool2:  has no explicit elements
-  hananacraft_darkoak_planks_stool2:  has no explicit elements
-  hananacraft_jungle_planks_stool2:  has no explicit elements
-  hananacraft_oak_planks_stool2:  has no explicit elements
-  hananacraft_spruce_planks_stool2:  has no explicit elements
-  hananacraft_acacia_planks_gstool3:  has no explicit elements
-  hananacraft_acacia_planks_stool3:  has no explicit elements
-  hananacraft_birch_planks_stool3:  has no explicit elements
-  hananacraft_birch_planks_wstool3:  has no explicit elements
-  hananacraft_darkoak_planks_bstool3:  has no explicit elements
-  hananacraft_darkoak_planks_stool3:  has no explicit elements
-  hananacraft_jungle_planks_stool3:  has no explicit elements
-  hananacraft_oak_planks_stool3:  has no explicit elements
-  hananacraft_spruce_planks_stool3:  has no explicit elements
-  hananacraft_brown_wool_stool4:  has no explicit elements
-  hananacraft_green_wool_stool4:  has no explicit elements
-  hananacraft_brown_wool_stool5:  has no explicit elements
-  hananacraft_green_wool_stool5:  has no explicit elements
-  hananacraft_red_mushroom_mushstool:  has no explicit elements
-  hananacraft_smooth_stone_stool6:  has no explicit elements
-  hananacraft_black_wool_1_tablecloth:  has no explicit elements
-  hananacraft_blue_wool_1_tablecloth:  has no explicit elements
-  hananacraft_brown_wool_1_tablecloth:  has no explicit elements
-  hananacraft_cyan_wool_1_tablecloth:  has no explicit elements
-  hananacraft_gray_wool_1_tablecloth:  has no explicit elements
-  hananacraft_green_wool_1_tablecloth:  has no explicit elements
-  hananacraft_light_blue_wool_1_tablecloth:  has no explicit elements
-  hananacraft_light_gray_wool_1_tablecloth:  has no explicit elements
-  hananacraft_lime_wool_1_tablecloth:  has no explicit elements
-  hananacraft_magenta_wool_1_tablecloth:  has no explicit elements
-  hananacraft_orange_wool_1_tablecloth:  has no explicit elements
-  hananacraft_pink_wool_1_tablecloth:  has no explicit elements
-  hananacraft_purple_wool_1_tablecloth:  has no explicit elements
-  hananacraft_white_wool_1_tablecloth:  has no explicit elements
-  hananacraft_yellow_wool_1_tablecloth:  has no explicit elements
-  hananacraft_black_wool_2_tablecloth:  has no explicit elements
-  hananacraft_blue_wool_2_tablecloth:  has no explicit elements
-  hananacraft_brown_wool_2_tablecloth:  has no explicit elements
-  hananacraft_cyan_wool_2_tablecloth:  has no explicit elements
-  hananacraft_gray_wool_2_tablecloth:  has no explicit elements
-  hananacraft_green_wool_2_tablecloth:  has no explicit elements
-  hananacraft_light_blue_wool_2_tablecloth:  has no explicit elements
-  hananacraft_light_gray_wool_2_tablecloth:  has no explicit elements
-  hananacraft_lime_wool_2_tablecloth:  has no explicit elements
-  hananacraft_magenta_wool_2_tablecloth:  has no explicit elements
-  hananacraft_orange_wool_2_tablecloth:  has no explicit elements
-  hananacraft_pink_wool_2_tablecloth:  has no explicit elements
-  hananacraft_purple_wool_2_tablecloth:  has no explicit elements
-  hananacraft_white_wool_2_tablecloth:  has no explicit elements
-  hananacraft_yellow_wool_2_tablecloth:  has no explicit elements
-  hananacraft_brown_wool_3_tablecloth:  has no explicit elements
-  hananacraft_green_wool_3_tablecloth:  has no explicit elements
-  hananacraft_brown_wool_4_tablecloth:  has no explicit elements
-  hananacraft_brown_wool_5_tablecloth:  has no explicit elements
-  hananacraft_green_wool_4_tablecloth:  has no explicit elements
-  hananacraft_green_wool_5_tablecloth:  has no explicit elements
-  hananacraft_red_wool_4_tablecloth:  has no explicit elements
-  hananacraft_red_wool_5_tablecloth:  has no explicit elements
-  hananacraft_iron_ingot_1_goldtap:  has no explicit elements
-  hananacraft_iron_ingot_1_steeltap:  has no explicit elements
-  hananacraft_iron_ingot_2_goldtap:  has no explicit elements
-  hananacraft_iron_ingot_2_steeltap:  has no explicit elements
-  hananacraft_iron_ingot_3_goldtap:  has no explicit elements
-  hananacraft_iron_ingot_3_steeltap:  has no explicit elements
 Full-cube generated shapes: 7
   barrel_0
   barrel_0a
@@ -2041,7 +1779,7 @@ Full-cube generated shapes: 7
   barrel_0d
   snow_block_1
   snow_block_1a
-Element rotations approximated by axis-aligned bounds: 1322
+Element rotations approximated by axis-aligned bounds: 1678
   acacia_fence_0
   acacia_fence_1
   barrel_0d
@@ -3252,8 +2990,35 @@ Element rotations approximated by axis-aligned bounds: 1322
   hananacraft_lantern_5
   hananacraft_lantern_6
   hananacraft_lantern_7
+  hananacraft_acacia_planks_gtiledcounter
+  hananacraft_acacia_planks_tiledcounter
+  hananacraft_birch_planks_tiledcounter
+  hananacraft_birch_planks_wtiledcounter
   hananacraft_counter
+  hananacraft_darkoak_planks_btiledcounter
+  hananacraft_darkoak_planks_tiledcounter
+  hananacraft_jungle_planks_tiledcounter
+  hananacraft_oak_planks_tiledcounter
   hananacraft_quartz_block_counter1
+  hananacraft_spruce_planks_tiledcounter
+  hananacraft_acacia_planks_gstonebrickcounter
+  hananacraft_acacia_planks_stonebrickcounter
+  hananacraft_birch_planks_stonebrickcounter
+  hananacraft_birch_planks_wstonebrickcounter
+  hananacraft_darkoak_planks_bstonebrickcounter
+  hananacraft_darkoak_planks_stonebrickcounter
+  hananacraft_jungle_planks_stonebrickcounter
+  hananacraft_oak_planks_stonebrickcounter
+  hananacraft_spruce_planks_stonebrickcounter
+  hananacraft_acacia_planks_gstonecounter
+  hananacraft_acacia_planks_stonecounter
+  hananacraft_birch_planks_stonecounter
+  hananacraft_birch_planks_wstonecounter
+  hananacraft_darkoak_planks_bstonecounter
+  hananacraft_darkoak_planks_stonecounter
+  hananacraft_jungle_planks_stonecounter
+  hananacraft_oak_planks_stonecounter
+  hananacraft_spruce_planks_stonecounter
   hananacraft_glass_1_display
   hananacraft_glass_2_display
   hananacraft_glass_3_display
@@ -3265,23 +3030,127 @@ Element rotations approximated by axis-aligned bounds: 1322
   hananacraft_iron_ingot_1_recordplayer
   hananacraft_iron_ingot_1_tableclock
   hananacraft_iron_ingot_2_phone
+  hananacraft_iron_ingot_2_recordplayer
   hananacraft_iron_ingot_2_tableclock
+  hananacraft_iron_ingot_3_recordplayer
   hananacraft_iron_ingot_pcamera
   hananacraft_paper_1_polaroid
   hananacraft_paper_2_polaroid
+  hananacraft_acacia_planks_cabinet1
+  hananacraft_birch_planks_cabinet1
   hananacraft_cabinet1
+  hananacraft_oak_planks_cabinet1
+  hananacraft_spruce_planks_cabinet1
+  hananacraft_acacia_planks_cabinet2
+  hananacraft_birch_planks_cabinet2
   hananacraft_cabinet2
+  hananacraft_oak_planks_cabinet2
+  hananacraft_spruce_planks_cabinet2
+  hananacraft_acacia_planks_cabinet3
+  hananacraft_birch_planks_cabinet3
   hananacraft_cabinet3
+  hananacraft_oak_planks_cabinet3
+  hananacraft_spruce_planks_cabinet3
+  hananacraft_acacia_planks_drawer0
+  hananacraft_acacia_planks_gdrawer0
+  hananacraft_birch_planks_drawer0
+  hananacraft_birch_planks_wdrawer0
+  hananacraft_darkoak_planks_bdrawer0
+  hananacraft_darkoak_planks_drawer0
   hananacraft_drawer0
+  hananacraft_jungle_planks_drawer0
+  hananacraft_oak_planks_drawer0
+  hananacraft_spruce_planks_drawer0
+  hananacraft_acacia_planks_drawer1
+  hananacraft_acacia_planks_gdrawer1
+  hananacraft_birch_planks_drawer1
+  hananacraft_birch_planks_wdrawer1
+  hananacraft_darkoak_planks_bdrawer1
+  hananacraft_darkoak_planks_drawer1
   hananacraft_drawer1
+  hananacraft_jungle_planks_drawer1
+  hananacraft_oak_planks_drawer1
+  hananacraft_spruce_planks_drawer1
+  hananacraft_acacia_planks_drawer2
+  hananacraft_acacia_planks_gdrawer2
+  hananacraft_birch_planks_drawer2
+  hananacraft_birch_planks_wdrawer2
+  hananacraft_darkoak_planks_bdrawer2
+  hananacraft_darkoak_planks_drawer2
   hananacraft_drawer2
+  hananacraft_jungle_planks_drawer2
+  hananacraft_oak_planks_drawer2
+  hananacraft_spruce_planks_drawer2
+  hananacraft_acacia_planks_drawer3
+  hananacraft_acacia_planks_gdrawer3
+  hananacraft_birch_planks_drawer3
+  hananacraft_birch_planks_wdrawer3
+  hananacraft_darkoak_planks_bdrawer3
+  hananacraft_darkoak_planks_drawer3
   hananacraft_drawer3
+  hananacraft_jungle_planks_drawer3
+  hananacraft_oak_planks_drawer3
+  hananacraft_spruce_planks_drawer3
+  hananacraft_acacia_planks_drawer4
+  hananacraft_acacia_planks_gdrawer4
+  hananacraft_birch_planks_drawer4
+  hananacraft_birch_planks_wdrawer4
+  hananacraft_darkoak_planks_bdrawer4
+  hananacraft_darkoak_planks_drawer4
   hananacraft_drawer4
+  hananacraft_jungle_planks_drawer4
+  hananacraft_oak_planks_drawer4
+  hananacraft_spruce_planks_drawer4
+  hananacraft_acacia_planks_drawer5
+  hananacraft_acacia_planks_gdrawer5
+  hananacraft_birch_planks_drawer5
+  hananacraft_birch_planks_wdrawer5
+  hananacraft_darkoak_planks_bdrawer5
+  hananacraft_darkoak_planks_drawer5
   hananacraft_drawer5
+  hananacraft_jungle_planks_drawer5
+  hananacraft_oak_planks_drawer5
+  hananacraft_spruce_planks_drawer5
+  hananacraft_acacia_planks_drawer6
+  hananacraft_acacia_planks_gdrawer6
+  hananacraft_birch_planks_drawer6
+  hananacraft_birch_planks_wdrawer6
+  hananacraft_darkoak_planks_bdrawer6
+  hananacraft_darkoak_planks_drawer6
   hananacraft_drawer6
+  hananacraft_jungle_planks_drawer6
+  hananacraft_oak_planks_drawer6
+  hananacraft_spruce_planks_drawer6
+  hananacraft_acacia_planks_drawer7
+  hananacraft_acacia_planks_gdrawer7
+  hananacraft_birch_planks_drawer7
+  hananacraft_birch_planks_wdrawer7
+  hananacraft_darkoak_planks_bdrawer7
+  hananacraft_darkoak_planks_drawer7
   hananacraft_drawer7
+  hananacraft_jungle_planks_drawer7
+  hananacraft_oak_planks_drawer7
+  hananacraft_spruce_planks_drawer7
+  hananacraft_acacia_planks_drawer8
+  hananacraft_acacia_planks_gdrawer8
+  hananacraft_birch_planks_drawer8
+  hananacraft_birch_planks_wdrawer8
+  hananacraft_darkoak_planks_bdrawer8
+  hananacraft_darkoak_planks_drawer8
   hananacraft_drawer8
+  hananacraft_jungle_planks_drawer8
+  hananacraft_oak_planks_drawer8
+  hananacraft_spruce_planks_drawer8
+  hananacraft_acacia_planks_drawer9
+  hananacraft_acacia_planks_gdrawer9
+  hananacraft_birch_planks_drawer9
+  hananacraft_birch_planks_wdrawer9
+  hananacraft_darkoak_planks_bdrawer9
+  hananacraft_darkoak_planks_drawer9
   hananacraft_drawer9
+  hananacraft_jungle_planks_drawer9
+  hananacraft_oak_planks_drawer9
+  hananacraft_spruce_planks_drawer9
   hananacraft_barrel_3
   hananacraft_barrel_4
   hananacraft_stick_hanger1
@@ -3302,10 +3171,17 @@ Element rotations approximated by axis-aligned bounds: 1322
   hananacraft_oak_leaves_1_wisteria
   hananacraft_oak_leaves_2_floweringleaves
   hananacraft_oak_leaves_2_wisteria
+  hananacraft_oak_leaves_3_floweringleaves
+  hananacraft_oak_leaves_3_wisteria
+  hananacraft_oak_leaves_4_floweringleaves
+  hananacraft_oak_leaves_4_wisteria
+  hananacraft_oak_leaves_5_floweringleaves
+  hananacraft_oak_leaves_6_floweringleaves
   hananacraft_acacia_planks_1_table
   hananacraft_barrel_1_emptybasket
   hananacraft_barrel_1_picnicbox
   hananacraft_barrel_2_emptybasket
+  hananacraft_birch_planks_1_table
   hananacraft_feather_1_penholder
   hananacraft_feather_1_tbholder
   hananacraft_flower_pot_1_plant
@@ -3324,43 +3200,261 @@ Element rotations approximated by axis-aligned bounds: 1322
   hananacraft_iron_ingot_1_scissors
   hananacraft_iron_ingot_2_scissors
   hananacraft_oak_planks_1_bench
+  hananacraft_oak_planks_1_table
   hananacraft_oak_planks_2_bench
+  hananacraft_smooth_stone_1_table
+  hananacraft_spruce_planks_1_table
   hananacraft_stick_1_makeup
   hananacraft_stone_1_table
+  hananacraft_bricks_1_pathedge1
+  hananacraft_cobblestone_1_pathedge1
+  hananacraft_mossy_cobblestone_1_pathedge1
+  hananacraft_mossy_stone_bricks_1_pathedge1
   hananacraft_pathedge1
+  hananacraft_red_nether_bricks_1_pathedge1
+  hananacraft_stone_1_pathedge1
+  hananacraft_stone_bricks_1_pathedge1
+  hananacraft_cobblestone_1_stonepath
+  hananacraft_mossy_cobblestone_1_stonepath
+  hananacraft_mossy_stone_bricks_1_stonepath
   hananacraft_smooth_stone_1_stonepath
   hananacraft_stonepath1
+  hananacraft_stone_1_stonepath
+  hananacraft_stone_bricks_1_stonepath
+  hananacraft_cobblestone_2_stonepath
+  hananacraft_mossy_cobblestone_2_stonepath
+  hananacraft_mossy_stone_bricks_2_stonepath
+  hananacraft_smooth_stone_2_stonepath
   hananacraft_stonepath2
+  hananacraft_stone_2_stonepath
+  hananacraft_stone_bricks_2_stonepath
+  hananacraft_cobblestone_3_stonepath
+  hananacraft_mossy_cobblestone_3_stonepath
+  hananacraft_mossy_stone_bricks_3_stonepath
+  hananacraft_smooth_stone_3_stonepath
   hananacraft_stonepath3
+  hananacraft_stone_3_stonepath
+  hananacraft_stone_bricks_3_stonepath
+  hananacraft_cobblestone_4_stonepath
+  hananacraft_mossy_cobblestone_4_stonepath
+  hananacraft_mossy_stone_bricks_4_stonepath
+  hananacraft_smooth_stone_4_stonepath
   hananacraft_stonepath4
+  hananacraft_stone_4_stonepath
+  hananacraft_stone_bricks_4_stonepath
+  hananacraft_cobblestone_5_stonepath
+  hananacraft_mossy_cobblestone_5_stonepath
+  hananacraft_mossy_stone_bricks_5_stonepath
+  hananacraft_smooth_stone_5_stonepath
   hananacraft_stonepath5
+  hananacraft_stone_5_stonepath
+  hananacraft_stone_bricks_5_stonepath
+  hananacraft_acacia_planks_woodenpath1
+  hananacraft_birch_planks_woodenpath1
+  hananacraft_dark_oak_planks_woodenpath1
+  hananacraft_oak_planks_woodenpath1
+  hananacraft_spruce_planks_woodenpath1
   hananacraft_woodenpath1
+  hananacraft_acacia_planks_woodenpath2
+  hananacraft_birch_planks_woodenpath2
+  hananacraft_dark_oak_planks_woodenpath2
+  hananacraft_oak_planks_woodenpath2
+  hananacraft_spruce_planks_woodenpath2
   hananacraft_woodenpath2
+  hananacraft_acacia_planks_woodenpath3
+  hananacraft_birch_planks_woodenpath3
+  hananacraft_dark_oak_planks_woodenpath3
+  hananacraft_oak_planks_woodenpath3
+  hananacraft_spruce_planks_woodenpath3
   hananacraft_woodenpath3
+  hananacraft_brown_wool_1_rug
+  hananacraft_brown_wool_2_rug
+  hananacraft_brown_wool_3_rug
+  hananacraft_brown_wool_4_rug
+  hananacraft_green_wool_1_rug
+  hananacraft_green_wool_2_rug
+  hananacraft_green_wool_3_rug
+  hananacraft_green_wool_4_rug
   hananacraft_red_wool_1_rug
   hananacraft_red_wool_2_rug
+  hananacraft_red_wool_3_rug
+  hananacraft_red_wool_4_rug
+  hananacraft_acacia_planks_3_floorshelf
+  hananacraft_acacia_planks_3_gfloorshelf
+  hananacraft_birch_planks_3_floorshelf
+  hananacraft_birch_planks_3_wfloorshelf
+  hananacraft_darkoak_planks_3_bfloorshelf
+  hananacraft_darkoak_planks_3_floorshelf
   hananacraft_doublefloorshelf1
+  hananacraft_jungle_planks_3_floorshelf
+  hananacraft_oak_planks_3_floorshelf
+  hananacraft_spruce_planks_3_floorshelf
+  hananacraft_acacia_planks_4_floorshelf
+  hananacraft_acacia_planks_4_gfloorshelf
+  hananacraft_birch_planks_4_floorshelf
+  hananacraft_birch_planks_4_wfloorshelf
+  hananacraft_darkoak_planks_4_bfloorshelf
+  hananacraft_darkoak_planks_4_floorshelf
   hananacraft_doublefloorshelf2
+  hananacraft_jungle_planks_4_floorshelf
+  hananacraft_oak_planks_4_floorshelf
+  hananacraft_spruce_planks_4_floorshelf
+  hananacraft_acacia_planks_3_gwallshelf
+  hananacraft_acacia_planks_3_wallshelf
+  hananacraft_birch_planks_3_wallshelf
+  hananacraft_birch_planks_3_wwallshelf
+  hananacraft_darkoak_planks_3_bwallshelf
+  hananacraft_darkoak_planks_3_wallshelf
   hananacraft_doublewallshelf1
+  hananacraft_jungle_planks_3_wallshelf
+  hananacraft_oak_planks_3_wallshelf
+  hananacraft_spruce_planks_3_wallshelf
+  hananacraft_acacia_planks_4_gwallshelf
+  hananacraft_acacia_planks_4_wallshelf
+  hananacraft_birch_planks_4_wallshelf
+  hananacraft_birch_planks_4_wwallshelf
+  hananacraft_darkoak_planks_4_bwallshelf
+  hananacraft_darkoak_planks_4_wallshelf
   hananacraft_doublewallshelf2
+  hananacraft_jungle_planks_4_wallshelf
+  hananacraft_oak_planks_4_wallshelf
+  hananacraft_spruce_planks_4_wallshelf
+  hananacraft_acacia_planks_2_floorshelf
+  hananacraft_acacia_planks_2_gfloorshelf
+  hananacraft_birch_planks_2_floorshelf
+  hananacraft_birch_planks_2_wfloorshelf
+  hananacraft_darkoak_planks_2_bfloorshelf
+  hananacraft_darkoak_planks_2_floorshelf
   hananacraft_floorshelf2
+  hananacraft_jungle_planks_2_floorshelf
+  hananacraft_oak_planks_2_floorshelf
+  hananacraft_spruce_planks_2_floorshelf
+  hananacraft_acacia_planks_1_floorshelf
+  hananacraft_acacia_planks_1_gfloorshelf
+  hananacraft_birch_planks_1_floorshelf
+  hananacraft_birch_planks_1_wfloorshelf
+  hananacraft_darkoak_planks_1_bfloorshelf
+  hananacraft_darkoak_planks_1_floorshelf
   hananacraft_floorshelf
+  hananacraft_jungle_planks_1_floorshelf
+  hananacraft_oak_planks_1_floorshelf
+  hananacraft_spruce_planks_1_floorshelf
+  hananacraft_acacia_planks_2_gwallshelf
+  hananacraft_acacia_planks_2_wallshelf
+  hananacraft_birch_planks_2_wallshelf
+  hananacraft_birch_planks_2_wwallshelf
+  hananacraft_darkoak_planks_2_bwallshelf
+  hananacraft_darkoak_planks_2_wallshelf
+  hananacraft_jungle_planks_2_wallshelf
+  hananacraft_oak_planks_2_wallshelf
+  hananacraft_spruce_planks_2_wallshelf
   hananacraft_wallshelf2
+  hananacraft_acacia_planks_1_gwallshelf
+  hananacraft_acacia_planks_1_wallshelf
+  hananacraft_birch_planks_1_wallshelf
+  hananacraft_birch_planks_1_wwallshelf
+  hananacraft_darkoak_planks_1_bwallshelf
+  hananacraft_darkoak_planks_1_wallshelf
+  hananacraft_jungle_planks_1_wallshelf
+  hananacraft_oak_planks_1_wallshelf
+  hananacraft_spruce_planks_1_wallshelf
   hananacraft_wallshelf
+  hananacraft_acacia_planks_stairs1
+  hananacraft_birch_planks_stairs1
+  hananacraft_oak_planks_stairs1
+  hananacraft_spruce_planks_stairs1
   hananacraft_stairs1
+  hananacraft_acacia_planks_stairs2
+  hananacraft_birch_planks_stairs2
   hananacraft_oak_planks_stairs2
+  hananacraft_spruce_planks_stairs2
+  hananacraft_acacia_planks_gstool1
+  hananacraft_acacia_planks_stool1
+  hananacraft_birch_planks_stool1
+  hananacraft_birch_planks_wstool1
+  hananacraft_darkoak_planks_bstool1
+  hananacraft_darkoak_planks_stool1
+  hananacraft_jungle_planks_stool1
+  hananacraft_oak_planks_stool1
+  hananacraft_spruce_planks_stool1
   hananacraft_stool1
+  hananacraft_acacia_planks_gstool2
+  hananacraft_acacia_planks_stool2
+  hananacraft_birch_planks_stool2
+  hananacraft_birch_planks_wstool2
+  hananacraft_darkoak_planks_bstool2
+  hananacraft_darkoak_planks_stool2
+  hananacraft_jungle_planks_stool2
+  hananacraft_oak_planks_stool2
+  hananacraft_spruce_planks_stool2
   hananacraft_stool2
+  hananacraft_acacia_planks_gstool3
+  hananacraft_acacia_planks_stool3
+  hananacraft_birch_planks_stool3
+  hananacraft_birch_planks_wstool3
+  hananacraft_darkoak_planks_bstool3
+  hananacraft_darkoak_planks_stool3
+  hananacraft_jungle_planks_stool3
+  hananacraft_oak_planks_stool3
+  hananacraft_spruce_planks_stool3
   hananacraft_stool3
+  hananacraft_brown_wool_stool4
+  hananacraft_green_wool_stool4
   hananacraft_stool4
+  hananacraft_brown_wool_stool5
+  hananacraft_green_wool_stool5
   hananacraft_stool5
   hananacraft_mushstool
+  hananacraft_red_mushroom_mushstool
+  hananacraft_smooth_stone_stool6
   hananacraft_stool6
+  hananacraft_black_wool_1_tablecloth
+  hananacraft_blue_wool_1_tablecloth
+  hananacraft_brown_wool_1_tablecloth
+  hananacraft_cyan_wool_1_tablecloth
+  hananacraft_gray_wool_1_tablecloth
+  hananacraft_green_wool_1_tablecloth
+  hananacraft_light_blue_wool_1_tablecloth
+  hananacraft_light_gray_wool_1_tablecloth
+  hananacraft_lime_wool_1_tablecloth
+  hananacraft_magenta_wool_1_tablecloth
+  hananacraft_orange_wool_1_tablecloth
+  hananacraft_pink_wool_1_tablecloth
+  hananacraft_purple_wool_1_tablecloth
   hananacraft_red_wool_1_tablecloth
+  hananacraft_white_wool_1_tablecloth
+  hananacraft_yellow_wool_1_tablecloth
+  hananacraft_black_wool_2_tablecloth
+  hananacraft_blue_wool_2_tablecloth
+  hananacraft_brown_wool_2_tablecloth
+  hananacraft_cyan_wool_2_tablecloth
+  hananacraft_gray_wool_2_tablecloth
+  hananacraft_green_wool_2_tablecloth
+  hananacraft_light_blue_wool_2_tablecloth
+  hananacraft_light_gray_wool_2_tablecloth
+  hananacraft_lime_wool_2_tablecloth
+  hananacraft_magenta_wool_2_tablecloth
+  hananacraft_orange_wool_2_tablecloth
+  hananacraft_pink_wool_2_tablecloth
+  hananacraft_purple_wool_2_tablecloth
   hananacraft_red_wool_2_tablecloth
+  hananacraft_white_wool_2_tablecloth
+  hananacraft_yellow_wool_2_tablecloth
+  hananacraft_brown_wool_3_tablecloth
+  hananacraft_green_wool_3_tablecloth
   hananacraft_red_wool_3_tablecloth
+  hananacraft_brown_wool_4_tablecloth
+  hananacraft_brown_wool_5_tablecloth
+  hananacraft_green_wool_4_tablecloth
+  hananacraft_green_wool_5_tablecloth
+  hananacraft_red_wool_4_tablecloth
+  hananacraft_red_wool_5_tablecloth
+  hananacraft_iron_ingot_1_goldtap
   hananacraft_iron_ingot_1_silvertap
+  hananacraft_iron_ingot_1_steeltap
+  hananacraft_iron_ingot_3_goldtap
   hananacraft_iron_ingot_3_silvertap
+  hananacraft_iron_ingot_3_steeltap
   hananacraft_leather_boots_1_shoes
   hananacraft_leather_boots_2_shoes
   hananacraft_leather_boots_3_shoes
