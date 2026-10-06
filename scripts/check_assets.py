@@ -66,10 +66,38 @@ for block_id in block_ids:
             errors.append(f'Bad item model: {block_id}')
 
 models = list((assets / 'models').rglob('*.json'))
+texture_cache = {}
+def inherited_textures(path, visiting=None):
+    if path in texture_cache:
+        return texture_cache[path]
+    visiting = set() if visiting is None else visiting
+    if path in visiting:
+        errors.append(f'Cyclic model parent: {path.name}')
+        return {}
+    visiting.add(path)
+    model = json.loads(path.read_text())
+    result = {}
+    parent = model.get('parent', '')
+    if parent.startswith('mizunocraft:'):
+        target = assets / 'models' / (parent.split(':', 1)[1] + '.json')
+        if target.is_file():
+            result.update(inherited_textures(target, visiting))
+    result.update(model.get('textures', {}))
+    texture_cache[path] = result
+    visiting.remove(path)
+    return result
+
 for path in models:
     if path.name != path.name.lower() or any(c.isupper() for c in path.relative_to(assets).as_posix()):
         errors.append(f'Uppercase model path: {path.relative_to(assets)}')
     model = json.loads(path.read_text())
+    if path.parent.name == 'block':
+        available = inherited_textures(path)
+        for element in model.get('elements', []):
+            for face in element.get('faces', {}).values():
+                slot = face.get('texture', '')
+                if slot.startswith('#') and slot[1:] not in available:
+                    errors.append(f'Undefined inherited texture slot: {path.name}: {slot}')
     if path.parent.name == 'block' and path.stem in imported_ids:
         if model.get('render_type') != 'minecraft:cutout':
             errors.append(f'Missing cutout render type: {path.name}')

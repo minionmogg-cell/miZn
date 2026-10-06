@@ -10,6 +10,22 @@ SOURCE = (ROOT / 'src/main/java/com/personal/mizunocraft/MizunoCraft.java').read
 IDS = re.findall(r'(?:BLOCKS\.register|registerBlock)\("([^"]+)", \(\) -> new (?:Small)?ModelShapeBlock', SOURCE)
 IDS += (ASSETS / 'imported_ids.txt').read_text().splitlines()
 
+def inherited_elements(model, seen=None):
+    if model.get('elements'):
+        return model['elements']
+    parent = model.get('parent', '')
+    if not parent.startswith('mizunocraft:block/'):
+        return []
+    name = parent.split('/', 1)[1]
+    seen = set() if seen is None else seen
+    if name in seen:
+        raise ValueError(f'Cyclic model parent: {name}')
+    seen.add(name)
+    path = ASSETS / 'models/block' / (name + '.json')
+    if not path.is_file():
+        raise ValueError(f'Missing model parent: {path}')
+    return inherited_elements(json.loads(path.read_text()), seen)
+
 
 def diagonal_element(element):
     """Turn a cuboid around the block centre, retaining supported element angles."""
@@ -56,8 +72,15 @@ for block_id in IDS:
     model_path = ASSETS / 'models/block' / f'{block_id}.json'
     model = json.loads(model_path.read_text())
     diagonal = json.loads(json.dumps(model))
-    if model.get('elements'):
-        diagonal['elements'] = [diagonal_element(e) for e in model['elements']]
+    elements = inherited_elements(model)
+    if elements:
+        diagonal['elements'] = [diagonal_element(e) for e in elements]
+    elif model.get('parent') == 'mizunocraft:block/cit_generated':
+        diagonal['parent'] = 'minecraft:block/block'
+        plane = {'from': [0, 0, 7.99], 'to': [16, 16, 8.01],
+                 'faces': {side: {'uv': [0, 0, 16, 16], 'texture': '#layer0'}
+                           for side in ('north', 'south')}}
+        diagonal['elements'] = [diagonal_element(plane)]
     else:
         # A small number of models inherit vanilla geometry. Their parent is
         # retained so both files resolve, even where a 45-degree JSON rewrite
