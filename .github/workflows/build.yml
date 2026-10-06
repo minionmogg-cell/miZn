@@ -29,12 +29,15 @@ jobs:
           python3 scripts/generate_shapes.py
           python3 scripts/generate_imported_java.py
           python3 scripts/generate_shape_java.py
+          python3 scripts/generate_small_decor_java.py
           # Large imported packs can reorder diagnostic shape reports between
           # Python versions; asset and build checks below remain authoritative.
-          git diff --exit-code -- src/main/resources/assets/mizunocraft/blockstates src/main/resources/assets/mizunocraft/textures
-          git diff --exit-code -- src/main/java/com/personal/mizunocraft/MizunoCraft.java src/main/java/com/personal/mizunocraft/ShapeCatalog.java src/main/java/com/personal/mizunocraft/ShapeBucket*.java
+          git diff --exit-code -- src/main/resources/assets/mizunocraft/blockstates src/main/resources/assets/mizunocraft/models/block src/main/resources/assets/mizunocraft/textures
+          git diff --exit-code -- src/main/java/com/personal/mizunocraft/MizunoCraft.java src/main/java/com/personal/mizunocraft/SmallDecorIds.java src/main/java/com/personal/mizunocraft/ShapeCatalog.java src/main/java/com/personal/mizunocraft/ShapeBucket*.java
       - name: Check blockstates and texture atlas paths
-        run: python3 scripts/check_assets.py
+        run: |
+          python3 scripts/check_assets.py
+          python3 scripts/count_states.py
       - name: Build
         run: gradle --no-daemon build
       - name: Upload private artifact

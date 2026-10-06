@@ -1,28 +1,81 @@
-"""Give every shaped decorative block 24 saved orientations and diagonal yaw."""
+"""Generate eight yaw states from base and 45-degree block models."""
 import json
 import re
 from pathlib import Path
+from small_decor import is_small
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / 'src/main/resources/assets/mizunocraft'
-SOURCE = '\n'.join(p.read_text() for p in (ROOT / 'src/main/java/com/personal/mizunocraft').glob('*.java'))
-IDS = re.findall(r'BLOCKS\.register\("([^"]+)", \(\) -> new ModelShapeBlock', SOURCE)
+SOURCE = (ROOT / 'src/main/java/com/personal/mizunocraft/MizunoCraft.java').read_text()
+IDS = re.findall(r'(?:BLOCKS\.register|registerBlock)\("([^"]+)", \(\) -> new (?:Small)?ModelShapeBlock', SOURCE)
 IDS += (ASSETS / 'imported_ids.txt').read_text().splitlines()
+
+
+def diagonal_element(element):
+    """Turn a cuboid around the block centre, retaining supported element angles."""
+    from math import cos, sin, radians
+    part = json.loads(json.dumps(element))
+    start, end = element['from'], element['to']
+    center = [(a + b) / 2 for a, b in zip(start, end)]
+    size = [b - a for a, b in zip(start, end)]
+    original = element.get('rotation')
+    axis = original.get('axis') if original else None
+    angle = original.get('angle', 0) if original else 0
+    origin = original.get('origin', center) if original else center
+    # The rotated cuboid centre can differ from the raw box centre.
+    if axis == 'y':
+        radians_old = radians(angle)
+        ox, oz = center[0] - origin[0], center[2] - origin[2]
+        center[0] = origin[0] + ox*cos(radians_old) + oz*sin(radians_old)
+        center[2] = origin[2] - ox*sin(radians_old) + oz*cos(radians_old)
+    dx, dz = center[0] - 8, center[2] - 8
+    c = cos(radians(45)); sn = sin(radians(45))
+    center[0], center[2] = 8 + dx*c + dz*sn, 8 - dx*sn + dz*c
+    if axis in (None, 'y'):
+        total = angle + 45
+        quarter = round(total / 90)
+        residual = total - quarter*90
+        if quarter % 2:
+            size[0], size[2] = size[2], size[0]
+        # Existing y rotation is absorbed into the new centre and box angle.
+        part['rotation'] = {'origin': center, 'axis': 'y', 'angle': residual}
+    else:
+        # Vanilla JSON supports one rotation axis per element. Preserve its
+        # existing x/z inclination while rotating the element's location.
+        moved_origin = list(origin)
+        ox, oz = origin[0] - 8, origin[2] - 8
+        moved_origin[0], moved_origin[2] = 8 + ox*c + oz*sn, 8 - ox*sn + oz*c
+        part['rotation']['origin'] = moved_origin
+    part['from'] = [round(center[i] - size[i]/2, 4) for i in range(3)]
+    part['to'] = [round(center[i] + size[i]/2, 4) for i in range(3)]
+    return part
+
 
 for block_id in IDS:
     path = ASSETS / 'blockstates' / f'{block_id}.json'
-    state = json.loads(path.read_text())
-    original = state.get('variants', {})
-    base = original.get('') or original.get('orientation=0,diagonal=false')
-    if base is None and state.get('multipart'):
-        base = state['multipart'][0]['apply']
-    if base is None:
-        raise ValueError(f'No base model for {block_id}')
-    parts = []
-    for facing, yaw in (('north', 0), ('east', 90), ('south', 180), ('west', 270)):
-        apply = dict(base)
-        apply['y'] = (apply.get('y', 0) + yaw) % 360
-        parts.append({'when': {'facing': facing, 'orientation': '0', 'diagonal': 'false'}, 'apply': apply})
-    path.write_text(json.dumps({'multipart': parts}, separators=(',', ':')) + '\n')
+    model_path = ASSETS / 'models/block' / f'{block_id}.json'
+    model = json.loads(model_path.read_text())
+    diagonal = json.loads(json.dumps(model))
+    if model.get('elements'):
+        diagonal['elements'] = [diagonal_element(e) for e in model['elements']]
+    else:
+        # A small number of models inherit vanilla geometry. Their parent is
+        # retained so both files resolve, even where a 45-degree JSON rewrite
+        # cannot represent the inherited geometry.
+        pass
+    diagonal_path = model_path.with_name(f'{block_id}_y45.json')
+    diagonal_path.write_text(json.dumps(diagonal, separators=(',', ':')) + '\n')
+    variants = {}
+    faces = ('normal', 'side', 'upside_down') if is_small(block_id) else ('normal',)
+    for face in faces:
+        for yaw in range(8):
+            key = f'yaw={yaw}' + (f',face={face}' if is_small(block_id) else '')
+            apply = {'model': f'mizunocraft:block/{block_id}' + ('_y45' if yaw % 2 else '')}
+            if yaw // 2:
+                apply['y'] = (yaw // 2) * 90
+            if face != 'normal':
+                apply['x'] = 90 if face == 'side' else 180
+            variants[key] = apply
+    path.write_text(json.dumps({'variants': variants}, separators=(',', ':')) + '\n')
 
-print(f'Generated compact blockstates for {len(IDS)} decorative blocks')
+print(f'Generated eight yaw states and two model files for {len(IDS)} decorative blocks')

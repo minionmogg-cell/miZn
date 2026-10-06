@@ -3,62 +3,45 @@ package com.personal.mizunocraft;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.Direction;
 import net.minecraft.world.level.BlockGetter;
-import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.RenderShape;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
-import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
-import net.minecraft.world.level.block.state.properties.DirectionProperty;
-import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
-import net.minecraft.server.level.ServerLevel;
 import org.joml.Quaternionf;
 import org.joml.Vector3f;
 
 /** Selection and collision shapes generated from the block model elements. */
-public final class ModelShapeBlock extends Block {
-    public static final IntegerProperty ORIENTATION = IntegerProperty.create("orientation", 0, 23);
-    public static final BooleanProperty DIAGONAL = BooleanProperty.create("diagonal");
-    public static final DirectionProperty FACING = BlockStateProperties.HORIZONTAL_FACING;
+public class ModelShapeBlock extends Block {
+    public static final IntegerProperty YAW = IntegerProperty.create("yaw", 0, 7);
     private final String shapeId;
     private volatile ShapeSpec shape;
 
     public ModelShapeBlock(String id, BlockBehaviour.Properties properties) {
         super(properties.noOcclusion().sound(SoundType.WOOD));
         this.shapeId = id;
-        registerDefaultState(stateDefinition.any().setValue(ORIENTATION, 0).setValue(DIAGONAL, false).setValue(FACING, Direction.NORTH));
+        registerDefaultState(stateDefinition.any().setValue(YAW, 0));
     }
 
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
-        builder.add(ORIENTATION, DIAGONAL, FACING);
+        builder.add(YAW);
     }
 
     @Override
     public BlockState getStateForPlacement(BlockPlaceContext context) {
-        return defaultBlockState().setValue(FACING, context.getHorizontalDirection().getOpposite());
-    }
-
-    @Override
-    public RenderShape getRenderShape(BlockState state) {
-        return state.getValue(ORIENTATION) == 0 && !state.getValue(DIAGONAL) ? RenderShape.MODEL : RenderShape.INVISIBLE;
-    }
-
-    @Override
-    protected void onRemove(BlockState state, Level level, BlockPos pos, BlockState next, boolean moving) {
-        if (!state.is(next.getBlock()) && level instanceof ServerLevel server) {
-            RotationKeyItem.removeDisplay(server, pos);
-        }
-        super.onRemove(state, level, pos, next, moving);
+        return defaultBlockState().setValue(YAW, switch (context.getHorizontalDirection().getOpposite()) {
+            case EAST -> 2;
+            case SOUTH -> 4;
+            case WEST -> 6;
+            default -> 0;
+        });
     }
 
     @Override
@@ -103,23 +86,19 @@ public final class ModelShapeBlock extends Block {
         }
 
         private VoxelShape forState(BlockState state) {
-            int orientation = state.getValue(ORIENTATION);
-            boolean diagonal = state.getValue(DIAGONAL);
-            int facing = state.getValue(FACING).get2DDataValue();
-            int key = (orientation * 2 + (diagonal ? 1 : 0)) * 4 + facing;
-            return rotated.computeIfAbsent(key, ignored -> bake(orientation, diagonal, state.getValue(FACING)));
+            int yaw = state.getValue(YAW);
+            int face = state.hasProperty(SmallModelShapeBlock.FACE)
+                    ? state.getValue(SmallModelShapeBlock.FACE).ordinal() : 0;
+            int key = yaw * 3 + face;
+            return rotated.computeIfAbsent(key, ignored -> bake(yaw, face));
         }
 
-        private VoxelShape bake(int orientation, boolean diagonal, Direction facing) {
-            int yaw = switch (facing) {
-                case EAST -> 90;
-                case SOUTH -> 180;
-                case WEST -> 270;
-                default -> 0;
-            };
-            Quaternionf base = new Quaternionf().rotationY((float) Math.toRadians(-modelY - yaw))
+        private VoxelShape bake(int yaw, int face) {
+            Quaternionf model = new Quaternionf().rotationY((float) Math.toRadians(-modelY))
                     .mul(new Quaternionf().rotationX((float) Math.toRadians(modelX)));
-            Quaternionf rotation = DecorRotation.quaternion(orientation, diagonal).mul(base);
+            Quaternionf rotation = new Quaternionf().rotationY((float) Math.toRadians(-yaw * 45))
+                    .mul(new Quaternionf().rotationX((float) Math.toRadians(face == 1 ? 90 : face == 2 ? 180 : 0)))
+                    .mul(model);
             VoxelShape result = Shapes.empty();
             for (double[] raw : boxes) {
                 double[] low = {Double.POSITIVE_INFINITY, Double.POSITIVE_INFINITY, Double.POSITIVE_INFINITY};

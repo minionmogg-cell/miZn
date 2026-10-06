@@ -2,14 +2,15 @@
 import json
 import re
 from pathlib import Path
+from small_decor import is_small
 
 root = Path(__file__).resolve().parents[1]
 assets = root / 'src/main/resources/assets/mizunocraft'
 source = '\n'.join(p.read_text() for p in (root / 'src/main/java/com/personal/mizunocraft').glob('*.java'))
 imported_ids = (assets / 'imported_ids.txt').read_text().splitlines()
-shape_ids_pending = set(re.findall(r'new ModelShapeBlock\("([^"]+)"', source)) | set(imported_ids)
-block_ids = re.findall(r'BLOCKS\.register\("([^"]+)"', source) + imported_ids
-item_ids = re.findall(r'ITEMS\.register\("([^"]+)"', source) + imported_ids
+shape_ids_pending = set(re.findall(r'new (?:Small)?ModelShapeBlock\("([^"]+)"', source)) | set(imported_ids)
+block_ids = re.findall(r'(?:BLOCKS\.register|registerBlock)\("([^"]+)"', source) + imported_ids
+item_ids = re.findall(r'(?:ITEMS\.register|registerItem)\("([^"]+)"', source) + imported_ids
 errors = []
 
 if set(block_ids) != set(item_ids) - {'rotation_key'}:
@@ -33,15 +34,32 @@ for block_id in block_ids:
             errors.append(f'Missing {path.relative_to(root)}')
     if state_path.is_file():
         state = json.loads(state_path.read_text())
+        applies = list(state.get('variants', {}).values()) + [part.get('apply', {}) for part in state.get('multipart', [])]
+        for apply in applies:
+            for variant in (apply if isinstance(apply, list) else [apply]):
+                reference = variant.get('model', '')
+                if reference != reference.lower():
+                    errors.append(f'Uppercase blockstate model path: {block_id}: {reference}')
+                if reference.startswith('mizunocraft:block/'):
+                    target = assets / 'models/block' / (reference.split('/', 1)[1] + '.json')
+                    if not target.is_file():
+                        errors.append(f'Missing blockstate model: {block_id}: {reference}')
         expected = f'mizunocraft:block/{block_id}'
         variants = state.get('variants', {})
-        base = variants.get('', variants.get('orientation=0,diagonal=false', {}))
-        if not base and state.get('multipart'):
-            base = state['multipart'][0].get('apply', {})
+        base = variants.get('yaw=0,face=normal' if is_small(block_id) else 'yaw=0', variants.get('', {}))
         if base.get('model') != expected:
             errors.append(f'Bad blockstate model: {block_id}')
-        if block_id in shape_ids_pending and len(state.get('multipart', [])) != 4:
-            errors.append(f'Decorative blockstate should have four facing rules: {block_id}')
+        if block_id in shape_ids_pending:
+            expected_variants = {f'yaw={yaw}' + (f',face={face}' if is_small(block_id) else '')
+                                 for yaw in range(8)
+                                 for face in (('normal', 'side', 'upside_down') if is_small(block_id) else ('normal',))}
+            if set(variants) != expected_variants:
+                errors.append(f'Decorative blockstate has missing or extra variants: {block_id}')
+            for key, value in variants.items():
+                yaw = int(re.search(r'yaw=(\d+)', key).group(1))
+                expected_model = f'mizunocraft:block/{block_id}' + ('_y45' if yaw % 2 else '')
+                if value.get('model') != expected_model or value.get('y', 0) != yaw // 2 * 90:
+                    errors.append(f'Bad yaw model: {block_id}: {key}')
     if item_path.is_file():
         item = json.loads(item_path.read_text())
         if item.get('parent') != f'mizunocraft:block/{block_id}' and 'textures' not in item:
@@ -49,6 +67,8 @@ for block_id in block_ids:
 
 models = list((assets / 'models').rglob('*.json'))
 for path in models:
+    if path.name != path.name.lower() or any(c.isupper() for c in path.relative_to(assets).as_posix()):
+        errors.append(f'Uppercase model path: {path.relative_to(assets)}')
     model = json.loads(path.read_text())
     if path.parent.name == 'block' and path.stem in imported_ids:
         if model.get('render_type') != 'minecraft:cutout':
@@ -62,11 +82,13 @@ for path in models:
                 if slot.startswith('#') and slot[1:] not in textures:
                     errors.append(f'Undefined texture slot: {path.name}: {slot}')
     parent = model.get('parent', '')
-    if parent.startswith('mizunocraft:block/'):
-        target = assets / 'models/block' / (parent.split('/', 1)[1] + '.json')
+    if parent.startswith('mizunocraft:'):
+        target = assets / 'models' / (parent.split(':', 1)[1] + '.json')
         if not target.is_file():
             errors.append(f'Missing parent {parent} in {path.name}')
     for texture in model.get('textures', {}).values():
+        if texture != texture.lower():
+            errors.append(f'Uppercase texture path: {path.name}: {texture}')
         if texture.startswith('#'):
             continue
         if texture != texture.strip():
@@ -82,14 +104,14 @@ for path in models:
         if texture.startswith('minecraft:block/') and re.search(r'/(?:logs|flowers)/|_wool_side$|_log_0$', texture):
             errors.append(f'Legacy vanilla texture path: {path.name}: {texture}')
 
-leaves = set(re.findall(r'BLOCKS\.register\("([^"]+)", \(\) -> new LeafBlock', source))
+leaves = set(re.findall(r'(?:BLOCKS\.register|registerBlock)\("([^"]+)", \(\) -> new LeafBlock', source))
 tag_path = root / 'src/main/resources/data/minecraft/tags/block/leaves.json'
 tag = json.loads(tag_path.read_text())
 tag_ids = {value.split(':', 1)[1] for value in tag['values']}
 if leaves != tag_ids:
     errors.append('Leaf block registrations and Minecraft leaves tag differ')
 
-shape_ids = set(re.findall(r'new ModelShapeBlock\("([^"]+)"', source)) | set(imported_ids)
+shape_ids = set(re.findall(r'new (?:Small)?ModelShapeBlock\("([^"]+)"', source)) | set(imported_ids)
 shape_data = json.loads((assets / 'shapes.json').read_text())
 if shape_ids != set(shape_data):
     errors.append('Generated shapes and shaped block registrations differ')
