@@ -116,6 +116,7 @@ def main():
     registrations = []
     for source_file in SOURCE.glob('*.java'):
         registrations.extend(REGISTRATION.findall(source_file.read_text()))
+    registrations.extend((block_id, 'ModelShapeBlock') for block_id in (ASSETS / 'imported_ids.txt').read_text().splitlines())
     result = {}
     simplified = []
     uncertain = []
@@ -156,6 +157,8 @@ def main():
         state = json.loads((ASSETS / 'blockstates' / (block_id + '.json')).read_text())
         variants = state.get('variants', {})
         variant = variants.get('', variants.get('orientation=0,diagonal=false', {}))
+        if not variant and state.get('multipart'):
+            variant = state['multipart'][0]['apply']
         rotation_x = int(variant.get('x', 0))
         rotation_y = int(variant.get('y', 0))
         if rotation_x % 90 or rotation_y % 90:

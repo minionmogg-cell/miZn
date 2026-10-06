@@ -7,18 +7,17 @@ ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / 'src/main/resources/assets/mizunocraft'
 SOURCE = '\n'.join(p.read_text() for p in (ROOT / 'src/main/java/com/personal/mizunocraft').glob('*.java'))
 IDS = re.findall(r'BLOCKS\.register\("([^"]+)", \(\) -> new ModelShapeBlock', SOURCE)
+IDS += (ASSETS / 'imported_ids.txt').read_text().splitlines()
 
 for block_id in IDS:
     path = ASSETS / 'blockstates' / f'{block_id}.json'
-    original = json.loads(path.read_text())['variants']
+    state = json.loads(path.read_text())
+    original = state.get('variants', {})
     base = original.get('') or original.get('orientation=0,diagonal=false')
+    if base is None and state.get('multipart'):
+        base = state['multipart'][0]['apply']
     if base is None:
         raise ValueError(f'No base model for {block_id}')
-    variants = {}
-    for orientation in range(24):
-        for diagonal in (False, True):
-            key = f'orientation={orientation},diagonal={str(diagonal).lower()}'
-            variants[key] = base if orientation == 0 and not diagonal else {'model': 'mizunocraft:block/rotation_empty'}
-    path.write_text(json.dumps({'variants': variants}, separators=(',', ':')) + '\n')
+    path.write_text(json.dumps({'multipart': [{'apply': base}]}, separators=(',', ':')) + '\n')
 
-print(f'Generated 48 saved rotation states for {len(IDS)} decorative blocks')
+print(f'Generated compact blockstates for {len(IDS)} decorative blocks')

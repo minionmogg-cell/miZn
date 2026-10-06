@@ -6,20 +6,22 @@ from pathlib import Path
 root = Path(__file__).resolve().parents[1]
 assets = root / 'src/main/resources/assets/mizunocraft'
 source = '\n'.join(p.read_text() for p in (root / 'src/main/java/com/personal/mizunocraft').glob('*.java'))
-block_ids = re.findall(r'BLOCKS\.register\("([^"]+)"', source)
-item_ids = re.findall(r'ITEMS\.register\("([^"]+)"', source)
+imported_ids = (assets / 'imported_ids.txt').read_text().splitlines()
+block_ids = re.findall(r'BLOCKS\.register\("([^"]+)"', source) + imported_ids
+item_ids = re.findall(r'ITEMS\.register\("([^"]+)"', source) + imported_ids
 errors = []
 
 if set(block_ids) != set(item_ids) - {'rotation_key'}:
     errors.append('Registered blocks and items differ, excluding rotation key')
 
 main_java = (root / 'src/main/java/com/personal/mizunocraft/MizunoCraft.java').read_text()
-tabs_java = (root / 'src/main/java/com/personal/mizunocraft/ImportedPackTabs.java').read_text()
-if main_java.find('ImportedPackTabs.register();') < 0 or main_java.find('ImportedPackTabs.register();') > main_java.find('BLOCKS.register(bus);'):
-    errors.append('Imported pack registrations must initialize before registries attach to the bus')
-for chunk in (root / 'src/main/java/com/personal/mizunocraft').glob('*_REG_*.java'):
-    if f'{chunk.stem}.register();' not in tabs_java:
-        errors.append(f'Imported registration class is never initialized: {chunk.stem}')
+if main_java.find('registerImportedPacks();') < 0 or main_java.find('registerImportedPacks();') > main_java.find('BLOCKS.register(bus);'):
+    errors.append('Imported DeferredRegister entries must be added before registry bus attachment')
+if len(imported_ids) != len(set(imported_ids)):
+    errors.append('Duplicate imported IDs')
+for pack in ('ghoulcraft_furniture', 'ghoulcraft_garden', 'garden_breeze', 'hananacraft'):
+    if f'registerImportedTab("{pack}"' not in main_java:
+        errors.append(f'Missing creative tab for {pack}')
 
 for block_id in block_ids:
     state_path = assets / 'blockstates' / f'{block_id}.json'
@@ -33,10 +35,12 @@ for block_id in block_ids:
         expected = f'mizunocraft:block/{block_id}'
         variants = state.get('variants', {})
         base = variants.get('', variants.get('orientation=0,diagonal=false', {}))
+        if not base and state.get('multipart'):
+            base = state['multipart'][0].get('apply', {})
         if base.get('model') != expected:
             errors.append(f'Bad blockstate model: {block_id}')
-        if block_id in re.findall(r'new ModelShapeBlock\("([^"]+)"', source) and len(variants) != 48:
-            errors.append(f'Missing rotation states: {block_id}')
+        if block_id in imported_ids and len(state.get('multipart', [])) != 1:
+            errors.append(f'Imported blockstate should use one compact model rule: {block_id}')
     if item_path.is_file():
         item = json.loads(item_path.read_text())
         if item.get('parent') != f'mizunocraft:block/{block_id}' and 'textures' not in item:
@@ -63,6 +67,8 @@ for path in models:
                 errors.append(f'Missing texture {path.name}: {texture}')
         elif ':' in texture and not re.fullmatch(r'[a-z0-9_.-]+:[a-z0-9/._-]+', texture):
             errors.append(f'Invalid texture location {path.name}: {texture}')
+        if texture.startswith('minecraft:block/') and re.search(r'/(?:logs|flowers)/|_wool_side$|_log_0$', texture):
+            errors.append(f'Legacy vanilla texture path: {path.name}: {texture}')
 
 leaves = set(re.findall(r'BLOCKS\.register\("([^"]+)", \(\) -> new LeafBlock', source))
 tag_path = root / 'src/main/resources/data/minecraft/tags/block/leaves.json'
@@ -71,7 +77,7 @@ tag_ids = {value.split(':', 1)[1] for value in tag['values']}
 if leaves != tag_ids:
     errors.append('Leaf block registrations and Minecraft leaves tag differ')
 
-shape_ids = set(re.findall(r'new ModelShapeBlock\("([^"]+)"', source))
+shape_ids = set(re.findall(r'new ModelShapeBlock\("([^"]+)"', source)) | set(imported_ids)
 shape_data = json.loads((assets / 'shapes.json').read_text())
 if shape_ids != set(shape_data):
     errors.append('Generated shapes and shaped block registrations differ')

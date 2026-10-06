@@ -9,6 +9,15 @@ SRC = ROOT / 'src/main/resources/assets/mizunocraft'
 CONVERTED = ROOT / 'build/converted_packs'
 PACKS = [('ghoulcraft_furniture','Ghoulcraft Furniture'),('ghoulcraft_garden','Ghoulcraft Garden'),('garden_breeze','Garden Breeze'),('hananacraft','Hananacraft')]
 
+def vanilla_texture(value):
+    """Map old CIT/1.12 texture names to Minecraft 1.21.1 locations."""
+    path = value.removeprefix('minecraft:').removeprefix('block/')
+    path = re.sub(r'^logs/([a-z_]+)$', r'\1_log', path)
+    path = path.removeprefix('flowers/')
+    path = re.sub(r'(_wool)_side$', r'\1', path)
+    path = re.sub(r'(_log)_0$', r'\1', path)
+    return f'minecraft:block/{path}'
+
 def sid(pack, raw):
     value = re.sub(r'[^a-z0-9_]+','_',raw.lower()).strip('_')
     return f'{pack}_{value}'[:100]
@@ -36,48 +45,22 @@ def main():
                     if source.is_file():
                         textures[key]=f'mizunocraft:block/{pack}_{name}'
                     elif value.startswith(('block/','minecraft:block/')):
-                        textures[key]=value if ':' in value else f'minecraft:{value}'
+                        textures[key]=vanilla_texture(value)
                     else:
                         textures[key]='minecraft:block/barrier'
             out_model=SRC/'models/block'/f'{block_id}.json'; out_model.write_text(json.dumps(model,separators=(',',':'))+'\n')
             (SRC/'models/item'/f'{block_id}.json').write_text(json.dumps({'parent':f'mizunocraft:block/{block_id}'})+'\n')
-            variants={}
-            for orientation in range(24):
-                for diagonal in (False,True):
-                    key=f'orientation={orientation},diagonal={str(diagonal).lower()}'
-                    variants[key]={'model':f'mizunocraft:block/{block_id}' if orientation==0 and not diagonal else 'mizunocraft:block/rotation_empty'}
-            (SRC/'blockstates'/f'{block_id}.json').write_text(json.dumps({'variants':variants},separators=(',',':'))+'\n')
+            (SRC/'blockstates'/f'{block_id}.json').write_text(json.dumps({'multipart':[{'apply':{'model':f'mizunocraft:block/{block_id}'}}]},separators=(',',':'))+'\n')
             # Copy referenced textures under a unique pack prefix.
             for texture in entry.get('textures',[]):
                 source=CONVERTED/pack/'textures'/(re.sub(r'[^a-z0-9_.-]+','_',Path(texture).name.lower()).removesuffix('.png') + '.png')
                 if source.is_file(): shutil.copy2(source,SRC/'textures/block'/f'{pack}_{source.name}')
             registrations.append((block_id,pack));
         tabs.append((pack,title,ids))
-    old=ROOT/'src/main/java/com/personal/mizunocraft/ImportedPacks.java'
-    if old.exists(): old.unlink()
-    registration_classes=[]
-    for pack,title,ids in tabs:
-        for chunk_no in range(0,len(ids),200):
-            chunk=ids[chunk_no:chunk_no+200]
-            cls=re.sub(r'[^A-Z0-9]+','_',pack.upper())+f'_REG_{chunk_no//200}'
-            registration_classes.append(cls)
-            lines=['package com.personal.mizunocraft;','','import net.minecraft.world.item.*;','import net.minecraft.world.level.block.*;','import net.minecraft.world.level.block.state.BlockBehaviour;','import net.neoforged.neoforge.registries.*;','','public final class '+cls+' {','    private '+cls+'() {}']
-            for block_id in chunk:
-                const=re.sub(r'[^A-Z0-9]+','_',block_id.upper()).strip('_')
-                lines.append(f'    public static final DeferredBlock<Block> {const} = MizunoCraft.BLOCKS.register("{block_id}", () -> new ModelShapeBlock("{block_id}", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((s,l,p)->false).isViewBlocking((s,l,p)->false)));')
-                lines.append(f'    public static final DeferredItem<BlockItem> {const}_ITEM = MizunoCraft.ITEMS.register("{block_id}", () -> new BlockItem({const}.get(), new Item.Properties()));')
-            lines.append('    public static void register() {}\n}')
-            (ROOT/'src/main/java/com/personal/mizunocraft'/f'{cls}.java').write_text('\n'.join(lines))
-    lines=['package com.personal.mizunocraft;','','import net.minecraft.network.chat.Component;','import net.minecraft.world.item.*;','import net.neoforged.neoforge.registries.*;','','public final class ImportedPackTabs {','    private ImportedPackTabs() {}']
-    for pack,title,ids in tabs:
-        const=re.sub(r'[^A-Z0-9]+','_',pack.upper())
-        lines.append(f'    public static final DeferredHolder<CreativeModeTab, CreativeModeTab> {const}_TAB = MizunoCraft.CREATIVE_TABS.register("{pack}", () -> CreativeModeTab.builder().title(Component.literal("{title}")).icon(() -> Items.STICK.getDefaultInstance()).displayItems((p,o) -> {{')
-        lines.append(f'        MizunoCraft.ITEMS.getEntries().stream().filter(e -> e.getId().getPath().startsWith("{pack}_")).forEach(e -> o.accept(e.get()));')
-        lines.append('    }).build());')
-    lines.append('    public static void register() {')
-    for cls in registration_classes: lines.append(f'        {cls}.register();')
-    lines.append('    }\n}')
-    (ROOT/'src/main/java/com/personal/mizunocraft/ImportedPackTabs.java').write_text('\n'.join(lines))
+    (SRC/'imported_ids.txt').write_text('\n'.join(block_id for block_id,_ in registrations)+'\n')
+    for old in (ROOT/'src/main/java/com/personal/mizunocraft').glob('*_REG_*.java'):
+        old.unlink()
+    (ROOT/'src/main/java/com/personal/mizunocraft/ImportedPackTabs.java').unlink(missing_ok=True)
     resize_textures()
     print(f'Integrated {len(registrations)} blocks into four private tabs')
 if __name__=='__main__': main()

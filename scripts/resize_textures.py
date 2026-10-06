@@ -10,8 +10,7 @@ import struct, subprocess, tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 TEXTURES = ROOT / 'src/main/resources/assets/mizunocraft/textures'
-MAX_SOURCE = 256
-TARGET = 128
+ALLOWED_SIZES = (16, 32, 64, 128)
 
 def size(path):
     header = path.read_bytes()[:24]
@@ -20,33 +19,43 @@ def size(path):
 
 def resize_png(path):
     width, height = size(path)
-    if width <= MAX_SOURCE and height <= MAX_SOURCE: return None
+    if (width, height) in {(side, side) for side in ALLOWED_SIZES}: return None
+    vertical_strip = height >= width * 3 and height % width == 0
+    horizontal_strip = width >= height * 3 and width % height == 0
+    frame = min(width, height)
+    needed = frame if (vertical_strip or horizontal_strip) and max(width, height) <= 128 else max(width, height)
+    target = next((side for side in ALLOWED_SIZES if needed <= side), 128)
     with tempfile.NamedTemporaryFile(suffix='.png', dir=path.parent, delete=False) as tmp:
         temporary = Path(tmp.name)
     try:
-        # Many CIT animations are vertical strips of square frames. A
-        # square crop preserves one complete frame without stretching it.
-        frame = min(width, height)
-        filters = f'crop={frame}:{frame}:0:0,scale={TARGET}:{TARGET}:flags=lanczos'
+        # A CIT animation strip is a row/column of square frames. Use one
+        # complete frame; otherwise preserve the image with transparent pad.
+        if vertical_strip or horizontal_strip:
+            filters = f'crop={frame}:{frame}:0:0,scale={target}:{target}:flags=lanczos'
+        else:
+            filters = (f'scale={target}:{target}:force_original_aspect_ratio=decrease:flags=lanczos,'
+                       f'pad={target}:{target}:(ow-iw)/2:(oh-ih)/2:color=0x00000000')
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(path),
                         '-vf', filters, str(temporary)], check=True)
         temporary.replace(path)
-        return (width, height)
+        return (width, height), target
     finally:
         temporary.unlink(missing_ok=True)
 
 def main():
     resized = []
     for path in TEXTURES.rglob('*.png'):
-        old = resize_png(path)
-        if old: resized.append((str(path.relative_to(ROOT)), old, (TARGET, TARGET)))
+        result = resize_png(path)
+        if result:
+            old, target = result
+            resized.append((str(path.relative_to(ROOT)), old, (target, target)))
     dimensions = [size(path) for path in TEXTURES.rglob('*.png')]
     area = sum(w * h for w, h in dimensions)
-    if max((max(w, h) for w, h in dimensions), default=0) > 4096:
-        raise SystemExit('Sprite exceeds the 4096 pixel atlas budget')
+    if any((w, h) not in {(side, side) for side in ALLOWED_SIZES} for w, h in dimensions):
+        raise SystemExit('Every mod texture must be a square power-of-two PNG of 16, 32, 64 or 128 pixels')
     if area > 4096 * 4096 // 2:
         raise SystemExit(f'Mod sprites use {area} pixels, more than half a 4096 square atlas')
-    print(f'Resized {len(resized)} textures to {TARGET}x{TARGET}')
+    print(f'Normalized {len(resized)} textures to square power-of-two sizes')
     print(f'Mod sprite area: {area:,} pixels, {area / (4096 * 4096):.1%} of a 4096x4096 atlas')
     for name, old, new in resized: print(f'  {name}: {old[0]}x{old[1]} -> {new[0]}x{new[1]}')
 

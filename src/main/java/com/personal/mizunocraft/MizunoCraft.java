@@ -1,5 +1,9 @@
 package com.personal.mizunocraft;
 
+import java.io.BufferedReader;
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.nio.charset.StandardCharsets;
 import java.util.function.Supplier;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.Registries;
@@ -1775,10 +1779,40 @@ public final class MizunoCraft {
                     .forEach(entry -> output.accept(entry.get())))
             .build());
     public MizunoCraft(IEventBus bus) {
-        ImportedPackTabs.register();
+        registerImportedPacks();
         BLOCKS.register(bus);
         ITEMS.register(bus);
         CREATIVE_TABS.register(bus);
+    }
+
+    private void registerImportedPacks() {
+        InputStream stream = MizunoCraft.class.getResourceAsStream("/assets/mizunocraft/imported_ids.txt");
+        if (stream == null) throw new IllegalStateException("Missing imported_ids.txt");
+        try (BufferedReader reader = new BufferedReader(new InputStreamReader(stream, StandardCharsets.UTF_8))) {
+            reader.lines().filter(id -> !id.isBlank()).forEach(id -> {
+                DeferredBlock<Block> block = BLOCKS.register(id, () -> new ModelShapeBlock(id,
+                        BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion()
+                                .isSuffocating((state, level, pos) -> false)
+                                .isViewBlocking((state, level, pos) -> false)));
+                ITEMS.register(id, () -> new BlockItem(block.get(), new Item.Properties()));
+            });
+        } catch (java.io.IOException e) {
+            throw new IllegalStateException("Cannot read imported pack IDs", e);
+        }
+        registerImportedTab("ghoulcraft_furniture", "Ghoulcraft Furniture");
+        registerImportedTab("ghoulcraft_garden", "Ghoulcraft Garden");
+        registerImportedTab("garden_breeze", "Garden Breeze");
+        registerImportedTab("hananacraft", "Hananacraft");
+    }
+
+    private void registerImportedTab(String pack, String title) {
+        CREATIVE_TABS.register(pack, () -> CreativeModeTab.builder()
+                .title(Component.literal(title))
+                .icon(() -> Items.STICK.getDefaultInstance())
+                .displayItems((parameters, output) -> ITEMS.getEntries().stream()
+                        .filter(entry -> entry.getId().getPath().startsWith(pack + "_"))
+                        .forEach(entry -> output.accept(entry.get())))
+                .build());
     }
 
     /** Leaves keep vanilla's cutout and decay behavior while using the exact CIT textures. */
