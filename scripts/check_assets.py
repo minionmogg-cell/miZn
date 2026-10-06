@@ -10,6 +10,7 @@ source = '\n'.join(p.read_text() for p in (root / 'src/main/java/com/personal/mi
 imported_ids = (assets / 'imported_ids.txt').read_text().splitlines()
 shape_ids_pending = set(re.findall(r'new (?:Small)?ModelShapeBlock\("([^"]+)"', source)) | set(imported_ids)
 foliage_ids = set(re.findall(r'case "([^"]+)" -> true;', (root / 'src/main/java/com/personal/mizunocraft/FoliageIds.java').read_text()))
+attachment_ids = foliage_ids | set(re.findall(r'case "([^"]+)" -> true;', (root / 'src/main/java/com/personal/mizunocraft/WallMountIds.java').read_text()))
 block_ids = re.findall(r'(?:BLOCKS\.register|registerBlock)\("([^"]+)"', source) + imported_ids
 item_ids = re.findall(r'(?:ITEMS\.register|registerItem)\("([^"]+)"', source) + imported_ids
 errors = []
@@ -47,14 +48,14 @@ for block_id in block_ids:
                         errors.append(f'Missing blockstate model: {block_id}: {reference}')
         expected = f'mizunocraft:block/{block_id}'
         variants = state.get('variants', {})
-        base_key = 'yaw=0,attachment=floor' if block_id in foliage_ids else ('yaw=0,face=normal' if is_small(block_id) else 'yaw=0')
+        base_key = 'yaw=0,attachment=floor' if block_id in attachment_ids else ('yaw=0,face=normal' if is_small(block_id) else 'yaw=0')
         base = variants.get(base_key, variants.get('', {}))
         if base.get('model') != expected:
             errors.append(f'Bad blockstate model: {block_id}')
         if block_id in shape_ids_pending:
-            expected_variants = {f'yaw={yaw}' + (f',attachment={face}' if block_id in foliage_ids else (f',face={face}' if is_small(block_id) else ''))
+            expected_variants = {f'yaw={yaw}' + (f',attachment={face}' if block_id in attachment_ids else (f',face={face}' if is_small(block_id) else ''))
                                  for yaw in range(8)
-                                 for face in (('floor', 'wall', 'ceiling') if block_id in foliage_ids else (('normal', 'side', 'upside_down') if is_small(block_id) else ('normal',)))}
+                                 for face in (('floor', 'wall', 'ceiling') if block_id in attachment_ids else (('normal', 'side', 'upside_down') if is_small(block_id) else ('normal',)))}
             if set(variants) != expected_variants:
                 errors.append(f'Decorative blockstate has missing or extra variants: {block_id}')
             for key, value in variants.items():

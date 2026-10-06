@@ -3155,7 +3155,7 @@ public final class MizunoCraft {
 
     private void registerImportedPacks() {
         for (String id : IMPORTED_IDS) {
-            DeferredBlock<Block> block = registerBlock(id, () -> FoliageIds.contains(id)
+            DeferredBlock<Block> block = registerBlock(id, () -> (FoliageIds.contains(id) || WallMountIds.contains(id))
                     ? new AttachmentModelShapeBlock(id, SHARED_BLOCK_PROPS)
                     : SmallDecorIds.isSmall(id)
                         ? new SmallModelShapeBlock(id, SHARED_BLOCK_PROPS)
