@@ -63,8 +63,8 @@ def main():
     lines=['package com.personal.mizunocraft;','','import net.minecraft.network.chat.Component;','import net.minecraft.world.item.*;','import net.neoforged.neoforge.registries.*;','','public final class ImportedPackTabs {','    private ImportedPackTabs() {}']
     for pack,title,ids in tabs:
         const=re.sub(r'[^A-Z0-9]+','_',pack.upper())
-        lines.append(f'    public static final DeferredHolder<CreativeModeTab, CreativeModeTab> {const}_TAB = MizunoCraft.CREATIVE_TABS.register("{pack}", () -> CreativeModeTab.builder().title(Component.literal("{title}")).icon(() -> {re.sub(r"[^A-Z0-9]+","_",ids[0].upper())}_ITEM.get().getDefaultInstance()).displayItems((p,o) -> {{')
-        for block_id in ids: lines.append(f'        o.accept({re.sub(r"[^A-Z0-9]+","_",block_id.upper())}_ITEM.get());')
+        lines.append(f'    public static final DeferredHolder<CreativeModeTab, CreativeModeTab> {const}_TAB = MizunoCraft.CREATIVE_TABS.register("{pack}", () -> CreativeModeTab.builder().title(Component.literal("{title}")).icon(() -> Items.STICK.getDefaultInstance()).displayItems((p,o) -> {{')
+        lines.append(f'        MizunoCraft.ITEMS.getEntries().stream().filter(e -> e.getId().getPath().startsWith("{pack}_")).forEach(e -> o.accept(e.get()));')
         lines.append('    }).build());')
     lines.append('}\n')
     (ROOT/'src/main/java/com/personal/mizunocraft/ImportedPackTabs.java').write_text('\n'.join(lines))
