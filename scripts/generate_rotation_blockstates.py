@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / 'src/main/resources/assets/mizunocraft'
-SOURCE = (ROOT / 'src/main/java/com/personal/mizunocraft/MizunoCraft.java').read_text()
+SOURCE = '\n'.join(p.read_text() for p in (ROOT / 'src/main/java/com/personal/mizunocraft').glob('*.java'))
 IDS = re.findall(r'BLOCKS\.register\("([^"]+)", \(\) -> new ModelShapeBlock', SOURCE)
 
 for block_id in IDS:
