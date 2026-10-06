@@ -13,13 +13,14 @@ for name in sorted(names):
   pts=[v for e in es for v in (e.get('from',[]),e.get('to',[]))]
   if not pts:continue
   lo=[min(q[i] for q in pts) for i in range(3)]; hi=[max(q[i] for q in pts) for i in range(3)]
+  # Keep these two families in the vanilla block coordinate box.  Vines use
+  # a deliberately thin wall plane whose rear edge is exactly Z=16; this
+  # makes the visual plane and the cached wall shape use the same anchor.
   scale=[min(1.0,16/(hi[i]-lo[i])) if hi[i]>lo[i] else 1.0 for i in range(3)]
   if 'vine' in name:
-   scale[2]=min(scale[2], 1.0)
-  else:
-   scale=[1.0,1.0,1.0]
+   scale[2]=0.02 / (hi[2]-lo[2]) if hi[2] > lo[2] else 1.0
   center=[(lo[i]+hi[i])/2 for i in range(3)]
-  target=[8,8,8]
+  target=[8,8,16 if 'vine' in name else 8]
   for e in es:
    e['from']=[round(target[i]+(e['from'][i]-center[i])*scale[i],4) for i in range(3)]
    e['to']=[round(target[i]+(e['to'][i]-center[i])*scale[i],4) for i in range(3)]

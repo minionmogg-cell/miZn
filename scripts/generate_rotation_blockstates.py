@@ -100,8 +100,13 @@ for block_id in IDS:
             apply = {'model': f'mizunocraft:block/{block_id}' + ('_y45' if yaw % 2 else '')}
             if yaw // 2:
                 apply['y'] = (yaw // 2) * 90
-            if block_id in ATTACHMENT and face != 'floor':
-                apply['x'] = 90 if face == 'wall' else 180
+            if block_id in ATTACHMENT:
+                # Base attachment model is floor aligned.  Wall and ceiling
+                # are explicit rotations; floor keeps the model unrotated.
+                if face == 'wall':
+                    apply['x'] = 90
+                elif face == 'ceiling':
+                    apply['x'] = 180
             elif face != 'normal':
                 apply['x'] = 90 if face == 'side' else 180
             variants[key] = apply

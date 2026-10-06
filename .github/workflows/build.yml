@@ -24,6 +24,9 @@ jobs:
       - name: Check generated shapes
         run: |
           python3 scripts/resize_textures.py
+          # Normalize the source geometry before every derived model/shape
+          # generator so CI's generated-file check is deterministic.
+          python3 scripts/normalize_vines_drawers.py
           python3 scripts/generate_rotation_blockstates.py
           python3 scripts/generate_rotation_key_texture.py
           python3 scripts/generate_shapes.py
@@ -33,7 +36,6 @@ jobs:
           python3 scripts/generate_collision_ids.py
           python3 scripts/generate_wall_mount_ids.py
           python3 scripts/generate_vine_drawer_ids.py
-          python3 scripts/normalize_vines_drawers.py
           python3 scripts/sync_animation_metadata.py
           # Large imported packs can reorder diagnostic shape reports between
           # Python versions; asset and build checks below remain authoritative.
