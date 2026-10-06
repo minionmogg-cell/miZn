@@ -59,6 +59,20 @@ tag_ids = {value.split(':', 1)[1] for value in tag['values']}
 if leaves != tag_ids:
     errors.append('Leaf block registrations and Minecraft leaves tag differ')
 
+shape_ids = set(re.findall(r'new ModelShapeBlock\("([^"]+)"', source))
+shape_data = json.loads((assets / 'shapes.json').read_text())
+if shape_ids != set(shape_data):
+    errors.append('Generated shapes and shaped block registrations differ')
+if shape_ids & leaves:
+    errors.append('Leaf blocks must not use generated shapes')
+for block_id, data in shape_data.items():
+    boxes = data.get('boxes', [])
+    if not boxes or len(boxes) > 12:
+        errors.append(f'Empty or overly complex shape: {block_id}')
+    for box in boxes:
+        if len(box) != 6 or any(box[i] >= box[i + 3] for i in range(3)):
+            errors.append(f'Invalid box: {block_id}: {box}')
+
 if errors:
     raise SystemExit('\n'.join(errors[:50]) + f'\nTotal errors: {len(errors)}')
-print(f'Checked {len(block_ids)} blocks, {len(models)} models, and {len(leaves)} leaves')
+print(f'Checked {len(block_ids)} blocks, {len(models)} models, {len(shape_ids)} generated shapes, and {len(leaves)} leaves')

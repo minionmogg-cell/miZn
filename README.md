@@ -12,4 +12,6 @@ All registered items are available in the `MizunoCraft Blocks` creative inventor
 
 Weapon and tool CIT variants are omitted from the registry. The chest variants are decorative blocks; a working inventory would require a block entity and separate behavior.
 
+Non-foliage block selection and collision shapes are generated from model elements by `scripts/generate_shapes.py`. See `shape_report.txt` for simplified and fallback shapes. The build checks the generated data and all model references.
+
 Textures are stored under `textures/block`, where the Minecraft block atlas discovers them. The original CIT ZIP is only an input to this private project and is not included in the jar.

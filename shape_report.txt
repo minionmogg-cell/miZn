@@ -1,0 +1,301 @@
+Generated non-foliage shapes: 733
+Simplified models (> 12 elements): 55
+  apple_1: 15 -> 12 boxes
+  apple_1_top: 17 -> 12 boxes
+  barrel_2: 13 -> 12 boxes
+  bed_1: 19 -> 12 boxes
+  bed_2: 17 -> 12 boxes
+  bed_3: 15 -> 12 boxes
+  birch_fence_0: 13 -> 12 boxes
+  book_9: 15 -> 12 boxes
+  bowl_3: 21 -> 12 boxes
+  bowl_3a: 21 -> 12 boxes
+  bucket_of_cod_0: 17 -> 12 boxes
+  bucket_of_pufferfish_0: 21 -> 12 boxes
+  bucket_of_salmon_0: 15 -> 12 boxes
+  bucket_of_tropical_fish_0: 16 -> 12 boxes
+  bucket_of_tropical_fish_1: 17 -> 12 boxes
+  cauldron_0a: 13 -> 12 boxes
+  cooked_chicken_0: 21 -> 12 boxes
+  cooked_porkchop_0: 13 -> 12 boxes
+  crafting_table_5: 26 -> 12 boxes
+  crafting_table_5a: 26 -> 12 boxes
+  crafting_table_7: 14 -> 12 boxes
+  crafting_table_7a: 14 -> 12 boxes
+  glass_bottle_8: 24 -> 12 boxes
+  golden_apple_1: 15 -> 12 boxes
+  golden_apple_1_top: 17 -> 12 boxes
+  lantern_3: 15 -> 12 boxes
+  lantern_3a: 15 -> 12 boxes
+  lantern_3b: 15 -> 12 boxes
+  painting_decor_1: 13 -> 12 boxes
+  painting_decor_12: 17 -> 12 boxes
+  painting_decor_13: 21 -> 12 boxes
+  painting_decor_1a: 13 -> 12 boxes
+  painting_decor_41: 19 -> 12 boxes
+  pufferfish_0: 13 -> 12 boxes
+  pufferfish_1: 17 -> 12 boxes
+  pumpkin_seeds_0: 19 -> 12 boxes
+  raw_chicken_0_top: 16 -> 12 boxes
+  raw_cod_1: 32 -> 12 boxes
+  raw_cod_1a: 32 -> 12 boxes
+  raw_porkchop_2: 29 -> 12 boxes
+  raw_porkchop_3: 28 -> 12 boxes
+  raw_salmon_2: 17 -> 12 boxes
+  snow_block_1a: 13 -> 12 boxes
+  torch_0: 13 -> 12 boxes
+  torch_0a: 13 -> 12 boxes
+  torch_4_wall: 15 -> 12 boxes
+  torch_4a_wall: 15 -> 12 boxes
+  torch_4b_wall: 15 -> 12 boxes
+  torch_5: 15 -> 12 boxes
+  torch_5_wall: 15 -> 12 boxes
+  torch_5a: 15 -> 12 boxes
+  torch_5a_wall: 15 -> 12 boxes
+  water_bottle_2: 21 -> 12 boxes
+  water_bottle_6: 15 -> 12 boxes
+  water_bucket_4: 15 -> 12 boxes
+Models without explicit elements (fallback): 21
+  cookie_2: cross parent has no explicit elements
+  cookie_3: cross parent has no explicit elements
+  painting_decor_11: builtin/generated has no explicit elements
+  painting_decor_11a: builtin/generated has no explicit elements
+  painting_decor_14: builtin/generated has no explicit elements
+  painting_decor_14_top: builtin/generated has no explicit elements
+  painting_decor_14a: builtin/generated has no explicit elements
+  painting_decor_14a_top: builtin/generated has no explicit elements
+  painting_decor_14b: builtin/generated has no explicit elements
+  painting_decor_14b_top: builtin/generated has no explicit elements
+  painting_decor_14c: builtin/generated has no explicit elements
+  painting_decor_14c_top: builtin/generated has no explicit elements
+  painting_decor_14d: builtin/generated has no explicit elements
+  painting_decor_14d_top: builtin/generated has no explicit elements
+  painting_decor_14e: builtin/generated has no explicit elements
+  painting_decor_14e_top: builtin/generated has no explicit elements
+  painting_decor_14f: builtin/generated has no explicit elements
+  painting_decor_14f_top: builtin/generated has no explicit elements
+  painting_decor_90: builtin/generated has no explicit elements
+  painting_decor_91: builtin/generated has no explicit elements
+  snowball_0: builtin/generated has no explicit elements
+Full-cube generated shapes: 0
+Element rotations approximated by axis-aligned bounds: 220
+  acacia_fence_0
+  acacia_fence_1
+  apple_1
+  apple_1_top
+  barrel_0d
+  barrel_1d
+  bed_2
+  birch_trapdoor_2
+  black_carpet_0
+  black_carpet_0a
+  blue_carpet_0
+  blue_carpet_0a
+  bone_0
+  book_10
+  book_13
+  book_4
+  book_4a
+  book_5
+  book_5a
+  book_6
+  book_6a
+  book_7
+  book_8
+  book_9
+  book_and_quill_2
+  book_and_quill_3
+  book_and_quill_4
+  bowl_0
+  bowl_4
+  bowl_4a
+  bowl_4b
+  bread_2
+  bread_3
+  bread_4
+  bread_5
+  brick_0
+  brown_carpet_0
+  brown_carpet_0a
+  bucket_3
+  bucket_of_cod_0
+  bucket_of_pufferfish_0
+  bucket_of_salmon_0
+  bucket_of_tropical_fish_0
+  bucket_of_tropical_fish_1
+  cake_1
+  cake_2
+  cartography_table_0
+  cartography_table_0a
+  cauldron_1
+  cauldron_1a
+  chest_4
+  clock_1
+  clock_1a
+  clock_1b
+  clock_1c
+  cooked_chicken_0
+  cooked_cod_0
+  crafting_table_0
+  crafting_table_0a
+  crafting_table_1
+  crafting_table_1a
+  crafting_table_5
+  crafting_table_5a
+  crafting_table_6
+  crafting_table_6a
+  crafting_table_7
+  crafting_table_7a
+  creeper_head_2
+  cyan_carpet_0
+  cyan_carpet_0a
+  enchanted_book_2
+  glass_bottle_1
+  glass_bottle_10
+  glass_bottle_11
+  glass_bottle_12
+  glass_bottle_1a
+  glass_bottle_2
+  glass_bottle_2a
+  glass_bottle_9
+  glowstone_0
+  glowstone_dust_0
+  gold_block_0
+  gold_block_1
+  golden_apple_1
+  golden_apple_1_top
+  golden_carrot_0
+  gray_carpet_0
+  gray_carpet_0a
+  green_carpet_0
+  green_carpet_0a
+  gunpowder_0
+  honey_bottle_1
+  jungle_fence_0
+  lantern_3
+  lantern_3a
+  lantern_3b
+  leather_0
+  leather_0a
+  leather_1
+  leather_2
+  light_blue_carpet_0
+  light_blue_carpet_0a
+  light_gray_carpet_0
+  light_gray_carpet_0a
+  light_weighted_pressure_plate_0
+  lime_carpet_0
+  lime_carpet_0a
+  magenta_carpet_0
+  magenta_carpet_0a
+  milk_bucket_2
+  mushroom_stew_0
+  nether_brick_0
+  oak_sign_2
+  oak_trapdoor_2
+  orange_carpet_0
+  orange_carpet_0a
+  painting_decor_0
+  painting_decor_1
+  painting_decor_12
+  painting_decor_13
+  painting_decor_1a
+  painting_decor_20
+  painting_decor_20a
+  painting_decor_3
+  painting_decor_30
+  painting_decor_30a
+  painting_decor_30b
+  painting_decor_3a
+  painting_decor_40
+  painting_decor_41
+  paper_0
+  paper_1
+  paper_2
+  paper_3
+  paper_4
+  pink_carpet_0
+  pink_carpet_0a
+  pufferfish_0
+  pufferfish_1
+  pumpkin_0
+  pumpkin_1
+  pumpkin_seeds_0
+  purple_carpet_0
+  purple_carpet_0a
+  rabbit_hide_0
+  rabbit_hide_0a
+  rabbit_hide_1
+  rabbit_hide_1a
+  rabbit_hide_1b
+  rabbit_hide_1c
+  rabbit_hide_1d
+  rabbit_hide_1e
+  rabbit_stew_0
+  raw_beef_1
+  raw_chicken_0_top
+  raw_cod_0
+  raw_cod_1
+  raw_cod_1a
+  raw_mutton_0
+  raw_porkchop_0
+  raw_porkchop_1
+  raw_porkchop_2
+  raw_porkchop_3
+  raw_rabbit_0
+  raw_salmon_0
+  raw_salmon_1
+  raw_salmon_2
+  red_carpet_0
+  red_carpet_0a
+  snow_block_0
+  snow_block_1
+  snow_block_1a
+  spruce_fence_0
+  spruce_fence_1
+  spruce_trapdoor_2
+  stick_0
+  stone_0
+  sugar_7
+  torch_0_wall
+  torch_0a_wall
+  torch_1_wall
+  torch_3_wall
+  torch_3a_wall
+  torch_3b_wall
+  torch_4_wall
+  torch_4a_wall
+  torch_4b_wall
+  torch_5
+  torch_5_wall
+  torch_5a
+  torch_5a_wall
+  torch_8_wall
+  torch_9_wall
+  totem_of_undying_0
+  tropical_fish_0
+  tropical_fish_1
+  water_bottle_1
+  water_bottle_1a
+  water_bottle_1b
+  water_bottle_2
+  water_bottle_3
+  water_bottle_3a
+  water_bottle_4
+  water_bottle_5
+  water_bottle_6
+  water_bottle_7
+  water_bottle_7a
+  water_bottle_7b
+  water_bucket_3
+  water_bucket_4
+  white_carpet_0
+  white_carpet_1
+  white_carpet_2
+  white_carpet_2a
+  white_carpet_2b
+  white_carpet_3
+  white_carpet_3a
+  white_carpet_3b
+  yellow_carpet_0
+  yellow_carpet_0a
