@@ -1773,7 +1773,6 @@ public final class MizunoCraft {
         BLOCKS.register(bus);
         ITEMS.register(bus);
         CREATIVE_TABS.register(bus);
-        ImportedPacks.register(bus);
     }
 
     /** Leaves keep vanilla's cutout and decay behavior while using the exact CIT textures. */

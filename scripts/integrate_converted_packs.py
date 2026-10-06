@@ -47,18 +47,26 @@ def main():
                 if source.is_file(): shutil.copy2(source,SRC/'textures/block'/f'{pack}_{source.name}')
             registrations.append((block_id,pack));
         tabs.append((pack,title,ids))
-    java=ROOT/'src/main/java/com/personal/mizunocraft/ImportedPacks.java'
-    lines=['package com.personal.mizunocraft;','','import net.minecraft.network.chat.Component;','import net.minecraft.world.item.*;','import net.minecraft.world.level.block.*;','import net.minecraft.world.level.block.state.BlockBehaviour;','import net.neoforged.neoforge.registries.*;','','public final class ImportedPacks {','    private ImportedPacks() {}']
-    for block_id,_ in registrations:
-        const=re.sub(r'[^A-Z0-9]+','_',block_id.upper()).strip('_')
-        lines.append(f'    public static final DeferredBlock<Block> {const} = MizunoCraft.BLOCKS.register("{block_id}", () -> new ModelShapeBlock("{block_id}", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((s,l,p)->false).isViewBlocking((s,l,p)->false)));')
-        lines.append(f'    public static final DeferredItem<BlockItem> {const}_ITEM = MizunoCraft.ITEMS.register("{block_id}", () -> new BlockItem({const}.get(), new Item.Properties()));')
+    old=ROOT/'src/main/java/com/personal/mizunocraft/ImportedPacks.java'
+    if old.exists(): old.unlink()
+    for pack,title,ids in tabs:
+        for chunk_no in range(0,len(ids),200):
+            chunk=ids[chunk_no:chunk_no+200]
+            cls=re.sub(r'[^A-Z0-9]+','_',pack.upper())+f'_REG_{chunk_no//200}'
+            lines=['package com.personal.mizunocraft;','','import net.minecraft.world.item.*;','import net.minecraft.world.level.block.*;','import net.minecraft.world.level.block.state.BlockBehaviour;','import net.neoforged.neoforge.registries.*;','','public final class '+cls+' {','    private '+cls+'() {}']
+            for block_id in chunk:
+                const=re.sub(r'[^A-Z0-9]+','_',block_id.upper()).strip('_')
+                lines.append(f'    public static final DeferredBlock<Block> {const} = MizunoCraft.BLOCKS.register("{block_id}", () -> new ModelShapeBlock("{block_id}", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((s,l,p)->false).isViewBlocking((s,l,p)->false)));')
+                lines.append(f'    public static final DeferredItem<BlockItem> {const}_ITEM = MizunoCraft.ITEMS.register("{block_id}", () -> new BlockItem({const}.get(), new Item.Properties()));')
+            lines.append('}\n')
+            (ROOT/'src/main/java/com/personal/mizunocraft'/f'{cls}.java').write_text('\n'.join(lines))
+    lines=['package com.personal.mizunocraft;','','import net.minecraft.network.chat.Component;','import net.minecraft.world.item.*;','import net.neoforged.neoforge.registries.*;','','public final class ImportedPackTabs {','    private ImportedPackTabs() {}']
     for pack,title,ids in tabs:
         const=re.sub(r'[^A-Z0-9]+','_',pack.upper())
         lines.append(f'    public static final DeferredHolder<CreativeModeTab, CreativeModeTab> {const}_TAB = MizunoCraft.CREATIVE_TABS.register("{pack}", () -> CreativeModeTab.builder().title(Component.literal("{title}")).icon(() -> {re.sub(r"[^A-Z0-9]+","_",ids[0].upper())}_ITEM.get().getDefaultInstance()).displayItems((p,o) -> {{')
         for block_id in ids: lines.append(f'        o.accept({re.sub(r"[^A-Z0-9]+","_",block_id.upper())}_ITEM.get());')
         lines.append('    }).build());')
-    lines.append('    public static void register(net.neoforged.bus.api.IEventBus bus) {}\n}')
-    java.write_text('\n'.join(lines)+'\n')
+    lines.append('}\n')
+    (ROOT/'src/main/java/com/personal/mizunocraft/ImportedPackTabs.java').write_text('\n'.join(lines))
     print(f'Integrated {len(registrations)} blocks into four private tabs')
 if __name__=='__main__': main()
