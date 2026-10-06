@@ -14,6 +14,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
@@ -27,7 +28,7 @@ public final class ModelShapeBlock extends Block {
     private final ShapeSpec shape;
 
     public ModelShapeBlock(String id, BlockBehaviour.Properties properties) {
-        super(properties.noOcclusion());
+        super(properties.noOcclusion().sound(SoundType.WOOD));
         this.shape = SHAPES.get(id);
         if (this.shape == null) {
             throw new IllegalStateException("No generated shape for " + id);
