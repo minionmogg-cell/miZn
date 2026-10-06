@@ -4,7 +4,9 @@ from pathlib import Path
 root=Path(__file__).resolve().parents[1]; assets=root/'src/main/resources/assets/mizunocraft';
 names=set(re.findall(r'case "([^"]+)" -> true;', (root/'src/main/java/com/personal/mizunocraft/VineDrawerIds.java').read_text()))
 for name in sorted(names):
- for suffix in ('','_y45'):
+ # The diagonal copy is generated deterministically afterwards. Rewriting it
+ # here would make the CI generated-source check non-idempotent.
+ for suffix in ('',):
   p=assets/'models/block'/(name+suffix+'.json')
   if not p.is_file():continue
   m=json.loads(p.read_text()); es=m.get('elements',[])

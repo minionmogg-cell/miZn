@@ -2,6 +2,9 @@
 """Compare generated VoxelShape box bounds with blockstate model bounds."""
 import json, math, re
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from generate_shapes import rotated_element_box
 root=Path(__file__).resolve().parents[1]; assets=root/'src/main/resources/assets/mizunocraft'
 ids=(assets/'imported_ids.txt').read_text().splitlines()
 att=set(re.findall(r'case "([^"]+)" -> true;', (root/'src/main/java/com/personal/mizunocraft/FoliageIds.java').read_text())) | set(re.findall(r'case "([^"]+)" -> true;', (root/'src/main/java/com/personal/mizunocraft/WallMountIds.java').read_text()))
@@ -22,7 +25,7 @@ def bounds(boxes,x,y):
  b=[transform(q,x,y) for q in boxes];return tuple(round(min(q[i] for q in b),3) for i in range(3))+tuple(round(max(q[i] for q in b),3) for i in range(3))
 def model_boxes(name, seen=None):
  p=assets/'models/block'/(name+'.json'); m=json.loads(p.read_text())
- if m.get('elements'): return [tuple(e['from']+e['to']) for e in m['elements']]
+ if m.get('elements'): return [rotated_element_box(e) for e in m['elements']]
  parent=m.get('parent','')
  if parent.startswith('mizunocraft:block/'):
   return model_boxes(parent.split('/',1)[1], set() if seen is None else seen)
