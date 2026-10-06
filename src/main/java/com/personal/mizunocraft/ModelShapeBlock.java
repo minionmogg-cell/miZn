@@ -27,7 +27,8 @@ public class ModelShapeBlock extends Block {
     public ModelShapeBlock(String id, BlockBehaviour.Properties properties) {
         super(properties.noOcclusion().sound(SoundType.WOOD));
         this.shapeId = id;
-        this.passThrough = FoliageIds.contains(id) || FlatIds.contains(id);
+        this.passThrough = FoliageIds.contains(id) || FlatIds.contains(id)
+                || (VineDrawerIds.contains(id) && id.contains("vine"));
         registerDefaultState(stateDefinition.any().setValue(YAW, 0));
     }
 

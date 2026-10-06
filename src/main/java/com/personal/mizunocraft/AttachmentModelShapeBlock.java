@@ -9,7 +9,7 @@ import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.EnumProperty;
 
 /** Plant and hanging greenery attachment position: floor, wall, or ceiling. */
-public final class AttachmentModelShapeBlock extends ModelShapeBlock {
+public class AttachmentModelShapeBlock extends ModelShapeBlock {
     public enum Attachment implements StringRepresentable {
         FLOOR("floor"), WALL("wall"), CEILING("ceiling");
         private final String name;

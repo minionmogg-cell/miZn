@@ -1,0 +1,27 @@
+#!/usr/bin/env python3
+import json,re
+from pathlib import Path
+root=Path(__file__).resolve().parents[1]; assets=root/'src/main/resources/assets/mizunocraft';
+names=set(re.findall(r'case "([^"]+)" -> true;', (root/'src/main/java/com/personal/mizunocraft/VineDrawerIds.java').read_text()))
+for name in sorted(names):
+ for suffix in ('','_y45'):
+  p=assets/'models/block'/(name+suffix+'.json')
+  if not p.is_file():continue
+  m=json.loads(p.read_text()); es=m.get('elements',[])
+  pts=[v for e in es for v in (e.get('from',[]),e.get('to',[]))]
+  if not pts:continue
+  lo=[min(q[i] for q in pts) for i in range(3)]; hi=[max(q[i] for q in pts) for i in range(3)]
+  scale=[min(1.0,16/(hi[i]-lo[i])) if hi[i]>lo[i] else 1.0 for i in range(3)]
+  if 'vine' in name:
+   scale[2]=min(scale[2], 1.0)
+  else:
+   scale=[1.0,1.0,1.0]
+  center=[(lo[i]+hi[i])/2 for i in range(3)]
+  target=[8,8,8]
+  for e in es:
+   e['from']=[round(target[i]+(e['from'][i]-center[i])*scale[i],4) for i in range(3)]
+   e['to']=[round(target[i]+(e['to'][i]-center[i])*scale[i],4) for i in range(3)]
+   if 'rotation' in e and 'origin' in e['rotation']:
+    e['rotation']['origin']=[round(target[i]+(e['rotation']['origin'][i]-center[i])*scale[i],4) for i in range(3)]
+  p.write_text(json.dumps(m,separators=(',',':'))+'\n')
+print(f'Normalized {len(names)} vine/drawer IDs')

@@ -859,12 +859,12 @@ public final class MizunoCraft {
     public static final DeferredBlock<Block> TOTEM_OF_UNDYING_1 = registerBlock("totem_of_undying_1", () -> new ModelShapeBlock("totem_of_undying_1", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> TROPICAL_FISH_0 = registerBlock("tropical_fish_0", () -> new SmallModelShapeBlock("tropical_fish_0", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> TROPICAL_FISH_1 = registerBlock("tropical_fish_1", () -> new SmallModelShapeBlock("tropical_fish_1", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
-    public static final DeferredBlock<Block> VINE_0 = registerBlock("vine_0", () -> new FoliageBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK)));
-    public static final DeferredBlock<Block> VINE_1 = registerBlock("vine_1", () -> new FoliageBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK)));
-    public static final DeferredBlock<Block> VINE_2 = registerBlock("vine_2", () -> new FoliageBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK)));
-    public static final DeferredBlock<Block> VINE_3 = registerBlock("vine_3", () -> new FoliageBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK)));
-    public static final DeferredBlock<Block> VINE_4 = registerBlock("vine_4", () -> new FoliageBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK)));
-    public static final DeferredBlock<Block> VINE_5 = registerBlock("vine_5", () -> new FoliageBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK)));
+    public static final DeferredBlock<Block> VINE_0 = registerBlock("vine_0", () -> new VineDrawerBlock("vine_0", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK)));
+    public static final DeferredBlock<Block> VINE_1 = registerBlock("vine_1", () -> new VineDrawerBlock("vine_1", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK)));
+    public static final DeferredBlock<Block> VINE_2 = registerBlock("vine_2", () -> new VineDrawerBlock("vine_2", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK)));
+    public static final DeferredBlock<Block> VINE_3 = registerBlock("vine_3", () -> new VineDrawerBlock("vine_3", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK)));
+    public static final DeferredBlock<Block> VINE_4 = registerBlock("vine_4", () -> new VineDrawerBlock("vine_4", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK)));
+    public static final DeferredBlock<Block> VINE_5 = registerBlock("vine_5", () -> new VineDrawerBlock("vine_5", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK)));
     public static final DeferredBlock<Block> WATER_BOTTLE_0 = registerBlock("water_bottle_0", () -> new SmallModelShapeBlock("water_bottle_0", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> WATER_BOTTLE_1 = registerBlock("water_bottle_1", () -> new SmallModelShapeBlock("water_bottle_1", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> WATER_BOTTLE_1A = registerBlock("water_bottle_1a", () -> new SmallModelShapeBlock("water_bottle_1a", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
@@ -3155,7 +3155,9 @@ public final class MizunoCraft {
 
     private void registerImportedPacks() {
         for (String id : IMPORTED_IDS) {
-            DeferredBlock<Block> block = registerBlock(id, () -> (FoliageIds.contains(id) || WallMountIds.contains(id))
+            DeferredBlock<Block> block = registerBlock(id, () -> VineDrawerIds.contains(id)
+                    ? new VineDrawerBlock(id, SHARED_BLOCK_PROPS)
+                    : (FoliageIds.contains(id) || WallMountIds.contains(id))
                     ? new AttachmentModelShapeBlock(id, SHARED_BLOCK_PROPS)
                     : SmallDecorIds.isSmall(id)
                         ? new SmallModelShapeBlock(id, SHARED_BLOCK_PROPS)
