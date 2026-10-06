@@ -18,6 +18,11 @@ for block_id in IDS:
         base = state['multipart'][0]['apply']
     if base is None:
         raise ValueError(f'No base model for {block_id}')
-    path.write_text(json.dumps({'multipart': [{'apply': base}]}, separators=(',', ':')) + '\n')
+    parts = []
+    for facing, yaw in (('north', 0), ('east', 90), ('south', 180), ('west', 270)):
+        apply = dict(base)
+        apply['y'] = (apply.get('y', 0) + yaw) % 360
+        parts.append({'when': {'facing': facing, 'orientation': '0', 'diagonal': 'false'}, 'apply': apply})
+    path.write_text(json.dumps({'multipart': parts}, separators=(',', ':')) + '\n')
 
 print(f'Generated compact blockstates for {len(IDS)} decorative blocks')

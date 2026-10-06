@@ -7,6 +7,7 @@ root = Path(__file__).resolve().parents[1]
 assets = root / 'src/main/resources/assets/mizunocraft'
 source = '\n'.join(p.read_text() for p in (root / 'src/main/java/com/personal/mizunocraft').glob('*.java'))
 imported_ids = (assets / 'imported_ids.txt').read_text().splitlines()
+shape_ids_pending = set(re.findall(r'new ModelShapeBlock\("([^"]+)"', source)) | set(imported_ids)
 block_ids = re.findall(r'BLOCKS\.register\("([^"]+)"', source) + imported_ids
 item_ids = re.findall(r'ITEMS\.register\("([^"]+)"', source) + imported_ids
 errors = []
@@ -39,8 +40,8 @@ for block_id in block_ids:
             base = state['multipart'][0].get('apply', {})
         if base.get('model') != expected:
             errors.append(f'Bad blockstate model: {block_id}')
-        if block_id in imported_ids and len(state.get('multipart', [])) != 1:
-            errors.append(f'Imported blockstate should use one compact model rule: {block_id}')
+        if block_id in shape_ids_pending and len(state.get('multipart', [])) != 4:
+            errors.append(f'Decorative blockstate should have four facing rules: {block_id}')
     if item_path.is_file():
         item = json.loads(item_path.read_text())
         if item.get('parent') != f'mizunocraft:block/{block_id}' and 'textures' not in item:

@@ -1,1 +1,1 @@
-{"multipart":[{"apply":{"model":"mizunocraft:block/melon_seeds_0"}}]}
+{"multipart":[{"when":{"facing":"north","orientation":"0","diagonal":"false"},"apply":{"model":"mizunocraft:block/melon_seeds_0","y":0}},{"when":{"facing":"east","orientation":"0","diagonal":"false"},"apply":{"model":"mizunocraft:block/melon_seeds_0","y":90}},{"when":{"facing":"south","orientation":"0","diagonal":"false"},"apply":{"model":"mizunocraft:block/melon_seeds_0","y":180}},{"when":{"facing":"west","orientation":"0","diagonal":"false"},"apply":{"model":"mizunocraft:block/melon_seeds_0","y":270}}]}

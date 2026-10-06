@@ -1,1 +1,1 @@
-{"multipart":[{"apply":{"model":"mizunocraft:block/oak_sign_shop"}}]}
+{"multipart":[{"when":{"facing":"north","orientation":"0","diagonal":"false"},"apply":{"model":"mizunocraft:block/oak_sign_shop","y":0}},{"when":{"facing":"east","orientation":"0","diagonal":"false"},"apply":{"model":"mizunocraft:block/oak_sign_shop","y":90}},{"when":{"facing":"south","orientation":"0","diagonal":"false"},"apply":{"model":"mizunocraft:block/oak_sign_shop","y":180}},{"when":{"facing":"west","orientation":"0","diagonal":"false"},"apply":{"model":"mizunocraft:block/oak_sign_shop","y":270}}]}

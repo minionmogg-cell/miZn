@@ -17,6 +17,7 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.neoforged.bus.api.IEventBus;
+import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -29,6 +30,10 @@ public final class MizunoCraft {
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(MODID);
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(MODID);
     public static final DeferredRegister<CreativeModeTab> CREATIVE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MODID);
+    public static final Item.Properties SHARED_ITEM_PROPS = new Item.Properties();
+    public static final BlockBehaviour.Properties SHARED_BLOCK_PROPS = BlockBehaviour.Properties.of().noOcclusion()
+            .isSuffocating((state, level, pos) -> false)
+            .isViewBlocking((state, level, pos) -> false);
     public static final DeferredItem<RotationKeyItem> ROTATION_KEY = ITEMS.register("rotation_key", () -> new RotationKeyItem(new Item.Properties()));
     public static final DeferredBlock<Block> ACACIA_FENCE_0 = BLOCKS.register("acacia_fence_0", () -> new ModelShapeBlock("acacia_fence_0", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> ACACIA_FENCE_1 = BLOCKS.register("acacia_fence_1", () -> new ModelShapeBlock("acacia_fence_1", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
@@ -1767,18 +1772,13 @@ public final class MizunoCraft {
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> CREATIVE_TAB = CREATIVE_TABS.register("blocks", () -> CreativeModeTab.builder()
             .title(Component.translatable("itemGroup.mizunocraft"))
             .icon(() -> OAK_LEAVES_2_ITEM.get().getDefaultInstance())
-            .displayItems((parameters, output) -> ITEMS.getEntries().stream()
-                    .filter(entry -> !entry.getId().getPath().startsWith("ghoulcraft_furniture_"))
-                    .filter(entry -> !entry.getId().getPath().startsWith("ghoulcraft_garden_"))
-                    .filter(entry -> !entry.getId().getPath().startsWith("garden_breeze_"))
-                    .filter(entry -> !entry.getId().getPath().startsWith("hananacraft_"))
-                    .forEach(entry -> output.accept(entry.get())))
             .build());
     public MizunoCraft(IEventBus bus) {
         registerImportedPacks();
         BLOCKS.register(bus);
         ITEMS.register(bus);
         CREATIVE_TABS.register(bus);
+        bus.addListener(this::buildCreativeTabContents);
     }
 
     private void registerImportedPacks() {
@@ -4154,11 +4154,8 @@ public final class MizunoCraft {
             // END GENERATED IMPORTED IDS
         };
         for (String id : importedIds) {
-            DeferredBlock<Block> block = BLOCKS.register(id, () -> new ModelShapeBlock(id,
-                    BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion()
-                            .isSuffocating((state, level, pos) -> false)
-                            .isViewBlocking((state, level, pos) -> false)));
-            ITEMS.register(id, () -> new BlockItem(block.get(), new Item.Properties()));
+            DeferredBlock<Block> block = BLOCKS.register(id, () -> new ModelShapeBlock(id, SHARED_BLOCK_PROPS));
+            ITEMS.register(id, () -> new BlockItem(block.get(), SHARED_ITEM_PROPS));
         }
         registerImportedTab("ghoulcraft_furniture", "Ghoulcraft Furniture");
         registerImportedTab("ghoulcraft_garden", "Ghoulcraft Garden");
@@ -4170,10 +4167,24 @@ public final class MizunoCraft {
         CREATIVE_TABS.register(pack, () -> CreativeModeTab.builder()
                 .title(Component.literal(title))
                 .icon(() -> Items.STICK.getDefaultInstance())
-                .displayItems((parameters, output) -> ITEMS.getEntries().stream()
-                        .filter(entry -> entry.getId().getPath().startsWith(pack + "_"))
-                        .forEach(entry -> output.accept(entry.get())))
                 .build());
+    }
+
+    private void buildCreativeTabContents(BuildCreativeModeTabContentsEvent event) {
+        String tab = event.getTabKey().location().getPath();
+        if (!event.getTabKey().location().getNamespace().equals(MODID)) return;
+        if (!tab.equals("blocks") && !tab.equals("ghoulcraft_furniture")
+                && !tab.equals("ghoulcraft_garden") && !tab.equals("garden_breeze")
+                && !tab.equals("hananacraft")) return;
+        for (var entry : ITEMS.getEntries()) {
+            String id = entry.getId().getPath();
+            boolean imported = id.startsWith("ghoulcraft_furniture_")
+                    || id.startsWith("ghoulcraft_garden_")
+                    || id.startsWith("garden_breeze_") || id.startsWith("hananacraft_");
+            if (tab.equals("blocks") ? !imported : id.startsWith(tab + "_")) {
+                event.accept(entry.get());
+            }
+        }
     }
 
     /** Leaves keep vanilla's cutout and decay behavior while using the exact CIT textures. */

@@ -95,7 +95,8 @@ public final class RotationKeyItem extends Item {
         if (display == null) throw new IllegalStateException("Cannot create rotated block display");
         CompoundTag tag = new CompoundTag();
         display.saveWithoutId(tag);
-        tag.put("block_state", NbtUtils.writeBlockState(state.getBlock().defaultBlockState()));
+        tag.put("block_state", NbtUtils.writeBlockState(state.getBlock().defaultBlockState()
+                .setValue(ModelShapeBlock.FACING, state.getValue(ModelShapeBlock.FACING))));
         tag.put("transformation", transformation(DecorRotation.quaternion(orientation, diagonal)));
         display.load(tag);
         display.setPos(pos.getX(), pos.getY(), pos.getZ());
