@@ -23,14 +23,23 @@ def resize_png(path):
     vertical_strip = height >= width * 3 and height % width == 0
     horizontal_strip = width >= height * 3 and width % height == 0
     frame = min(width, height)
-    needed = frame if (vertical_strip or horizontal_strip) and max(width, height) <= 128 else max(width, height)
-    target = next((side for side in ALLOWED_SIZES if needed <= side), 128)
+    animated = path.with_name(path.name + '.mcmeta').is_file()
+    if animated and vertical_strip:
+        # Preserve every animation frame. Minecraft uses a vertical strip
+        # whose frame width equals the texture width.
+        target = 128
+        needed = None
+    else:
+        needed = frame if (vertical_strip or horizontal_strip) and max(width, height) <= 128 else max(width, height)
+        target = next((side for side in ALLOWED_SIZES if needed <= side), 128)
     with tempfile.NamedTemporaryFile(suffix='.png', dir=path.parent, delete=False) as tmp:
         temporary = Path(tmp.name)
     try:
         # A CIT animation strip is a row/column of square frames. Use one
         # complete frame; otherwise preserve the image with transparent pad.
-        if vertical_strip or horizontal_strip:
+        if animated and vertical_strip:
+            filters = f'scale={target}:{target * (height // width)}:flags=lanczos'
+        elif vertical_strip or horizontal_strip:
             filters = f'crop={frame}:{frame}:0:0,scale={target}:{target}:flags=lanczos'
         else:
             filters = (f'scale={target}:{target}:force_original_aspect_ratio=decrease:flags=lanczos,'
@@ -38,7 +47,7 @@ def resize_png(path):
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(path),
                         '-vf', filters, str(temporary)], check=True)
         temporary.replace(path)
-        return (width, height), target
+        return (width, height), (target, target * (height // width) if animated and vertical_strip else target)
     finally:
         temporary.unlink(missing_ok=True)
 
@@ -48,11 +57,13 @@ def main():
         result = resize_png(path)
         if result:
             old, target = result
-            resized.append((str(path.relative_to(ROOT)), old, (target, target)))
+            resized.append((str(path.relative_to(ROOT)), old, target))
     dimensions = [size(path) for path in TEXTURES.rglob('*.png')]
     area = sum(w * h for w, h in dimensions)
-    if any((w, h) not in {(side, side) for side in ALLOWED_SIZES} for w, h in dimensions):
-        raise SystemExit('Every mod texture must be a square power-of-two PNG of 16, 32, 64 or 128 pixels')
+    valid = {(side, side) for side in ALLOWED_SIZES}
+    valid.update((128, 128 * frames) for frames in (2, 4, 8, 16))
+    if any((w, h) not in valid for w, h in dimensions):
+        raise SystemExit('Every ordinary texture must be square power-of-two; animated strips may be 128x256/512/1024/2048')
     if area > 4096 * 4096 // 2:
         raise SystemExit(f'Mod sprites use {area} pixels, more than half a 4096 square atlas')
     print(f'Normalized {len(resized)} textures to square power-of-two sizes')
