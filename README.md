@@ -19,6 +19,17 @@ Textures are stored under `textures/block`, where the Minecraft block atlas disc
 
 Ключ находится во вкладке мода. Рецепт: три железных слитка и две палки в обычном верстаке.
 
+## Импорт дополнительных паков
+
+Новые ZIP остаются локальными и не попадают в Git. Для анализа и конвертации используется:
+
+```text
+python3 scripts/convert_resource_packs.py --report
+python3 scripts/convert_resource_packs.py --apply
+```
+
+Результат `--apply` находится в `build/converted_packs/`, отдельно для Ghoulcraft Furniture, Ghoulcraft Garden, Garden Breeze и Hananacraft. Скрипт читает OptiFine CIT JSON, копирует модели и текстуры, разрешает регистр путей и исключает модели, привязанные к дверям и люкам. В отчёте отдельно отмечены модели сидений, которые можно перевести в сущности с посадкой.
+
 - ПКМ по боковой грани декоративного блока: повернуть по вертикали на 90°.
 - Shift+ПКМ: наклонить на 90°.
 - ПКМ по верхней или нижней грани: завалить набок на 90°.
