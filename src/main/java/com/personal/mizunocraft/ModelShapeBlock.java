@@ -25,14 +25,12 @@ import org.joml.Vector3f;
 public final class ModelShapeBlock extends Block {
     public static final IntegerProperty ORIENTATION = IntegerProperty.create("orientation", 0, 23);
     public static final BooleanProperty DIAGONAL = BooleanProperty.create("diagonal");
-    private final ShapeSpec shape;
+    private final String shapeId;
+    private volatile ShapeSpec shape;
 
     public ModelShapeBlock(String id, BlockBehaviour.Properties properties) {
         super(properties.noOcclusion().sound(SoundType.WOOD));
-        this.shape = ShapeCatalog.find(id);
-        if (this.shape == null) {
-            throw new IllegalStateException("No generated shape for " + id);
-        }
+        this.shapeId = id;
         registerDefaultState(stateDefinition.any().setValue(ORIENTATION, 0).setValue(DIAGONAL, false));
     }
 
@@ -56,12 +54,28 @@ public final class ModelShapeBlock extends Block {
 
     @Override
     public VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
-        return shape.forState(state);
+        return shape().forState(state);
     }
 
     @Override
     public VoxelShape getCollisionShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
-        return shape.passable ? Shapes.empty() : shape.forState(state);
+        ShapeSpec spec = shape();
+        return spec.passable ? Shapes.empty() : spec.forState(state);
+    }
+
+    private ShapeSpec shape() {
+        ShapeSpec result = shape;
+        if (result == null) {
+            synchronized (this) {
+                result = shape;
+                if (result == null) {
+                    result = ShapeCatalog.find(shapeId);
+                    if (result == null) throw new IllegalStateException("No generated shape for " + shapeId);
+                    shape = result;
+                }
+            }
+        }
+        return result;
     }
 
     static final class ShapeSpec {
