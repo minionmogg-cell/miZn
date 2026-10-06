@@ -1,1 +1,1 @@
-{"parent":"./mushstool","textures":{"0":"minecraft:block/red_mushroom_block","1":"minecraft:block/mushroom_stem","2":"minecraft:block/mushroom_block_inside"}}
+{"textures":{"0":"minecraft:block/red_mushroom_block","1":"minecraft:block/mushroom_stem","2":"minecraft:block/mushroom_block_inside"}}

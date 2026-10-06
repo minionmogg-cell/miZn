@@ -18,4 +18,5 @@ public final class ImportedPackTabs {
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> HANANACRAFT_TAB = MizunoCraft.CREATIVE_TABS.register("hananacraft", () -> CreativeModeTab.builder().title(Component.literal("Hananacraft")).icon(() -> Items.STICK.getDefaultInstance()).displayItems((p,o) -> {
         MizunoCraft.ITEMS.getEntries().stream().filter(e -> e.getId().getPath().startsWith("hananacraft_")).forEach(e -> o.accept(e.get()));
     }).build());
+    public static void register() {}
 }

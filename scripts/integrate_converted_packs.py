@@ -22,6 +22,11 @@ def main():
             if block_id in seen: continue
             seen.add(block_id); ids.append(block_id)
             model=json.loads((CONVERTED/pack/entry['model']).read_text())
+            # CIT relative parents point inside the resource pack and are not
+            # valid NeoForge model parents after extraction. Elements/textures
+            # remain self contained, so discard those references.
+            if str(model.get('parent','')).startswith('.'):
+                model.pop('parent', None)
             textures=model.get('textures',{})
             for key,value in list(textures.items()):
                 if isinstance(value,str) and not value.startswith('#'):
@@ -66,7 +71,7 @@ def main():
         lines.append(f'    public static final DeferredHolder<CreativeModeTab, CreativeModeTab> {const}_TAB = MizunoCraft.CREATIVE_TABS.register("{pack}", () -> CreativeModeTab.builder().title(Component.literal("{title}")).icon(() -> Items.STICK.getDefaultInstance()).displayItems((p,o) -> {{')
         lines.append(f'        MizunoCraft.ITEMS.getEntries().stream().filter(e -> e.getId().getPath().startsWith("{pack}_")).forEach(e -> o.accept(e.get()));')
         lines.append('    }).build());')
-    lines.append('}\n')
+    lines.append('    public static void register() {}\n}')
     (ROOT/'src/main/java/com/personal/mizunocraft/ImportedPackTabs.java').write_text('\n'.join(lines))
     print(f'Integrated {len(registrations)} blocks into four private tabs')
 if __name__=='__main__': main()
