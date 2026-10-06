@@ -1781,8 +1781,7 @@ public final class MizunoCraft {
         bus.addListener(this::buildCreativeTabContents);
     }
 
-    private void registerImportedPacks() {
-        String[] importedIds = {
+    private static final String[] IMPORTED_IDS = {
             // BEGIN GENERATED IMPORTED IDS
             "ghoulcraft_furniture_acacia_fence_a06",
             "ghoulcraft_furniture_acacia_fence_a07",
@@ -4152,8 +4151,10 @@ public final class MizunoCraft {
             "hananacraft_leather_boots_2_shoes",
             "hananacraft_leather_boots_3_shoes",
             // END GENERATED IMPORTED IDS
-        };
-        for (String id : importedIds) {
+    };
+
+    private void registerImportedPacks() {
+        for (String id : IMPORTED_IDS) {
             DeferredBlock<Block> block = BLOCKS.register(id, () -> new ModelShapeBlock(id, SHARED_BLOCK_PROPS));
             ITEMS.register(id, () -> new BlockItem(block.get(), SHARED_ITEM_PROPS));
         }
