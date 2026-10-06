@@ -20,7 +20,9 @@ for name in sorted(names):
   if 'vine' in name:
    scale[2]=0.02 / (hi[2]-lo[2]) if hi[2] > lo[2] else 1.0
   center=[(lo[i]+hi[i])/2 for i in range(3)]
-  target=[8,8,16 if 'vine' in name else 8]
+  # Keep the whole thin plane inside the legal [0,16] model box while its
+  # rear edge touches the Z=16 face.
+  target=[8,8,15.99 if 'vine' in name else 8]
   for e in es:
    e['from']=[round(target[i]+(e['from'][i]-center[i])*scale[i],4) for i in range(3)]
    e['to']=[round(target[i]+(e['to'][i]-center[i])*scale[i],4) for i in range(3)]
