@@ -15,3 +15,13 @@ Weapon and tool CIT variants are omitted from the registry. The chest variants a
 Non-foliage block selection and collision shapes are generated from model elements by `scripts/generate_shapes.py`. See `shape_report.txt` for simplified and fallback shapes. The build checks the generated data and all model references.
 
 Textures are stored under `textures/block`, where the Minecraft block atlas discovers them. The original CIT ZIP is only an input to this private project and is not included in the jar.
+# Ключ поворота (1.0.9)
+
+Ключ находится во вкладке мода. Рецепт: три железных слитка и две палки в обычном верстаке.
+
+- ПКМ по боковой грани декоративного блока: повернуть по вертикали на 90°.
+- Shift+ПКМ: наклонить на 90°.
+- ПКМ по верхней или нижней грани: завалить набок на 90°.
+- ПКМ ключом в воздух: переключить обычный режим и режим 45°. В режиме 45° ПКМ по боковой грани меняет угол по вертикали на 45°.
+
+Положение сохраняется в состоянии блока. Листва и растения ключом не поворачиваются. Каркасы, добавленные поверх ванильной кровати, следуют её направлению; ключ действует на отдельные декоративные блоки.

@@ -10,8 +10,8 @@ block_ids = re.findall(r'BLOCKS\.register\("([^"]+)"', source)
 item_ids = re.findall(r'ITEMS\.register\("([^"]+)"', source)
 errors = []
 
-if set(block_ids) != set(item_ids):
-    errors.append('Registered blocks and items differ')
+if set(block_ids) != set(item_ids) - {'rotation_key'}:
+    errors.append('Registered blocks and items differ, excluding rotation key')
 
 for block_id in block_ids:
     state_path = assets / 'blockstates' / f'{block_id}.json'
@@ -23,8 +23,12 @@ for block_id in block_ids:
     if state_path.is_file():
         state = json.loads(state_path.read_text())
         expected = f'mizunocraft:block/{block_id}'
-        if state.get('variants', {}).get('', {}).get('model') != expected:
+        variants = state.get('variants', {})
+        base = variants.get('', variants.get('orientation=0,diagonal=false', {}))
+        if base.get('model') != expected:
             errors.append(f'Bad blockstate model: {block_id}')
+        if block_id in re.findall(r'new ModelShapeBlock\("([^"]+)"', source) and len(variants) != 48:
+            errors.append(f'Missing rotation states: {block_id}')
     if item_path.is_file():
         item = json.loads(item_path.read_text())
         if item.get('parent') != f'mizunocraft:block/{block_id}' and 'textures' not in item:

@@ -13,17 +13,26 @@ import java.util.concurrent.ConcurrentHashMap;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.RenderShape;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import net.minecraft.world.level.block.state.StateDefinition;
+import net.minecraft.world.level.block.state.properties.BooleanProperty;
+import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import net.minecraft.server.level.ServerLevel;
+import org.joml.Quaternionf;
+import org.joml.Vector3f;
 
 /** Selection and collision shapes generated from the block model elements. */
 public final class ModelShapeBlock extends Block {
+    public static final IntegerProperty ORIENTATION = IntegerProperty.create("orientation", 0, 23);
+    public static final BooleanProperty DIAGONAL = BooleanProperty.create("diagonal");
     private static final Map<String, ShapeSpec> SHAPES = loadShapes();
     private final ShapeSpec shape;
 
@@ -33,6 +42,25 @@ public final class ModelShapeBlock extends Block {
         if (this.shape == null) {
             throw new IllegalStateException("No generated shape for " + id);
         }
+        registerDefaultState(stateDefinition.any().setValue(ORIENTATION, 0).setValue(DIAGONAL, false));
+    }
+
+    @Override
+    protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
+        builder.add(ORIENTATION, DIAGONAL);
+    }
+
+    @Override
+    public RenderShape getRenderShape(BlockState state) {
+        return state.getValue(ORIENTATION) == 0 && !state.getValue(DIAGONAL) ? RenderShape.MODEL : RenderShape.INVISIBLE;
+    }
+
+    @Override
+    protected void onRemove(BlockState state, Level level, BlockPos pos, BlockState next, boolean moving) {
+        if (!state.is(next.getBlock()) && level instanceof ServerLevel server) {
+            RotationKeyItem.removeDisplay(server, pos);
+        }
+        super.onRemove(state, level, pos, next, moving);
     }
 
     @Override
@@ -82,41 +110,28 @@ public final class ModelShapeBlock extends Block {
         }
 
         private VoxelShape forState(BlockState state) {
-            int x = modelX;
-            int y = modelY;
-            Direction facing = null;
-            if (state.hasProperty(BlockStateProperties.FACING)) {
-                facing = state.getValue(BlockStateProperties.FACING);
-            } else if (state.hasProperty(BlockStateProperties.HORIZONTAL_FACING)) {
-                facing = state.getValue(BlockStateProperties.HORIZONTAL_FACING);
-            }
-            if (facing != null) {
-                switch (facing) {
-                    case EAST -> y += 90;
-                    case SOUTH -> y += 180;
-                    case WEST -> y += 270;
-                    case UP -> x += 270;
-                    case DOWN -> x += 90;
-                    default -> { }
-                }
-            }
-            int xTurns = Math.floorMod(x / 90, 4);
-            int yTurns = Math.floorMod(y / 90, 4);
-            int key = (xTurns << 2) | yTurns;
-            return rotated.computeIfAbsent(key, ignored -> bake(xTurns, yTurns));
+            int orientation = state.getValue(ORIENTATION);
+            boolean diagonal = state.getValue(DIAGONAL);
+            int key = orientation * 2 + (diagonal ? 1 : 0);
+            return rotated.computeIfAbsent(key, ignored -> bake(orientation, diagonal));
         }
 
-        private VoxelShape bake(int xTurns, int yTurns) {
+        private VoxelShape bake(int orientation, boolean diagonal) {
+            Quaternionf base = new Quaternionf().rotationY((float) Math.toRadians(-modelY))
+                    .mul(new Quaternionf().rotationX((float) Math.toRadians(modelX)));
+            Quaternionf rotation = DecorRotation.quaternion(orientation, diagonal).mul(base);
             VoxelShape result = Shapes.empty();
             for (double[] raw : boxes) {
-                double[] box = raw.clone();
-                for (int i = 0; i < xTurns; i++) {
-                    box = new double[] {box[0], 16 - box[5], box[1], box[3], 16 - box[2], box[4]};
+                double[] low = {Double.POSITIVE_INFINITY, Double.POSITIVE_INFINITY, Double.POSITIVE_INFINITY};
+                double[] high = {Double.NEGATIVE_INFINITY, Double.NEGATIVE_INFINITY, Double.NEGATIVE_INFINITY};
+                for (double x : new double[] {raw[0], raw[3]}) for (double y : new double[] {raw[1], raw[4]})
+                        for (double z : new double[] {raw[2], raw[5]}) {
+                    Vector3f point = new Vector3f((float) (x - 8), (float) (y - 8), (float) (z - 8));
+                    rotation.transform(point).add(8, 8, 8);
+                    low[0] = Math.min(low[0], point.x); low[1] = Math.min(low[1], point.y); low[2] = Math.min(low[2], point.z);
+                    high[0] = Math.max(high[0], point.x); high[1] = Math.max(high[1], point.y); high[2] = Math.max(high[2], point.z);
                 }
-                for (int i = 0; i < yTurns; i++) {
-                    box = new double[] {16 - box[5], box[1], box[0], 16 - box[2], box[4], box[3]};
-                }
-                result = Shapes.or(result, Block.box(box[0], box[1], box[2], box[3], box[4], box[5]));
+                result = Shapes.or(result, Block.box(low[0], low[1], low[2], high[0], high[1], high[2]));
             }
             return result;
         }

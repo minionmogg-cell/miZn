@@ -1733,5 +1733,8 @@
   "item.mizunocraft.yellow_carpet_0": "Yellow Carpet 0",
   "item.mizunocraft.yellow_carpet_0a": "Yellow Carpet 0A",
   "item.mizunocraft.yellow_wool_0": "Yellow Wool 0",
-  "itemGroup.mizunocraft": "MizunoCraft Blocks"
+  "itemGroup.mizunocraft": "MizunoCraft Blocks",
+  "item.mizunocraft.rotation_key": "Rotation Key",
+  "message.mizunocraft.key_diagonal": "Key: 45° mode",
+  "message.mizunocraft.key_normal": "Key: normal mode"
 }

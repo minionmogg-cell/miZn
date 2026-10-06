@@ -31,5 +31,8 @@
   "block.mizunocraft.bed_4": "Каркас кровати 4",
   "item.mizunocraft.bed_4": "Каркас кровати 4",
   "block.mizunocraft.bed_5": "Каркас кровати 5",
-  "item.mizunocraft.bed_5": "Каркас кровати 5"
+  "item.mizunocraft.bed_5": "Каркас кровати 5",
+  "item.mizunocraft.rotation_key": "Ключ поворота",
+  "message.mizunocraft.key_diagonal": "Ключ: шаг 45°",
+  "message.mizunocraft.key_normal": "Ключ: обычный режим"
 }

@@ -29,6 +29,7 @@ public final class MizunoCraft {
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(MODID);
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(MODID);
     public static final DeferredRegister<CreativeModeTab> CREATIVE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MODID);
+    public static final DeferredItem<RotationKeyItem> ROTATION_KEY = ITEMS.register("rotation_key", () -> new RotationKeyItem(new Item.Properties()));
     public static final DeferredBlock<Block> ACACIA_FENCE_0 = BLOCKS.register("acacia_fence_0", () -> new ModelShapeBlock("acacia_fence_0", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> ACACIA_FENCE_1 = BLOCKS.register("acacia_fence_1", () -> new ModelShapeBlock("acacia_fence_1", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> ACACIA_SIGN_ARMORER = BLOCKS.register("acacia_sign_armorer", () -> new ModelShapeBlock("acacia_sign_armorer", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));

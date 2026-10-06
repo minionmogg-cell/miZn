@@ -145,7 +145,8 @@ def main():
         if is_full_cube(reduced):
             full_cubes.append(block_id)
         state = json.loads((ASSETS / 'blockstates' / (block_id + '.json')).read_text())
-        variant = state.get('variants', {}).get('', {})
+        variants = state.get('variants', {})
+        variant = variants.get('', variants.get('orientation=0,diagonal=false', {}))
         rotation_x = int(variant.get('x', 0))
         rotation_y = int(variant.get('y', 0))
         if rotation_x % 90 or rotation_y % 90:

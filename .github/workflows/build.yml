@@ -23,8 +23,10 @@ jobs:
           gradle-version: '8.10'
       - name: Check generated shapes
         run: |
+          python3 scripts/generate_rotation_blockstates.py
+          python3 scripts/generate_rotation_key_texture.py
           python3 scripts/generate_shapes.py
-          git diff --exit-code -- src/main/resources/assets/mizunocraft/shapes.json shape_report.txt
+          git diff --exit-code -- src/main/resources/assets/mizunocraft/blockstates src/main/resources/assets/mizunocraft/shapes.json src/main/resources/assets/mizunocraft/textures/item/rotation_key.png shape_report.txt
       - name: Check blockstates and texture atlas paths
         run: python3 scripts/check_assets.py
       - name: Build
