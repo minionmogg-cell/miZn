@@ -42,6 +42,7 @@ jobs:
           python3 scripts/check_assets.py
           python3 scripts/count_states.py
           python3 scripts/check_piano_and_animation.py
+          python3 scripts/compare_shape_model_bounds.py
       - name: Build
         run: gradle --no-daemon build
       - name: Upload private artifact

@@ -89,17 +89,24 @@ public class ModelShapeBlock extends Block {
 
         private VoxelShape forState(BlockState state) {
             int yaw = state.getValue(YAW);
-            int face = state.hasProperty(SmallModelShapeBlock.FACE)
-                    ? state.getValue(SmallModelShapeBlock.FACE).ordinal() : 0;
-            int key = yaw * 3 + face;
-            return rotated.computeIfAbsent(key, ignored -> bake(yaw, face));
+            int position = 0;
+            int xRotation = modelX;
+            if (state.hasProperty(AttachmentModelShapeBlock.ATTACHMENT)) {
+                position = state.getValue(AttachmentModelShapeBlock.ATTACHMENT).ordinal();
+                xRotation = position == 1 ? 90 : position == 2 ? 180 : modelX;
+            } else if (state.hasProperty(SmallModelShapeBlock.FACE)) {
+                position = state.getValue(SmallModelShapeBlock.FACE).ordinal();
+                xRotation = position == 1 ? 90 : position == 2 ? 180 : modelX;
+            }
+            int key = yaw * 3 + position;
+            final int resolvedX = xRotation;
+            return rotated.computeIfAbsent(key, ignored -> bake(yaw, resolvedX));
         }
 
-        private VoxelShape bake(int yaw, int face) {
+        private VoxelShape bake(int yaw, int xRotation) {
             Quaternionf model = new Quaternionf().rotationY((float) Math.toRadians(-modelY))
-                    .mul(new Quaternionf().rotationX((float) Math.toRadians(modelX)));
+                    .mul(new Quaternionf().rotationX((float) Math.toRadians(xRotation)));
             Quaternionf rotation = new Quaternionf().rotationY((float) Math.toRadians(-yaw * 45))
-                    .mul(new Quaternionf().rotationX((float) Math.toRadians(face == 1 ? 90 : face == 2 ? 180 : 0)))
                     .mul(model);
             VoxelShape result = Shapes.empty();
             for (double[] raw : boxes) {
