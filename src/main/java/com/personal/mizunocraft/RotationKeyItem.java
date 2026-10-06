@@ -40,7 +40,11 @@ public final class RotationKeyItem extends Item {
         if (!(context.getLevel() instanceof ServerLevel level)) return InteractionResult.SUCCESS;
 
         BlockState rotated;
-        if (state.hasProperty(SmallModelShapeBlock.FACE)
+        if (state.hasProperty(AttachmentModelShapeBlock.ATTACHMENT)) {
+            AttachmentModelShapeBlock.Attachment[] values = AttachmentModelShapeBlock.Attachment.values();
+            AttachmentModelShapeBlock.Attachment current = state.getValue(AttachmentModelShapeBlock.ATTACHMENT);
+            rotated = state.setValue(AttachmentModelShapeBlock.ATTACHMENT, values[(current.ordinal() + 1) % values.length]);
+        } else if (state.hasProperty(SmallModelShapeBlock.FACE)
                 && (player.isShiftKeyDown() || context.getClickedFace().getAxis().isVertical())) {
             SmallModelShapeBlock.Face[] values = SmallModelShapeBlock.Face.values();
             SmallModelShapeBlock.Face current = state.getValue(SmallModelShapeBlock.FACE);

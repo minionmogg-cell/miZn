@@ -30,6 +30,7 @@ jobs:
           python3 scripts/generate_imported_java.py
           python3 scripts/generate_shape_java.py
           python3 scripts/generate_small_decor_java.py
+          python3 scripts/generate_collision_ids.py
           python3 scripts/sync_animation_metadata.py
           # Large imported packs can reorder diagnostic shape reports between
           # Python versions; asset and build checks below remain authoritative.

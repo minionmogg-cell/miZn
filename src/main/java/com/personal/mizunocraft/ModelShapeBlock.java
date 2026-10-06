@@ -21,11 +21,13 @@ import org.joml.Vector3f;
 public class ModelShapeBlock extends Block {
     public static final IntegerProperty YAW = IntegerProperty.create("yaw", 0, 7);
     private final String shapeId;
+    private final boolean passThrough;
     private volatile ShapeSpec shape;
 
     public ModelShapeBlock(String id, BlockBehaviour.Properties properties) {
         super(properties.noOcclusion().sound(SoundType.WOOD));
         this.shapeId = id;
+        this.passThrough = FoliageIds.contains(id) || FlatIds.contains(id);
         registerDefaultState(stateDefinition.any().setValue(YAW, 0));
     }
 
@@ -52,7 +54,7 @@ public class ModelShapeBlock extends Block {
     @Override
     public VoxelShape getCollisionShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
         ShapeSpec spec = shape();
-        return spec.passable ? Shapes.empty() : spec.forState(state);
+        return passThrough || spec.passable ? Shapes.empty() : spec.forState(state);
     }
 
     private ShapeSpec shape() {

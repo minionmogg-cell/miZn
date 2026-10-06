@@ -3155,9 +3155,11 @@ public final class MizunoCraft {
 
     private void registerImportedPacks() {
         for (String id : IMPORTED_IDS) {
-            DeferredBlock<Block> block = registerBlock(id, () -> SmallDecorIds.isSmall(id)
-                    ? new SmallModelShapeBlock(id, SHARED_BLOCK_PROPS)
-                    : new ModelShapeBlock(id, SHARED_BLOCK_PROPS));
+            DeferredBlock<Block> block = registerBlock(id, () -> FoliageIds.contains(id)
+                    ? new AttachmentModelShapeBlock(id, SHARED_BLOCK_PROPS)
+                    : SmallDecorIds.isSmall(id)
+                        ? new SmallModelShapeBlock(id, SHARED_BLOCK_PROPS)
+                        : new ModelShapeBlock(id, SHARED_BLOCK_PROPS));
             registerItem(id, () -> new BlockItem(block.get(), SHARED_ITEM_PROPS));
         }
         registerImportedTab("ghoulcraft_furniture", "Ghoulcraft Furniture");

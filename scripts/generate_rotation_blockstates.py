@@ -9,6 +9,7 @@ ASSETS = ROOT / 'src/main/resources/assets/mizunocraft'
 SOURCE = (ROOT / 'src/main/java/com/personal/mizunocraft/MizunoCraft.java').read_text()
 IDS = re.findall(r'(?:BLOCKS\.register|registerBlock)\("([^"]+)", \(\) -> new (?:Small)?ModelShapeBlock', SOURCE)
 IDS += (ASSETS / 'imported_ids.txt').read_text().splitlines()
+FOLIAGE = set(re.findall(r'case "([^"]+)" -> true;', (ROOT / 'src/main/java/com/personal/mizunocraft/FoliageIds.java').read_text()))
 
 def inherited_elements(model, seen=None):
     if model.get('elements'):
@@ -89,14 +90,16 @@ for block_id in IDS:
     diagonal_path = model_path.with_name(f'{block_id}_y45.json')
     diagonal_path.write_text(json.dumps(diagonal, separators=(',', ':')) + '\n')
     variants = {}
-    faces = ('normal', 'side', 'upside_down') if is_small(block_id) else ('normal',)
+    faces = ('floor', 'wall', 'ceiling') if block_id in FOLIAGE else (('normal', 'side', 'upside_down') if is_small(block_id) else ('normal',))
     for face in faces:
         for yaw in range(8):
-            key = f'yaw={yaw}' + (f',face={face}' if is_small(block_id) else '')
+            key = f'yaw={yaw}' + (f',attachment={face}' if block_id in FOLIAGE else (f',face={face}' if is_small(block_id) else ''))
             apply = {'model': f'mizunocraft:block/{block_id}' + ('_y45' if yaw % 2 else '')}
             if yaw // 2:
                 apply['y'] = (yaw // 2) * 90
-            if face != 'normal':
+            if block_id in FOLIAGE and face != 'floor':
+                apply['x'] = 90 if face == 'wall' else 180
+            elif face != 'normal':
                 apply['x'] = 90 if face == 'side' else 180
             variants[key] = apply
     path.write_text(json.dumps({'variants': variants}, separators=(',', ':')) + '\n')
