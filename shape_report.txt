@@ -1,4 +1,4 @@
-Generated non-foliage shapes: 2095
+Generated non-foliage shapes: 2101
 Simplified models (> 12 elements): 938
   barrel_2: 13 -> 12 boxes
   bed_1: 19 -> 12 boxes
@@ -968,7 +968,7 @@ Full-cube generated shapes: 7
   barrel_0d
   snow_block_1
   snow_block_1a
-Element rotations approximated by axis-aligned bounds: 1480
+Element rotations approximated by axis-aligned bounds: 1486
   acacia_fence_0
   acacia_fence_1
   barrel_0d
@@ -1175,6 +1175,12 @@ Element rotations approximated by axis-aligned bounds: 1480
   totem_of_undying_0
   tropical_fish_0
   tropical_fish_1
+  vine_0
+  vine_1
+  vine_2
+  vine_3
+  vine_4
+  vine_5
   water_bottle_1
   water_bottle_1a
   water_bottle_1b

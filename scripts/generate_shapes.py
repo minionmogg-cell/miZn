@@ -11,7 +11,7 @@ ASSETS = ROOT / 'src/main/resources/assets/mizunocraft'
 SOURCE = ROOT / 'src/main/java/com/personal/mizunocraft'
 OUTPUT = ASSETS / 'shapes.json'
 REPORT = ROOT / 'shape_report.txt'
-REGISTRATION = re.compile(r'(?:BLOCKS\.register|registerBlock)\("([^"]+)", \(\) -> new (SmallModelShapeBlock|ModelShapeBlock)\(')
+REGISTRATION = re.compile(r'(?:BLOCKS\.register|registerBlock)\("([^"]+)", \(\) -> new (SmallModelShapeBlock|ModelShapeBlock|VineDrawerBlock)\(')
 EPSILON = 0.125  # pixels; gives flat model elements a selectable surface
 MAX_BOXES = 12
 
@@ -123,7 +123,7 @@ def main():
     full_cubes = []
     rotated_models = []
     for block_id, block_class in registrations:
-        if block_class not in ('ModelShapeBlock', 'SmallModelShapeBlock'):
+        if block_class not in ('ModelShapeBlock', 'SmallModelShapeBlock', 'VineDrawerBlock'):
             continue  # Do not change foliage, including leaves.
         elements, parent = model_elements(block_id)
         if elements:
