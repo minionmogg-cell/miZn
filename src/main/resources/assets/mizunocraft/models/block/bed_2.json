@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item_bed",
   "textures": {
-    "0": "mizunocraft:cit/bed_3",
-    "1": "mizunocraft:cit/bed_2"
+    "0": "mizunocraft:block/bed_3",
+    "1": "mizunocraft:block/bed_2"
   },
   "elements": [
     {

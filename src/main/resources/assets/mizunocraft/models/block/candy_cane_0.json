@@ -1,7 +1,7 @@
 {
   "parent": "mizunocraft:block/cit_handheld",
   "textures": {
-    "layer0": "mizunocraft:cit/candy_cane"
+    "layer0": "mizunocraft:block/candy_cane"
   },
   "render_type": "minecraft:cutout"
 }

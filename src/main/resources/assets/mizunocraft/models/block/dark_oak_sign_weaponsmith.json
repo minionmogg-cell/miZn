@@ -1,8 +1,8 @@
 {
   "parent": "mizunocraft:block/template_sign_long",
   "textures": {
-    "sign": "mizunocraft:cit/dark_oak_sign_base",
-    "text": "mizunocraft:cit/dark_oak_sign_text_weaponsmith"
+    "sign": "mizunocraft:block/dark_oak_sign_base",
+    "text": "mizunocraft:block/dark_oak_sign_text_weaponsmith"
   },
   "render_type": "minecraft:cutout"
 }

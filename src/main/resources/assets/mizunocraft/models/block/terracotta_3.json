@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/terracotta_3",
-    "1": "mizunocraft:cit/terracotta_3_01"
+    "0": "mizunocraft:block/terracotta_3",
+    "1": "mizunocraft:block/terracotta_3_01"
   },
   "elements": [
     {

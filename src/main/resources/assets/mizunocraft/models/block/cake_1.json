@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/cake_1",
-    "1": "mizunocraft:cit/cake_1_01"
+    "0": "mizunocraft:block/cake_1",
+    "1": "mizunocraft:block/cake_1_01"
   },
   "elements": [
     {

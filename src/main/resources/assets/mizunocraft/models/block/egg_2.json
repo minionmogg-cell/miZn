@@ -1,7 +1,7 @@
 {
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/egg_1",
+    "0": "mizunocraft:block/egg_1",
     "particle": "item/egg"
   },
   "elements": [

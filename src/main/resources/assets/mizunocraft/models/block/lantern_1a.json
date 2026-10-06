@@ -1,7 +1,7 @@
 {
   "parent": "mizunocraft:block/template_lantern_1",
   "textures": {
-    "led": "mizunocraft:cit/lantern_1a"
+    "led": "mizunocraft:block/lantern_1a"
   },
   "render_type": "minecraft:cutout"
 }

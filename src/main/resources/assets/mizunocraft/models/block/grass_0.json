@@ -1,9 +1,9 @@
 {
   "parent": "mizunocraft:block/template_flower_0",
   "textures": {
-    "flower_pot": "mizunocraft:cit/flower_pot_2c",
-    "flower": "mizunocraft:cit/grass_0",
-    "flower_01": "mizunocraft:cit/grass_0_01"
+    "flower_pot": "mizunocraft:block/flower_pot_2c",
+    "flower": "mizunocraft:block/grass_0",
+    "flower_01": "mizunocraft:block/grass_0_01"
   },
   "render_type": "minecraft:cutout"
 }

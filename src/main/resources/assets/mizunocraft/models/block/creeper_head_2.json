@@ -2,7 +2,7 @@
   "parent": "mizunocraft:block/cit_item",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/creeper_head_0",
+    "0": "mizunocraft:block/creeper_head_0",
     "1": "block/black_wool",
     "2": "block/orange_wool"
   },

@@ -2,8 +2,8 @@
   "parent": "mizunocraft:block/cit_item",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/raw_beef_0",
-    "1": "mizunocraft:cit/raw_beef_0_01"
+    "0": "mizunocraft:block/raw_beef_0",
+    "1": "mizunocraft:block/raw_beef_0_01"
   },
   "elements": [
     {

@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "1": "mizunocraft:cit/book_10",
-    "2": "mizunocraft:cit/book_11"
+    "1": "mizunocraft:block/book_10",
+    "2": "mizunocraft:block/book_11"
   },
   "elements": [
     {

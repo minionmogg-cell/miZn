@@ -2,7 +2,7 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item_wall",
   "textures": {
-    "0": "mizunocraft:cit/spruce_leaves_2"
+    "0": "mizunocraft:block/spruce_leaves_2"
   },
   "elements": [
     {

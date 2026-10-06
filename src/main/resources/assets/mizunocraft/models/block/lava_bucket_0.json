@@ -1,8 +1,8 @@
 {
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/bucket_0",
-    "1": "mizunocraft:cit/lava_still_0"
+    "0": "mizunocraft:block/bucket_0",
+    "1": "mizunocraft:block/lava_still_0"
   },
   "elements": [
     {

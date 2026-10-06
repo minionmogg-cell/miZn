@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/plate_white",
-    "1": "mizunocraft:cit/steak_0"
+    "0": "mizunocraft:block/plate_white",
+    "1": "mizunocraft:block/steak_0"
   },
   "elements": [
     {

@@ -3,9 +3,9 @@
   "parent": "mizunocraft:block/cit_item",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/sugar_5_jar",
-    "1": "mizunocraft:cit/sugar_5",
-    "2": "mizunocraft:cit/sugar_5_01"
+    "0": "mizunocraft:block/sugar_5_jar",
+    "1": "mizunocraft:block/sugar_5",
+    "2": "mizunocraft:block/sugar_5_01"
   },
   "elements": [
     {

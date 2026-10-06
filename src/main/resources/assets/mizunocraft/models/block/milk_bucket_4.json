@@ -2,7 +2,7 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/milk_bucket_4"
+    "0": "mizunocraft:block/milk_bucket_4"
   },
   "elements": [
     {

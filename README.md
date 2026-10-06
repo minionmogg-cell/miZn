@@ -6,6 +6,8 @@ This project converts the supplied **Mizuno's 16 Craft CIT Pack** into a NeoForg
 
 The supported build is the private GitHub Actions workflow in `.github/workflows/build.yml`. It uses Java 21, NeoForge `21.1.233`, and uploads the jar as a short lived private workflow artifact. The original ZIP is deliberately not included in the repository.
 
-CIT entries are registered as namespaced blocks/items. Entries containing leaves use `LeavesBlock` with cutout compatible models and are only placeable from the top face; wall and ceiling placement is rejected. Vine and other foliage entries use cross models and the extracted CIT PNGs.
+CIT entries are registered as namespaced blocks/items. Entries containing leaves use `LeavesBlock` and the Minecraft leaves block tag. Decorative foliage can be placed against floors, walls, and ceilings. Original CIT models and PNGs are retained for furniture and greenery.
 
 All registered items are available in the `MizunoCraft Blocks` creative inventory tab. Decorative models use cutout rendering and do not occlude the surface beneath them.
+
+Textures are stored under `textures/block`, where the Minecraft block atlas discovers them. The original CIT ZIP is only an input to this private project and is not included in the jar.

@@ -3,7 +3,7 @@
   "textures": {
     "0": "block/flower_pot",
     "1": "block/dirt",
-    "2": "mizunocraft:cit/flower_pot_0"
+    "2": "mizunocraft:block/flower_pot_0"
   },
   "elements": [
     {

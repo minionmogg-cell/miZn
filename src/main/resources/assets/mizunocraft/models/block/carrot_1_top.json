@@ -2,9 +2,9 @@
   "parent": "mizunocraft:block/cit_item_ceilingflower",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/basket",
-    "1": "mizunocraft:cit/basket_0",
-    "1_1": "mizunocraft:cit/carrot_0"
+    "0": "mizunocraft:block/basket",
+    "1": "mizunocraft:block/basket_0",
+    "1_1": "mizunocraft:block/carrot_0"
   },
   "elements": [
     {

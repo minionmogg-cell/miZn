@@ -4,8 +4,8 @@
   "textures": {
     "0": "#tulip_0",
     "1": "#tulip_1",
-    "1_0": "mizunocraft:cit/tulip_planter",
-    "1_1": "mizunocraft:cit/tulip_planter_01"
+    "1_0": "mizunocraft:block/tulip_planter",
+    "1_1": "mizunocraft:block/tulip_planter_01"
   },
   "elements": [
     {

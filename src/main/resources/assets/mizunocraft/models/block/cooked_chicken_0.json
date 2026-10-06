@@ -2,9 +2,9 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/plate_white",
-    "1": "mizunocraft:cit/cooked_chicken_0",
-    "2": "mizunocraft:cit/cooked_chicken_0_01"
+    "0": "mizunocraft:block/plate_white",
+    "1": "mizunocraft:block/cooked_chicken_0",
+    "2": "mizunocraft:block/cooked_chicken_0_01"
   },
   "elements": [
     {

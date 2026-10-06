@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/template_leaves_1",
   "textures": {
-    "leaves_0": "mizunocraft:cit/jungle_leaves_0",
-    "leaves_1": "mizunocraft:cit/jungle_leaves_1"
+    "leaves_0": "mizunocraft:block/jungle_leaves_0",
+    "leaves_1": "mizunocraft:block/jungle_leaves_1"
   },
   "render_type": "minecraft:cutout"
 }

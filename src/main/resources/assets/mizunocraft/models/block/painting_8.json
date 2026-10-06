@@ -3,9 +3,9 @@
   "parent": "mizunocraft:block/cit_item_painting",
   "gui_light": "front",
   "textures": {
-    "0": "mizunocraft:cit/painting_8",
-    "1": "mizunocraft:cit/painting_8_01",
-    "2": "mizunocraft:cit/cit_back"
+    "0": "mizunocraft:block/painting_8",
+    "1": "mizunocraft:block/painting_8_01",
+    "2": "mizunocraft:block/cit_back"
   },
   "elements": [
     {

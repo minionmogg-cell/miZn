@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/plate_green",
-    "1": "mizunocraft:cit/cooked_porkchop_0"
+    "0": "mizunocraft:block/plate_green",
+    "1": "mizunocraft:block/cooked_porkchop_0"
   },
   "elements": [
     {

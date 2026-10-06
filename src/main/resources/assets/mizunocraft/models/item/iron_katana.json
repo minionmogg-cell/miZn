@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "mizunocraft:cit/iron_katana"
+    "layer0": "mizunocraft:block/iron_katana"
   }
 }

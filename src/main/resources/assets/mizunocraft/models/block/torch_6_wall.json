@@ -2,7 +2,7 @@
   "parent": "mizunocraft:block/cit_item_torch_wall",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/torch_6"
+    "0": "mizunocraft:block/torch_6"
   },
   "elements": [
     {

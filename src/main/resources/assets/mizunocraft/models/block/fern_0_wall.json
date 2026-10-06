@@ -2,10 +2,10 @@
   "parent": "mizunocraft:block/cit_item_wallsapling",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/fern_0",
-    "1": "mizunocraft:cit/fern_0_01",
-    "2": "mizunocraft:cit/fern_0_02",
-    "1_0": "mizunocraft:cit/flower_pot_l_0c"
+    "0": "mizunocraft:block/fern_0",
+    "1": "mizunocraft:block/fern_0_01",
+    "2": "mizunocraft:block/fern_0_02",
+    "1_0": "mizunocraft:block/flower_pot_l_0c"
   },
   "elements": [
     {

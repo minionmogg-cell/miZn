@@ -1,7 +1,7 @@
 {
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/torch_9"
+    "0": "mizunocraft:block/torch_9"
   },
   "elements": [
     {

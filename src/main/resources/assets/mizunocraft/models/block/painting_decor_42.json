@@ -2,7 +2,7 @@
   "parent": "mizunocraft:block/cit_item_painting",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/painting_decor_42"
+    "0": "mizunocraft:block/painting_decor_42"
   },
   "elements": [
     {

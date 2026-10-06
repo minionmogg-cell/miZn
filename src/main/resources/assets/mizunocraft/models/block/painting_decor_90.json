@@ -1,7 +1,7 @@
 {
   "parent": "mizunocraft:block/cit_generated",
   "textures": {
-    "layer0": "mizunocraft:cit/painting_decor_90"
+    "layer0": "mizunocraft:block/painting_decor_90"
   },
   "render_type": "minecraft:cutout"
 }

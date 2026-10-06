@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item_wall",
   "textures": {
-    "0": "mizunocraft:cit/map_3",
-    "1": "mizunocraft:cit/cit_back"
+    "0": "mizunocraft:block/map_3",
+    "1": "mizunocraft:block/cit_back"
   },
   "elements": [
     {

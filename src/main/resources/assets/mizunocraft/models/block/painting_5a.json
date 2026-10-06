@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/template_painting_5",
   "textures": {
-    "painting": "mizunocraft:cit/painting_5a",
-    "back": "mizunocraft:cit/cit_back"
+    "painting": "mizunocraft:block/painting_5a",
+    "back": "mizunocraft:block/cit_back"
   },
   "render_type": "minecraft:cutout"
 }

@@ -2,7 +2,7 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item_wall",
   "textures": {
-    "0": "mizunocraft:cit/painting_decor_15"
+    "0": "mizunocraft:block/painting_decor_15"
   },
   "elements": [
     {

@@ -1,8 +1,8 @@
 {
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/glow_brrries_0",
-    "1": "mizunocraft:cit/basket"
+    "0": "mizunocraft:block/glow_brrries_0",
+    "1": "mizunocraft:block/basket"
   },
   "elements": [
     {

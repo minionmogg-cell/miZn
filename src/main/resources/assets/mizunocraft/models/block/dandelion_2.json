@@ -1,7 +1,7 @@
 {
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/butterfly_0"
+    "0": "mizunocraft:block/butterfly_0"
   },
   "elements": [
     {

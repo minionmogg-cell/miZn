@@ -2,7 +2,7 @@
   "parent": "mizunocraft:block/cit_item_wall",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/acacia_trapdoor_0"
+    "0": "mizunocraft:block/acacia_trapdoor_0"
   },
   "elements": [
     {

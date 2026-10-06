@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/baked_potato_0",
-    "1": "mizunocraft:cit/baked_potato_0_01"
+    "0": "mizunocraft:block/baked_potato_0",
+    "1": "mizunocraft:block/baked_potato_0_01"
   },
   "elements": [
     {

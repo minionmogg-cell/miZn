@@ -2,7 +2,7 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/paper_3"
+    "0": "mizunocraft:block/paper_3"
   },
   "elements": [
     {

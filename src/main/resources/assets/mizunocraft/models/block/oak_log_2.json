@@ -1,8 +1,8 @@
 {
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/oak_log_1",
-    "1": "mizunocraft:cit/oak_log_1_01"
+    "0": "mizunocraft:block/oak_log_1",
+    "1": "mizunocraft:block/oak_log_1_01"
   },
   "elements": [
     {

@@ -1,7 +1,7 @@
 {
   "parent": "mizunocraft:block/template_bowl_4",
   "textures": {
-    "plate": "mizunocraft:cit/bowl_4b"
+    "plate": "mizunocraft:block/bowl_4b"
   },
   "render_type": "minecraft:cutout"
 }

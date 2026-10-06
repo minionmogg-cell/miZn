@@ -2,10 +2,10 @@
   "parent": "mizunocraft:block/cit_item",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/bucket_1",
-    "1": "mizunocraft:cit/bucket_1_top",
-    "2": "mizunocraft:cit/bucket_2",
-    "3": "mizunocraft:cit/water_still"
+    "0": "mizunocraft:block/bucket_1",
+    "1": "mizunocraft:block/bucket_1_top",
+    "2": "mizunocraft:block/bucket_2",
+    "3": "mizunocraft:block/water_still"
   },
   "elements": [
     {

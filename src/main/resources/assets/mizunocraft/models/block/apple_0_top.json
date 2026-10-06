@@ -2,7 +2,7 @@
   "parent": "mizunocraft:block/cit_item_ceiling",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/apple_0"
+    "0": "mizunocraft:block/apple_0"
   },
   "elements": [
     {

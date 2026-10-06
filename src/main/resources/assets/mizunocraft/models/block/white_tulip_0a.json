@@ -2,7 +2,7 @@
   "parent": "mizunocraft:block/template_tulip_0",
   "textures": {
     "tulip_0": "block/white_tulip",
-    "tulip_1": "mizunocraft:cit/purple_tulip"
+    "tulip_1": "mizunocraft:block/purple_tulip"
   },
   "render_type": "minecraft:cutout"
 }

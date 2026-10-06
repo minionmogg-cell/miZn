@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/chest_4",
-    "1": "mizunocraft:cit/chest_4_01"
+    "0": "mizunocraft:block/chest_4",
+    "1": "mizunocraft:block/chest_4_01"
   },
   "elements": [
     {

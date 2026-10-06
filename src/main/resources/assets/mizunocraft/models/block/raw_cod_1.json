@@ -1,8 +1,8 @@
 {
   "parent": "mizunocraft:block/cit_item_ceiling",
   "textures": {
-    "0": "mizunocraft:cit/raw_meat_hook",
-    "1": "mizunocraft:cit/raw_cod_0"
+    "0": "mizunocraft:block/raw_meat_hook",
+    "1": "mizunocraft:block/raw_cod_0"
   },
   "elements": [
     {

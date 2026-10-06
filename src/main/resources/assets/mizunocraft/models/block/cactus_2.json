@@ -2,9 +2,9 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/cactus_0",
-    "1": "mizunocraft:cit/cactus_1",
-    "1_0": "mizunocraft:cit/cactus_pot_0"
+    "0": "mizunocraft:block/cactus_0",
+    "1": "mizunocraft:block/cactus_1",
+    "1_0": "mizunocraft:block/cactus_pot_0"
   },
   "elements": [
     {

@@ -3,7 +3,7 @@
   "ambientocclusion": false,
   "textures": {
     "wood": "block/birch_planks",
-    "back": "mizunocraft:cit/item_frame_0"
+    "back": "mizunocraft:block/item_frame_0"
   },
   "elements": [
     {

@@ -1,7 +1,7 @@
 {
   "parent": "mizunocraft:block/template_leather_0_wall",
   "textures": {
-    "leather": "mizunocraft:cit/rabbit_hide_0"
+    "leather": "mizunocraft:block/rabbit_hide_0"
   },
   "render_type": "minecraft:cutout"
 }

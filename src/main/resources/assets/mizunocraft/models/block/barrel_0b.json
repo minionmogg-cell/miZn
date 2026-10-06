@@ -2,9 +2,9 @@
   "parent": "mizunocraft:block/cit_item",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/barrel_top",
+    "0": "mizunocraft:block/barrel_top",
     "1": "block/barrel_side",
-    "1_0": "mizunocraft:cit/barrel_0b"
+    "1_0": "mizunocraft:block/barrel_0b"
   },
   "elements": [
     {

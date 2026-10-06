@@ -2,7 +2,7 @@
   "parent": "mizunocraft:block/template_painting_decor_52",
   "textures": {
     "cabinet": "block/stripped_oak_log",
-    "handle": "mizunocraft:cit/handle"
+    "handle": "mizunocraft:block/handle"
   },
   "render_type": "minecraft:cutout"
 }

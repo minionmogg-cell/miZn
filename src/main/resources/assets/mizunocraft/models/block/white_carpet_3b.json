@@ -1,8 +1,8 @@
 {
   "parent": "mizunocraft:block/cit_item_wall",
   "textures": {
-    "0": "mizunocraft:cit/white_carpet_2b",
-    "1": "mizunocraft:cit/white_carpet_3b"
+    "0": "mizunocraft:block/white_carpet_2b",
+    "1": "mizunocraft:block/white_carpet_3b"
   },
   "elements": [
     {

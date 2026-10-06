@@ -2,7 +2,7 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/template_leaves_0",
   "textures": {
-    "leaves_0": "mizunocraft:cit/birch_leaves_0"
+    "leaves_0": "mizunocraft:block/birch_leaves_0"
   },
   "render_type": "minecraft:cutout"
 }

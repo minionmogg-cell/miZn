@@ -2,7 +2,7 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/bread_1",
+    "0": "mizunocraft:block/bread_1",
     "1": "block/oak_planks"
   },
   "elements": [

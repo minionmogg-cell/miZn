@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:block/cross",
   "textures": {
-    "cross": "mizunocraft:cit/iron_battle_staff"
+    "cross": "mizunocraft:block/iron_battle_staff"
   },
   "render_type": "minecraft:cutout"
 }

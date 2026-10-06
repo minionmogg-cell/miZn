@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/heavy_weighted_pressure_plate_0",
-    "1": "mizunocraft:cit/heavy_weighted_pressure_plate_0_01"
+    "0": "mizunocraft:block/heavy_weighted_pressure_plate_0",
+    "1": "mizunocraft:block/heavy_weighted_pressure_plate_0_01"
   },
   "elements": [
     {

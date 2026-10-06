@@ -2,7 +2,7 @@
   "parent": "mizunocraft:block/cit_item",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/oak_log_0",
+    "0": "mizunocraft:block/oak_log_0",
     "1": "block/oak_log_top"
   },
   "elements": [

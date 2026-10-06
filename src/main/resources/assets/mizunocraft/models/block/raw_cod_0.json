@@ -2,7 +2,7 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/raw_cod_0",
+    "0": "mizunocraft:block/raw_cod_0",
     "1": "block/spruce_planks"
   },
   "elements": [

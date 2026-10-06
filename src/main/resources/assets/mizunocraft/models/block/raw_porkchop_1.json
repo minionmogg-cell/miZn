@@ -2,8 +2,8 @@
   "parent": "mizunocraft:block/cit_item",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/raw_porkchop_1",
-    "1": "mizunocraft:cit/cutting_board"
+    "0": "mizunocraft:block/raw_porkchop_1",
+    "1": "mizunocraft:block/cutting_board"
   },
   "elements": [
     {

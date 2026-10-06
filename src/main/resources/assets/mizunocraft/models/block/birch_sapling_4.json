@@ -2,9 +2,9 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item_l",
   "textures": {
-    "0": "mizunocraft:cit/birch_sapling_4",
-    "1": "mizunocraft:cit/birch_sapling_4_01",
-    "1_0": "mizunocraft:cit/flower_pot_l_0c"
+    "0": "mizunocraft:block/birch_sapling_4",
+    "1": "mizunocraft:block/birch_sapling_4_01",
+    "1_0": "mizunocraft:block/flower_pot_l_0c"
   },
   "elements": [
     {

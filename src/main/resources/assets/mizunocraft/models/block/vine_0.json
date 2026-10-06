@@ -2,9 +2,9 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item_wall",
   "textures": {
-    "0": "mizunocraft:cit/vine_0",
-    "1": "mizunocraft:cit/vine_0_01",
-    "2": "mizunocraft:cit/vine_0_02"
+    "0": "mizunocraft:block/vine_0",
+    "1": "mizunocraft:block/vine_0_01",
+    "2": "mizunocraft:block/vine_0_02"
   },
   "elements": [
     {

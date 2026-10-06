@@ -1,8 +1,8 @@
 {
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/crafting_table_7a",
-    "1": "mizunocraft:cit/crafting_table_7a_01"
+    "0": "mizunocraft:block/crafting_table_7a",
+    "1": "mizunocraft:block/crafting_table_7a_01"
   },
   "elements": [
     {

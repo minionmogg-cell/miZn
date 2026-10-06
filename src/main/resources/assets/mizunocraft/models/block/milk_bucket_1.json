@@ -3,8 +3,8 @@
   "parent": "mizunocraft:block/cit_item",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/milk_bucket_1",
-    "1": "mizunocraft:cit/milk_bucket_1_01"
+    "0": "mizunocraft:block/milk_bucket_1",
+    "1": "mizunocraft:block/milk_bucket_1_01"
   },
   "elements": [
     {

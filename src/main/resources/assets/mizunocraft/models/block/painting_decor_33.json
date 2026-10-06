@@ -2,10 +2,10 @@
   "parent": "mizunocraft:block/cit_item_wall",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/wall_shelf",
-    "1": "mizunocraft:cit/painting_decor_33",
-    "2": "mizunocraft:cit/book_0",
-    "3": "mizunocraft:cit/book_3"
+    "0": "mizunocraft:block/wall_shelf",
+    "1": "mizunocraft:block/painting_decor_33",
+    "2": "mizunocraft:block/book_0",
+    "3": "mizunocraft:block/book_3"
   },
   "elements": [
     {

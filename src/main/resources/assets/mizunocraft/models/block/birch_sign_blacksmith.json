@@ -1,8 +1,8 @@
 {
   "parent": "mizunocraft:block/template_sign_long",
   "textures": {
-    "sign": "mizunocraft:cit/birch_sign_base",
-    "text": "mizunocraft:cit/birch_sign_text_blacksmith"
+    "sign": "mizunocraft:block/birch_sign_base",
+    "text": "mizunocraft:block/birch_sign_text_blacksmith"
   },
   "render_type": "minecraft:cutout"
 }

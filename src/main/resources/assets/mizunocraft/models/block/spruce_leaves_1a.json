@@ -2,7 +2,7 @@
   "parent": "mizunocraft:block/cit_item_overlap",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/ornament_0"
+    "0": "mizunocraft:block/ornament_0"
   },
   "elements": [
     {

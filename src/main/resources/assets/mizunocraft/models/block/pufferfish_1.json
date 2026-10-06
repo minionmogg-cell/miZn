@@ -1,7 +1,7 @@
 {
   "parent": "mizunocraft:block/cit_item_ceiling",
   "textures": {
-    "0": "mizunocraft:cit/pufferfish_1"
+    "0": "mizunocraft:block/pufferfish_1"
   },
   "elements": [
     {

@@ -2,7 +2,7 @@
   "parent": "mizunocraft:block/cit_item",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/raw_chicken_0"
+    "0": "mizunocraft:block/raw_chicken_0"
   },
   "elements": [
     {

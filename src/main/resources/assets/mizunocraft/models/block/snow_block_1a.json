@@ -5,8 +5,8 @@
     "0": "block/snow",
     "1": "minecraft:block/red_wool",
     "2": "block/white_wool",
-    "3": "mizunocraft:cit/snow_block_1a",
-    "4": "block/green_wool_side"
+    "3": "mizunocraft:block/snow_block_1a",
+    "4": "minecraft:block/green_wool"
   },
   "elements": [
     {

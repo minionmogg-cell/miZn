@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/water_still",
-    "1_0": "mizunocraft:cit/bucket_0"
+    "0": "mizunocraft:block/water_still",
+    "1_0": "mizunocraft:block/bucket_0"
   },
   "elements": [
     {

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "mizunocraft:cit/candy_cane"
+    "layer0": "mizunocraft:block/candy_cane"
   }
 }

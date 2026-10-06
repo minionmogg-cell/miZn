@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/gold_block_0",
-    "1": "mizunocraft:cit/gold_block_1"
+    "0": "mizunocraft:block/gold_block_0",
+    "1": "mizunocraft:block/gold_block_1"
   },
   "elements": [
     {

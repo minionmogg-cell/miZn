@@ -93,10 +93,10 @@ public final class MizunoCraft {
     public static final DeferredBlock<Block> BEETROOT_SOUP_0 = BLOCKS.register("beetroot_soup_0", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> BIRCH_FENCE_0 = BLOCKS.register("birch_fence_0", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> BIRCH_FENCE_1 = BLOCKS.register("birch_fence_1", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
-    public static final DeferredBlock<Block> BIRCH_LEAVES_0 = BLOCKS.register("birch_leaves_0", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
-    public static final DeferredBlock<Block> BIRCH_LEAVES_1 = BLOCKS.register("birch_leaves_1", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
-    public static final DeferredBlock<Block> BIRCH_LEAVES_2 = BLOCKS.register("birch_leaves_2", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
-    public static final DeferredBlock<Block> BIRCH_LEAVES_2A = BLOCKS.register("birch_leaves_2a", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
+    public static final DeferredBlock<LeafBlock> BIRCH_LEAVES_0 = BLOCKS.register("birch_leaves_0", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
+    public static final DeferredBlock<LeafBlock> BIRCH_LEAVES_1 = BLOCKS.register("birch_leaves_1", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
+    public static final DeferredBlock<LeafBlock> BIRCH_LEAVES_2 = BLOCKS.register("birch_leaves_2", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
+    public static final DeferredBlock<LeafBlock> BIRCH_LEAVES_2A = BLOCKS.register("birch_leaves_2a", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
     public static final DeferredBlock<Block> BIRCH_SAPLING_0 = BLOCKS.register("birch_sapling_0", () -> new FoliageBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK)));
     public static final DeferredBlock<Block> BIRCH_SAPLING_1 = BLOCKS.register("birch_sapling_1", () -> new FoliageBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK)));
     public static final DeferredBlock<Block> BIRCH_SAPLING_2 = BLOCKS.register("birch_sapling_2", () -> new FoliageBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK)));
@@ -451,8 +451,8 @@ public final class MizunoCraft {
     public static final DeferredBlock<Block> ITEM_FRAME_1A = BLOCKS.register("item_frame_1a", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> JUNGLE_FENCE_0 = BLOCKS.register("jungle_fence_0", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> JUNGLE_FENCE_1 = BLOCKS.register("jungle_fence_1", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
-    public static final DeferredBlock<Block> JUNGLE_LEAVES_0 = BLOCKS.register("jungle_leaves_0", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
-    public static final DeferredBlock<Block> JUNGLE_LEAVES_1 = BLOCKS.register("jungle_leaves_1", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
+    public static final DeferredBlock<LeafBlock> JUNGLE_LEAVES_0 = BLOCKS.register("jungle_leaves_0", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
+    public static final DeferredBlock<LeafBlock> JUNGLE_LEAVES_1 = BLOCKS.register("jungle_leaves_1", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
     public static final DeferredBlock<Block> JUNGLE_SAPLING_0 = BLOCKS.register("jungle_sapling_0", () -> new FoliageBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK)));
     public static final DeferredBlock<Block> JUNGLE_SAPLING_1 = BLOCKS.register("jungle_sapling_1", () -> new FoliageBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK)));
     public static final DeferredBlock<Block> JUNGLE_SAPLING_2 = BLOCKS.register("jungle_sapling_2", () -> new FoliageBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK)));
@@ -546,10 +546,10 @@ public final class MizunoCraft {
     public static final DeferredBlock<Block> NETHERITE_SWORD_1 = BLOCKS.register("netherite_sword_1", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> OAK_FENCE_0 = BLOCKS.register("oak_fence_0", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> OAK_FENCE_1 = BLOCKS.register("oak_fence_1", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
-    public static final DeferredBlock<Block> OAK_LEAVES_0 = BLOCKS.register("oak_leaves_0", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
-    public static final DeferredBlock<Block> OAK_LEAVES_1 = BLOCKS.register("oak_leaves_1", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
-    public static final DeferredBlock<Block> OAK_LEAVES_2 = BLOCKS.register("oak_leaves_2", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
-    public static final DeferredBlock<Block> OAK_LEAVES_2A = BLOCKS.register("oak_leaves_2a", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
+    public static final DeferredBlock<LeafBlock> OAK_LEAVES_0 = BLOCKS.register("oak_leaves_0", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
+    public static final DeferredBlock<LeafBlock> OAK_LEAVES_1 = BLOCKS.register("oak_leaves_1", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
+    public static final DeferredBlock<LeafBlock> OAK_LEAVES_2 = BLOCKS.register("oak_leaves_2", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
+    public static final DeferredBlock<LeafBlock> OAK_LEAVES_2A = BLOCKS.register("oak_leaves_2a", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
     public static final DeferredBlock<Block> OAK_LOG_0 = BLOCKS.register("oak_log_0", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> OAK_LOG_1 = BLOCKS.register("oak_log_1", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> OAK_LOG_2 = BLOCKS.register("oak_log_2", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
@@ -815,14 +815,14 @@ public final class MizunoCraft {
     public static final DeferredBlock<Block> SPLASH_POTION_0 = BLOCKS.register("splash_potion_0", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> SPRUCE_FENCE_0 = BLOCKS.register("spruce_fence_0", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> SPRUCE_FENCE_1 = BLOCKS.register("spruce_fence_1", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
-    public static final DeferredBlock<Block> SPRUCE_LEAVES_0 = BLOCKS.register("spruce_leaves_0", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
-    public static final DeferredBlock<Block> SPRUCE_LEAVES_1 = BLOCKS.register("spruce_leaves_1", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
-    public static final DeferredBlock<Block> SPRUCE_LEAVES_1A = BLOCKS.register("spruce_leaves_1a", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
-    public static final DeferredBlock<Block> SPRUCE_LEAVES_2 = BLOCKS.register("spruce_leaves_2", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
-    public static final DeferredBlock<Block> SPRUCE_LEAVES_2A = BLOCKS.register("spruce_leaves_2a", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
-    public static final DeferredBlock<Block> SPRUCE_LEAVES_2B = BLOCKS.register("spruce_leaves_2b", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
-    public static final DeferredBlock<Block> SPRUCE_LEAVES_3 = BLOCKS.register("spruce_leaves_3", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
-    public static final DeferredBlock<Block> SPRUCE_LEAVES_3A = BLOCKS.register("spruce_leaves_3a", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
+    public static final DeferredBlock<LeafBlock> SPRUCE_LEAVES_0 = BLOCKS.register("spruce_leaves_0", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
+    public static final DeferredBlock<LeafBlock> SPRUCE_LEAVES_1 = BLOCKS.register("spruce_leaves_1", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
+    public static final DeferredBlock<LeafBlock> SPRUCE_LEAVES_1A = BLOCKS.register("spruce_leaves_1a", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
+    public static final DeferredBlock<LeafBlock> SPRUCE_LEAVES_2 = BLOCKS.register("spruce_leaves_2", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
+    public static final DeferredBlock<LeafBlock> SPRUCE_LEAVES_2A = BLOCKS.register("spruce_leaves_2a", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
+    public static final DeferredBlock<LeafBlock> SPRUCE_LEAVES_2B = BLOCKS.register("spruce_leaves_2b", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
+    public static final DeferredBlock<LeafBlock> SPRUCE_LEAVES_3 = BLOCKS.register("spruce_leaves_3", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
+    public static final DeferredBlock<LeafBlock> SPRUCE_LEAVES_3A = BLOCKS.register("spruce_leaves_3a", () -> new LeafBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES)));
     public static final DeferredBlock<Block> SPRUCE_SAPLING_0 = BLOCKS.register("spruce_sapling_0", () -> new FoliageBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK)));
     public static final DeferredBlock<Block> SPRUCE_SAPLING_1 = BLOCKS.register("spruce_sapling_1", () -> new FoliageBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK)));
     public static final DeferredBlock<Block> SPRUCE_SIGN_ARMORER = BLOCKS.register("spruce_sign_armorer", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
@@ -1962,14 +1962,14 @@ public final class MizunoCraft {
     public static class LeafBlock extends LeavesBlock {
         public LeafBlock(BlockBehaviour.Properties properties) { super(properties.noCollission().noOcclusion().isSuffocating((s,g,p)->false).isViewBlocking((s,g,p)->false)); }
         @Override public BlockState getStateForPlacement(BlockPlaceContext ctx) {
-            // Decorative foliage is only placeable from above; walls and ceilings are rejected.
-            return ctx.getClickedFace() == net.minecraft.core.Direction.UP ? super.getStateForPlacement(ctx) : null;
+            // Decorative leaves can also be placed against walls and ceilings.
+            return super.getStateForPlacement(ctx);
         }
     }
     public static class FoliageBlock extends Block {
         public FoliageBlock(BlockBehaviour.Properties properties) { super(properties.noCollission().noOcclusion().sound(SoundType.GRASS)); }
         @Override public BlockState getStateForPlacement(BlockPlaceContext ctx) {
-            return ctx.getClickedFace() == net.minecraft.core.Direction.UP ? defaultBlockState() : null;
+            return defaultBlockState();
         }
     }
 }

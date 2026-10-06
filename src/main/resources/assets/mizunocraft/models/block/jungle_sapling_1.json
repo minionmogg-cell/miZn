@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item_l",
   "textures": {
-    "0": "mizunocraft:cit/jungle_sapling_0",
-    "1": "mizunocraft:cit/jungle_sapling_1"
+    "0": "mizunocraft:block/jungle_sapling_0",
+    "1": "mizunocraft:block/jungle_sapling_1"
   },
   "elements": [
     {

@@ -1,7 +1,7 @@
 {
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/grass_5"
+    "0": "mizunocraft:block/grass_5"
   },
   "elements": [
     {

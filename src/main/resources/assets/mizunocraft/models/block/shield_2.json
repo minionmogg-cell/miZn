@@ -2,7 +2,7 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item_wall",
   "textures": {
-    "0": "mizunocraft:cit/shield_2",
+    "0": "mizunocraft:block/shield_2",
     "1_0": "item/iron_sword"
   },
   "elements": [

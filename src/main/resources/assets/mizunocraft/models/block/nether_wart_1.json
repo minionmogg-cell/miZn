@@ -2,7 +2,7 @@
   "parent": "mizunocraft:block/cit_item",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/nether_wart_1"
+    "0": "mizunocraft:block/nether_wart_1"
   },
   "elements": [
     {

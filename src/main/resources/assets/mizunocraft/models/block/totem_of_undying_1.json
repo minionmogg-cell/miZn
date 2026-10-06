@@ -2,7 +2,7 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item_wall",
   "textures": {
-    "0": "mizunocraft:cit/totem_of_undying_0"
+    "0": "mizunocraft:block/totem_of_undying_0"
   },
   "elements": [
     {

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "mizunocraft:cit/cookie_3"
+    "layer0": "mizunocraft:block/cookie_3"
   }
 }

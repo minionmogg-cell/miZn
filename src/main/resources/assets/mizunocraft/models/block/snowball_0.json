@@ -1,7 +1,7 @@
 {
   "parent": "mizunocraft:block/cit_generated",
   "textures": {
-    "layer0": "mizunocraft:cit/snowball_0"
+    "layer0": "mizunocraft:block/snowball_0"
   },
   "render_type": "minecraft:cutout"
 }

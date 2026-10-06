@@ -2,8 +2,8 @@
   "parent": "mizunocraft:block/cit_item",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/weighing_paper",
-    "1": "mizunocraft:cit/nether_wart_1"
+    "0": "mizunocraft:block/weighing_paper",
+    "1": "mizunocraft:block/nether_wart_1"
   },
   "elements": [
     {

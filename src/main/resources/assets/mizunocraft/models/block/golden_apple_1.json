@@ -2,8 +2,8 @@
   "parent": "mizunocraft:block/cit_item",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/golden_apple_0",
-    "1": "mizunocraft:cit/basket"
+    "0": "mizunocraft:block/golden_apple_0",
+    "1": "mizunocraft:block/basket"
   },
   "elements": [
     {

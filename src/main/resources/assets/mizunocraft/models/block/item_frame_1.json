@@ -2,7 +2,7 @@
   "parent": "mizunocraft:block/cit_item_frame",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/iron_block_0",
+    "0": "mizunocraft:block/iron_block_0",
     "1": "block/white_wool"
   },
   "elements": [

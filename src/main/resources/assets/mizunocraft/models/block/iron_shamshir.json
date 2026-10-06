@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:block/cross",
   "textures": {
-    "cross": "mizunocraft:cit/iron_shamshir"
+    "cross": "mizunocraft:block/iron_shamshir"
   },
   "render_type": "minecraft:cutout"
 }

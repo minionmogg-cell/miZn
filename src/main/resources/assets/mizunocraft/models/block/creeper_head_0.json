@@ -2,7 +2,7 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/creeper_head_0"
+    "0": "mizunocraft:block/creeper_head_0"
   },
   "elements": [
     {

@@ -2,9 +2,9 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/typewriter_0",
-    "1": "mizunocraft:cit/typewriter_0_1",
-    "2": "mizunocraft:cit/typewriter_0_2"
+    "0": "mizunocraft:block/typewriter_0",
+    "1": "mizunocraft:block/typewriter_0_1",
+    "2": "mizunocraft:block/typewriter_0_2"
   },
   "elements": [
     {

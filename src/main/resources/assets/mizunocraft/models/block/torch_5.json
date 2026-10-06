@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/torch_5",
-    "1": "mizunocraft:cit/torch_flame"
+    "0": "mizunocraft:block/torch_5",
+    "1": "mizunocraft:block/torch_flame"
   },
   "elements": [
     {

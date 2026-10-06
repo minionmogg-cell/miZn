@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:block/cross",
   "textures": {
-    "cross": "mizunocraft:cit/iron_mace"
+    "cross": "mizunocraft:block/iron_mace"
   },
   "render_type": "minecraft:cutout"
 }

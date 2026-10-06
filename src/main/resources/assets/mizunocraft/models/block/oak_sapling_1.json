@@ -2,10 +2,10 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/oak_sapling_1",
-    "1": "mizunocraft:cit/oak_sapling_1_01",
-    "2": "mizunocraft:cit/oak_sapling_1_02",
-    "1_0": "mizunocraft:cit/flower_pot_3"
+    "0": "mizunocraft:block/oak_sapling_1",
+    "1": "mizunocraft:block/oak_sapling_1_01",
+    "2": "mizunocraft:block/oak_sapling_1_02",
+    "1_0": "mizunocraft:block/flower_pot_3"
   },
   "elements": [
     {

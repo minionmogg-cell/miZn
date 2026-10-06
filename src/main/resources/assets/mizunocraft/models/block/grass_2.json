@@ -1,10 +1,10 @@
 {
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/grass_2",
-    "top": "mizunocraft:cit/grass_2_03",
-    "middle": "mizunocraft:cit/grass_2_02",
-    "lower": "mizunocraft:cit/grass_2_01"
+    "0": "mizunocraft:block/grass_2",
+    "top": "mizunocraft:block/grass_2_03",
+    "middle": "mizunocraft:block/grass_2_02",
+    "lower": "mizunocraft:block/grass_2_01"
   },
   "elements": [
     {

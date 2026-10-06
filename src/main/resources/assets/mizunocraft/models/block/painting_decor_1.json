@@ -3,7 +3,7 @@
   "parent": "mizunocraft:block/cit_item_wall",
   "textures": {
     "0": "block/oak_planks",
-    "1": "mizunocraft:cit/painting_decor_1"
+    "1": "mizunocraft:block/painting_decor_1"
   },
   "elements": [
     {

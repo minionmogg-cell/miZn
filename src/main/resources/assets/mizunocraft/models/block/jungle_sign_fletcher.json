@@ -1,8 +1,8 @@
 {
   "parent": "mizunocraft:block/template_sign_normal",
   "textures": {
-    "sign": "mizunocraft:cit/jungle_sign_base",
-    "text": "mizunocraft:cit/jungle_sign_text_fletcher"
+    "sign": "mizunocraft:block/jungle_sign_base",
+    "text": "mizunocraft:block/jungle_sign_text_fletcher"
   },
   "render_type": "minecraft:cutout"
 }

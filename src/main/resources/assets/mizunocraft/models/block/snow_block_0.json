@@ -3,7 +3,7 @@
   "parent": "mizunocraft:block/cit_item",
   "textures": {
     "0": "block/snow",
-    "1": "mizunocraft:cit/snow_block_0"
+    "1": "mizunocraft:block/snow_block_0"
   },
   "elements": [
     {

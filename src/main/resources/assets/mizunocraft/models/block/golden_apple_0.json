@@ -1,7 +1,7 @@
 {
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/golden_apple_0"
+    "0": "mizunocraft:block/golden_apple_0"
   },
   "elements": [
     {

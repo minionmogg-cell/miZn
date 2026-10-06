@@ -2,8 +2,8 @@
   "parent": "mizunocraft:block/cit_item_wall",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/wall_shelfa",
-    "1_0": "mizunocraft:cit/sugar_1"
+    "0": "mizunocraft:block/wall_shelfa",
+    "1_0": "mizunocraft:block/sugar_1"
   },
   "elements": [
     {

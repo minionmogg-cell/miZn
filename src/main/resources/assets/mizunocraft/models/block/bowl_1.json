@@ -2,8 +2,8 @@
   "parent": "mizunocraft:block/cit_item",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/bowl_0",
-    "1": "mizunocraft:cit/bowl_1"
+    "0": "mizunocraft:block/bowl_0",
+    "1": "mizunocraft:block/bowl_1"
   },
   "elements": [
     {

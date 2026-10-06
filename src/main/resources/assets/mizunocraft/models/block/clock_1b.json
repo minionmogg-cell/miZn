@@ -1,7 +1,7 @@
 {
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/clock_1b"
+    "0": "mizunocraft:block/clock_1b"
   },
   "elements": [
     {

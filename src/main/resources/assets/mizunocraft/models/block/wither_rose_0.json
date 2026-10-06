@@ -1,9 +1,9 @@
 {
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/wither_rose_0",
-    "1": "mizunocraft:cit/wither_rose_0_01",
-    "2": "mizunocraft:cit/wither_rose_0_02"
+    "0": "mizunocraft:block/wither_rose_0",
+    "1": "mizunocraft:block/wither_rose_0_01",
+    "2": "mizunocraft:block/wither_rose_0_02"
   },
   "elements": [
     {

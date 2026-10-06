@@ -2,7 +2,7 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/template_wool_0",
   "textures": {
-    "sheep": "mizunocraft:cit/sheep_0",
+    "sheep": "mizunocraft:block/sheep_0",
     "wool": "block/purple_wool"
   },
   "render_type": "minecraft:cutout"

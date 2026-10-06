@@ -2,7 +2,7 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/enchanted_book_0"
+    "0": "mizunocraft:block/enchanted_book_0"
   },
   "elements": [
     {

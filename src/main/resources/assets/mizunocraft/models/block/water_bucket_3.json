@@ -2,8 +2,8 @@
   "parent": "mizunocraft:block/cit_item",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/water_bucket_3",
-    "1": "mizunocraft:cit/water_bucket_3_01"
+    "0": "mizunocraft:block/water_bucket_3",
+    "1": "mizunocraft:block/water_bucket_3_01"
   },
   "elements": [
     {

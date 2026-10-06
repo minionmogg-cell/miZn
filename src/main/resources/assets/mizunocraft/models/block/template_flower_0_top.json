@@ -4,7 +4,7 @@
   "textures": {
     "0": "#flower",
     "1": "#flower_01",
-    "1_0": "mizunocraft:cit/hanging_basket"
+    "1_0": "mizunocraft:block/hanging_basket"
   },
   "elements": [
     {

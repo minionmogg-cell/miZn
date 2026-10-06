@@ -2,10 +2,10 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/map_2",
-    "1": "mizunocraft:cit/map_2_1",
-    "2": "mizunocraft:cit/map_2_2",
-    "1_0": "mizunocraft:cit/compass_0"
+    "0": "mizunocraft:block/map_2",
+    "1": "mizunocraft:block/map_2_1",
+    "2": "mizunocraft:block/map_2_2",
+    "1_0": "mizunocraft:block/compass_0"
   },
   "elements": [
     {

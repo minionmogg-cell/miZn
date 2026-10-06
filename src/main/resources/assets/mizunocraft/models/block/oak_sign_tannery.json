@@ -1,8 +1,8 @@
 {
   "parent": "mizunocraft:block/template_sign_normal",
   "textures": {
-    "sign": "mizunocraft:cit/oak_sign_base",
-    "text": "mizunocraft:cit/oak_sign_text_tannery"
+    "sign": "mizunocraft:block/oak_sign_base",
+    "text": "mizunocraft:block/oak_sign_text_tannery"
   },
   "render_type": "minecraft:cutout"
 }

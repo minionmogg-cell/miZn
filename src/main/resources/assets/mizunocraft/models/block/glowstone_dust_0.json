@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/powder",
-    "1": "mizunocraft:cit/bowl_glay_0"
+    "0": "mizunocraft:block/powder",
+    "1": "mizunocraft:block/bowl_glay_0"
   },
   "elements": [
     {

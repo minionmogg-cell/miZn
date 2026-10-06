@@ -1,7 +1,7 @@
 {
   "parent": "mizunocraft:block/template_fern",
   "textures": {
-    "fern": "mizunocraft:cit/fern_2"
+    "fern": "mizunocraft:block/fern_2"
   },
   "render_type": "minecraft:cutout"
 }

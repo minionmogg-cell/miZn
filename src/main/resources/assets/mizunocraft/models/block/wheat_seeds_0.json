@@ -3,8 +3,8 @@
   "parent": "mizunocraft:block/cit_item",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/wheat_seeds_0",
-    "1": "mizunocraft:cit/wheat_seeds_0_01"
+    "0": "mizunocraft:block/wheat_seeds_0",
+    "1": "mizunocraft:block/wheat_seeds_0_01"
   },
   "elements": [
     {

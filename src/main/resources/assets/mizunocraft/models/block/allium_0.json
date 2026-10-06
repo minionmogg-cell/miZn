@@ -3,7 +3,7 @@
   "parent": "mizunocraft:block/cit_item",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/allium_0"
+    "0": "mizunocraft:block/allium_0"
   },
   "elements": [
     {

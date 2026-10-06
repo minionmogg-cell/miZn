@@ -1,7 +1,7 @@
 {
   "parent": "mizunocraft:block/template_trapdoor_0",
   "textures": {
-    "trapdoor": "mizunocraft:cit/oak_trapdoor_0"
+    "trapdoor": "mizunocraft:block/oak_trapdoor_0"
   },
   "render_type": "minecraft:cutout"
 }

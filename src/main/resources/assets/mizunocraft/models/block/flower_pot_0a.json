@@ -1,9 +1,9 @@
 {
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "block/flower_pot_0",
+    "0": "mizunocraft:block/flower_pot_0",
     "1": "block/dirt",
-    "2": "mizunocraft:cit/flower_pot_0a"
+    "2": "mizunocraft:block/flower_pot_0a"
   },
   "elements": [
     {

@@ -1,7 +1,7 @@
 {
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/cookie_0"
+    "0": "mizunocraft:block/cookie_0"
   },
   "elements": [
     {

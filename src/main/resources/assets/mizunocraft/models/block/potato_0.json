@@ -2,7 +2,7 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "1": "mizunocraft:cit/potato_0"
+    "1": "mizunocraft:block/potato_0"
   },
   "elements": [
     {

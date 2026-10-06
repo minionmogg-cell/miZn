@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/sink_1",
-    "1": "mizunocraft:cit/sink_1_1"
+    "0": "mizunocraft:block/sink_1",
+    "1": "mizunocraft:block/sink_1_1"
   },
   "elements": [
     {

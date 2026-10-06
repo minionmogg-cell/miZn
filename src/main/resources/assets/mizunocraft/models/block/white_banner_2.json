@@ -2,7 +2,7 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item_wall",
   "textures": {
-    "0": "mizunocraft:cit/white_banner_2"
+    "0": "mizunocraft:block/white_banner_2"
   },
   "elements": [
     {

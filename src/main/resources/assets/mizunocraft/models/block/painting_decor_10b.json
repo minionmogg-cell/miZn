@@ -2,7 +2,7 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/template_painting_thin",
   "textures": {
-    "painting": "mizunocraft:cit/painting_decor_10b"
+    "painting": "mizunocraft:block/painting_decor_10b"
   },
   "render_type": "minecraft:cutout"
 }

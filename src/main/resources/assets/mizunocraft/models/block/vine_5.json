@@ -2,10 +2,10 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item_ceilingflower",
   "textures": {
-    "0": "mizunocraft:cit/vine_5_00_top",
-    "1": "mizunocraft:cit/vine_5_00_bottom",
-    "2": "mizunocraft:cit/vine_5_01_top",
-    "3": "mizunocraft:cit/vine_5_01_bottom"
+    "0": "mizunocraft:block/vine_5_00_top",
+    "1": "mizunocraft:block/vine_5_00_bottom",
+    "2": "mizunocraft:block/vine_5_01_top",
+    "3": "mizunocraft:block/vine_5_01_bottom"
   },
   "elements": [
     {

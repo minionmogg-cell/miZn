@@ -1,8 +1,8 @@
 {
   "parent": "mizunocraft:block/template_painting_decor_51",
   "textures": {
-    "cabinet": "mizunocraft:cit/stripped_birch_log_0",
-    "handle": "mizunocraft:cit/handle_light"
+    "cabinet": "mizunocraft:block/stripped_birch_log_0",
+    "handle": "mizunocraft:block/handle_light"
   },
   "render_type": "minecraft:cutout"
 }

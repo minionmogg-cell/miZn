@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/painting_decor_20",
-    "1": "mizunocraft:cit/painting_decor_20_01"
+    "0": "mizunocraft:block/painting_decor_20",
+    "1": "mizunocraft:block/painting_decor_20_01"
   },
   "elements": [
     {

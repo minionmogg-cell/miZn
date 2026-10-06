@@ -2,9 +2,9 @@
   "parent": "mizunocraft:block/cit_item_wall",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/wall_shelfa",
-    "1": "mizunocraft:cit/glass_bottle_6",
-    "2": "mizunocraft:cit/painting_decor_30"
+    "0": "mizunocraft:block/wall_shelfa",
+    "1": "mizunocraft:block/glass_bottle_6",
+    "2": "mizunocraft:block/painting_decor_30"
   },
   "elements": [
     {

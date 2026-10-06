@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/potion_0",
-    "1": "mizunocraft:cit/potion_overlay"
+    "0": "mizunocraft:block/potion_0",
+    "1": "mizunocraft:block/potion_overlay"
   },
   "elements": [
     {

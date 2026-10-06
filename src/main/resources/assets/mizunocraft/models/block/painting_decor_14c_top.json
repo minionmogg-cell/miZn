@@ -1,7 +1,7 @@
 {
   "parent": "mizunocraft:block/cit_generated",
   "textures": {
-    "layer0": "mizunocraft:cit/party_flagc"
+    "layer0": "mizunocraft:block/party_flagc"
   },
   "display": {
     "gui": {

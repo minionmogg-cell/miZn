@@ -2,11 +2,11 @@
   "parent": "mizunocraft:block/cit_item",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/wooden_flower_pot",
-    "1": "mizunocraft:cit/wooden_flower_pot_top",
+    "0": "mizunocraft:block/wooden_flower_pot",
+    "1": "mizunocraft:block/wooden_flower_pot_top",
     "2": "block/birch_planks",
-    "1_0": "mizunocraft:cit/grass_0",
-    "1_1": "mizunocraft:cit/grass_0_01"
+    "1_0": "mizunocraft:block/grass_0",
+    "1_1": "mizunocraft:block/grass_0_01"
   },
   "elements": [
     {

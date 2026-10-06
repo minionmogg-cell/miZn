@@ -2,7 +2,7 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/wheat_0"
+    "0": "mizunocraft:block/wheat_0"
   },
   "elements": [
     {

@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/glass_bottle_6",
-    "1": "mizunocraft:cit/glass_bottle_6_01"
+    "0": "mizunocraft:block/glass_bottle_6",
+    "1": "mizunocraft:block/glass_bottle_6_01"
   },
   "elements": [
     {

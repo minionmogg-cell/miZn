@@ -1,7 +1,7 @@
 {
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/sweet_brrries_0"
+    "0": "mizunocraft:block/sweet_brrries_0"
   },
   "elements": [
     {

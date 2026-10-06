@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:block/cross",
   "textures": {
-    "cross": "mizunocraft:cit/candy_cane"
+    "cross": "mizunocraft:block/candy_cane"
   },
   "render_type": "minecraft:cutout"
 }

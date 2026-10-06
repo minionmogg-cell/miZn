@@ -2,7 +2,7 @@
   "parent": "mizunocraft:block/cit_item_wall",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/leather_frame",
+    "0": "mizunocraft:block/leather_frame",
     "1": "#leather"
   },
   "elements": [

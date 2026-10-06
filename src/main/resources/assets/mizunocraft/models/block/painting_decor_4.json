@@ -3,7 +3,7 @@
   "ambientocclusion": false,
   "textures": {
     "0": "block/oak_planks",
-    "1": "mizunocraft:cit/painting_decor_4"
+    "1": "mizunocraft:block/painting_decor_4"
   },
   "elements": [
     {

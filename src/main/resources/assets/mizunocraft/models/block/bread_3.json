@@ -2,8 +2,8 @@
   "credit": "Made with Blockbench",
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/bread_3",
-    "2": "mizunocraft:cit/bread_2"
+    "0": "mizunocraft:block/bread_3",
+    "2": "mizunocraft:block/bread_2"
   },
   "elements": [
     {

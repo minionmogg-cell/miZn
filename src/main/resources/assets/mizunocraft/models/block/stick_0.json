@@ -4,7 +4,7 @@
   "textures": {
     "0": "block/oak_log_top",
     "1": "block/oak_log",
-    "2": "mizunocraft:cit/stick_0"
+    "2": "mizunocraft:block/stick_0"
   },
   "elements": [
     {

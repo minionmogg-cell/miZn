@@ -1,7 +1,7 @@
 {
   "parent": "mizunocraft:block/cit_item",
   "textures": {
-    "0": "mizunocraft:cit/crafting_table_tool",
+    "0": "mizunocraft:block/crafting_table_tool",
     "1": "block/oak_planks"
   },
   "elements": [

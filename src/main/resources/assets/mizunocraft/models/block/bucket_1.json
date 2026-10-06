@@ -2,8 +2,8 @@
   "parent": "mizunocraft:block/cit_item",
   "ambientocclusion": false,
   "textures": {
-    "0": "mizunocraft:cit/bucket_1",
-    "1": "mizunocraft:cit/bucket_1_top"
+    "0": "mizunocraft:block/bucket_1",
+    "1": "mizunocraft:block/bucket_1_top"
   },
   "elements": [
     {
