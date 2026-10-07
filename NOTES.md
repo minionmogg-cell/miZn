@@ -360,3 +360,9 @@ The decorative workbench now uses a 15-element custom model and `workbench.png` 
 Creative content is split into ten localized category tabs: furniture, plants, textiles, frames, kitchen/food, lighting, decor, workbench/tools, stone/metal and misc. The GUI background is custom wood and dark-panel art with large touch targets; the screen preview is generated without changing menu logic or hit areas.
 
 Previews: `preview/workbench_model_4view.png`, `preview/workbench_atlas_8x.png`, `preview/decor_workbench_screen.png`. Local static checks passed; the 1.4.1 JAR is pending the private Actions run.
+
+## 1.4.1 final Actions result
+
+The final workbench is the accepted v3 stretched model: 27 exact cuboid elements, visual X range -9..24, and generated collision/selection shape clipped to X=0..16. Its custom atlas and GUI textures remain generated assets. The workbench accepts floor placement only, keeps all eight yaw states within -16..32, retains right-click menu opening, and uses a block-core collision shape so visual overhangs do not block neighboring placement.
+
+All 19 barrel IDs use the existing 24-state yaw/attachment schema. Recipe, ten creative categories, custom GUI, generated shapes, and protected SHA-256 checks passed. Final Actions run `37698935722` succeeded; dedicated server smoke test and workbench verification passed. Artifact: `build/v1.4.1/MizunoCraft-1.4.1.jar`; `unzip -t` reports no errors.
