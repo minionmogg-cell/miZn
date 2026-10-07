@@ -21,8 +21,8 @@ public final class DecorWorkbenchBlock extends ModelShapeBlock {
         return context.getClickedFace().getAxis().isVertical() && context.getClickedFace().getStepY() > 0
                 ? super.getStateForPlacement(context) : null;
     }
-    @Override public VoxelShape getCollisionShape(net.minecraft.world.level.BlockGetter level, BlockPos pos,
-                                                   BlockState state, CollisionContext context) {
+    @Override public VoxelShape getCollisionShape(BlockState state, net.minecraft.world.level.BlockGetter level,
+                                                   BlockPos pos, CollisionContext context) {
         // The visual cabinet/tool wall extends above the block; keep physical occupancy in its 0..16 core.
         return Shapes.block();
     }
