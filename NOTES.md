@@ -110,6 +110,21 @@ Download with `gh run download <id> --repo gantefermeow/MizunoCraft-private
 
 Build/artifact results will be appended after Actions completes.
 
+## 1.0.25 seat registration and startup check
+
+The 1.0.24 client crash was caused by the seat `ENTITY_TYPE` DeferredRegister
+never being attached to the mod event bus. `SeatEvents.register(bus)` now runs
+from the `MizunoCraft` constructor on both client and dedicated server, and the
+client renderer obtains `SeatRegistration.SEAT.get()` inside
+`EntityRenderersEvent.RegisterRenderers`. Seat gameplay obtains the same holder
+only when handling a server interaction. The renderer remains in the client
+only `@EventBusSubscriber` class, so dedicated servers do not load client code.
+
+Actions now starts a dedicated server after the build, waits for `Done`, fails
+on startup or mod loading errors, and uploads `run/latest.log`. The mod logs one
+startup summary with version, registered block count, total block state count,
+and registration time.
+
 
 ## 1.0.23 seating
 

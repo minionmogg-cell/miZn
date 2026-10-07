@@ -55,6 +55,32 @@ jobs:
           python3 scripts/verify_attachment_dimensions.py
       - name: Build
         run: gradle --no-daemon build
+      - name: Start dedicated server smoke test
+        run: |
+          set -euo pipefail
+          rm -rf run
+          mkdir -p run
+          printf 'eula=true\n' > run/eula.txt
+          gradle --no-daemon runServer > run/latest.log 2>&1 &
+          server_pid=$!
+          reached_done=0
+          for attempt in $(seq 1 180); do
+            if grep -q 'Done (' run/latest.log; then reached_done=1; break; fi
+            if ! kill -0 "$server_pid" 2>/dev/null; then break; fi
+            sleep 1
+          done
+          if [ "$reached_done" -ne 1 ]; then
+            cat run/latest.log
+            kill "$server_pid" 2>/dev/null || true
+            wait "$server_pid" || true
+            exit 1
+          fi
+          kill "$server_pid" 2>/dev/null || true
+          wait "$server_pid" || true
+          if grep -Eq 'ERROR|ModLoadingException|Failed to load' run/latest.log; then
+            cat run/latest.log
+            exit 1
+          fi
       - name: Upload test results
         if: always()
         uses: actions/upload-artifact@v4
@@ -68,4 +94,12 @@ jobs:
           name: mizunocraft-neoforge-1.21.1
           path: build/libs/*.jar
           if-no-files-found: error
+          retention-days: 7
+      - name: Upload dedicated server log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mizunocraft-latest-log
+          path: run/latest.log
+          if-no-files-found: warn
           retention-days: 7

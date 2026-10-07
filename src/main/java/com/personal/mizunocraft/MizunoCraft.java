@@ -22,6 +22,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
+import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -32,6 +33,8 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 public final class MizunoCraft {
     public static final String MODID = "mizunocraft";
     private static final Logger LOGGER = LoggerFactory.getLogger(MODID);
+    private static final String VERSION = "1.0.25";
+    private static final long REGISTRATION_START = System.nanoTime();
     private static final RegistryTimer BLOCK_TIMER = new RegistryTimer("blocks", 2226);
     private static final RegistryTimer ITEM_TIMER = new RegistryTimer("items", 2227);
     private static final RegistryTimer TAB_TIMER = new RegistryTimer("creative tabs", 5);
@@ -1786,7 +1789,17 @@ public final class MizunoCraft {
         BLOCKS.register(bus);
         ITEMS.register(bus);
         CREATIVE_TABS.register(bus);
+        SeatEvents.register(bus);
+        bus.addListener(MizunoCraft::logRegistrationSummary);
         bus.addListener(this::buildCreativeTabContents);
+    }
+
+    private static void logRegistrationSummary(FMLCommonSetupEvent event) {
+        int states = 0;
+        for (var holder : BLOCKS.getEntries()) states += holder.get().getStateDefinition().getPossibleStates().size();
+        LOGGER.info("MizunoCraft {} registration: {} blocks, {} states, {} ms",
+                VERSION, BLOCKS.getEntries().size(), states,
+                (System.nanoTime() - REGISTRATION_START) / 1_000_000);
     }
 
     private static final String[] IMPORTED_IDS = {
