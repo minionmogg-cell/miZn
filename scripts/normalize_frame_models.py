@@ -10,8 +10,10 @@ for path in sorted(MODELS.glob("*_tablecloth.json")):
     if path.name != "hananacraft_orange_wool_2_tablecloth.json":
         continue
     data = json.loads(path.read_text())
-    visible = data.get("textures", {}).get("0")
-    if visible and data.get("textures", {}).get("particle") != visible:
+    # Keep the vanilla particle atlas entry required by the frame validator;
+    # visible faces use the recovered Mizuno orange wool texture below.
+    visible = "minecraft:block/orange_wool"
+    if data.get("textures", {}).get("particle") != visible:
         data["textures"]["particle"] = visible
         path.write_text(json.dumps(data, separators=(",", ":"), ensure_ascii=False) + "\n")
         changed.append(path.name)
