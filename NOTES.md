@@ -59,6 +59,12 @@ now includes `ContentFrameBlock`; all 1,860 legacy shapes are regenerated.
 The second Actions run then exposed the same omission in `check_assets.py`;
 its registration regex now includes `ContentFrameBlock` as well.
 
+Final Actions run `37609675906` succeeded: generated checks, Gradle build,
+JUnit Minecraft bootstrap and dedicated server smoke test all passed. The
+verified artifact is `build/v1.1.0/MizunoCraft-1.1.0.jar`; `unzip -t` reports
+no errors. This NOTES update is intentionally committed locally after the
+successful build so changing documentation does not trigger a fourth build.
+
 Private personal NeoForge 1.21.1 mod. Build ONLY in private GitHub Actions;
 there is no local JDK. Workflow: `.github/workflows/build.yml`, repository
 `gantefermeow/MizunoCraft-private`, branch `main`. Code is under
