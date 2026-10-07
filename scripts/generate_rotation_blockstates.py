@@ -73,6 +73,7 @@ def diagonal_element(element):
 
 
 TEXTURE_REPAIRS = set(json.loads((ASSETS / 'texture_repair_ids.json').read_text()))
+OVERFLOW_IDS = set(json.loads((ROOT / 'yaw_overflow_ids.json').read_text()))
 
 for block_id in IDS:
     if block_id in scoped_ids():
@@ -95,7 +96,7 @@ for block_id in IDS:
         # retained so both files resolve, even where a 45-degree JSON rewrite
         # cannot represent the inherited geometry.
         pass
-    if block_id in TEXTURE_REPAIRS:
+    if block_id in TEXTURE_REPAIRS or block_id in OVERFLOW_IDS:
         # Transform the entire original model, preserving face UVs and every X/Z slope.
         r = rotation('y', -45)
         matrix = [r[i] + [.5 - sum(r[i][j] * .5 for j in range(3))] for i in range(3)]

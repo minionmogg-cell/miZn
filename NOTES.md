@@ -9,6 +9,21 @@ shape data. All 96 states of the four changed vines passed
 `verify_attachment_geometry.py` with zero model/selection discrepancy.
 No build was requested for this commit. Ceiling sinking is deferred.
 
+Step 2: `scripts/audit_yaw_bounds.py` examined all eight yaw references of
+2,163 yaw-enabled blocks (17,304 yaw states). Exactly 139 IDs had JSON
+`from`/`to` outside -16..32 at yaw 1/3/5/7 only. The full ID list is
+`yaw_overflow_ids.json`: 97 canopy frames, 17 iron beds, 9 rugs,
+7 greenhouses, 9 others. 107 have inclined X/Z elements; none has
+`rescale`. The old per-element 45-degree rewrite expands large or sloped
+models outside Minecraft's JSON coordinate range. These 139 now use a
+root matrix around the original model, preserving source dimensions and UVs.
+The audit now finds zero invalid JSON coordinates. A SHA-256 digest in
+`yaw_unaffected_digest.txt` covers every model and blockstate outside the
+139 IDs; the audit checks it on every run. Exactly 139 `_y45.json` files
+changed and no blockstate files changed. The corrected models are generated
+from `scripts/generate_rotation_blockstates.py`; the ID list is the captured
+baseline group, so CI regeneration does not forget the group after repair.
+
 Private personal NeoForge 1.21.1 mod. Build ONLY in private GitHub Actions;
 there is no local JDK. Workflow: `.github/workflows/build.yml`, repository
 `gantefermeow/MizunoCraft-private`, branch `main`. Code is under
