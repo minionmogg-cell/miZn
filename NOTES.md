@@ -192,7 +192,9 @@ thin top surface at Y=16, keeping wool 3 and its analogues flush and allowing
 normal placement above. `check_frame_fixes.py` checks 25 tablecloth models,
 the display tag, glass bounds and an SHA-256 digest for untouched models,
 blockstates, forms and Java sources. Actions and the 1.1.1 artifact are still
-pending.
+Actions run `37648584753` succeeded: generated checks, Gradle build and
+dedicated server smoke test passed. The verified artifact is
+`build/v1.1.1/MizunoCraft-1.1.1.jar`; `unzip -t` reports no errors.
 
 The yaw audit digest explicitly excludes the two intentional 1.1.1 model
 repairs (`hananacraft_glass_3_display` and
