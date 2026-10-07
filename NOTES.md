@@ -305,8 +305,8 @@ tick, and returns both slots through vanilla clearContainer on close. Vanilla
 slot transactions handle normal/shift-click/drag. JUnit exercises output-full,
 mismatched output, invalid costs and 10,000 repeat requests without excess output.
 
-The touch screen fits a 270x232 GUI: 24px result cells, search, category tabs,
-wheel scrolling and separate 24x30 touch scroll buttons. Optional JEI/EMI API
+The touch screen fits a 270x232 GUI: 24px result cells and category tabs, search,
+wheel scrolling and separate 24x26 touch scroll buttons. Optional JEI/EMI API
 classes appear only in annotated plugins; the base runtime has no viewer
 dependency. Each viewer indexes grouped alternative outputs, never thousands of
 recipe instances; EMI recipe-tree/auto-crafting is disabled for alternatives.

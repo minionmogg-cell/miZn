@@ -27,10 +27,10 @@ public final class DecorWorkbenchScreen extends AbstractContainerScreen<DecorWor
         for (int i=0;i<cats.length;i++) {
             final String cat=cats[i];
             addRenderableWidget(Button.builder(Component.translatable("category.mizunocraft."+cat), b -> {category=cat;row=0;refresh();})
-                    .bounds(leftPos+8+(i%5)*51,topPos+27+(i/5)*19,50,18).build());
+                    .bounds(leftPos+8+(i%5)*51,topPos+27+(i/5)*25,50,24).build());
         }
-        addRenderableWidget(Button.builder(Component.literal("▲"), b -> scroll(-1)).bounds(leftPos+238,topPos+70,24,30).build());
-        addRenderableWidget(Button.builder(Component.literal("▼"), b -> scroll(1)).bounds(leftPos+238,topPos+108,24,30).build());
+        addRenderableWidget(Button.builder(Component.literal("▲"), b -> scroll(-1)).bounds(leftPos+238,topPos+80,24,26).build());
+        addRenderableWidget(Button.builder(Component.literal("▼"), b -> scroll(1)).bounds(leftPos+238,topPos+111,24,26).build());
         refresh();
     }
     private void refresh() {
@@ -39,12 +39,12 @@ public final class DecorWorkbenchScreen extends AbstractContainerScreen<DecorWor
         filtered=DecorWorkbenchCatalog.entries().stream().filter(e -> e.category().equals(category))
                 .filter(e -> e.id().toString().contains(query) || e.stack().getHoverName().getString().toLowerCase(Locale.ROOT).contains(query))
                 .filter(e -> DecorWorkbenchCatalog.recipe(minecraft.level,e.id())!=null).toList();
-        row=Math.min(row,Math.max(0,(filtered.size()+6)/7-3));
+        row=Math.min(row,Math.max(0,(filtered.size()+6)/7-2));
     }
-    private void scroll(int change) { row=Math.max(0,Math.min(row+change,Math.max(0,(filtered.size()+6)/7-3))); }
+    private void scroll(int change) { row=Math.max(0,Math.min(row+change,Math.max(0,(filtered.size()+6)/7-2))); }
     private int cell(double x,double y) {
-        int cx=(int)x-leftPos-66,cy=(int)y-topPos-68;
-        if(cx<0 || cy<0 || cx>=168 || cy>=72)return -1;
+        int cx=(int)x-leftPos-66,cy=(int)y-topPos-80;
+        if(cx<0 || cy<0 || cx>=168 || cy>=48)return -1;
         int i=row*7+(cy/24)*7+cx/24;
         return i<filtered.size()?i:-1;
     }
@@ -57,7 +57,7 @@ public final class DecorWorkbenchScreen extends AbstractContainerScreen<DecorWor
         return super.mouseClicked(x,y,button);
     }
     @Override public boolean mouseScrolled(double x,double y,double horizontal,double vertical) {
-        if (x>=leftPos+64 && x<leftPos+264 && y>=topPos+66 && y<topPos+140) { scroll(vertical>0?-1:1);return true; }
+        if (x>=leftPos+64 && x<leftPos+264 && y>=topPos+78 && y<topPos+140) { scroll(vertical>0?-1:1);return true; }
         return super.mouseScrolled(x,y,horizontal,vertical);
     }
     @Override public boolean keyPressed(int key,int scan,int modifiers) {
@@ -72,17 +72,17 @@ public final class DecorWorkbenchScreen extends AbstractContainerScreen<DecorWor
     @Override protected void renderBg(GuiGraphics g,float partial,int mx,int my) {
         g.fill(leftPos,topPos,leftPos+imageWidth,topPos+imageHeight,0xffc8b798);
         for(var slot:menu.slots) g.fill(leftPos+slot.x-1,topPos+slot.y-1,leftPos+slot.x+17,topPos+slot.y+17,0xff706555);
-        for(int i=0;i<21;i++) {
+        for(int i=0;i<14;i++) {
             int index=row*7+i;if(index>=filtered.size())break;
-            var e=filtered.get(index);int x=leftPos+66+(i%7)*24,y=topPos+68+(i/7)*24;
+            var e=filtered.get(index);int x=leftPos+66+(i%7)*24,y=topPos+80+(i/7)*24;
             var recipe=DecorWorkbenchCatalog.recipe(minecraft.level,e.id());
             boolean available=recipe!=null && recipe.accepts(menu.input()) && menu.input().getCount()>=recipe.cost();
             g.fill(x,y,x+23,y+23,available?0xffe9dfcb:0xffa79a84);
             g.renderItem(e.stack(),x+4,y+2);
             g.drawString(font,Integer.toString(recipe==null?0:recipe.cost()),x+16,y+15,available?0xffffff:0xff6b3838,false);
         }
-        g.drawString(font,Component.translatable("gui.mizunocraft.raw"),leftPos+8,topPos+54,0xff30291f,false);
-        g.drawString(font,Component.literal("↓"),leftPos+22,topPos+92,0xff30291f,false);
+        g.drawString(font,Component.translatable("gui.mizunocraft.raw"),leftPos+8,topPos+78,0xff30291f,false);
+        g.drawString(font,Component.literal("↓"),leftPos+22,topPos+111,0xff30291f,false);
     }
     @Override protected void renderLabels(GuiGraphics g,int mx,int my) {
         g.drawString(font,Component.translatable("gui.mizunocraft.decor"),8,10,0xff30291f,false);

@@ -21,8 +21,8 @@ public final class DecorWorkbenchMenu extends AbstractContainerMenu {
     public DecorWorkbenchMenu(int id, Inventory inventory, BlockPos pos) {
         super(DecorWorkbenchRegistration.MENU.get(), id);
         this.pos = pos.immutable(); this.level = inventory.player.level();
-        addSlot(new Slot(input, 0, 18, 66) { @Override public boolean mayPlace(ItemStack stack) { return DecorWorkbenchCatalog.accepts(stack); } });
-        addSlot(new Slot(output, 0, 18, 112) { @Override public boolean mayPlace(ItemStack stack) { return false; } });
+        addSlot(new Slot(input, 0, 18, 94) { @Override public boolean mayPlace(ItemStack stack) { return DecorWorkbenchCatalog.accepts(stack); } });
+        addSlot(new Slot(output, 0, 18, 122) { @Override public boolean mayPlace(ItemStack stack) { return false; } });
         for (int row=0; row<3; row++) for (int col=0; col<9; col++) addSlot(new Slot(inventory, col+row*9+9, 54+col*18, 148+row*18));
         for (int col=0; col<9; col++) addSlot(new Slot(inventory, col, 54+col*18, 206));
     }
