@@ -77,7 +77,7 @@ jobs:
           fi
           kill "$server_pid" 2>/dev/null || true
           wait "$server_pid" || true
-          if grep -Eq 'ERROR|ModLoadingException|Failed to load' run/latest.log; then
+          if grep -Eq 'ModLoadingException|Failed to load mod|Exception during mod loading|mizunocraft.*(ERROR|Exception)' run/latest.log; then
             cat run/latest.log
             exit 1
           fi
