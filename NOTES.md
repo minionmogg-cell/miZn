@@ -124,5 +124,5 @@ seat. Dismount uses the recorded approach position then `DismountHelper`.
 Outdoor pillow chairs (11) are included; removed ordinary outdoor chairs are not.
 `check_seats.py` validates all 1,040 yaw states and 1,144 locations.
 
-1.0.22 artifact: `build/v1.0.22/MizunoCraft-1.0.22.jar`. 1.0.23 artifact is
-written only after its Actions build is green.
+1.0.22 artifact: `build/v1.0.22/MizunoCraft-1.0.22.jar`. 1.0.23 artifact: `build/v1.0.23/MizunoCraft-1.0.23.jar`; Actions build green and
+JAR archive verified.
