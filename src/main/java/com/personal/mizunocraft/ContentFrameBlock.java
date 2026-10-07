@@ -31,9 +31,9 @@ public final class ContentFrameBlock extends ModelShapeBlock implements EntityBl
             if (level.getBlockEntity(pos) instanceof ContentFrameBlockEntity frame
                     && frame.underlay().getItem() instanceof BlockItem item) {
                 VoxelShape below = item.getBlock().defaultBlockState().getShape(level, pos);
-                return Shapes.or(below, box(0, 15, 0, 16, 16, 16));
+                return Shapes.or(below, box(0, 15.99, 0, 16, 16.01, 16));
             }
-            return box(0, 15, 0, 16, 16, 16);
+            return box(0, 15.99, 0, 16, 16.01, 16);
         }
         return super.getCollisionShape(state, level, pos, context);
     }

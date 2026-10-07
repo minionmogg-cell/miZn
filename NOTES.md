@@ -175,6 +175,25 @@ Download with `gh run download <id> --repo gantefermeow/MizunoCraft-private
 
 Build/artifact results will be appended after Actions completes.
 
+## 1.1.1 frame fixes (prepared)
+
+Facing work was paused before this stage. Its unmerged WIP is isolated in
+branch `wip/facing-1.3.0`, commit `24809ea` (eight-step view yaw changes and
+`check_facing.py`); `main` does not contain it.
+
+The 1.1.1 frame pass keeps the existing block entity and packet path. Display
+contents now accept only the editable `#mizunocraft:display_content` item tag,
+which includes optional common food, ingot, nugget, gem, dust, ore and raw
+material tags. The orange wool 2 tablecloth particle now uses orange wool;
+`normalize_frame_models.py` applies that repair deterministically. The same
+generator removes one out-of-block diagonal element from glass 3, so its model
+and generated shape are a true half-height frame. Tablecloth collision has a
+thin top surface at Y=16, keeping wool 3 and its analogues flush and allowing
+normal placement above. `check_frame_fixes.py` checks 25 tablecloth models,
+the display tag, glass bounds and an SHA-256 digest for untouched models,
+blockstates, forms and Java sources. Actions and the 1.1.1 artifact are still
+pending.
+
 ## 1.0.25 seat registration and startup check
 
 The 1.0.24 client crash was caused by the seat `ENTITY_TYPE` DeferredRegister

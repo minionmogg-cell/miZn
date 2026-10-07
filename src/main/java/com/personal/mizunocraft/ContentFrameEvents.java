@@ -40,6 +40,7 @@ final class ContentFrameEvents {
             }
             return;
         }
+        if (ContentFrameIds.display(id) && !held.isEmpty() && !held.is(MizunoTags.DISPLAY_CONTENT)) return;
         if (held.isEmpty() && frame.content().isEmpty()) return;
         if (!held.isEmpty() && !frame.content().isEmpty()) return;
         event.setCanceled(true);

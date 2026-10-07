@@ -25,6 +25,7 @@ jobs:
       - name: Check generated shapes
         run: |
           python3 scripts/resize_textures.py
+          python3 scripts/normalize_frame_models.py
           # Normalize the source geometry before every derived model/shape
           # generator so CI's generated-file check is deterministic.
           python3 scripts/normalize_vines_drawers.py
@@ -46,6 +47,7 @@ jobs:
       - name: Check blockstates and texture atlas paths
         run: |
           python3 scripts/check_assets.py
+          python3 scripts/check_frame_fixes.py
           python3 scripts/count_states.py
           python3 scripts/check_piano_and_animation.py
           python3 scripts/check_garden_breeze_textures.py
