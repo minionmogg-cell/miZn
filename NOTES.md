@@ -221,6 +221,10 @@ logic; foliage/leaf blocks remain special no-state blocks. The current static
 check covers 25,800 yaw variants, model references and the protected SHA-256
 set. Full Actions verification and the final exception report are pending.
 
+Actions run `37662055247` succeeded: generated checks, Gradle build and
+dedicated server smoke test passed. The verified artifact is
+`build/v1.3.0/MizunoCraft-1.3.0.jar`; `unzip -t` reports no errors.
+
 ## 1.0.25 seat registration and startup check
 
 The 1.0.24 client crash was caused by the seat `ENTITY_TYPE` DeferredRegister
