@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/barrel_1a","transform":{"matrix":[[0.7071067812,0.0,-0.7071067812,0.5],[0,1.0,0.0,0.2421875],[0.7071067812,0.0,0.7071067812,-0.4142135624]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/barrel_1a","transform":{"matrix":[[0.7071067812,0.7071067812,-0.0,-0.0303300859],[0.0,0.0,1.0,0.0],[0.7071067812,-0.7071067812,0.0,0.2928932188]]},"render_type":"minecraft:cutout"}

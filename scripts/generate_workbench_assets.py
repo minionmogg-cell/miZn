@@ -35,14 +35,17 @@ d.rectangle((16,16,31,31),fill=(72,72,68,255)); d.rectangle((18,18,20,29),fill=(
 x,y=48,32
 d.rectangle((x,y,x+15,y+15),fill=(210,170,62,255)); d.rectangle((x+2,y+2,x+13,y+13),fill=(248,214,102,255)); d.rectangle((x+4,y+3,x+6,y+12),fill=(255,238,155,255)); d.rectangle((x+8,y+3,x+10,y+12),fill=(222,177,55,255))
 im.save(OUT)
+# Minecraft model UVs address one sprite; export atlas tiles as proper sprites too.
+for name, box in {'light':(0,0,16,16),'dark':(16,0,32,16),'iron':(16,16,32,32),'handle':(16,16,32,32),'glass':(48,32,64,48)}.items():
+ im.crop(box).save(A/f'textures/block/workbench_{name}.png')
 # atlas enlargement
 im.resize((512,512),Image.Resampling.NEAREST).save(PRE/'workbench_atlas_8x.png')
 print('palette sources:',', '.join(sources)); print(OUT)
 # Exact 20-element workbench model specified in NOTES/request.
 import json, math
 p=A/'models/block/decor_workbench.json'; m=json.loads(p.read_text())
-m['textures']={'light':'mizunocraft:block/workbench','dark':'mizunocraft:block/workbench','iron':'mizunocraft:block/workbench','handle':'mizunocraft:block/workbench','glass':'mizunocraft:block/workbench','particle':'mizunocraft:block/workbench'}
-UV={'light':[0,0,16,16],'dark':[16,0,32,16],'iron':[16,16,32,32],'handle':[16,16,32,32],'glass':[48,32,64,48]}
+m['textures']={'light':'mizunocraft:block/workbench_light','dark':'mizunocraft:block/workbench_dark','iron':'mizunocraft:block/workbench_iron','handle':'mizunocraft:block/workbench_handle','glass':'mizunocraft:block/workbench_glass','particle':'mizunocraft:block/workbench_light'}
+UV={k:[0,0,16,16] for k in ('light','dark','iron','handle','glass')}
 def cube(a,b,t):
  return {'from':list(a),'to':list(b),'faces':{s:{'texture':'#'+t,'uv':UV[t]} for s in ('up','down','north','south','east','west')}}
 m['elements']=[

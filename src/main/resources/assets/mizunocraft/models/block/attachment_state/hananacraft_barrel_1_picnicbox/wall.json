@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/hananacraft_barrel_1_picnicbox","transform":{"matrix":[[1.0,0.0,0.0,0.01625848],[0,1.0,0.0,0.0550376461],[0.0,0.0,1.0,0.0625]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/hananacraft_barrel_1_picnicbox","transform":{"matrix":[[1.0,0.0,0.0,0.01625848],[0.0,0.0,1.0,0.0835810434],[0.0,-1.0,0.0,1.0]]},"render_type":"minecraft:cutout"}

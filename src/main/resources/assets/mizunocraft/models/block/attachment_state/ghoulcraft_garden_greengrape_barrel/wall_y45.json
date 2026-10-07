@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/ghoulcraft_garden_greengrape_barrel","transform":{"matrix":[[0.7071067812,0.0,-0.7071067812,0.5],[0,1.0,0.0,0.0],[0.7071067812,0.0,0.7071067812,-0.3700193885]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/ghoulcraft_garden_greengrape_barrel","transform":{"matrix":[[0.7071067812,0.7071067812,-0.0,-0.2071067812],[0.0,0.0,1.0,0.0],[0.7071067812,-0.7071067812,0.0,0.3370873926]]},"render_type":"minecraft:cutout"}

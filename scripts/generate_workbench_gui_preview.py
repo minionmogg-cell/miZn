@@ -3,7 +3,7 @@ from PIL import Image, ImageDraw
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'src/main/resources/assets/mizunocraft/textures/gui/decor_workbench.png'
 PRE=ROOT/'preview/decor_workbench_screen.png'
-W,H=128,128
+W,H=270,232
 wood=(126,82,48); wood_hi=(174,123,73); wood_dark=(73,43,30); panel=(43,35,31); slot=(91,72,57); gold=(231,183,73); cream=(232,216,178); ink=(36,25,20); muted=(152,128,99)
 im=Image.new('RGBA',(W,H),wood_dark+(255,)); d=ImageDraw.Draw(im)
 # thick frame and inset dark panel
@@ -32,7 +32,8 @@ d.rectangle((177,136,234,151),fill=wood_dark+(255,),outline=wood_hi+(255,))
 d.rectangle((50,153,263,226),fill=(61,48,39,255),outline=wood+(255,))
 for yy in (157,175,193,211):
  for xx in range(54,252,18): d.rectangle((xx,yy,xx+15,yy+15),outline=(100,79,61,255))
-im.save(OUT)
+# Game texture is a compact square sprite; the screen restores the 270x232 aspect.
+im.resize((128,128),Image.Resampling.NEAREST).save(OUT)
 # annotated preview keeps all hit areas visible
 p=im.resize((270,232),Image.Resampling.NEAREST); pd=ImageDraw.Draw(p)
 pd.rectangle((63,76,236,132),outline=(255,80,60,255),width=3)
