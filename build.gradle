@@ -20,6 +20,10 @@ neoForge {
     mods {
         mizunocraft { sourceSet sourceSets.main }
     }
+    unitTest {
+        enable()
+        testedMod = mods.mizunocraft
+    }
 }
 
 // The original archive is a private input and is intentionally not copied into the distributable jar.
