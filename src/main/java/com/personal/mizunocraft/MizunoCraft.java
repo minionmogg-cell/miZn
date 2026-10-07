@@ -1790,6 +1790,8 @@ public final class MizunoCraft {
         ITEMS.register(bus);
         CREATIVE_TABS.register(bus);
         SeatEvents.register(bus);
+        ContentFrameRegistration.register(bus);
+        ContentFrameEvents.register();
         bus.addListener(MizunoCraft::logRegistrationSummary);
         bus.addListener(this::buildCreativeTabContents);
     }
@@ -3176,6 +3178,8 @@ public final class MizunoCraft {
                     ? new VineDrawerBlock(id, SHARED_BLOCK_PROPS)
                     : (FoliageIds.contains(id) || WallMountIds.contains(id))
                     ? new AttachmentModelShapeBlock(id, SHARED_BLOCK_PROPS)
+                    : ContentFrameIds.contains(id)
+                        ? new ContentFrameBlock(id, SHARED_BLOCK_PROPS)
                     : SmallDecorIds.isSmall(id)
                         ? new SmallModelShapeBlock(id, SHARED_BLOCK_PROPS)
                         : new ModelShapeBlock(id, SHARED_BLOCK_PROPS));

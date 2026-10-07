@@ -24,6 +24,15 @@ changed and no blockstate files changed. The corrected models are generated
 from `scripts/generate_rotation_blockstates.py`; the ID list is the captured
 baseline group, so CI regeneration does not forget the group after repair.
 
+Step 3a (glass displays): `hananacraft_glass_{1,2,3}_display` now register
+as `ContentFrameBlock`. A single server-owned `ItemStack` is saved in
+`ContentFrameBlockEntity` and sent through the normal block-entity update
+packet. Right-click inserts one item; empty-hand right-click extracts it.
+The client block-entity renderer uses a size specific to each glass model
+(`glass_2` is half-height). Breaking the block drops its content. No tick,
+display entity, or extra blockstate was added. Dedicated-server and visual
+verification await the one final Actions build and game check.
+
 Private personal NeoForge 1.21.1 mod. Build ONLY in private GitHub Actions;
 there is no local JDK. Workflow: `.github/workflows/build.yml`, repository
 `gantefermeow/MizunoCraft-private`, branch `main`. Code is under
