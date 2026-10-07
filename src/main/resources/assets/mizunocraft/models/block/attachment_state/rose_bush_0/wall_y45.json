@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/rose_bush_0","transform":{"matrix":[[0.3771236166,0.3771236166,-0.0,-0.0468292441],[0.0,0.0,0.5333333333,0.2333333333],[0.3771236166,-0.3771236166,0.0,0.7171572875]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/rose_bush_0","transform":{"matrix":[[0.7071067812,0.7071067812,-0.0,-0.551821337],[0.0,0.0,1.0,-0.0],[0.7071067812,-0.7071067812,0.0,0.4696699141]]},"render_type":"minecraft:cutout"}

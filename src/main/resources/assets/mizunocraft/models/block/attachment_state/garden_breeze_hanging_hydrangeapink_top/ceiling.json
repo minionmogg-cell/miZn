@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/garden_breeze_hanging_hydrangeapink_top","transform":{"matrix":[[0.4705882353,0.0,0.0,0.2610358186],[0.0,-0.4705882353,-0.0,0.7058823529],[0.0,0.0,-0.4705882353,0.7470763884]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/garden_breeze_hanging_hydrangeapink_top","transform":{"matrix":[[1.0,0.0,0.0,-0.0077988855],[0.0,-1.0,-0.0,0.375],[0.0,0.0,-1.0,1.0250373254]]},"render_type":"minecraft:cutout"}

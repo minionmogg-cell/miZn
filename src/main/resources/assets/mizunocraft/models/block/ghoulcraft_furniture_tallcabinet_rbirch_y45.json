@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/ghoulcraft_furniture_tallcabinet_rbirch","transform":{"matrix":[[0.4714045208,0.0,-0.4714045208,0.523570226],[0.0,0.6666666667,0.0,0.6666666667],[0.4714045208,0.0,0.4714045208,0.0050252532]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/ghoulcraft_furniture_tallcabinet_rbirch","transform":{"matrix":[[0.7071067812,0.0,-0.7071067812,0.5353553391],[0,1.0,0.0,1.0],[0.7071067812,0.0,0.7071067812,-0.2424621202]]},"render_type":"minecraft:cutout"}

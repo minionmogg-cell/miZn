@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/allium_0","transform":{"matrix":[[0.9411764706,0.0,0.0,0.0438235294],[0.0,-0.9411764706,-0.0,1.0],[0.0,0.0,-0.9411764706,0.9852941176]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/allium_0","transform":{"matrix":[[1.0,0.0,0.0,0.0153125],[0.0,-1.0,-0.0,1.0],[0.0,0.0,-1.0,1.015625]]},"render_type":"minecraft:cutout"}

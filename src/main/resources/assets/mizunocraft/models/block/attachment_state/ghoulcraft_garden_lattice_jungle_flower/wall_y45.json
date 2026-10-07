@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/ghoulcraft_garden_lattice_jungle_flower","transform":{"matrix":[[0.2924049219,0.2924049219,-0.0,0.1376920264],[0.0,0.0,0.4135230063,0.2796967651],[0.2924049219,-0.2924049219,0.0,0.4151901561]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/ghoulcraft_garden_lattice_jungle_flower","transform":{"matrix":[[0.7071067812,0.7071067812,-0.0,-0.3651009526],[0.0,0.0,1.0,-0.032747227],[0.7071067812,-0.7071067812,0.0,-0.4142135624]]},"render_type":"minecraft:cutout"}

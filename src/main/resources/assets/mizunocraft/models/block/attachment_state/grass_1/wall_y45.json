@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/grass_1","transform":{"matrix":[[0.7071067812,0.7071067812,-0.0,-0.2733980419],[0.0,0.0,1.0,0.0],[0.7071067812,-0.7071067812,0.0,0.3591844795]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/grass_1","transform":{"matrix":[[0.7071067812,0.7071067812,-0.0,0.035740204],[0.0,0.0,1.0,0.0],[0.7071067812,-0.7071067812,0.0,0.3591844795]]},"render_type":"minecraft:cutout"}

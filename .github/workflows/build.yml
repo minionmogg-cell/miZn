@@ -52,6 +52,7 @@ jobs:
           python3 scripts/check_texture_repairs.py
           python3 scripts/compare_shape_model_bounds.py
           python3 scripts/verify_attachment_geometry.py
+          python3 scripts/verify_attachment_dimensions.py
       - name: Build
         run: gradle --no-daemon build
       - name: Upload test results

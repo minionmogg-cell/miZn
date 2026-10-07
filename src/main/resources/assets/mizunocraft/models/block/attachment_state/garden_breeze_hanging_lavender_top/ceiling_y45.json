@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/garden_breeze_hanging_lavender_top","transform":{"matrix":[[0.3535533906,-0.0,0.3535533906,0.1504622344],[0.0,-0.5,-0.0,0.75],[0.3535533906,0.0,-0.3535533906,0.5060946875]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/garden_breeze_hanging_lavender_top","transform":{"matrix":[[0.7071067812,-0.0,0.7071067812,-0.1990755313],[0.0,-1.0,-0.0,0.5],[0.7071067812,0.0,-0.7071067812,0.4965643751]]},"render_type":"minecraft:cutout"}

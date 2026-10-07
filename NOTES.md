@@ -124,5 +124,22 @@ seat. Dismount uses the recorded approach position then `DismountHelper`.
 Outdoor pillow chairs (11) are included; removed ordinary outdoor chairs are not.
 `check_seats.py` validates all 1,040 yaw states and 1,144 locations.
 
-1.0.22 artifact: `build/v1.0.22/MizunoCraft-1.0.22.jar`. 1.0.23 artifact: `build/v1.0.23/MizunoCraft-1.0.23.jar`; Actions build green and
+1.0.22 artifact: `build/v1.0.22/MizunoCraft-1.0.22.jar`. 1.0.23 artifact: `build/v1.0.23/MizunoCraft-1.0.23.jar`;
+
+1.0.24 is the dimension/ceiling correction described below; its artifact path is `build/v1.0.24/MizunoCraft-1.0.24.jar`. Actions build green and
 JAR archive verified.
+
+
+## 1.0.24 dimension/ceiling correction
+
+The 1.0.22/1.0.23 attachment generator had a uniform scale step that forced
+oversized source models into one block. 1.0.24 removes that scale completely:
+root transforms translate and orient the original source vertices without
+changing their linear dimensions. `verify_attachment_dimensions.py` compares
+all 303 source models and all 7,272 generated states independently; it also
+checks floor anchors and that the source low-Y attachment end maps to the
+ceiling while the free end maps downward. Ceiling plants use a 180-degree X turn when their source grows upward; source
+models already authored as hanging use their native orientation. Furniture uses
+its normal orientation on the ceiling and only translates its top support face;
+source dimensions are preserved; selection and cached shape data use the same
+matrices.

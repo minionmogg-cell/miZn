@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/white_tulip_0","transform":{"matrix":[[0.6655122646,0.0,-0.6655122646,0.5],[0.0,0.9411764706,0.0,0.0],[0.6655122646,0.0,0.6655122646,-0.1655122646]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/white_tulip_0","transform":{"matrix":[[0.7071067812,0.0,-0.7071067812,0.5],[0,1.0,0.0,-0.0],[0.7071067812,0.0,0.7071067812,-0.2071067812]]},"render_type":"minecraft:cutout"}

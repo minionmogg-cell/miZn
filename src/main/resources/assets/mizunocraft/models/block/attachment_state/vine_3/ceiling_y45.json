@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/vine_3","transform":{"matrix":[[0.3901278793,0.3901278793,0.0,0.2683615717],[0.0,-0.0,0.5517241379,0.9124147405],[0.3901278793,-0.3901278793,-0.0,0.341510549]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/vine_3","transform":{"matrix":[[0.7071067812,0.7071067812,0.0,0.0801553487],[0.0,-0.0,1.0,0.8412517172],[0.7071067812,-0.7071067812,-0.0,0.2127378701]]},"render_type":"minecraft:cutout"}

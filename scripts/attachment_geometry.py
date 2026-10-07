@@ -48,28 +48,30 @@ def shape_box(points):
 def state_matrix(source, position, odd):
     all_points = [p for e in source['model']['elements'] for p in element_vertices(e)]
     native = rotation('x', source['floor_x'])
-    native_points = [[sum(native[i][j]*p[j] for j in range(3)) for i in range(3)] for p in all_points]
-    b = bounds(native_points); spans=[b[i+3]-b[i] for i in range(3)]
-    # Uniform scale preserves leaves, slopes and the furniture proportions.
-    limits = [16, 32 if source['kind']=='furniture' else 16, 16]
-    scale = min([1] + [limits[i]/spans[i] for i in range(3) if spans[i]])
-    center=[(b[i]+b[i+3])/2 for i in range(3)]
-    tilt = 0 if source['kind']=='furniture' else (-90 if position=='wall' else 180 if position=='ceiling' else 0)
-    turn = multiply(rotation('y', -45 if odd else 0), rotation('x', tilt))
-    linear = multiply(turn, native)
-    linear = [[v*scale for v in row] for row in linear]
-    # Start with floor geometry centred at (8, height/2, 8), then rotate about (8,8,8).
-    floor_delta=[8-center[0]*scale, -b[1]*scale, 8-center[2]*scale]
-    delta=[8+sum(turn[i][j]*(floor_delta[j]-8) for j in range(3)) for i in range(3)]
-    mat=[linear[i]+[delta[i]/16] for i in range(3)]
-    bb=bounds([apply(mat,p) for p in all_points]); shift=[0,0,0]
-    if position=='floor': shift[1]=-bb[1]
-    elif position=='ceiling': shift[1]=16-bb[4]
+    if position == 'wall' and source['kind'] != 'furniture':
+        attachment = multiply(rotation('x', -90), native)
+    elif position == 'ceiling' and source['kind'] != 'furniture':
+        # Plants that are placed on a ceiling must hang from their source
+        # attachment end. This is the only family that is inverted.
+        attachment = multiply(rotation('x', 180), native) if source.get('ceiling_flip', True) else native
     else:
-        shift[1]=(16-bb[1]-bb[4])/2
-        shift[2]=16-bb[5]  # rear support face, before cardinal yaw
-    for i in range(3): mat[i][3]+=shift[i]/16
-    return [[round(v,10) for v in row] for row in mat], [round(v,6) for v in shift], scale
+        # Furniture keeps its normal upright orientation on every support.
+        attachment = native
+    linear = multiply(rotation('y', -45 if odd else 0), attachment)
+    transformed = [[sum(linear[i][j] * p[j] for j in range(3)) for i in range(3)] for p in all_points]
+    raw = bounds(transformed)
+    target = [8, 8, 8]
+    if position == 'floor':
+        target[1] = -raw[1]
+    elif position == 'ceiling':
+        target[1] = 16 - raw[4]
+    else:
+        target[1] = (16 - raw[1] - raw[4]) / 2
+        target[2] = 16 - raw[5]
+    target[0] -= (raw[0] + raw[3]) / 2
+    if position != 'wall': target[2] -= (raw[2] + raw[5]) / 2
+    mat = [linear[i] + [target[i] / 16] for i in range(3)]
+    return [[round(v, 10) for v in row] for row in mat], [round(v, 6) for v in target], 1.0
 
 def variant_name(name, pos, odd):
     return (name if pos=='floor' else 'attachment_state/'+name+'/'+pos) + ('_y45' if odd else '')

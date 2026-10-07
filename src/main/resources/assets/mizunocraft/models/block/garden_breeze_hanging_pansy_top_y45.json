@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/garden_breeze_hanging_pansy_top","transform":{"matrix":[[0.3649583387,0.0,-0.3649583387,0.5264525583],[0.0,0.5161290323,0.0,0.2258064516],[0.3649583387,0.0,0.3649583387,0.1432191745]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/garden_breeze_hanging_pansy_top","transform":{"matrix":[[0.7071067812,0.0,-0.7071067812,0.5746893857],[0,1.0,0.0,0.4375],[0.7071067812,0.0,0.7071067812,-0.1834504147]]},"render_type":"minecraft:cutout"}

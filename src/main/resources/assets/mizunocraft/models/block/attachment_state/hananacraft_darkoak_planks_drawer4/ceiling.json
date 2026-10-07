@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/hananacraft_darkoak_planks_drawer4","transform":{"matrix":[[1.0,0.0,0.0,0.0],[0.0,0.0,1.0,0.0625],[0.0,-1.0,0.0,0.53125]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/hananacraft_darkoak_planks_drawer4","transform":{"matrix":[[1.0,0.0,0.0,0.0],[0,0.0,1.0,0.0625],[0.0,-1.0,0.0,0.53125]]},"render_type":"minecraft:cutout"}

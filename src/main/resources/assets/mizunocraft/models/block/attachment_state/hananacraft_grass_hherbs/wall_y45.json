@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/hananacraft_grass_hherbs","transform":{"matrix":[[0.3709412623,0.3709412623,-0.0,-0.0737997651],[0.0,0.0,0.5245901639,0.2450309077],[0.3709412623,-0.3709412623,0.0,0.7377978775]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/hananacraft_grass_hherbs","transform":{"matrix":[[0.7071067812,0.7071067812,-0.0,-0.6214484036],[0.0,0.0,1.0,0.0139651678],[0.7071067812,-0.7071067812,0.0,0.500177204]]},"render_type":"minecraft:cutout"}

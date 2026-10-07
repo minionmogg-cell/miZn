@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/garden_breeze_hanging_poppy_wall","transform":{"matrix":[[0.6153846154,0.0,0.0,0.1328404316],[0.0,0.0,0.6153846154,0.183699301],[0.0,-0.6153846154,0.0,0.9230769231]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/garden_breeze_hanging_poppy_wall","transform":{"matrix":[[1.0,0.0,0.0,-0.0966342986],[0.0,0.0,1.0,-0.0139886359],[0.0,-1.0,0.0,0.875]]},"render_type":"minecraft:cutout"}

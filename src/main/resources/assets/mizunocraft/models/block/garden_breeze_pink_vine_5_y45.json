@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/garden_breeze_pink_vine_5","transform":{"matrix":[[0.3535533906,0.0,-0.3535533906,0.7077084185],[0.0,0.5,0.0,0.0],[0.3535533906,0.0,0.3535533906,0.2922915815]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/garden_breeze_pink_vine_5","transform":{"matrix":[[0.7071067812,0.0,-0.7071067812,0.8457613986],[0,1.0,0.0,-0.0],[0.7071067812,0.0,0.7071067812,0.1255370199]]},"render_type":"minecraft:cutout"}

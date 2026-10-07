@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/garden_breeze_hanging_plant1_top","transform":{"matrix":[[0.3078560136,0.3078560136,-0.0,0.2518731061],[0.0,0.0,0.4353741497,0.2406111969],[0.3078560136,-0.3078560136,0.0,0.5189749788]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/garden_breeze_hanging_plant1_top","transform":{"matrix":[[0.7071067812,0.7071067812,-0.0,-0.1408155205],[0.0,0.0,1.0,-0.0957836571],[0.7071067812,-0.7071067812,0.0,-0.1048543456]]},"render_type":"minecraft:cutout"}

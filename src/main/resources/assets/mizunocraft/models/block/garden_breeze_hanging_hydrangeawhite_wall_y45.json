@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/garden_breeze_hanging_hydrangeawhite_wall","transform":{"matrix":[[0.3327561323,0.0,-0.3327561323,0.4714223842],[0.0,0.4705882353,0.0,0.2941176471],[0.3327561323,0.0,0.3327561323,0.1220036048]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/garden_breeze_hanging_hydrangeawhite_wall","transform":{"matrix":[[0.7071067812,0.0,-0.7071067812,0.3666626277],[0,1.0,0.0,0.625],[0.7071067812,0.0,0.7071067812,-0.4071022266]]},"render_type":"minecraft:cutout"}

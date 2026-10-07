@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/garden_breeze_hanging_daffodil_wall","transform":{"matrix":[[0.297729171,-0.0,0.297729171,0.1749505937],[0.0,-0.4210526316,-0.0,0.6315789474],[0.297729171,0.0,-0.297729171,0.4612726596]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/garden_breeze_hanging_daffodil_wall","transform":{"matrix":[[0.7071067812,-0.0,0.7071067812,-0.3446022266],[0.0,-1.0,-0.0,0.125],[0.7071067812,0.0,-0.7071067812,0.2838786656]]},"render_type":"minecraft:cutout"}

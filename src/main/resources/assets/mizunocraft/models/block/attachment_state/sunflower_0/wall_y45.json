@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/sunflower_0","transform":{"matrix":[[0.3829537402,0.3829537402,-0.0,-0.0450302607],[0.0,0.0,0.5415783731,0.2292108134],[0.3829537402,-0.3829537402,0.0,0.7127846949]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/sunflower_0","transform":{"matrix":[[0.7071067812,0.7071067812,-0.0,-0.5505679283],[0.0,0.0,1.0,-0.0],[0.7071067812,-0.7071067812,0.0,0.4696699141]]},"render_type":"minecraft:cutout"}

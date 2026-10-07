@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/garden_breeze_brown_mushroom_2","transform":{"matrix":[[0.4343426004,0.4343426004,-0.0,-0.0518438687],[0.0,0.0,0.6142531962,0.1787804754],[0.4343426004,-0.4343426004,0.0,0.4570717495]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/garden_breeze_brown_mushroom_2","transform":{"matrix":[[0.7071067812,0.7071067812,-0.0,-0.176368932],[0.0,0.0,1.0,-0.0229431878],[0.7071067812,-0.7071067812,0.0,0.1161165235]]},"render_type":"minecraft:cutout"}

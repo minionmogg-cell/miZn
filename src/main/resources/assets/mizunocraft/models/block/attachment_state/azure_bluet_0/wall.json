@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/azure_bluet_0","transform":{"matrix":[[0.8533333333,0.0,0.0,0.0733333333],[0.0,0.0,0.8533333333,0.0733333333],[0.0,-0.8533333333,0.0,0.96]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/azure_bluet_0","transform":{"matrix":[[1.0,0.0,0.0,0.0],[0.0,0.0,1.0,-0.0],[0.0,-1.0,0.0,0.953125]]},"render_type":"minecraft:cutout"}

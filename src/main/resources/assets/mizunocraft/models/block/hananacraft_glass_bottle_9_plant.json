@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/hananacraft_glass_bottle_9_plant","transform":{"matrix":[[1.0,0.0,0.0,-0.0229359783],[0.0,1.0,0.0,0.0],[0.0,0.0,1.0,0.0132926294]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/hananacraft_glass_bottle_9_plant","transform":{"matrix":[[1.0,0.0,0.0,-0.0229359783],[0,1.0,0.0,-0.0],[0.0,0.0,1.0,0.0132926294]]},"render_type":"minecraft:cutout"}

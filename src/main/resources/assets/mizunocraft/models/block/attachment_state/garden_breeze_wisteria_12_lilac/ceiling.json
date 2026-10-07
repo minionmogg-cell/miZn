@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/garden_breeze_wisteria_12_lilac","transform":{"matrix":[[0.4826489545,0.0,0.0,0.0301655597],[0.0,-0.4826489545,-0.0,1.1206622386],[0.0,0.0,-0.4826489545,0.7508067141]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/garden_breeze_wisteria_12_lilac","transform":{"matrix":[[1.0,0.0,0.0,-0.4734496178],[0.0,-1.0,-0.0,1.25],[0.0,0.0,-1.0,1.0196462393]]},"render_type":"minecraft:cutout"}

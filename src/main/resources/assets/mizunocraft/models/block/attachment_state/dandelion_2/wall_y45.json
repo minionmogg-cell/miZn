@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/dandelion_2","transform":{"matrix":[[0.7071067812,0.7071067812,-0.0,-0.7153397802],[0.0,0.0,1.0,-0.1484375],[0.7071067812,-0.7071067812,0.0,1.1731354401]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/dandelion_2","transform":{"matrix":[[0.7071067812,0.7071067812,-0.0,-0.4642477989],[0.0,0.0,1.0,-0.1484375],[0.7071067812,-0.7071067812,0.0,1.1731354401]]},"render_type":"minecraft:cutout"}

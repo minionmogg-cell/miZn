@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/hananacraft_drawer2","transform":{"matrix":[[0.7071067812,0.7071067812,-0.0,0.1243495225],[0.0,0.0,1.0,-0.0625],[0.7071067812,-0.7071067812,0.0,0.1685436963]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/hananacraft_drawer2","transform":{"matrix":[[0.7071067812,0.7071067812,-0.0,0.1243495225],[0,0.0,1.0,-0.0625],[0.7071067812,-0.7071067812,0.0,0.1685436963]]},"render_type":"minecraft:cutout"}

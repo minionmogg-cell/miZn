@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/fern_0_top","transform":{"matrix":[[0.3535533906,0.3535533906,-0.0,-0.0303300859],[0.0,0.0,0.5,0.25],[0.3535533906,-0.3535533906,0.0,0.6376077746]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/fern_0_top","transform":{"matrix":[[0.7071067812,0.7071067812,-0.0,-0.4899494937],[0.0,0.0,1.0,0.0],[0.7071067812,-0.7071067812,0.0,0.2752155493]]},"render_type":"minecraft:cutout"}

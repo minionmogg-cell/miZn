@@ -1,1 +1,1 @@
-{"parent":"mizunocraft:block/attachment_source/cornflower_0_wall","transform":{"matrix":[[0.3802927227,-0.0,0.3802927227,0.0888084936],[0.0,-0.5378151261,-0.0,0.9075630252],[0.3802927227,0.0,-0.3802927227,0.5308987837]]},"render_type":"minecraft:cutout"}
+{"parent":"mizunocraft:block/attachment_source/cornflower_0_wall","transform":{"matrix":[[0.7071067812,-0.0,0.7071067812,-0.2071067812],[0.0,-1.0,-0.0,0.828125],[0.7071067812,0.0,-0.7071067812,0.5]]},"render_type":"minecraft:cutout"}
