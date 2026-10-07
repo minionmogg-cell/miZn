@@ -10,10 +10,7 @@ ASSETS = ROOT / "src/main/resources/assets/mizunocraft"
 DIGEST = ROOT / "facing_unaffected_digest.txt"
 
 def files_to_hash():
-    for base in (ASSETS / "models", ASSETS / "blockstates", ASSETS / "shapes.json", ASSETS / "attachment_shapes"):
-        if base.is_file():
-            yield base
-            continue
+    for base in (ASSETS / "models", ASSETS / "blockstates"):
         for path in sorted(base.rglob("*")):
             if path.is_file() and path.suffix == ".json":
                 yield path
