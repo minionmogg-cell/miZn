@@ -16,7 +16,7 @@ def classify(n):
   return 'foliage' if REPAIRED[n]=='plant' else 'solid'
  m=model(n); es=m.get('elements',[]); ys=[v for e in es for v in (e.get('from',[0,0,0])[1],e.get('to',[0,0,0])[1]) if e.get('from') and e.get('to')]; span=max(ys)-min(ys) if ys else 99
  isfol=bool(fol.search(n)) and not exclude.search(n) and 'flower_pot' not in n
- if n=='oak_leaves_0' or forced.search(n) or 'awning' in n:return 'solid'
+ if n=='oak_leaves_0' or n=='mushroom_stew_0' or forced.search(n) or 'awning' in n:return 'solid'
  if isfol or re.search(r'(vine|hanging|wisteria)',n,re.I):return 'foliage'
  return 'flat' if span<=2 else 'solid'
 sets={k:sorted(n for n in ids if classify(n)==k) for k in ('foliage','flat')}

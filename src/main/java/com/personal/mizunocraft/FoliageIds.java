@@ -172,7 +172,6 @@ final class FoliageIds {
             case "jungle_sapling_3" -> true;
             case "jungle_sapling_4" -> true;
             case "lily_of_the_valley_0" -> true;
-            case "mushroom_stew_0" -> true;
             case "oak_leaves_1" -> true;
             case "oak_leaves_2" -> true;
             case "oak_leaves_2a" -> true;
