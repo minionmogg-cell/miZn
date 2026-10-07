@@ -12,7 +12,7 @@ ASSETS = ROOT / 'src/main/resources/assets/mizunocraft'
 SOURCE = ROOT / 'src/main/java/com/personal/mizunocraft'
 OUTPUT = ASSETS / 'shapes.json'
 REPORT = ROOT / 'shape_report.txt'
-REGISTRATION = re.compile(r'(?:BLOCKS\.register|registerBlock)\("([^"]+)", \(\) -> new (SmallModelShapeBlock|ModelShapeBlock|ContentFrameBlock|VineDrawerBlock|AttachmentGeometryBlock|DecorWorkbenchBlock)\(')
+REGISTRATION = re.compile(r'(?:BLOCKS\.register|registerBlock)\("([^"]+)", \(\) -> new (SmallModelShapeBlock|ModelShapeBlock|ContentFrameBlock|VineDrawerBlock|AttachmentGeometryBlock|DecorWorkbenchBlock|LitModelShapeBlock)\(')
 EPSILON = 0.125  # pixels; gives flat model elements a selectable surface
 MAX_BOXES = 12
 
@@ -128,7 +128,7 @@ def main():
     for block_id, block_class in registrations:
         if block_id in repaired_ids:
             continue  # Repaired attachments have independent per-state vertex data.
-        if block_class not in ('ModelShapeBlock', 'SmallModelShapeBlock', 'ContentFrameBlock', 'VineDrawerBlock', 'AttachmentGeometryBlock', 'DecorWorkbenchBlock'):
+        if block_class not in ('ModelShapeBlock', 'SmallModelShapeBlock', 'ContentFrameBlock', 'VineDrawerBlock', 'AttachmentGeometryBlock', 'DecorWorkbenchBlock', 'LitModelShapeBlock'):
             continue  # Do not change foliage, including leaves.
         elements, parent = model_elements(block_id)
         if elements:

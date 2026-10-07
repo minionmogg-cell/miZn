@@ -10,7 +10,7 @@ root = Path(__file__).resolve().parents[1]
 assets = root / 'src/main/resources/assets/mizunocraft'
 source = '\n'.join(p.read_text() for p in (root / 'src/main/java/com/personal/mizunocraft').glob('*.java'))
 imported_ids = (assets / 'imported_ids.txt').read_text().splitlines()
-shape_ids_pending = {'decor_workbench'} | set(re.findall(r'new (?:Small)?(?:ModelShapeBlock|VineDrawerBlock|AttachmentGeometryBlock|DecorWorkbenchBlock)\("([^"]+)"', source)) | set(imported_ids)
+shape_ids_pending = {'decor_workbench'} | set(re.findall(r'new (?:Small)?(?:ModelShapeBlock|VineDrawerBlock|AttachmentGeometryBlock|DecorWorkbenchBlock|LitModelShapeBlock)\("([^"]+)"', source)) | set(imported_ids)
 foliage_ids = set(re.findall(r'case "([^"]+)" -> true;', (root / 'src/main/java/com/personal/mizunocraft/FoliageIds.java').read_text()))
 attachment_ids = REPAIRED | foliage_ids | set(re.findall(r'case "([^"]+)" -> true;', (root / 'src/main/java/com/personal/mizunocraft/WallMountIds.java').read_text()))
 block_ids = re.findall(r'(?:BLOCKS\.register|registerBlock)\("([^"]+)"', source) + imported_ids
@@ -150,7 +150,7 @@ tag_ids = {value.split(':', 1)[1] for value in tag['values']}
 if leaves != tag_ids:
     errors.append('Leaf block registrations and Minecraft leaves tag differ')
 
-shape_ids = {'decor_workbench'} | set(re.findall(r'new (?:Small)?(?:ModelShapeBlock|ContentFrameBlock|VineDrawerBlock|AttachmentGeometryBlock|DecorWorkbenchBlock)\("([^"]+)"', source)) | set(imported_ids)
+shape_ids = {'decor_workbench'} | set(re.findall(r'new (?:Small)?(?:ModelShapeBlock|ContentFrameBlock|VineDrawerBlock|AttachmentGeometryBlock|DecorWorkbenchBlock|LitModelShapeBlock)\("([^"]+)"', source)) | set(imported_ids)
 shape_data = json.loads((assets / 'shapes.json').read_text())
 if shape_ids - REPAIRED != set(shape_data):
     errors.append('Generated shapes and shaped block registrations differ')
