@@ -10,13 +10,12 @@ ASSETS = ROOT / "src/main/resources/assets/mizunocraft"
 DIGEST = ROOT / "facing_unaffected_digest.txt"
 
 def files_to_hash():
-    for base in (ASSETS / "models", ASSETS / "blockstates", ROOT / "src/main/java/com/personal/mizunocraft"):
+    for base in (ASSETS / "models", ASSETS / "blockstates", ASSETS / "shapes.json", ASSETS / "attachment_shapes"):
+        if base.is_file():
+            yield base
+            continue
         for path in sorted(base.rglob("*")):
-            if path.is_file() and path.suffix in {".json", ".java"}:
-                # Placement code is intentionally changed in these common classes.
-                if path.name in {"ModelShapeBlock.java", "AttachmentGeometryBlock.java", "VineDrawerBlock.java",
-                                 "AttachmentModelShapeBlock.java"}:
-                    continue
+            if path.is_file() and path.suffix == ".json":
                 yield path
 
 def digest():
