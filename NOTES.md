@@ -194,6 +194,11 @@ the display tag, glass bounds and an SHA-256 digest for untouched models,
 blockstates, forms and Java sources. Actions and the 1.1.1 artifact are still
 pending.
 
+The yaw audit digest explicitly excludes the two intentional 1.1.1 model
+repairs (`hananacraft_glass_3_display` and
+`hananacraft_orange_wool_2_tablecloth`) through `yaw_intentional_ids.json`;
+all other yaw models and blockstates remain SHA-256 protected.
+
 ## 1.0.25 seat registration and startup check
 
 The 1.0.24 client crash was caused by the seat `ENTITY_TYPE` DeferredRegister

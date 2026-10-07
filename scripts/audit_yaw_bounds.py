@@ -11,6 +11,7 @@ MODELS = ASSETS / 'models/block'
 STATES = ASSETS / 'blockstates'
 BASELINE = ROOT / 'yaw_unaffected_digest.txt'
 FIXED_IDS = set(json.loads((ROOT / 'yaw_overflow_ids.json').read_text()))
+FIXED_IDS.update(json.loads((ROOT / 'yaw_intentional_ids.json').read_text()))
 
 def bad_coordinates(model):
     return any(not -16 <= value <= 32
