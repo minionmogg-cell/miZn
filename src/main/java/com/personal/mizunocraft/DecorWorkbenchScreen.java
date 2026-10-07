@@ -30,7 +30,7 @@ public final class DecorWorkbenchScreen extends AbstractContainerScreen<DecorWor
         for (int i=0;i<cats.length;i++) {
             final String cat=cats[i];
             addRenderableWidget(new Button(leftPos+8+(i%5)*51,topPos+27+(i/5)*25,50,24,
-                    Component.translatable("category.mizunocraft."+cat), b -> {category=cat;row=0;refresh();}, Button.DEFAULT_NARRATION) {
+                    Component.translatable("category.mizunocraft."+cat), b -> {category=cat;row=0;refresh();}, supplier -> supplier.get()) {
                 @Override protected void renderWidget(GuiGraphics g, int mx, int my, float partial) {
                     boolean active = category.equals(cat);
                     g.fill(getX(),getY(),getX()+width,getY()+height,active?0xff996a3d:0xff65452f);
