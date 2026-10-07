@@ -12,7 +12,8 @@ class AttachmentShapesTest {
         net.minecraft.SharedConstants.tryDetectVersion();
         net.minecraft.server.Bootstrap.bootStrap();
         for (String id : new String[] {"vine_0", "hananacraft_cabinet3"}) {
-            var block = new AttachmentGeometryBlock(id, net.minecraft.world.level.block.state.BlockBehaviour.Properties.of());
+            var block = (AttachmentGeometryBlock) net.minecraft.core.registries.BuiltInRegistries.BLOCK.get(
+                    net.minecraft.resources.ResourceLocation.fromNamespaceAndPath(MizunoCraft.MODID, id));
             assertEquals(24, block.getStateDefinition().getPossibleStates().size());
             for (var state : block.getStateDefinition().getPossibleStates()) {
                 var selection = block.getShape(state, null, net.minecraft.core.BlockPos.ZERO,

@@ -39,5 +39,5 @@ dependencies {
 test {
     useJUnitPlatform()
     maxHeapSize = '2G'
-    testLogging { events 'passed', 'failed'; showStandardStreams = true }
+    testLogging { events 'passed', 'failed'; showStandardStreams = true; exceptionFormat = 'full' }
 }

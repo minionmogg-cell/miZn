@@ -51,7 +51,10 @@ needed. Tall cabinets can extend to two block heights.
 `AttachmentShapes.java` loads per-model data from `attachment_shapes/<id>.json`
 on demand and caches by model ID + position×8+yaw. It transforms actual element
 vertices BEFORE computing their axis-aligned envelopes: no double AABB rotation,
-no dropping all but the first twelve elements. Zero/thin selection surfaces
+no dropping all but the first twelve elements. Complex plants are grouped
+spatially into at most 24 bounding boxes per state to bound voxel-grid memory.
+Every source element remains inside the selectable envelope and external bounds
+are unchanged; small internal gaps may be bridged. Zero/thin selection surfaces
 get a 0.125px thickness; maximum bound padding is 0.0625px. Vanilla VoxelShape
 uses axis-aligned boxes; a slanted element's envelope is an approximation of its
 surface, not an oriented physical box. No block entity or scheduled tick is
