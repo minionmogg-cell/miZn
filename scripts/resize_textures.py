@@ -18,6 +18,7 @@ def size(path):
     return struct.unpack('>II', header[16:24])
 
 def resize_png(path):
+    if path.parent.name == 'gui': return None
     width, height = size(path)
     if path.stem in {'ghoulcraft_furniture_fireplace_dark_1', 'ghoulcraft_furniture_fp_brown_1', 'ghoulcraft_furniture_fp_white_p_1'} and (width, height) == (256, 4096):
         return None  # Recovered 256px atlas tiles, sixteen lossless animation frames.
@@ -68,6 +69,7 @@ def main():
     valid = {(side, side) for side in ALLOWED_SIZES}
     valid.update((128, 128 * frames) for frames in (2, 4, 8, 16))
     valid.add((256, 4096))
+    valid.add((270, 232))
     if any((w, h) not in valid for w, h in dimensions):
         raise SystemExit('Every ordinary texture must be square power-of-two; animated strips may be 128x256/512/1024/2048')
     if area > 4096 * 4096 // 2:

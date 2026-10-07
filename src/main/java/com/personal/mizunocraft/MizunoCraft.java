@@ -3192,7 +3192,7 @@ public final class MizunoCraft {
                     : (ContentFrameIds.contains(id) || ContentFrameIds.bed(id))
                         ? new ContentFrameBlock(id, SHARED_BLOCK_PROPS)
                     : id.matches(".*(lantern|lamp|lights|fireplace|torch|candle).*")
-                        ? new LitModelShapeBlock(id, SHARED_BLOCK_PROPS)
+                        ? new LitModelShapeBlock(id, litProperties())
                     : SmallDecorIds.isSmall(id)
                         ? new SmallModelShapeBlock(id, SHARED_BLOCK_PROPS)
                         : new ModelShapeBlock(id, SHARED_BLOCK_PROPS));
@@ -3216,6 +3216,12 @@ public final class MizunoCraft {
         registerTab(category, () -> CreativeModeTab.builder()
                 .title(Component.translatable("itemGroup.mizunocraft." + category))
                 .icon(icon).build());
+    }
+
+    private static BlockBehaviour.Properties litProperties() {
+        return BlockBehaviour.Properties.of().noOcclusion()
+                .isSuffocating((state, level, pos) -> false)
+                .isViewBlocking((state, level, pos) -> false);
     }
 
     private void registerImportedTab(String pack, String title) {

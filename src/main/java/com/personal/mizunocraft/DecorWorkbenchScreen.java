@@ -74,7 +74,7 @@ public final class DecorWorkbenchScreen extends AbstractContainerScreen<DecorWor
         return super.isHovering(x,y,w,h,mx,my);
     }
     @Override protected void renderBg(GuiGraphics g,float partial,int mx,int my) {
-        g.blit(GUI, leftPos, topPos, 0, 0, imageWidth, imageHeight, 128, 128);
+        g.blit(GUI, leftPos, topPos, 0, 0, imageWidth, imageHeight, imageWidth, imageHeight);
         for(var slot:menu.slots) g.fill(leftPos+slot.x-1,topPos+slot.y-1,leftPos+slot.x+17,topPos+slot.y+17,0xff4d3d32);
         for(int i=0;i<14;i++) {
             int index=row*7+i;if(index>=filtered.size())break;

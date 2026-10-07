@@ -33,7 +33,7 @@ d.rectangle((50,153,263,226),fill=(61,48,39,255),outline=wood+(255,))
 for yy in (157,175,193,211):
  for xx in range(54,252,18): d.rectangle((xx,yy,xx+15,yy+15),outline=(100,79,61,255))
 # Game texture is a compact square sprite; the screen restores the 270x232 aspect.
-im.resize((128,128),Image.Resampling.NEAREST).save(OUT)
+im.save(OUT)
 # annotated preview keeps all hit areas visible
 p=im.resize((270,232),Image.Resampling.NEAREST); pd=ImageDraw.Draw(p)
 pd.rectangle((63,76,236,132),outline=(255,80,60,255),width=3)
