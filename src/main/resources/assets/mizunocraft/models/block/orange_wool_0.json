@@ -3,7 +3,7 @@
   "parent": "mizunocraft:block/template_wool_0",
   "textures": {
     "sheep": "mizunocraft:block/sheep_0",
-    "wool": "block/orange_wool"
+    "wool": "mizunocraft:block/orange_wool"
   },
   "render_type": "minecraft:cutout"
 }

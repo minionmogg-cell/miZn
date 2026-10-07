@@ -4454,5 +4454,7 @@
   "block.mizunocraft.hananacraft_leather_boots_2_shoes": "Leather Boots  2 Shoes",
   "item.mizunocraft.hananacraft_leather_boots_2_shoes": "Leather Boots  2 Shoes",
   "block.mizunocraft.hananacraft_leather_boots_3_shoes": "Leather Boots  3 Shoes",
-  "item.mizunocraft.hananacraft_leather_boots_3_shoes": "Leather Boots  3 Shoes"
+  "item.mizunocraft.hananacraft_leather_boots_3_shoes": "Leather Boots  3 Shoes",
+  "block.mizunocraft.decor_workbench": "Decoration Workbench",
+  "block.mizunocraft.decor_workbench.help": "Choose a material and block in the decoration menu"
 }

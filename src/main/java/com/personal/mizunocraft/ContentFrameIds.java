@@ -19,5 +19,7 @@ final class ContentFrameIds {
                 || id.startsWith("ghoulcraft_furniture_logbed_");
     }
 
-    static boolean contains(String id) { return display(id) || tablecloth(id) || bed(id); }
+    /** Content holders are limited to displays and tablecloths. Bed frames use
+     * the 1.0.9 BlockDisplay item path and must never allocate a frame BE. */
+    static boolean contains(String id) { return display(id) || tablecloth(id); }
 }
