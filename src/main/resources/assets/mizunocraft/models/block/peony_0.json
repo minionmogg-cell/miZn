@@ -1,9 +1,1 @@
-{
-  "parent": "mizunocraft:block/template_flower_double_0",
-  "textures": {
-    "bottom": "block/peony_bottom",
-    "top": "block/peony_top",
-    "flower_pot": "mizunocraft:block/flower_pot_l_0"
-  },
-  "render_type": "minecraft:cutout"
-}
+{"parent":"mizunocraft:block/attachment_source/peony_0","transform":{"matrix":[[0.5333333333,0.0,0.0,0.2266666667],[0.0,0.5333333333,0.0,0.0],[0.0,0.0,0.5333333333,0.2333333333]]},"render_type":"minecraft:cutout"}

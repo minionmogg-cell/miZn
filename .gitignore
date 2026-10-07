@@ -6,3 +6,5 @@ run/
 *.iws
 *.iml
 latest.log
+
+__pycache__/

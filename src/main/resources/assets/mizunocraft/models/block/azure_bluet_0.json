@@ -1,9 +1,1 @@
-{
-  "parent": "mizunocraft:block/template_flower_0",
-  "textures": {
-    "flower_pot": "mizunocraft:block/flower_pot_2a",
-    "flower": "mizunocraft:block/azure_bluet_0",
-    "flower_01": "mizunocraft:block/azure_bluet_0_01"
-  },
-  "render_type": "minecraft:cutout"
-}
+{"parent":"mizunocraft:block/attachment_source/azure_bluet_0","transform":{"matrix":[[0.8533333333,0.0,0.0,0.0733333333],[0.0,0.8533333333,0.0,0.04],[0.0,0.0,0.8533333333,0.0733333333]]},"render_type":"minecraft:cutout"}

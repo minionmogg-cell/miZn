@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 import json,re
+from attachment_geometry import scoped_ids
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]; assets=root/'src/main/resources/assets/mizunocraft';
 names=set(re.findall(r'case "([^"]+)" -> true;', (root/'src/main/java/com/personal/mizunocraft/VineDrawerIds.java').read_text()))
-for name in sorted(names):
+for name in sorted(names - scoped_ids()):
  # The diagonal copy is generated deterministically afterwards. Rewriting it
  # here would make the CI generated-source check non-idempotent.
  for suffix in ('',):
@@ -29,4 +30,4 @@ for name in sorted(names):
    if 'rotation' in e and 'origin' in e['rotation']:
     e['rotation']['origin']=[round(target[i]+(e['rotation']['origin'][i]-center[i])*scale[i],4) for i in range(3)]
   p.write_text(json.dumps(m,separators=(',',':'))+'\n')
-print(f'Normalized {len(names)} vine/drawer IDs')
+print(f'Normalized {len(names - scoped_ids())} legacy vine/drawer IDs; repaired attachments use root transforms')

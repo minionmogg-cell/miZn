@@ -40,7 +40,15 @@ public final class RotationKeyItem extends Item {
         if (!(context.getLevel() instanceof ServerLevel level)) return InteractionResult.SUCCESS;
 
         BlockState rotated;
-        if (state.getBlock() instanceof VineDrawerBlock && player.isShiftKeyDown()) {
+        if (state.getBlock() instanceof AttachmentGeometryBlock) {
+            if (player.isShiftKeyDown()) {
+                var current = state.getValue(AttachmentModelShapeBlock.ATTACHMENT);
+                var values = AttachmentModelShapeBlock.Attachment.values();
+                rotated = state.setValue(AttachmentModelShapeBlock.ATTACHMENT, values[(current.ordinal() + 1) % 3]);
+            } else {
+                rotated = state.setValue(ModelShapeBlock.YAW, (state.getValue(ModelShapeBlock.YAW) + 1) & 7);
+            }
+        } else if (state.getBlock() instanceof VineDrawerBlock && player.isShiftKeyDown()) {
             AttachmentModelShapeBlock.Attachment[] values = AttachmentModelShapeBlock.Attachment.values();
             AttachmentModelShapeBlock.Attachment current = state.getValue(AttachmentModelShapeBlock.ATTACHMENT);
             rotated = state.setValue(AttachmentModelShapeBlock.ATTACHMENT, values[(current.ordinal() + 1) % values.length]);

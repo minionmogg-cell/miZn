@@ -1,8 +1,1 @@
-{
-  "parent": "mizunocraft:block/template_flower_0_wall",
-  "textures": {
-    "flower": "mizunocraft:block/oxeye_daisy_0",
-    "flower_01": "mizunocraft:block/oxeye_daisy_0_01"
-  },
-  "render_type": "minecraft:cutout"
-}
+{"parent":"mizunocraft:block/attachment_source/oxeye_daisy_0_wall","transform":{"matrix":[[0.5378151261,0.0,0.0,0.231092437],[0.0,0.5378151261,0.0,0.0924369748],[0.0,0.0,0.5378151261,0.187394958]]},"render_type":"minecraft:cutout"}

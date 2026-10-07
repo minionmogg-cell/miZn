@@ -2,7 +2,7 @@ plugins {
     id 'net.neoforged.moddev' version '2.0.107'
 }
 
-version = '1.0.21'
+version = '1.0.22'
 group = 'com.personal.mizunocraft'
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
@@ -25,4 +25,15 @@ neoForge {
 // The original archive is a private input and is intentionally not copied into the distributable jar.
 jar {
     manifest { attributes('Implementation-Title': 'MizunoCraft', 'Implementation-Version': project.version) }
+}
+
+// Geometry verification runs in private Actions against real Minecraft VoxelShapes.
+dependencies {
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+test {
+    useJUnitPlatform()
+    maxHeapSize = '2G'
+    testLogging { events 'passed', 'failed'; showStandardStreams = true }
 }

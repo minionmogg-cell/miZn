@@ -3,6 +3,10 @@ final class FoliageIds {
     private FoliageIds() {}
     static boolean contains(String id) {
         return switch (id) {
+            case "allium_0" -> true;
+            case "azure_bluet_0" -> true;
+            case "azure_bluet_0_top" -> true;
+            case "azure_bluet_0_wall" -> true;
             case "birch_leaves_0" -> true;
             case "birch_leaves_1" -> true;
             case "birch_leaves_2" -> true;
@@ -16,6 +20,18 @@ final class FoliageIds {
             case "birch_sapling_6" -> true;
             case "birch_sapling_7" -> true;
             case "birch_sapling_8" -> true;
+            case "blue_orchid_0" -> true;
+            case "blue_orchid_0_top" -> true;
+            case "blue_orchid_0_wall" -> true;
+            case "blue_orchid_1" -> true;
+            case "cornflower_0" -> true;
+            case "cornflower_0_top" -> true;
+            case "cornflower_0_wall" -> true;
+            case "dandelion_0" -> true;
+            case "dandelion_0_top" -> true;
+            case "dandelion_0_wall" -> true;
+            case "dandelion_1" -> true;
+            case "dandelion_2" -> true;
             case "fern_0" -> true;
             case "fern_0_top" -> true;
             case "fern_0_wall" -> true;
@@ -23,6 +39,10 @@ final class FoliageIds {
             case "fern_2" -> true;
             case "fern_3" -> true;
             case "fern_4" -> true;
+            case "flower_pot_0" -> true;
+            case "flower_pot_0a" -> true;
+            case "flower_pot_0b" -> true;
+            case "flower_pot_1" -> true;
             case "garden_breeze_brown_mushroom_1" -> true;
             case "garden_breeze_brown_mushroom_2" -> true;
             case "garden_breeze_brown_mushroom_3" -> true;
@@ -151,6 +171,7 @@ final class FoliageIds {
             case "jungle_sapling_2" -> true;
             case "jungle_sapling_3" -> true;
             case "jungle_sapling_4" -> true;
+            case "lily_of_the_valley_0" -> true;
             case "mushroom_stew_0" -> true;
             case "oak_leaves_1" -> true;
             case "oak_leaves_2" -> true;
@@ -173,6 +194,26 @@ final class FoliageIds {
             case "oak_sapling_7" -> true;
             case "oak_sapling_8" -> true;
             case "oak_sapling_9" -> true;
+            case "orange_tulip_0" -> true;
+            case "orange_tulip_0_wall" -> true;
+            case "orange_tulip_0a" -> true;
+            case "orange_tulip_0a_wall" -> true;
+            case "oxeye_daisy_0" -> true;
+            case "oxeye_daisy_0_top" -> true;
+            case "oxeye_daisy_0_wall" -> true;
+            case "peony_0" -> true;
+            case "pink_tulip_0" -> true;
+            case "pink_tulip_0_wall" -> true;
+            case "pink_tulip_0a" -> true;
+            case "pink_tulip_0a_wall" -> true;
+            case "poppy_0" -> true;
+            case "poppy_0_top" -> true;
+            case "poppy_0_wall" -> true;
+            case "red_tulip_0" -> true;
+            case "red_tulip_0_wall" -> true;
+            case "red_tulip_0a" -> true;
+            case "red_tulip_0a_wall" -> true;
+            case "rose_bush_0" -> true;
             case "spruce_leaves_0" -> true;
             case "spruce_leaves_1" -> true;
             case "spruce_leaves_1a" -> true;
@@ -183,12 +224,17 @@ final class FoliageIds {
             case "spruce_leaves_3a" -> true;
             case "spruce_sapling_0" -> true;
             case "spruce_sapling_1" -> true;
+            case "sunflower_0" -> true;
             case "vine_0" -> true;
             case "vine_1" -> true;
             case "vine_2" -> true;
             case "vine_3" -> true;
             case "vine_4" -> true;
             case "vine_5" -> true;
+            case "white_tulip_0" -> true;
+            case "white_tulip_0_wall" -> true;
+            case "white_tulip_0a" -> true;
+            case "white_tulip_0a_wall" -> true;
             default -> false;
         };
     }

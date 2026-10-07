@@ -3,6 +3,7 @@ import json
 import re
 from pathlib import Path
 from small_decor import is_small
+from attachment_geometry import scoped_ids, rotation
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / 'src/main/resources/assets/mizunocraft'
@@ -71,7 +72,11 @@ def diagonal_element(element):
     return part
 
 
+TEXTURE_REPAIRS = set(json.loads((ASSETS / 'texture_repair_ids.json').read_text()))
+
 for block_id in IDS:
+    if block_id in scoped_ids():
+        continue
     path = ASSETS / 'blockstates' / f'{block_id}.json'
     model_path = ASSETS / 'models/block' / f'{block_id}.json'
     model = json.loads(model_path.read_text())
@@ -90,6 +95,12 @@ for block_id in IDS:
         # retained so both files resolve, even where a 45-degree JSON rewrite
         # cannot represent the inherited geometry.
         pass
+    if block_id in TEXTURE_REPAIRS:
+        # Transform the entire original model, preserving face UVs and every X/Z slope.
+        r = rotation('y', -45)
+        matrix = [r[i] + [.5 - sum(r[i][j] * .5 for j in range(3))] for i in range(3)]
+        diagonal = {'parent': f'mizunocraft:block/{block_id}',
+                    'transform': {'matrix': matrix}, 'render_type': 'minecraft:cutout'}
     diagonal_path = model_path.with_name(f'{block_id}_y45.json')
     diagonal_path.write_text(json.dumps(diagonal, separators=(',', ':')) + '\n')
     variants = {}

@@ -1,0 +1,255 @@
+{
+  "ghoulcraft_furniture_fireplace_dark_plain": {
+    "original_elements": 496,
+    "elements": 31,
+    "original_frame": 1024,
+    "frame": 256,
+    "frames": 16,
+    "resampled": false,
+    "frames_pixel_sha256": [
+      "4231b2b6c0a2c78b04bbbd479a0389ca703557a8f319ebb9589a2e2f4c617380",
+      "364281cfc2aece21a758a67916ee5932a01e6e9b7c7a7d977ce6720af6bb3a5d",
+      "97f68610650390e3881a71d7c16bb015913afb997c72681929e03fe8130fea88",
+      "dcaca6a1fa8d82855f97bdf1c30a65e059c698b452324f79a5a8136ac4a42e34",
+      "d835bea894f3acbbcae941fd8646add5d8da7b5b76c70f0c25cd7b502603c944",
+      "8b30ec441cab6c0538156956a607fee8e571d7c82aed6e6ed99d572ecaa4eb11",
+      "149fa86b162ee3eb4dd7e84eac9c538a88854e2cbb30e3fb94e2a8f70ed37305",
+      "a8383ab8693287e5a4eec4628ffd5253b9e6e1dd96f676412c07729fc5aaa033",
+      "f16d030e288a2a4deda7636cf51e54037e475c64dbd0341d1ba457bb9eca7a73",
+      "0cd74df451d37df4ada038218fcc15a3747e2bbd88585a66f32355336e5bdea0",
+      "679fbd73d5cc7d2121a3abc279f566d9b6b204955b30c132eeb605b4a14c6a4e",
+      "0fda8bb032bfc46e84dda18b48e4bc659fe3bd19a041e8cd8f2af21111e9c5f1",
+      "ec35bc06ec7c499f71701672a33444fab38c807b47c320b17f896ee578c9577f",
+      "2b18793ef5b45f471a7260602b92c971eb26cd7442ea200368dc292fea43407f",
+      "5de4a077856efa083be965b25674f0bf0a11829fba87ca94b2ab60a1cb4e7566",
+      "36d7735586b41b55847ed5e347d32c86b5cd4d3802fe1726b88bce12fad682f6"
+    ],
+    "png_sha256": "4d131e92ae864ad9ad657b5e7e276d1d97951c4f2316c4fdb38dad1d75bddf68"
+  },
+  "ghoulcraft_furniture_fp_brown_plain": {
+    "original_elements": 496,
+    "elements": 31,
+    "original_frame": 1024,
+    "frame": 256,
+    "frames": 16,
+    "resampled": false,
+    "frames_pixel_sha256": [
+      "5decc59a099817ded2393ee869931978fbb0fba9a7857b00ea1402d1017ba6d3",
+      "92a68f80ef4a433c8117ef3040d1262e396ecee945c0e9c5eb64e3de83449534",
+      "348e536928fb918914f782e1b10a438f1e76e8e6807d33cc98212245274c28e9",
+      "c6f82e1e351be24e908ecc25c82d228e5be487ebe2400391d66607dab8446de3",
+      "2172a11c7f00d815fe91b641ca0066229c9ac41ff015feb36e25b95ff30e145e",
+      "f7ae63c48597a959da47c8df37b279bd9d3266c54159bdeae9d520d54bade448",
+      "5b7c7d0a27eec16aa94fd26a2447058c9e72a11027165dc2a40f9c260b63c511",
+      "b2f5e6bb8c0fea6a3816f68375dc5775f0283dbf261d16d06288a7bbfea0b59d",
+      "f117e1df6967289913f1779b8e5fcb8f49d51dd1e8314366f8cb73cc9cc90ece",
+      "44e27027ce8f09e259b2a88339f64e8647c17ef757c567cdcab541c12f2866d8",
+      "ecfd028cf17acc9a4fb123db368479f84d6ace1f9ca861c5fd2d69a330e6b3ae",
+      "8c44e85c2f79d2ed2e542fce4f0fa2c595cd750b48b43517846f9a376b7f89b5",
+      "90770d96ec1a769c45a0ae310c8163c543659534e7a2e963721400d4fb3f67c5",
+      "bb9b4889c50531f7156f031592551e7eaddf737387c325946f2aa1560ae07130",
+      "df3aa7064721df9e29871100d99d5d36eedc1484c7be52fcdfa9786ea0b08dca",
+      "50ef6f7c97a7b8cb3a4b18b706667345780bb2babc33805f0cd41e7c64acfd2b"
+    ],
+    "png_sha256": "0ca01acb8e14e6e0ec222eaba4fe2443699aa4ff7281ccfa356fe9b4a62c969e"
+  },
+  "ghoulcraft_furniture_fireplace_white_plain": {
+    "original_elements": 496,
+    "elements": 31,
+    "original_frame": 1024,
+    "frame": 256,
+    "frames": 16,
+    "resampled": false,
+    "frames_pixel_sha256": [
+      "58fd334d0762409350fe39f9bc2341e1757c98295fdbbd8931cb3c2db43394fb",
+      "e58a48775b7efcc41785dac29ba843c1c10cc73c181d44349844f0a6d8db2721",
+      "e58a48775b7efcc41785dac29ba843c1c10cc73c181d44349844f0a6d8db2721",
+      "47aa2284d5d591932c6ca53d0e8a401c1e780d14244d07bad810dcfdaa6e71d4",
+      "ce1cfb8f560e9accf9e49b36011ca7bddb714f1cb82633a7a9103acb10645634",
+      "e58b4ad6dde8e86882e507406f690635c56a6818e68dd7e29b3923eed19eefba",
+      "b3bdece65a60c9f37a17fc5086a96061720b5a0f27be2d1b59780a8ac620ef6c",
+      "35d12a30061583b282177477a650f41ad71204b1d611a3ad8c2e0d4589cfaa69",
+      "2a19bf17bd64e5376da18a7e816080bc4ddf70393547429fbdb8610ee039a33a",
+      "f96f225670ccb76879c7eae3392bdbdc48bb09c0a720226281944e88dd04d0e0",
+      "5c180d6eec4991d3cb2e7566e2f960535a96d5ba5d17af9863d95fe45064dc45",
+      "92f761d347a3123e0c5dc37e291b02829fc8424e64e04a1cdeb673c73fa2e90f",
+      "db5c991a6357953e3fcfcd879b8dee3f10959e41694161658d8bee127c3f8ccc",
+      "debf0d474b8b5311e69384e3c74f6ed4a297ca836d508b7921b35bd2c11a51ff",
+      "d10e935b031220861616f20c5f3061a9d0c16f33fa71c816ef23d84383a22b84",
+      "6267bd102bf4917215f38401dd5de7eccf22ef81322035097d09de49ebe9e1d6"
+    ],
+    "png_sha256": "de0201febba96c59ca5cc599f0d3e3551235058f1b71d8263aeba9d6f1f56d3b"
+  },
+  "ghoulcraft_furniture_uprightpiano_wood": {
+    "elements": 79,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 6,
+    "diagonal_fix": "full root transform including X/Z slopes"
+  },
+  "ghoulcraft_furniture_uprightpiano_black": {
+    "elements": 79,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 6,
+    "diagonal_fix": "full root transform including X/Z slopes"
+  },
+  "ghoulcraft_furniture_uprightpiano_white": {
+    "elements": 79,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 6,
+    "diagonal_fix": "full root transform including X/Z slopes"
+  },
+  "garden_breeze_outdoor_chair_pillow_acacia": {
+    "elements": 23,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 7,
+    "diagonal_fix": "full root transform",
+    "removed_chairs_restored": false
+  },
+  "garden_breeze_outdoor_chair_pillow_aqua": {
+    "elements": 23,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 20,
+    "diagonal_fix": "full root transform",
+    "removed_chairs_restored": false
+  },
+  "garden_breeze_outdoor_chair_pillow_birch": {
+    "elements": 23,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 20,
+    "diagonal_fix": "full root transform",
+    "removed_chairs_restored": false
+  },
+  "garden_breeze_outdoor_chair_pillow_blue": {
+    "elements": 23,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 20,
+    "diagonal_fix": "full root transform",
+    "removed_chairs_restored": false
+  },
+  "garden_breeze_outdoor_chair_pillow_darkoak": {
+    "elements": 23,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 20,
+    "diagonal_fix": "full root transform",
+    "removed_chairs_restored": false
+  },
+  "garden_breeze_outdoor_chair_pillow_lilac": {
+    "elements": 23,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 20,
+    "diagonal_fix": "full root transform",
+    "removed_chairs_restored": false
+  },
+  "garden_breeze_outdoor_chair_pillow_oak": {
+    "elements": 23,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 20,
+    "diagonal_fix": "full root transform",
+    "removed_chairs_restored": false
+  },
+  "garden_breeze_outdoor_chair_pillow_orange": {
+    "elements": 23,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 20,
+    "diagonal_fix": "full root transform",
+    "removed_chairs_restored": false
+  },
+  "garden_breeze_outdoor_chair_pillow_pink": {
+    "elements": 23,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 20,
+    "diagonal_fix": "full root transform",
+    "removed_chairs_restored": false
+  },
+  "garden_breeze_outdoor_chair_pillow_spruce": {
+    "elements": 23,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 20,
+    "diagonal_fix": "full root transform",
+    "removed_chairs_restored": false
+  },
+  "garden_breeze_outdoor_chair_pillow_yellow": {
+    "elements": 23,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 20,
+    "diagonal_fix": "full root transform",
+    "removed_chairs_restored": false
+  },
+  "garden_breeze_outdoor_table_acacia": {
+    "elements": 32,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 8,
+    "diagonal_fix": "full root transform",
+    "removed_chairs_restored": false
+  },
+  "garden_breeze_outdoor_table_aqua": {
+    "elements": 32,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 8,
+    "diagonal_fix": "full root transform",
+    "removed_chairs_restored": false
+  },
+  "garden_breeze_outdoor_table_birch": {
+    "elements": 32,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 8,
+    "diagonal_fix": "full root transform",
+    "removed_chairs_restored": false
+  },
+  "garden_breeze_outdoor_table_blue": {
+    "elements": 32,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 8,
+    "diagonal_fix": "full root transform",
+    "removed_chairs_restored": false
+  },
+  "garden_breeze_outdoor_table_darkoak": {
+    "elements": 32,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 8,
+    "diagonal_fix": "full root transform",
+    "removed_chairs_restored": false
+  },
+  "garden_breeze_outdoor_table_lilac": {
+    "elements": 32,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 8,
+    "diagonal_fix": "full root transform",
+    "removed_chairs_restored": false
+  },
+  "garden_breeze_outdoor_table_oak": {
+    "elements": 32,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 8,
+    "diagonal_fix": "full root transform",
+    "removed_chairs_restored": false
+  },
+  "garden_breeze_outdoor_table_orange": {
+    "elements": 32,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 8,
+    "diagonal_fix": "full root transform",
+    "removed_chairs_restored": false
+  },
+  "garden_breeze_outdoor_table_pink": {
+    "elements": 32,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 8,
+    "diagonal_fix": "full root transform",
+    "removed_chairs_restored": false
+  },
+  "garden_breeze_outdoor_table_spruce": {
+    "elements": 32,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 8,
+    "diagonal_fix": "full root transform",
+    "removed_chairs_restored": false
+  },
+  "garden_breeze_outdoor_table_yellow": {
+    "elements": 32,
+    "png_source_pixels": "verified exact",
+    "restored_missing_faces": 8,
+    "diagonal_fix": "full root transform",
+    "removed_chairs_restored": false
+  }
+}

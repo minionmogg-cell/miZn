@@ -3,14 +3,16 @@ import json
 import re
 from pathlib import Path
 from small_decor import is_small
+from attachment_geometry import scoped_ids, variant_name
+REPAIRED = scoped_ids()
 
 root = Path(__file__).resolve().parents[1]
 assets = root / 'src/main/resources/assets/mizunocraft'
 source = '\n'.join(p.read_text() for p in (root / 'src/main/java/com/personal/mizunocraft').glob('*.java'))
 imported_ids = (assets / 'imported_ids.txt').read_text().splitlines()
-shape_ids_pending = set(re.findall(r'new (?:Small)?(?:ModelShapeBlock|VineDrawerBlock)\("([^"]+)"', source)) | set(imported_ids)
+shape_ids_pending = set(re.findall(r'new (?:Small)?(?:ModelShapeBlock|VineDrawerBlock|AttachmentGeometryBlock)\("([^"]+)"', source)) | set(imported_ids)
 foliage_ids = set(re.findall(r'case "([^"]+)" -> true;', (root / 'src/main/java/com/personal/mizunocraft/FoliageIds.java').read_text()))
-attachment_ids = foliage_ids | set(re.findall(r'case "([^"]+)" -> true;', (root / 'src/main/java/com/personal/mizunocraft/WallMountIds.java').read_text()))
+attachment_ids = REPAIRED | foliage_ids | set(re.findall(r'case "([^"]+)" -> true;', (root / 'src/main/java/com/personal/mizunocraft/WallMountIds.java').read_text()))
 block_ids = re.findall(r'(?:BLOCKS\.register|registerBlock)\("([^"]+)"', source) + imported_ids
 item_ids = re.findall(r'(?:ITEMS\.register|registerItem)\("([^"]+)"', source) + imported_ids
 errors = []
@@ -61,6 +63,9 @@ for block_id in block_ids:
             for key, value in variants.items():
                 yaw = int(re.search(r'yaw=(\d+)', key).group(1))
                 expected_model = f'mizunocraft:block/{block_id}' + ('_y45' if yaw % 2 else '')
+                if block_id in REPAIRED:
+                    pos = re.search(r'attachment=([a-z]+)', key).group(1)
+                    expected_model = 'mizunocraft:block/' + variant_name(block_id, pos, yaw % 2)
                 if value.get('model') != expected_model or value.get('y', 0) != yaw // 2 * 90 or value.get('x', 0) % 90:
                     errors.append(f'Bad yaw model: {block_id}: {key}')
     if item_path.is_file():
@@ -142,9 +147,9 @@ tag_ids = {value.split(':', 1)[1] for value in tag['values']}
 if leaves != tag_ids:
     errors.append('Leaf block registrations and Minecraft leaves tag differ')
 
-shape_ids = set(re.findall(r'new (?:Small)?(?:ModelShapeBlock|VineDrawerBlock)\("([^"]+)"', source)) | set(imported_ids)
+shape_ids = set(re.findall(r'new (?:Small)?(?:ModelShapeBlock|VineDrawerBlock|AttachmentGeometryBlock)\("([^"]+)"', source)) | set(imported_ids)
 shape_data = json.loads((assets / 'shapes.json').read_text())
-if shape_ids != set(shape_data):
+if shape_ids - REPAIRED != set(shape_data):
     errors.append('Generated shapes and shaped block registrations differ')
 if shape_ids & leaves:
     errors.append('Leaf blocks must not use generated shapes')
@@ -158,4 +163,4 @@ for block_id, data in shape_data.items():
 
 if errors:
     raise SystemExit('\n'.join(errors[:50]) + f'\nTotal errors: {len(errors)}')
-print(f'Checked {len(block_ids)} blocks, {len(models)} models, {len(shape_ids)} generated shapes, and {len(leaves)} leaves')
+print(f'Checked {len(block_ids)} blocks, {len(models)} models, {len(shape_data)} legacy shapes, and {len(leaves)} leaves')

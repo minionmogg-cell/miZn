@@ -5,10 +5,11 @@ from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from generate_shapes import rotated_element_box
+from attachment_geometry import scoped_ids
 root=Path(__file__).resolve().parents[1]; assets=root/'src/main/resources/assets/mizunocraft'
 ids=(assets/'imported_ids.txt').read_text().splitlines()
 att=set(re.findall(r'case "([^"]+)" -> true;', (root/'src/main/java/com/personal/mizunocraft/FoliageIds.java').read_text())) | set(re.findall(r'case "([^"]+)" -> true;', (root/'src/main/java/com/personal/mizunocraft/WallMountIds.java').read_text()))
-ids=sorted(x for x in ids if x in att)
+ids=sorted(x for x in ids if x in att and x not in scoped_ids())
 shapes=json.loads((assets/'shapes.json').read_text())
 def transform(box,x,y):
  pts=[]

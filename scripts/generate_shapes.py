@@ -5,13 +5,14 @@ import json
 import math
 import re
 from pathlib import Path
+from attachment_geometry import scoped_ids
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / 'src/main/resources/assets/mizunocraft'
 SOURCE = ROOT / 'src/main/java/com/personal/mizunocraft'
 OUTPUT = ASSETS / 'shapes.json'
 REPORT = ROOT / 'shape_report.txt'
-REGISTRATION = re.compile(r'(?:BLOCKS\.register|registerBlock)\("([^"]+)", \(\) -> new (SmallModelShapeBlock|ModelShapeBlock|VineDrawerBlock)\(')
+REGISTRATION = re.compile(r'(?:BLOCKS\.register|registerBlock)\("([^"]+)", \(\) -> new (SmallModelShapeBlock|ModelShapeBlock|VineDrawerBlock|AttachmentGeometryBlock)\(')
 EPSILON = 0.125  # pixels; gives flat model elements a selectable surface
 MAX_BOXES = 12
 
@@ -122,8 +123,11 @@ def main():
     uncertain = []
     full_cubes = []
     rotated_models = []
+    repaired_ids = scoped_ids()
     for block_id, block_class in registrations:
-        if block_class not in ('ModelShapeBlock', 'SmallModelShapeBlock', 'VineDrawerBlock'):
+        if block_id in repaired_ids:
+            continue  # Repaired attachments have independent per-state vertex data.
+        if block_class not in ('ModelShapeBlock', 'SmallModelShapeBlock', 'VineDrawerBlock', 'AttachmentGeometryBlock'):
             continue  # Do not change foliage, including leaves.
         elements, parent = model_elements(block_id)
         if elements:

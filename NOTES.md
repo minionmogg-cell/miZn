@@ -1,0 +1,108 @@
+# MizunoCraft / CITmods — session handoff
+
+Private personal NeoForge 1.21.1 mod. Build ONLY in private GitHub Actions;
+there is no local JDK. Workflow: `.github/workflows/build.yml`, repository
+`gantefermeow/MizunoCraft-private`, branch `main`. Code is under
+`src/main/java/com/personal/mizunocraft`, assets under
+`src/main/resources/assets/mizunocraft`, generators under `scripts/`.
+Private original ZIPs are in the project root and must not be committed.
+
+## Versions and authorized scope
+
+1.0.20 is the reference artifact. 1.0.21 crashfix is the previous version.
+1.0.22 repairs plants, vines, drawers/cabinets, fireplaces, three upright pianos,
+remaining Garden Breeze outdoor pillow chairs/tables, and the wrench icon.
+1.0.23 is authorized next: sitting on suitable existing furniture and server
+synchronization. Do not restore removed ordinary `outdoor_chair_*` IDs.
+The 11 retained `outdoor_chair_pillow_*` variants ARE included.
+JARs must be downloaded to `build/v<version>/MizunoCraft-<version>.jar`.
+
+## States, transforms and shapes
+
+Repaired attachments: `AttachmentGeometryBlock`, `yaw=0..7` (45-degree steps)
+× `attachment=floor/wall/ceiling`: exactly 24 states, no extra facing property.
+Placement uses clicked face: UP=floor, DOWN=ceiling, side=wall. Wall yaw faces
+outwards from the clicked support; floor/ceiling yaw faces the player.
+`RotationKeyItem` changes yaw by one step with right-click, and only attachment
+with Shift+right-click. The server calls `setBlock(..., 3)`; clients receive
+standard saved blockstate updates. Existing other decorative classes retain
+legacy key behavior. Small decor's `face=normal/side/upside_down` is separate.
+
+Working 1.0.20 geometry is preserved in `scripts/attachment_sources/`.
+`generate_attachment_geometry.py` generates six NeoForge root-transform models
+per ID (three attachments × two yaw parities). Blockstate `y` supplies cardinal
+quarter turns; root matrices supply alignment, translation and the 45-degree
+turn AFTER attachment. Canonical source models are in `models/block/attachment_source/`;
+wall/ceiling wrappers are in `models/block/attachment_state/<id>/` to avoid
+collisions with actual registered IDs ending in `_wall` or `_top`.
+Vanilla blockstates have no translation field: the actual translations are the
+last matrix column ×16, also recorded as `translation_px` in
+`attachment_transform_report.json`.
+
+Plants have empty collision. Selection shapes use every visible model element.
+Cabinets stay upright on wall and ceiling. Cardinal wall placements touch the
+support with the back plane; diagonal yaw touches it at the rearmost edge,
+since an oblique rectangular rear plane cannot be coplanar with a cardinal
+support face. Ceiling placements put the top at Y=16; floor puts bottom at Y=0.
+Hananacraft CIT front panels need a -90-degree X transform to become upright;
+source sizes and proportions are preserved, with uniform scaling only when
+needed. Tall cabinets can extend to two block heights.
+
+`AttachmentShapes.java` loads per-model data from `attachment_shapes/<id>.json`
+on demand and caches by model ID + position×8+yaw. It transforms actual element
+vertices BEFORE computing their axis-aligned envelopes: no double AABB rotation,
+no dropping all but the first twelve elements. Zero/thin selection surfaces
+get a 0.125px thickness; maximum bound padding is 0.0625px. Vanilla VoxelShape
+uses axis-aligned boxes; a slanted element's envelope is an approximation of its
+surface, not an oriented physical box. No block entity or scheduled tick is
+introduced. Attachment blocks have individual property builders so dynamic
+shapes do not leak into the shared properties of unrelated blocks.
+
+Legacy shapes for unrelated blocks remain in `ModelShapeBlock.ShapeSpec`,
+`shapes.json`, `ShapeCatalog` and generated `ShapeBucket*.java`.
+Repaired IDs are excluded from that legacy catalog. Leaves/saplings are untouched.
+
+## Texture repairs
+
+Fireplaces used sixteen copies of geometry and a moving 4×4 UV atlas. Recovered
+one 31-element model per fireplace and 16 compact 256×256 frames; flame UV cells
+are copied into a fixed location per frame, otherwise animation would be static.
+No interpolation/downscaling of source pixels. `resize_textures.py` preserves
+these strips and counts animation sprite area once, rather than all frames.
+`check_texture_repairs.py` checks source pixel hashes and changing frames.
+
+Piano source `#missing` case faces were previously deleted: restored with slot
+`#2`, the case material. Outdoor missing side faces restored with adjacent wood
+material; all PNGs verified/restored from their private source archives.
+Piano/outdoor/frame diagonal models now use root transforms preserving all X/Z
+slopes and UVs (`texture_repair_ids.json`), instead of the lossy single-axis
+JSON cuboid rewrite. The wrench is now a 32px steel spanner with a wooden grip.
+
+## Verification and build
+
+`verify_attachment_geometry.py`: compare shipped referenced models with shape
+data for EVERY state, including anchor gaps and texture paths. Detailed output:
+`attachment_bounds_report.json`, `attachment_transform_report.json`.
+`AttachmentShapesTest` in private Actions executes ACTUAL Minecraft VoxelShapes,
+checks cached identities, all state bounds, and prototype block collisions.
+Source PNG availability alone and a passing compiler do not prove a repair.
+Python checks found zero failures in the repaired group; all game visuals have
+not been manually observed in a running graphical client during this session.
+
+303 repaired attachments: 170 plants (38 vine IDs), 133 drawer/cabinet IDs
+(115 Hananacraft, 18 Ghoulcraft). Runtime states: 26,349; actual 1.0.21 baseline:
+24,923. The increase is 62 formerly single-state flower/grass/fern blocks gaining
+required placement/yaw states. No existing attachment state count is increased.
+`count_states.py` replaces the old inaccurate counter that omitted VineDrawerBlock.
+28 texture-repaired models: three fireplaces, three pianos, 11 pillow chairs,
+11 outdoor tables. Detailed face counts: `texture_repair_report.json`.
+
+Before pushing, run the workflow's generators in their listed order and check
+idempotence. `repair_listed_textures.py` and `import_attachment_sources.py` are
+private-source recovery tools; DO NOT run them in CI without the private ZIP/JAR.
+CI uses committed recovered assets. Commit and push `main`, inspect `gh run list`,
+read failed logs with `gh run view <id> --log-failed`, fix failures and push again.
+Download with `gh run download <id> --repo gantefermeow/MizunoCraft-private
+--name mizunocraft-neoforge-1.21.1 --dir build/v<version>` and check JAR integrity.
+
+Build/artifact results will be appended after Actions completes.

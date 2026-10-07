@@ -1,0 +1,13 @@
+{
+  "blocks": 2226,
+  "states": 26349,
+  "classes": {
+    "ModelShapeBlock": 1632,
+    "AttachmentGeometryBlock": 303,
+    "SmallModelShapeBlock": 218,
+    "Block": 11,
+    "LeafBlock": 18,
+    "FoliageBlock": 34,
+    "AttachmentModelShapeBlock": 10
+  }
+}

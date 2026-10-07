@@ -1,8 +1,1 @@
-{
-  "parent": "mizunocraft:block/template_tulip_0_wall",
-  "textures": {
-    "tulip_0": "block/red_tulip",
-    "tulip_1": "block/red_tulip"
-  },
-  "render_type": "minecraft:cutout"
-}
+{"parent":"mizunocraft:block/attachment_source/red_tulip_0_wall","transform":{"matrix":[[0.9411764706,0.0,0.0,0.0294117647],[0.0,0.9411764706,0.0,0.0],[0.0,0.0,0.9411764706,0.1470588235]]},"render_type":"minecraft:cutout"}

@@ -19,6 +19,8 @@ def size(path):
 
 def resize_png(path):
     width, height = size(path)
+    if path.stem in {'ghoulcraft_furniture_fireplace_dark_1', 'ghoulcraft_furniture_fp_brown_1', 'ghoulcraft_furniture_fp_white_p_1'} and (width, height) == (256, 4096):
+        return None  # Recovered 256px atlas tiles, sixteen lossless animation frames.
     if (width, height) in {(side, side) for side in ALLOWED_SIZES}: return None
     vertical_strip = height >= width * 3 and height % width == 0
     horizontal_strip = width >= height * 3 and width % height == 0
@@ -61,9 +63,11 @@ def main():
             old, target = result
             resized.append((str(path.relative_to(ROOT)), old, target))
     dimensions = [size(path) for path in TEXTURES.rglob('*.png')]
-    area = sum(w * h for w, h in dimensions)
+    # Animation frames share one atlas sprite; the strip height is not atlas area.
+    area = sum(size(p)[0]**2 if p.with_name(p.name+'.mcmeta').exists() else size(p)[0]*size(p)[1] for p in TEXTURES.rglob('*.png'))
     valid = {(side, side) for side in ALLOWED_SIZES}
     valid.update((128, 128 * frames) for frames in (2, 4, 8, 16))
+    valid.add((256, 4096))
     if any((w, h) not in valid for w, h in dimensions):
         raise SystemExit('Every ordinary texture must be square power-of-two; animated strips may be 128x256/512/1024/2048')
     if area > 4096 * 4096 // 2:
