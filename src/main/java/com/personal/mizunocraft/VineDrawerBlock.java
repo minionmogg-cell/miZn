@@ -13,10 +13,9 @@ public final class VineDrawerBlock extends AttachmentModelShapeBlock {
         Direction face = context.getClickedFace();
         Attachment attachment = face == Direction.UP ? Attachment.FLOOR
                 : face == Direction.DOWN ? Attachment.CEILING : Attachment.WALL;
-        Direction front = attachment == Attachment.WALL ? face : context.getHorizontalDirection().getOpposite();
-        int yaw = switch (front) {
+        int yaw = attachment == Attachment.WALL ? switch (face) {
             case EAST -> 2; case SOUTH -> 4; case WEST -> 6; default -> 0;
-        };
+        } : viewYaw(context);
         return defaultBlockState().setValue(ATTACHMENT, attachment).setValue(YAW, yaw);
     }
 }

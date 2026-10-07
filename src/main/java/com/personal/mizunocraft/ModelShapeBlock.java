@@ -11,6 +11,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.item.context.BlockPlaceContext;
+import net.minecraft.util.Mth;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
@@ -39,12 +40,14 @@ public class ModelShapeBlock extends Block {
 
     @Override
     public BlockState getStateForPlacement(BlockPlaceContext context) {
-        return defaultBlockState().setValue(YAW, switch (context.getHorizontalDirection().getOpposite()) {
-            case EAST -> 2;
-            case SOUTH -> 4;
-            case WEST -> 6;
-            default -> 0;
-        });
+        return defaultBlockState().setValue(YAW, viewYaw(context));
+    }
+
+    /** Quantize the player's view to the existing eight 45-degree yaw states. */
+    protected static int viewYaw(BlockPlaceContext context) {
+        var player = context.getPlayer();
+        float rotation = player == null ? context.getHorizontalDirection().toYRot() : player.getYRot();
+        return Mth.floor((Mth.wrapDegrees(rotation) + 22.5F) / 45.0F) & 7;
     }
 
     @Override

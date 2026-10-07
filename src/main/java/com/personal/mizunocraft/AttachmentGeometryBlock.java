@@ -21,9 +21,12 @@ public final class AttachmentGeometryBlock extends AttachmentModelShapeBlock {
         Direction face = context.getClickedFace();
         Attachment position = face == Direction.UP ? Attachment.FLOOR
                 : face == Direction.DOWN ? Attachment.CEILING : Attachment.WALL;
-        Direction front = position == Attachment.WALL ? face : context.getHorizontalDirection().getOpposite();
-        int yaw = switch (front) { case EAST -> 2; case SOUTH -> 4; case WEST -> 6; default -> 0; };
+        int yaw = position == Attachment.WALL ? cardinalYaw(face) : viewYaw(context);
         return defaultBlockState().setValue(ATTACHMENT, position).setValue(YAW, yaw);
+    }
+
+    private static int cardinalYaw(Direction face) {
+        return switch (face) { case EAST -> 2; case SOUTH -> 4; case WEST -> 6; default -> 0; };
     }
     @Override public VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
         return AttachmentShapes.find(modelId).forState(state.getValue(YAW), state.getValue(ATTACHMENT).ordinal());
