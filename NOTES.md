@@ -33,6 +33,15 @@ The client block-entity renderer uses a size specific to each glass model
 display entity, or extra blockstate was added. Dedicated-server and visual
 verification await the one final Actions build and game check.
 
+Step 3b (tablecloths): all 42 imported `*_tablecloth` blocks now use the
+same saved block entity. Shift+right-click with a block inserts one underlay;
+Shift+empty-hand removes it. The normal top-face placement path is left for
+world blocks/decor above the cloth. Collision uses the underlay's shape plus
+a top surface. The client draws a matching wool-colored cover over up to 16
+underlay shape boxes and the original fabric model remains visible. No entity
+or ticker is created. Complex non-cuboid underlays use their vanilla voxel
+boxes, so the visual cover is a box approximation of their exact mesh.
+
 Private personal NeoForge 1.21.1 mod. Build ONLY in private GitHub Actions;
 there is no local JDK. Workflow: `.github/workflows/build.yml`, repository
 `gantefermeow/MizunoCraft-private`, branch `main`. Code is under

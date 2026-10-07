@@ -7,6 +7,12 @@ import net.minecraft.client.renderer.blockentity.BlockEntityRenderer;
 import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider;
 import net.minecraft.world.item.ItemDisplayContext;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.phys.AABB;
 import com.mojang.math.Axis;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -25,8 +31,12 @@ public final class ContentFrameClient {
         @Override public void render(ContentFrameBlockEntity frame, float partialTick, PoseStack pose,
                 MultiBufferSource buffers, int light, int overlay) {
             ItemStack stack = frame.content();
-            if (stack.isEmpty()) return;
             String id = frame.getBlockState().getBlock().builtInRegistryHolder().key().location().getPath();
+            if (ContentFrameIds.tablecloth(id)) {
+                renderCloth(frame, id, pose, buffers, light, overlay);
+                return;
+            }
+            if (stack.isEmpty()) return;
             float scale = id.contains("glass_2_display") ? .28F
                     : id.contains("glass_3_display") ? .48F : .38F;
             float y = id.contains("glass_2_display") ? .27F
@@ -38,6 +48,37 @@ public final class ContentFrameClient {
             Minecraft.getInstance().getItemRenderer().renderStatic(stack, ItemDisplayContext.FIXED,
                     light, overlay, pose, buffers, frame.getLevel(), 0);
             pose.popPose();
+        }
+
+        private void renderCloth(ContentFrameBlockEntity frame, String id, PoseStack pose,
+                MultiBufferSource buffers, int light, int overlay) {
+            if (!(frame.underlay().getItem() instanceof BlockItem item) || frame.getLevel() == null) return;
+            Block textile = wool(id);
+            pose.pushPose();
+            pose.translate(.5, 0, .5);
+            pose.mulPose(Axis.YP.rotationDegrees(-frame.getBlockState().getValue(ModelShapeBlock.YAW) * 45));
+            pose.translate(-.5, 0, -.5);
+            int count = 0;
+            for (AABB box : item.getBlock().defaultBlockState().getShape(frame.getLevel(), frame.getBlockPos()).toAabbs()) {
+                if (++count > 16) break;
+                pose.pushPose();
+                pose.translate(box.minX, box.minY, box.minZ);
+                pose.scale((float) box.getXsize(), (float) box.getYsize(), (float) box.getZsize());
+                Minecraft.getInstance().getBlockRenderer().renderSingleBlock(textile.defaultBlockState(),
+                        pose, buffers, light, overlay);
+                pose.popPose();
+            }
+            pose.popPose();
+        }
+
+        private Block wool(String id) {
+            String color = id.startsWith("hananacraft_")
+                    ? id.substring("hananacraft_".length(), id.indexOf("_wool_"))
+                    : id.substring(id.lastIndexOf('_') + 1);
+            if (color.equals("lightblue")) color = "light_blue";
+            if (color.equals("lgray")) color = "light_gray";
+            ResourceLocation key = ResourceLocation.withDefaultNamespace(color + "_wool");
+            return BuiltInRegistries.BLOCK.containsKey(key) ? BuiltInRegistries.BLOCK.get(key) : Blocks.WHITE_WOOL;
         }
     }
 }

@@ -9,5 +9,7 @@ final class ContentFrameIds {
                 || id.equals("hananacraft_glass_3_display");
     }
 
-    static boolean contains(String id) { return display(id); }
+    static boolean tablecloth(String id) { return id.endsWith("_tablecloth"); }
+
+    static boolean contains(String id) { return display(id) || tablecloth(id); }
 }

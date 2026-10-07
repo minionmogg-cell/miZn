@@ -11,12 +11,21 @@ import net.minecraft.world.level.block.state.BlockState;
 
 public final class ContentFrameBlockEntity extends BlockEntity {
     private ItemStack content = ItemStack.EMPTY;
+    private ItemStack underlay = ItemStack.EMPTY;
 
     public ContentFrameBlockEntity(BlockPos pos, BlockState state) {
         super(ContentFrameRegistration.TYPE.get(), pos, state);
     }
 
     public ItemStack content() { return content; }
+    public ItemStack underlay() { return underlay; }
+
+    public void setUnderlay(ItemStack stack) {
+        underlay = stack.isEmpty() ? ItemStack.EMPTY : stack.copyWithCount(1);
+        setChanged();
+        if (level != null && !level.isClientSide())
+            level.sendBlockUpdated(worldPosition, getBlockState(), getBlockState(), 3);
+    }
 
     public void setContent(ItemStack stack) {
         content = stack.isEmpty() ? ItemStack.EMPTY : stack.copyWithCount(1);
@@ -29,12 +38,14 @@ public final class ContentFrameBlockEntity extends BlockEntity {
     protected void saveAdditional(CompoundTag tag, HolderLookup.Provider provider) {
         super.saveAdditional(tag, provider);
         if (!content.isEmpty()) tag.put("Content", content.save(provider));
+        if (!underlay.isEmpty()) tag.put("Underlay", underlay.save(provider));
     }
 
     @Override
     protected void loadAdditional(CompoundTag tag, HolderLookup.Provider provider) {
         super.loadAdditional(tag, provider);
         content = tag.contains("Content") ? ItemStack.parseOptional(provider, tag.getCompound("Content")) : ItemStack.EMPTY;
+        underlay = tag.contains("Underlay") ? ItemStack.parseOptional(provider, tag.getCompound("Underlay")) : ItemStack.EMPTY;
     }
 
     @Override
