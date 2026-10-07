@@ -29,8 +29,17 @@ public final class DecorWorkbenchScreen extends AbstractContainerScreen<DecorWor
         String[] cats=DecorWorkbenchConfig.CATEGORIES;
         for (int i=0;i<cats.length;i++) {
             final String cat=cats[i];
-            addRenderableWidget(Button.builder(Component.translatable("category.mizunocraft."+cat), b -> {category=cat;row=0;refresh();})
-                    .bounds(leftPos+8+(i%5)*51,topPos+27+(i/5)*25,50,24).build());
+            addRenderableWidget(new Button(leftPos+8+(i%5)*51,topPos+27+(i/5)*25,50,24,
+                    Component.translatable("category.mizunocraft."+cat), b -> {category=cat;row=0;refresh();}, Button.DEFAULT_NARRATION) {
+                @Override protected void renderWidget(GuiGraphics g, int mx, int my, float partial) {
+                    boolean active = category.equals(cat);
+                    g.fill(getX(),getY(),getX()+width,getY()+height,active?0xff996a3d:0xff65452f);
+                    g.renderOutline(getX(),getY(),width,height,active?0xffffd477:0xffb88b5b);
+                    var lines=font.split(getMessage(),width-6);
+                    int y=getY()+(height-lines.size()*9)/2;
+                    for(var line:lines) { g.drawString(font,line,getX()+(width-font.width(line))/2,y,0xffffebc6,false); y+=9; }
+                }
+            });
         }
         addRenderableWidget(Button.builder(Component.literal("▲"), b -> scroll(-1)).bounds(leftPos+238,topPos+80,24,26).build());
         addRenderableWidget(Button.builder(Component.literal("▼"), b -> scroll(1)).bounds(leftPos+238,topPos+111,24,26).build());
@@ -75,7 +84,12 @@ public final class DecorWorkbenchScreen extends AbstractContainerScreen<DecorWor
     }
     @Override protected void renderBg(GuiGraphics g,float partial,int mx,int my) {
         g.blit(GUI, leftPos, topPos, 0, 0, imageWidth, imageHeight, imageWidth, imageHeight);
-        for(var slot:menu.slots) g.fill(leftPos+slot.x-1,topPos+slot.y-1,leftPos+slot.x+17,topPos+slot.y+17,0xff4d3d32);
+        for(var slot:menu.slots) {
+            int x=leftPos+slot.x-1,y=topPos+slot.y-1;
+            g.fill(x,y,x+18,y+18,0xffb48c5e);
+            g.fill(x+1,y+1,x+17,y+17,0xff342a24);
+            g.fill(x+1,y+1,x+17,y+2,0xff1c1714);
+        }
         for(int i=0;i<14;i++) {
             int index=row*7+i;if(index>=filtered.size())break;
             var e=filtered.get(index);int x=leftPos+66+(i%7)*24,y=topPos+80+(i/7)*24;
@@ -85,17 +99,17 @@ public final class DecorWorkbenchScreen extends AbstractContainerScreen<DecorWor
             g.fill(x,y,x+23,y+23,chosen?0xffd9a63a:(available?0xffd5c09c:0xff765d4b));
             if(chosen) g.renderOutline(x,y,24,24,0xffffe27a);
             g.renderItem(e.stack(),x+4,y+2);
-            g.drawString(font,Integer.toString(recipe==null?0:recipe.cost()),x+16,y+15,available?0xffffff:0xff6b3838,false);
+            g.drawString(font,Integer.toString(recipe==null?0:recipe.cost()),x+16,y+15,available?0xffffffff:0xffffccaa,false);
         }
-        g.drawString(font,Component.translatable("gui.mizunocraft.raw"),leftPos+8,topPos+78,0xff30291f,false);
-        g.drawString(font,Component.literal("↓"),leftPos+22,topPos+111,0xff30291f,false);
+        g.drawString(font,Component.translatable("gui.mizunocraft.raw"),leftPos+8,topPos+80,0xffffebc6,false);
+        g.drawString(font,Component.literal("↓"),leftPos+22,topPos+112,0xffffebc6,false);
         if (selected != null) {
             var chosen = DecorWorkbenchCatalog.recipe(minecraft.level, selected);
             if (chosen != null) g.drawString(font, Component.translatable("gui.mizunocraft.price", chosen.cost()), leftPos+180, topPos+139, 0xffffe0a0, false);
         }
     }
     @Override protected void renderLabels(GuiGraphics g,int mx,int my) {
-        g.drawString(font,Component.translatable("gui.mizunocraft.decor"),8,10,0xff30291f,false);
+        g.drawString(font,Component.translatable("gui.mizunocraft.decor"),8,10,0xffffebc6,false);
     }
     @Override public void render(GuiGraphics g,int mx,int my,float partial) {
         super.render(g,mx,my,partial);renderTooltip(g,mx,my);
