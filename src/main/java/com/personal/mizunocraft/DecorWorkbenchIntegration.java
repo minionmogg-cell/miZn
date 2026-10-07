@@ -1,23 +1,22 @@
 package com.personal.mizunocraft;
 
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
+import java.util.List;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.Level;
 
-/** Optional JEI/EMI bridge. It deliberately has no compile-time dependency, so
- * the base mod remains loadable when either viewer is absent. Dedicated servers
- * only perform the cheap class-presence check. */
-final class DecorWorkbenchIntegration {
-    private static final Logger LOGGER = LoggerFactory.getLogger(MizunoCraft.MODID);
-    private DecorWorkbenchIntegration() { }
-
-    static void discover() {
-        boolean jei = present("mezz.jei.api.IModPlugin");
-        boolean emi = present("dev.emi.emi.api.EmiPlugin");
-        if (jei || emi) LOGGER.info("Decor workbench viewer integration: JEI={}, EMI={} (dynamic material groups)", jei, emi);
+/** Shared grouped recipe data; viewer APIs are confined to their annotated client plugins. */
+public final class DecorWorkbenchIntegration {
+    public record Group(ResourceLocation id, DecorWorkbenchRecipe recipe, List<ItemStack> outputs) {
+        public List<ItemStack> inputs() {
+            return java.util.Arrays.stream(recipe.ingredient().getItems()).map(s -> s.copyWithCount(recipe.cost())).toList();
+        }
     }
-
-    private static boolean present(String name) {
-        try { Class.forName(name, false, DecorWorkbenchIntegration.class.getClassLoader()); return true; }
-        catch (ClassNotFoundException ignored) { return false; }
+    public static List<Group> groups(Level level) {
+        if (level == null) return List.of();
+        return level.getRecipeManager().getAllRecipesFor(DecorWorkbenchRegistration.RECIPE_TYPE.get()).stream()
+                .map(h -> new Group(h.id(), h.value(), DecorWorkbenchCatalog.entries().stream()
+                        .filter(h.value()::allows).map(DecorWorkbenchCatalog.Entry::stack).toList()))
+                .filter(g -> !g.outputs().isEmpty()).toList();
     }
 }

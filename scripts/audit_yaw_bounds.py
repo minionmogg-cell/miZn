@@ -50,11 +50,7 @@ def main():
                 'rescale_elements': sum(bool(e.get('rotation', {}).get('rescale')) for e in elements),
                 'base_out_of_range': bad_coordinates(base),
             }
-        # Recovered orange wool/tablecloth assets intentionally replace the
-        # archived models and their generated yaw variants.
-        intentional_recovery = ("orange_wool" in path.stem
-                                 or "tablecloth_orange" in path.stem)
-        if path.stem not in FIXED_IDS and not intentional_recovery:
+        if path.stem not in FIXED_IDS:
             unaffected[str(path.relative_to(ROOT))] = digest(path)
             for name in sorted(set.union(*names.values())):
                 candidate = MODELS / f'{name}.json'

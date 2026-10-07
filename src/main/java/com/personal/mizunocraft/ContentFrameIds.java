@@ -20,6 +20,6 @@ final class ContentFrameIds {
     }
 
     /** Content holders are limited to displays and tablecloths. Bed frames use
-     * the 1.0.9 BlockDisplay item path and must never allocate a frame BE. */
+     * the 1.0.9 BlockDisplay item path and never place new holder blocks (old BEs are retained for migration). */
     static boolean contains(String id) { return display(id) || tablecloth(id); }
 }

@@ -1,0 +1,7 @@
+{
+  "type": "mizunocraft:decor_workbench",
+  "category": "stone",
+  "tier": 3,
+  "material": "mizunocraft:decor_inputs/stone",
+  "results": "mizunocraft:decor_outputs/stone"
+}

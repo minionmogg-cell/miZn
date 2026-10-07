@@ -17,6 +17,18 @@ public final class ContentFrameBlockEntity extends BlockEntity {
         super(ContentFrameRegistration.TYPE.get(), pos, state);
     }
 
+    @Override public void onLoad() {
+        super.onLoad();
+        if (level != null && !level.isClientSide && ContentFrameIds.bed(
+                getBlockState().getBlock().builtInRegistryHolder().key().location().getPath())) {
+            // Upgrade old holder blocks without deleting the player's stored bed/items.
+            ItemStack oldContent=content.copy(), oldUnderlay=underlay.copy();
+            setContent(ItemStack.EMPTY); setUnderlay(ItemStack.EMPTY);
+            net.minecraft.world.level.block.Block.popResource(level, worldPosition, oldContent);
+            net.minecraft.world.level.block.Block.popResource(level, worldPosition, oldUnderlay);
+        }
+    }
+
     public ItemStack content() { return content; }
     public ItemStack underlay() { return underlay; }
 

@@ -1,0 +1,7 @@
+{
+  "type": "mizunocraft:decor_workbench",
+  "category": "textiles",
+  "tier": 1,
+  "material": "mizunocraft:decor_inputs/textiles",
+  "results": "mizunocraft:decor_outputs/textiles"
+}

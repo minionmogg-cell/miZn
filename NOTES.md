@@ -273,3 +273,58 @@ models already authored as hanging use their native orientation. Furniture uses
 its normal orientation on the ceiling and only translates its top support face;
 source dimensions are preserved; selection and cached shape data use the same
 matrices.
+
+## 1.4.0 workbench implementation (Actions verification pending)
+
+The first 1.4.0 commits were incomplete scaffolding, not a working release.
+This continuation replaces them with a real menu, client screen, server-only
+selection payload, registered recipe type/codec and optional JEI/EMI plugins.
+There are 30 recipes (10 materials x 3 size tiers) for 2,226 decorative outputs.
+Category output tags deliberately include every size; the runtime size filter
+uses synchronized SERVER config thresholds, so changing thresholds does not
+require regenerating tags. Generated model metadata stores actual rendered
+bounding dimensions, including element rotations and inherited root matrices.
+Current tertiles are 16px and 21px on the longest axis. Plant recipes consume
+#minecraft:leaves; consumption is tier x foliageMultiplier (default 1).
+The SERVER TOML config in world/serverconfig also enables/disables categories.
+
+The pack source filenames/folders are preserved in scripts/decor_pack_sources.json;
+CI does not read private ZIPs. Semantic category rules, overrides for the
+mushroom stool/stew and the 33 review candidates are recorded in the generator
+and decor_category_review.json. 31 unclassified objects use the configurable
+misc category (planks); this is an explicit provisional classification.
+All 2,227 block registrations have generated self-drop loot tables. 1.21 data
+paths are singular: recipe, loot_table, tags/item and tags/block.
+
+The menu has one raw material slot and one real, paid output slot. A request
+contains only the selected block ID. The server validates the active menu,
+life/spectator state, workbench/distance, build permissions, category, recipe,
+output block tag, input item tag, count and output capacity. It preflights both
+slots before consuming input/adding output, limits crafting to one request per
+tick, and returns both slots through vanilla clearContainer on close. Vanilla
+slot transactions handle normal/shift-click/drag. JUnit exercises output-full,
+mismatched output, invalid costs and 10,000 repeat requests without excess output.
+
+The touch screen fits a 270x232 GUI: 24px result cells, search, category tabs,
+wheel scrolling and separate 24x30 touch scroll buttons. Optional JEI/EMI API
+classes appear only in annotated plugins; the base runtime has no viewer
+dependency. Each viewer indexes grouped alternative outputs, never thousands of
+recipe instances; EMI recipe-tree/auto-crafting is disabled for alternatives.
+
+Bed frames use the 1.0.9 shift-use-on-existing-bed BlockDisplay behavior for all
+132 IDs. The NBT display-state setter from the subsequent 1.0.9 fix is retained
+(the direct setter is inaccessible). They extend BlockItem only for registry
+item mapping/self-drops; useOn never places a content-holder block. Survival
+frames consume one item, saved display metadata refunds that item once on
+removal, and a once-per-second check removes orphan frames after bed destruction.
+Frames placed as blocks by 1.1.x retain their legacy block entity for recovery:
+on chunk load, stored content is cleared and returned as item drops once. Bed
+IDs are excluded from holder interactions, so the vitrine behavior cannot recur.
+
+The yaw audit was restored to its 1.3.0 scope, removing broad orange exceptions.
+Every protected file was compared with commit 69f26e1 before the digest update:
+only orange_wool_0 and orange_wool_0_y45 differed, solely by the intended texture
+reference replacement. The aggregate was recomputed after that verification.
+Orange tablecloth and mushroom stew model chains/PNG CRCs and decompression are
+validated by check_target_textures.py. No missing/pixel-corrupt source PNG was
+found. No graphical client or Zalith visual verification has been performed yet.

@@ -97,12 +97,12 @@ public final class MizunoCraft {
     public static final DeferredBlock<Block> BARREL_1C = registerBlock("barrel_1c", () -> new ModelShapeBlock("barrel_1c", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> BARREL_1D = registerBlock("barrel_1d", () -> new ModelShapeBlock("barrel_1d", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> BARREL_2 = registerBlock("barrel_2", () -> new ModelShapeBlock("barrel_2", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
-    public static final DeferredBlock<Block> BED_0 = registerBlock("bed_0", () -> new ModelShapeBlock("bed_0", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noCollission().noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
-    public static final DeferredBlock<Block> BED_1 = registerBlock("bed_1", () -> new ModelShapeBlock("bed_1", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noCollission().noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
-    public static final DeferredBlock<Block> BED_2 = registerBlock("bed_2", () -> new ModelShapeBlock("bed_2", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noCollission().noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
-    public static final DeferredBlock<Block> BED_3 = registerBlock("bed_3", () -> new ModelShapeBlock("bed_3", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noCollission().noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
-    public static final DeferredBlock<Block> BED_4 = registerBlock("bed_4", () -> new ModelShapeBlock("bed_4", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noCollission().noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
-    public static final DeferredBlock<Block> BED_5 = registerBlock("bed_5", () -> new ModelShapeBlock("bed_5", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noCollission().noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
+    public static final DeferredBlock<Block> BED_0 = registerBlock("bed_0", () -> new ContentFrameBlock("bed_0", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noCollission().noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
+    public static final DeferredBlock<Block> BED_1 = registerBlock("bed_1", () -> new ContentFrameBlock("bed_1", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noCollission().noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
+    public static final DeferredBlock<Block> BED_2 = registerBlock("bed_2", () -> new ContentFrameBlock("bed_2", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noCollission().noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
+    public static final DeferredBlock<Block> BED_3 = registerBlock("bed_3", () -> new ContentFrameBlock("bed_3", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noCollission().noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
+    public static final DeferredBlock<Block> BED_4 = registerBlock("bed_4", () -> new ContentFrameBlock("bed_4", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noCollission().noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
+    public static final DeferredBlock<Block> BED_5 = registerBlock("bed_5", () -> new ContentFrameBlock("bed_5", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noCollission().noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> BEETROOT_0 = registerBlock("beetroot_0", () -> new SmallModelShapeBlock("beetroot_0", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> BEETROOT_1 = registerBlock("beetroot_1", () -> new SmallModelShapeBlock("beetroot_1", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> BEETROOT_1_TOP = registerBlock("beetroot_1_top", () -> new SmallModelShapeBlock("beetroot_1_top", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
@@ -1789,7 +1789,12 @@ public final class MizunoCraft {
             .title(Component.translatable("itemGroup.mizunocraft"))
             .icon(() -> OAK_LEAVES_2_ITEM.get().getDefaultInstance())
             .build());
-    public MizunoCraft(IEventBus bus) {
+    public MizunoCraft(IEventBus bus, net.neoforged.fml.ModContainer container) {
+        container.registerConfig(net.neoforged.fml.config.ModConfig.Type.SERVER, DecorWorkbenchConfig.SPEC);
+        DecorWorkbenchRegistration.register(bus);
+        bus.addListener((net.neoforged.fml.event.config.ModConfigEvent.Loading e) -> {
+            if (e.getConfig().getSpec() == DecorWorkbenchConfig.SPEC) LOGGER.info("Decor thresholds: small <= {}px, medium <= {}px; foliage multiplier {}", DecorWorkbenchConfig.SMALL.get(), DecorWorkbenchConfig.MEDIUM.get(), DecorWorkbenchConfig.FOLIAGE_MULTIPLIER.get());
+        });
         registerImportedPacks();
         BLOCKS.register(bus);
         ITEMS.register(bus);
@@ -1802,7 +1807,6 @@ public final class MizunoCraft {
     }
 
     private static void logRegistrationSummary(FMLCommonSetupEvent event) {
-        DecorWorkbenchIntegration.discover();
         int states = 0;
         for (var holder : BLOCKS.getEntries()) states += holder.get().getStateDefinition().getPossibleStates().size();
         LOGGER.info("MizunoCraft {} registration: {} blocks, {} states, {} ms",
@@ -3184,7 +3188,7 @@ public final class MizunoCraft {
                     ? new VineDrawerBlock(id, SHARED_BLOCK_PROPS)
                     : (FoliageIds.contains(id) || WallMountIds.contains(id))
                     ? new AttachmentModelShapeBlock(id, SHARED_BLOCK_PROPS)
-                    : ContentFrameIds.contains(id)
+                    : (ContentFrameIds.contains(id) || ContentFrameIds.bed(id))
                         ? new ContentFrameBlock(id, SHARED_BLOCK_PROPS)
                     : SmallDecorIds.isSmall(id)
                         ? new SmallModelShapeBlock(id, SHARED_BLOCK_PROPS)

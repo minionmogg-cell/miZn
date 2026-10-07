@@ -1,0 +1,7 @@
+{
+  "type": "mizunocraft:decor_workbench",
+  "category": "glass",
+  "tier": 1,
+  "material": "mizunocraft:decor_inputs/glass",
+  "results": "mizunocraft:decor_outputs/glass"
+}

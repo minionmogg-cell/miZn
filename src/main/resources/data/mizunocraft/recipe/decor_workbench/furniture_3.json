@@ -1,0 +1,7 @@
+{
+  "type": "mizunocraft:decor_workbench",
+  "category": "furniture",
+  "tier": 3,
+  "material": "mizunocraft:decor_inputs/furniture",
+  "results": "mizunocraft:decor_outputs/furniture"
+}

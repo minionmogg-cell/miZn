@@ -2754,5 +2754,19 @@
   "block.mizunocraft.hananacraft_leather_boots_3_shoes": "Leather Boots  3 Shoes",
   "item.mizunocraft.hananacraft_leather_boots_3_shoes": "Leather Boots  3 Shoes",
   "block.mizunocraft.decor_workbench": "Верстак декора",
-  "block.mizunocraft.decor_workbench.help": "Выберите материал и блок в меню декора"
+  "category.mizunocraft.plants": "Растения",
+  "category.mizunocraft.textiles": "Ткань",
+  "category.mizunocraft.furniture": "Мебель",
+  "category.mizunocraft.glass": "Стекло",
+  "category.mizunocraft.stone": "Камень",
+  "category.mizunocraft.metal": "Металл",
+  "category.mizunocraft.food": "Еда",
+  "category.mizunocraft.paper": "Бумага",
+  "category.mizunocraft.ceramic": "Керамика",
+  "category.mizunocraft.misc": "Прочее",
+  "gui.mizunocraft.search": "Поиск декора…",
+  "gui.mizunocraft.decor": "Декор",
+  "gui.mizunocraft.raw": "Сырьё",
+  "gui.mizunocraft.choices": "%s вариантов: выберите один",
+  "emi.category.mizunocraft.decor_workbench": "Верстак декора"
 }

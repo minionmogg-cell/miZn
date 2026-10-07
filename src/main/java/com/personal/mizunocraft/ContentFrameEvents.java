@@ -20,6 +20,8 @@ final class ContentFrameEvents {
         ItemStack held = event.getEntity().getItemInHand(event.getHand());
         String id = event.getLevel().getBlockState(event.getPos()).getBlock()
                 .builtInRegistryHolder().key().location().getPath();
+        // Bed block entities exist only to recover saved 1.1.x contents.
+        if (ContentFrameIds.bed(id)) return;
         if (ContentFrameIds.tablecloth(id)) {
             if (!event.getEntity().isShiftKeyDown()) return;
             if (held.isEmpty() && frame.underlay().isEmpty()) return;

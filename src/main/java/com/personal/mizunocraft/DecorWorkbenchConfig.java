@@ -1,17 +1,38 @@
 package com.personal.mizunocraft;
 
-/** Runtime knobs for the decoration workbench. Values are deliberately kept in
- * one place so a future config screen/file can replace them without changing
- * recipe or menu code. */
+import java.util.LinkedHashMap;
+import java.util.Map;
+import net.neoforged.neoforge.common.ModConfigSpec;
+
+/** SERVER configs are stored in world/serverconfig and synchronized by NeoForge. */
 public final class DecorWorkbenchConfig {
+    public static final String[] CATEGORIES = {"plants", "textiles", "furniture", "glass", "stone", "metal", "food", "paper", "ceramic", "misc"};
+    public static final ModConfigSpec SPEC;
+    public static final ModConfigSpec.DoubleValue SMALL, MEDIUM;
+    public static final ModConfigSpec.IntValue FOLIAGE_MULTIPLIER;
+    public static final Map<String, ModConfigSpec.BooleanValue> ENABLED = new LinkedHashMap<>();
+    static {
+        var b = new ModConfigSpec.Builder();
+        b.comment("Longest rendered bounding-box axis, in model pixels. Generated tertiles: 16 and 21.").push("cost");
+        SMALL = b.defineInRange("smallMaxPixels", 16.0, 0.01, 1024.0);
+        MEDIUM = b.defineInRange("mediumMaxPixels", 21.0, 0.01, 1024.0);
+        FOLIAGE_MULTIPLIER = b.comment("Leaves consumed = size tier (1/2/3) times this multiplier.")
+                .defineInRange("foliageMultiplier", 1, 1, 16);
+        b.pop().push("categories");
+        for (String category : CATEGORIES) ENABLED.put(category, b.define(category, true));
+        b.pop(); SPEC = b.build();
+    }
     private DecorWorkbenchConfig() { }
-    public static volatile double smallModelMax = 64.0;
-    public static volatile double mediumModelMax = 192.0;
-    public static volatile boolean leaves = true;
-    public static volatile boolean wool = true;
-    public static volatile boolean planks = true;
-    public static volatile boolean glass = true;
-    public static volatile boolean stone = true;
-    /** Number of foliage items consumed for a foliage recipe. */
-    public static volatile int foliageInputCount = 2;
+    public static boolean enabled(String category) {
+        var value = ENABLED.get(category);
+        return value != null && value.get();
+    }
+    public static int tier(double extent) { return tier(extent, SMALL.get(), MEDIUM.get()); }
+    public static int tier(double extent, double small, double medium) {
+        if (!Double.isFinite(extent) || extent < 0) throw new IllegalArgumentException("Invalid model extent");
+        return extent <= small ? 1 : extent <= Math.max(small, medium) ? 2 : 3;
+    }
+    public static int cost(String category, int tier) {
+        return tier * (category.equals("plants") ? FOLIAGE_MULTIPLIER.get() : 1);
+    }
 }

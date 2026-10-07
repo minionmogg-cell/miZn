@@ -1,0 +1,18 @@
+{
+  "metric": "longest rendered bounding-box axis in pixels",
+  "small_max": 16,
+  "medium_max": 21,
+  "counts": {
+    "furniture": 908,
+    "plants": 502,
+    "food": 129,
+    "textiles": 219,
+    "misc": 31,
+    "paper": 175,
+    "ceramic": 37,
+    "stone": 52,
+    "metal": 117,
+    "glass": 56
+  },
+  "ambiguous_count": 33
+}

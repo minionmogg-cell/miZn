@@ -1,0 +1,167 @@
+[
+  {
+    "id": "blaze_powder_0",
+    "category": "misc",
+    "source": "blaze_powder_0"
+  },
+  {
+    "id": "bone_0",
+    "category": "misc",
+    "source": "bone_0"
+  },
+  {
+    "id": "bone_1",
+    "category": "misc",
+    "source": "bone_1"
+  },
+  {
+    "id": "bone_1a",
+    "category": "misc",
+    "source": "bone_1a"
+  },
+  {
+    "id": "bone_2",
+    "category": "misc",
+    "source": "bone_2"
+  },
+  {
+    "id": "creeper_head_0",
+    "category": "misc",
+    "source": "creeper_head_0"
+  },
+  {
+    "id": "creeper_head_1",
+    "category": "misc",
+    "source": "creeper_head_1"
+  },
+  {
+    "id": "creeper_head_2",
+    "category": "misc",
+    "source": "creeper_head_2"
+  },
+  {
+    "id": "garden_breeze_led_lights_block",
+    "category": "misc",
+    "source": "assets/minecraft/optifine/cit/led_lights_block.json"
+  },
+  {
+    "id": "garden_breeze_led_lights_log",
+    "category": "misc",
+    "source": "assets/minecraft/optifine/cit/led_lights_log.json"
+  },
+  {
+    "id": "garden_breeze_pile_of_dirt",
+    "category": "misc",
+    "source": "assets/minecraft/optifine/cit/pile_of_dirt.json"
+  },
+  {
+    "id": "ghoulcraft_furniture_faerielights",
+    "category": "misc",
+    "source": "assets/minecraft/optifine/cit/faerielights.json"
+  },
+  {
+    "id": "ghoulcraft_furniture_paint",
+    "category": "misc",
+    "source": "assets/minecraft/optifine/cit/paint.json"
+  },
+  {
+    "id": "ghoulcraft_garden_bee",
+    "category": "misc",
+    "source": "assets/minecraft/optifine/cit/bee.json"
+  },
+  {
+    "id": "ghoulcraft_garden_fertilizer",
+    "category": "misc",
+    "source": "assets/minecraft/optifine/cit/fertilizer.json"
+  },
+  {
+    "id": "ghoulcraft_garden_hose1",
+    "category": "misc",
+    "source": "assets/minecraft/optifine/cit/hose1.json"
+  },
+  {
+    "id": "ghoulcraft_garden_hose2",
+    "category": "misc",
+    "source": "assets/minecraft/optifine/cit/hose2.json"
+  },
+  {
+    "id": "ghoulcraft_garden_lawnmower",
+    "category": "misc",
+    "source": "assets/minecraft/optifine/cit/lawnmower.json"
+  },
+  {
+    "id": "ghoulcraft_garden_scarecrow",
+    "category": "misc",
+    "source": "assets/minecraft/optifine/cit/scarecrow.json"
+  },
+  {
+    "id": "gunpowder_0",
+    "category": "misc",
+    "source": "gunpowder_0"
+  },
+  {
+    "id": "hananacraft_feather_1_penholder",
+    "category": "misc",
+    "source": "assets/minecraft/optifine/cit/objects/feather_1_penholder.json"
+  },
+  {
+    "id": "hananacraft_feather_1_tbholder",
+    "category": "misc",
+    "source": "assets/minecraft/optifine/cit/objects/feather_1_tbholder.json"
+  },
+  {
+    "id": "hananacraft_red_mushroom_mushstool",
+    "category": "furniture",
+    "source": "assets/minecraft/optifine/cit/stools/stool6/red_mushroom_mushstool.json"
+  },
+  {
+    "id": "hananacraft_stick_1_makeup",
+    "category": "misc",
+    "source": "assets/minecraft/optifine/cit/objects/stick_1_makeup.json"
+  },
+  {
+    "id": "mushroom_stew_0",
+    "category": "food",
+    "source": "mushroom_stew_0"
+  },
+  {
+    "id": "skeleton_skull_0",
+    "category": "misc",
+    "source": "skeleton_skull_0"
+  },
+  {
+    "id": "snow_block_0",
+    "category": "misc",
+    "source": "snow_block_0"
+  },
+  {
+    "id": "snow_block_1",
+    "category": "misc",
+    "source": "snow_block_1"
+  },
+  {
+    "id": "snow_block_1a",
+    "category": "misc",
+    "source": "snow_block_1a"
+  },
+  {
+    "id": "snowball_0",
+    "category": "misc",
+    "source": "snowball_0"
+  },
+  {
+    "id": "stick_0",
+    "category": "misc",
+    "source": "stick_0"
+  },
+  {
+    "id": "totem_of_undying_0",
+    "category": "misc",
+    "source": "totem_of_undying_0"
+  },
+  {
+    "id": "totem_of_undying_1",
+    "category": "misc",
+    "source": "totem_of_undying_1"
+  }
+]

@@ -20,7 +20,7 @@ final class ContentFrameRegistration {
         var result = new ArrayList<Block>();
         for (var entry : BuiltInRegistries.BLOCK) {
             ResourceLocation id = BuiltInRegistries.BLOCK.getKey(entry);
-            if (id.getNamespace().equals(MizunoCraft.MODID) && ContentFrameIds.contains(id.getPath())) result.add(entry);
+            if (id.getNamespace().equals(MizunoCraft.MODID) && (ContentFrameIds.contains(id.getPath()) || ContentFrameIds.bed(id.getPath()))) result.add(entry);
         }
         return result.toArray(Block[]::new);
     }

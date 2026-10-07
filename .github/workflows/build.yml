@@ -40,13 +40,17 @@ jobs:
           python3 scripts/generate_wall_mount_ids.py
           python3 scripts/generate_vine_drawer_ids.py
           python3 scripts/sync_animation_metadata.py
+          python3 scripts/generate_decor_workbench.py
           # Large imported packs can reorder diagnostic shape reports between
           # Python versions; asset and build checks below remain authoritative.
           git diff --exit-code -- src/main/resources/assets/mizunocraft/blockstates src/main/resources/assets/mizunocraft/models/block src/main/resources/assets/mizunocraft/textures
           git diff --exit-code -- src/main/java/com/personal/mizunocraft/MizunoCraft.java src/main/java/com/personal/mizunocraft/SmallDecorIds.java src/main/java/com/personal/mizunocraft/ShapeCatalog.java src/main/java/com/personal/mizunocraft/ShapeBucket*.java
+          git diff --exit-code -- src/main/resources/data src/main/resources/assets/mizunocraft/decor_catalog.json decor_workbench_report.json decor_category_review.json
       - name: Check blockstates and texture atlas paths
         run: |
           python3 scripts/check_assets.py
+          python3 scripts/check_decor_workbench.py
+          python3 scripts/check_target_textures.py
           python3 scripts/check_frame_fixes.py
           python3 scripts/count_states.py
           python3 scripts/check_piano_and_animation.py

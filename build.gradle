@@ -31,8 +31,21 @@ jar {
     manifest { attributes('Implementation-Title': 'MizunoCraft', 'Implementation-Version': project.version) }
 }
 
+repositories {
+    maven { url = 'https://maven.blamejared.com' }
+    maven { url = 'https://maven.terraformersmc.com/releases' }
+}
+
 // Geometry verification runs in private Actions against real Minecraft VoxelShapes.
 dependencies {
+    compileOnly 'mezz.jei:jei-1.21.1-common-api:19.57.0.451'
+    compileOnly 'mezz.jei:jei-1.21.1-neoforge-api:19.57.0.451'
+    compileOnly 'dev.emi:emi-neoforge:1.1.24+1.21.1:api'
+    // Optional CI/client launch profile; production JAR bundles neither viewer.
+    if (providers.gradleProperty('recipeViewers').isPresent()) {
+        runtimeOnly 'mezz.jei:jei-1.21.1-neoforge:19.57.0.451'
+        runtimeOnly 'dev.emi:emi-neoforge:1.1.24+1.21.1'
+    }
     testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }

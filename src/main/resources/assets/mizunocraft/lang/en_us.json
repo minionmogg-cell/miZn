@@ -4456,5 +4456,19 @@
   "block.mizunocraft.hananacraft_leather_boots_3_shoes": "Leather Boots  3 Shoes",
   "item.mizunocraft.hananacraft_leather_boots_3_shoes": "Leather Boots  3 Shoes",
   "block.mizunocraft.decor_workbench": "Decoration Workbench",
-  "block.mizunocraft.decor_workbench.help": "Choose a material and block in the decoration menu"
+  "category.mizunocraft.plants": "Plants",
+  "category.mizunocraft.textiles": "Textiles",
+  "category.mizunocraft.furniture": "Furniture",
+  "category.mizunocraft.glass": "Glass",
+  "category.mizunocraft.stone": "Stone",
+  "category.mizunocraft.metal": "Metal",
+  "category.mizunocraft.food": "Food",
+  "category.mizunocraft.paper": "Paper",
+  "category.mizunocraft.ceramic": "Ceramic",
+  "category.mizunocraft.misc": "Other",
+  "gui.mizunocraft.search": "Search decorations…",
+  "gui.mizunocraft.decor": "Decorations",
+  "gui.mizunocraft.raw": "Material",
+  "gui.mizunocraft.choices": "%s choices: choose one",
+  "emi.category.mizunocraft.decor_workbench": "Decoration Workbench"
 }
