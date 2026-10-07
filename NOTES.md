@@ -56,6 +56,8 @@ The first 1.1.0 Actions run reached tests but failed during Minecraft bootstrap
 because `ContentFrameBlock` was not included in the shape generator's explicit
 registration regex, leaving `bed_4` without a generated shape. The generator
 now includes `ContentFrameBlock`; all 1,860 legacy shapes are regenerated.
+The second Actions run then exposed the same omission in `check_assets.py`;
+its registration regex now includes `ContentFrameBlock` as well.
 
 Private personal NeoForge 1.21.1 mod. Build ONLY in private GitHub Actions;
 there is no local JDK. Workflow: `.github/workflows/build.yml`, repository

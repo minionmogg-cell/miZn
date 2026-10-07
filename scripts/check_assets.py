@@ -147,7 +147,7 @@ tag_ids = {value.split(':', 1)[1] for value in tag['values']}
 if leaves != tag_ids:
     errors.append('Leaf block registrations and Minecraft leaves tag differ')
 
-shape_ids = set(re.findall(r'new (?:Small)?(?:ModelShapeBlock|VineDrawerBlock|AttachmentGeometryBlock)\("([^"]+)"', source)) | set(imported_ids)
+shape_ids = set(re.findall(r'new (?:Small)?(?:ModelShapeBlock|ContentFrameBlock|VineDrawerBlock|AttachmentGeometryBlock)\("([^"]+)"', source)) | set(imported_ids)
 shape_data = json.loads((assets / 'shapes.json').read_text())
 if shape_ids - REPAIRED != set(shape_data):
     errors.append('Generated shapes and shaped block registrations differ')
