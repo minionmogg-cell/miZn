@@ -201,6 +201,15 @@ repairs (`hananacraft_glass_3_display` and
 `hananacraft_orange_wool_2_tablecloth`) through `yaw_intentional_ids.json`;
 all other yaw models and blockstates remain SHA-256 protected.
 
+Follow-up fix before Facing: tablecloth BE rendering now renders the stored
+underlay block itself, so oak, stone, slabs and other blocks no longer appear
+as wool. The orange wool 2 generator also repairs its two mirrored UV faces.
+The rotation generator now emits a whole-model root matrix for every model
+with an X/Z inclined element, preserving UVs during 45-degree yaw; 1,030
+affected IDs are recorded in `yaw_intentional_ids.json`. The audit still
+reports zero invalid coordinates and the texture repair validator reports no
+missing faces.
+
 ## 1.0.25 seat registration and startup check
 
 The 1.0.24 client crash was caused by the seat `ENTITY_TYPE` DeferredRegister

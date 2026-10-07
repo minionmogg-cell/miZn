@@ -27,6 +27,18 @@ if len(kept) != len(data.get("elements", [])):
     data["elements"] = kept
     glass3.write_text(json.dumps(data, separators=(",", ":"), ensure_ascii=False) + "\n")
     changed.append(glass3.name + " (removed out-of-block display element)")
+
+orange = MODELS / "hananacraft_orange_wool_2_tablecloth.json"
+data = json.loads(orange.read_text())
+fixed_uv = 0
+for element in data.get("elements", []):
+    for face in element.get("faces", {}).values():
+        if face.get("texture") == "#0" and face.get("uv") == [8, 7, 10, 8]:
+            face["uv"] = [7, 7, 9, 8]
+            fixed_uv += 1
+if fixed_uv:
+    orange.write_text(json.dumps(data, separators=(",", ":"), ensure_ascii=False) + "\n")
+    changed.append(orange.name + f" (fixed {fixed_uv} mirrored UVs)")
 if changed:
     print("normalized tablecloth particles:", ", ".join(changed))
 else:

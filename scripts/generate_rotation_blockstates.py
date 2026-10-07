@@ -75,6 +75,13 @@ def diagonal_element(element):
 TEXTURE_REPAIRS = set(json.loads((ASSETS / 'texture_repair_ids.json').read_text()))
 OVERFLOW_IDS = set(json.loads((ROOT / 'yaw_overflow_ids.json').read_text()))
 
+def has_inclined_elements(model):
+    inherited = inherited_elements(model)
+    elements = inherited[0] if isinstance(inherited, tuple) else inherited
+    return any(isinstance(element, dict)
+               and element.get('rotation', {}).get('axis') in ('x', 'z')
+               for element in elements or [])
+
 for block_id in IDS:
     if block_id in scoped_ids():
         continue
@@ -96,7 +103,10 @@ for block_id in IDS:
         # retained so both files resolve, even where a 45-degree JSON rewrite
         # cannot represent the inherited geometry.
         pass
-    if block_id in TEXTURE_REPAIRS or block_id in OVERFLOW_IDS:
+    # Rotating each inclined cuboid changes its face orientation while leaving
+    # UVs authored for the original slope. Rotate the complete model instead;
+    # this preserves UVs and the source X/Z inclination for every such prop.
+    if block_id in TEXTURE_REPAIRS or block_id in OVERFLOW_IDS or has_inclined_elements(model):
         # Transform the entire original model, preserving face UVs and every X/Z slope.
         r = rotation('y', -45)
         matrix = [r[i] + [.5 - sum(r[i][j] * .5 for j in range(3))] for i in range(3)]

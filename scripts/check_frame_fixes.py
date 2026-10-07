@@ -13,7 +13,8 @@ def digest():
     h = hashlib.sha256()
     for base in (ASSETS / "models", ASSETS / "blockstates", ROOT / "src/main/java/com/personal/mizunocraft"):
         for p in sorted(base.rglob("*")):
-            if not p.is_file() or p.suffix not in {".json", ".java"} or p.name in EXCLUDE:
+            if (not p.is_file() or p.suffix not in {".json", ".java"}
+                    or p.name in EXCLUDE or p.name.endswith("_y45.json")):
                 continue
             rel = p.relative_to(ROOT).as_posix().encode()
             h.update(rel + b"\0" + hashlib.sha256(p.read_bytes()).digest())

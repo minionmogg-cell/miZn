@@ -9,10 +9,7 @@ import net.minecraft.world.item.ItemDisplayContext;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.BedBlock;
-import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.phys.AABB;
 import com.mojang.math.Axis;
 import net.neoforged.api.distmarker.Dist;
@@ -59,7 +56,7 @@ public final class ContentFrameClient {
         private void renderCloth(ContentFrameBlockEntity frame, String id, PoseStack pose,
                 MultiBufferSource buffers, int light, int overlay) {
             if (!(frame.underlay().getItem() instanceof BlockItem item) || frame.getLevel() == null) return;
-            Block textile = wool(id);
+            Block underlay = item.getBlock();
             pose.pushPose();
             pose.translate(.5, 0, .5);
             pose.mulPose(Axis.YP.rotationDegrees(-frame.getBlockState().getValue(ModelShapeBlock.YAW) * 45));
@@ -70,21 +67,12 @@ public final class ContentFrameClient {
                 pose.pushPose();
                 pose.translate(box.minX, box.minY, box.minZ);
                 pose.scale((float) box.getXsize(), (float) box.getYsize(), (float) box.getZsize());
-                Minecraft.getInstance().getBlockRenderer().renderSingleBlock(textile.defaultBlockState(),
+                Minecraft.getInstance().getBlockRenderer().renderSingleBlock(underlay.defaultBlockState(),
                         pose, buffers, light, overlay);
                 pose.popPose();
             }
             pose.popPose();
         }
 
-        private Block wool(String id) {
-            String color = id.startsWith("hananacraft_")
-                    ? id.substring("hananacraft_".length(), id.indexOf("_wool_"))
-                    : id.substring(id.lastIndexOf('_') + 1);
-            if (color.equals("lightblue")) color = "light_blue";
-            if (color.equals("lgray")) color = "light_gray";
-            ResourceLocation key = ResourceLocation.withDefaultNamespace(color + "_wool");
-            return BuiltInRegistries.BLOCK.containsKey(key) ? BuiltInRegistries.BLOCK.get(key) : Blocks.WHITE_WOOL;
-        }
     }
 }
