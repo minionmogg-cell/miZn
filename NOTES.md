@@ -1,5 +1,14 @@
 # MizunoCraft / CITmods — session handoff
 
+## 1.1.0 release work (in progress)
+
+Step 1: only `garden_breeze_{brown,green,pink,red}_vine_8` ceiling
+models rotate their source Z axis downward with X=90. The other 28
+Garden Breeze vines retain byte-identical generated ceiling models and
+shape data. All 96 states of the four changed vines passed
+`verify_attachment_geometry.py` with zero model/selection discrepancy.
+No build was requested for this commit. Ceiling sinking is deferred.
+
 Private personal NeoForge 1.21.1 mod. Build ONLY in private GitHub Actions;
 there is no local JDK. Workflow: `.github/workflows/build.yml`, repository
 `gantefermeow/MizunoCraft-private`, branch `main`. Code is under

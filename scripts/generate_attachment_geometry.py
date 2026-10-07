@@ -23,7 +23,7 @@ def main():
         vertices=[element_vertices(e) for e in model['elements']]
         for pos in POSITIONS:
             for odd in (0,1):
-                mat,offset,scale=state_matrix(source,pos,odd)
+                mat,offset,scale=state_matrix(source,pos,odd,name)
                 matrices[pos,odd]=mat
                 wrapper={'parent':'mizunocraft:block/'+raw_name,'transform':{'matrix':mat},'render_type':'minecraft:cutout'}
                 write(ASSETS/'models/block'/(variant_name(name,pos,odd)+'.json'), wrapper)

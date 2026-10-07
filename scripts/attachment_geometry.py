@@ -45,11 +45,15 @@ def shape_box(points):
             mid=(b[i+3]+b[i])/2; b[i]=mid-.0625; b[i+3]=mid+.0625
     return [round(v, 6) for v in b]
 
-def state_matrix(source, position, odd):
+def state_matrix(source, position, odd, name=''):
     all_points = [p for e in source['model']['elements'] for p in element_vertices(e)]
     native = rotation('x', source['floor_x'])
     if position == 'wall' and source['kind'] != 'furniture':
         attachment = multiply(rotation('x', -90), native)
+    elif position == 'ceiling' and name.endswith('_vine_8') and source.get('ceiling_x') == 90:
+        # Garden Breeze vines are authored along Z, with the attached end at
+        # low Z.  +90 X maps that end to the ceiling and high Z downward.
+        attachment = rotation('x', 90)
     elif position == 'ceiling' and source['kind'] != 'furniture':
         # Plants that are placed on a ceiling must hang from their source
         # attachment end. This is the only family that is inverted.
