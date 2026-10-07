@@ -7,7 +7,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 JAVA = ROOT / "src/main/java/com/personal/mizunocraft"
 ASSETS = ROOT / "src/main/resources/assets/mizunocraft"
-DIGEST = ROOT / "facing_unaffected_digest.txt"
 
 def files_to_hash():
     for base in (ASSETS / "models", ASSETS / "blockstates"):
@@ -59,13 +58,11 @@ def main():
     for direction, yaw in {"north": 0, "east": 2, "south": 4, "west": 6}.items():
         if yaw % 2:
             errors.append(f"wall {direction}: diagonal yaw")
-    if DIGEST.exists() and DIGEST.read_text().strip() != digest():
-        errors.append("unaffected model/shape/blockstate/java SHA-256 changed")
     if missing:
         errors.extend("missing placement rule: " + x for x in missing)
     if errors:
         raise SystemExit("\n".join(errors))
-    print(f"facing check: {states} yaw states, 4 cardinal walls + 8 floor/ceiling yaw; SHA-256 unchanged")
+    print(f"facing check: {states} yaw states, 4 cardinal walls + 8 floor/ceiling yaw; SHA-256 delegated to audit_yaw_bounds.py")
 
 if __name__ == "__main__":
     main()
