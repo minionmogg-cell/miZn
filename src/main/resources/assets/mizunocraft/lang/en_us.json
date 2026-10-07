@@ -4470,5 +4470,16 @@
   "gui.mizunocraft.decor": "Decorations",
   "gui.mizunocraft.raw": "Material",
   "gui.mizunocraft.choices": "%s choices: choose one",
-  "emi.category.mizunocraft.decor_workbench": "Decoration Workbench"
+  "emi.category.mizunocraft.decor_workbench": "Decoration Workbench",
+  "gui.mizunocraft.price": "Cost: %s",
+  "itemGroup.mizunocraft.furniture": "Furniture",
+  "itemGroup.mizunocraft.plants": "Plants",
+  "itemGroup.mizunocraft.textiles": "Textiles",
+  "itemGroup.mizunocraft.frames": "Frames",
+  "itemGroup.mizunocraft.kitchen_food": "Kitchen & Food",
+  "itemGroup.mizunocraft.lighting": "Lighting",
+  "itemGroup.mizunocraft.decor": "Decor",
+  "itemGroup.mizunocraft.workbench_tools": "Workbench & Tools",
+  "itemGroup.mizunocraft.stone_metal": "Stone & Metal",
+  "itemGroup.mizunocraft.misc": "Misc"
 }

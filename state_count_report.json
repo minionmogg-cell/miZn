@@ -1,10 +1,10 @@
 {
   "blocks": 2227,
-  "states": 26094,
+  "states": 26398,
   "classes": {
     "DecorWorkbenchBlock": 1,
-    "ModelShapeBlock": 1642,
-    "AttachmentGeometryBlock": 303,
+    "ModelShapeBlock": 1623,
+    "AttachmentGeometryBlock": 322,
     "SmallModelShapeBlock": 202,
     "Block": 11,
     "ContentFrameBlock": 6,

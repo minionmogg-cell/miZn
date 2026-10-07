@@ -2,7 +2,7 @@ from pathlib import Path
 # Reuse the reviewed classifier without importing /tmp at CI.
 import json,re
 from attachment_geometry import SOURCES, scoped_ids
-REPAIRED = {name: json.loads((SOURCES/(name+'.json')).read_text())['kind'] for name in scoped_ids()}
+REPAIRED = {name: (json.loads((SOURCES/(name+'.json')).read_text())['kind'] if (SOURCES/(name+'.json')).is_file() else 'furniture') for name in scoped_ids()}
 root=Path(__file__).resolve().parents[1]; a=root/'src/main/resources/assets/mizunocraft'; s=(root/'src/main/java/com/personal/mizunocraft/MizunoCraft.java').read_text(); ids=sorted(set((a/'imported_ids.txt').read_text().splitlines()+re.findall(r'registerBlock\("([^"]+)"',s)))
 fol=re.compile(r'(?:^|_)(?:vine|vines|ivy|leaf|leaves|mushroom|flower|flowers|sapling|fern|grass|hanging|plant)(?:_|$)',re.I); exclude=re.compile(r'(basket|planter|windowbox|bike|doormat|expo|bell|sign|sofa|table|chair|cabinet|drawer|stool|furniture|pottery)',re.I); forced=re.compile(r'(trapdoor|plantstand|vase|easel|columpio)',re.I)
 def model(n,seen=None):

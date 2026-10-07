@@ -1,6 +1,5 @@
-Generated non-foliage shapes: 1860
-Simplified models (> 12 elements): 775
-  barrel_2: 13 -> 12 boxes
+Generated non-foliage shapes: 1842
+Simplified models (> 12 elements): 774
   bed_1: 19 -> 12 boxes
   bed_2: 17 -> 12 boxes
   bed_3: 15 -> 12 boxes
@@ -193,7 +192,6 @@ Simplified models (> 12 elements): 775
   ghoulcraft_garden_black_awning: 14 -> 12 boxes
   hananacraft_string_clothesline_dress: 20 -> 12 boxes
   ghoulcraft_furniture_bed_iron_lblue: 79 -> 12 boxes
-  hananacraft_barrel_1_picnicbox: 26 -> 12 boxes
   ghoulcraft_furniture_fireplace_dark_plain: 31 -> 12 boxes
   ghoulcraft_furniture_bed_iron_orange: 79 -> 12 boxes
   garden_breeze_stone_windowbox_wither: 18 -> 12 boxes
@@ -775,6 +773,7 @@ Simplified models (> 12 elements): 775
   garden_breeze_birch_windowbox_rtulip: 30 -> 12 boxes
   garden_breeze_basket_hydrangea_white: 47 -> 12 boxes
   ghoulcraft_garden_pinkstripe_awning: 14 -> 12 boxes
+  decor_workbench: 27 -> 12 boxes
 Models without explicit elements (fallback): 21
   cookie_2: cross parent has no explicit elements
   cookie_3: cross parent has no explicit elements
@@ -797,19 +796,12 @@ Models without explicit elements (fallback): 21
   painting_decor_90: builtin/generated has no explicit elements
   painting_decor_91: builtin/generated has no explicit elements
   snowball_0: builtin/generated has no explicit elements
-Full-cube generated shapes: 7
-  barrel_0
-  barrel_0a
-  barrel_0b
-  barrel_0c
-  barrel_0d
+Full-cube generated shapes: 2
   snow_block_1
   snow_block_1a
-Element rotations approximated by axis-aligned bounds: 1263
+Element rotations approximated by axis-aligned bounds: 1256
   acacia_fence_0
   acacia_fence_1
-  barrel_0d
-  barrel_1d
   bed_2
   beetroot_0
   beetroot_1
@@ -1232,7 +1224,6 @@ Element rotations approximated by axis-aligned bounds: 1263
   hananacraft_stone_bricks_1_pathedge1
   hananacraft_string_clothesline_dress
   garden_breeze_brick_planter_lily
-  hananacraft_barrel_1_picnicbox
   ghoulcraft_furniture_fireplace_dark_plain
   ghoulcraft_furniture_birch_fence_a13
   garden_breeze_stone_windowbox_wither
@@ -1335,7 +1326,6 @@ Element rotations approximated by axis-aligned bounds: 1263
   garden_breeze_vase3_hydrangea_white
   ghoulcraft_furniture_canopy_jungle_lblue
   garden_breeze_outdoor_table_blue
-  hananacraft_barrel_4
   hananacraft_glass_bottle_perfumesmall
   ghoulcraft_garden_winbasket_azure
   hananacraft_stonepath4
@@ -1415,7 +1405,6 @@ Element rotations approximated by axis-aligned bounds: 1263
   ghoulcraft_furniture_clothesline3
   garden_breeze_vase4_hydrangea_pink
   ghoulcraft_furniture_canopy_oak_yellow
-  hananacraft_barrel_3
   hananacraft_birch_planks_stonecounter
   ghoulcraft_garden_winbasket_lilac
   hananacraft_birch_planks_1_wfloorshelf
@@ -1659,7 +1648,6 @@ Element rotations approximated by axis-aligned bounds: 1263
   hananacraft_brown_wool_5_tablecloth
   garden_breeze_led_lights_block
   ghoulcraft_garden_eggplant
-  hananacraft_barrel_2_emptybasket
   hananacraft_stool4
   ghoulcraft_garden_shutter_lblue
   hananacraft_acacia_planks_2_gfloorshelf
@@ -1874,7 +1862,6 @@ Element rotations approximated by axis-aligned bounds: 1263
   hananacraft_oak_leaves_5_floweringleaves
   ghoulcraft_furniture_ikeashelf_oak
   garden_breeze_vase2_pansy
-  hananacraft_barrel_1_emptybasket
   ghoulcraft_furniture_canopy_dark_magenta
   garden_breeze_brick_windowbox_rtulip
   garden_breeze_darkoak_windowbox_wtulip

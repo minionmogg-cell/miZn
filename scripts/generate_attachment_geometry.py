@@ -11,7 +11,13 @@ def main():
     parser=argparse.ArgumentParser(); parser.add_argument('--ids', nargs='*'); args=parser.parse_args()
     ids=sorted(args.ids or scoped_ids()); report={}
     for name in ids:
-        source=json.loads((SOURCES/(name+'.json')).read_text()); model=source['model']
+        source_path = SOURCES/(name+'.json')
+        if source_path.is_file(): source=json.loads(source_path.read_text())
+        else:
+            model_path=ASSETS/'models/block/attachment_source'/(name+'.json')
+            if not model_path.is_file(): model_path=ASSETS/'models/block'/(name+'.json')
+            source={'kind':'furniture','floor_x':0,'ceiling_flip':False,'model':json.loads(model_path.read_text())}
+        model=source['model']
         raw_name='attachment_source/'+name
         raw=dict(model); raw.pop('transform',None); raw.pop('loader',None)
         # Item-only CIT display transforms do not move world block geometry.

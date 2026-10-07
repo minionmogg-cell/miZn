@@ -8,10 +8,11 @@ from attachment_geometry import scoped_ids, rotation
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / 'src/main/resources/assets/mizunocraft'
 SOURCE = (ROOT / 'src/main/java/com/personal/mizunocraft/MizunoCraft.java').read_text()
-IDS = re.findall(r'(?:BLOCKS\.register|registerBlock)\("([^"]+)", \(\) -> new (?:Small)?ModelShapeBlock', SOURCE)
+IDS = re.findall(r'(?:BLOCKS\.register|registerBlock)\("([^"]+)", \(\) -> new (?:Small)?(?:ModelShapeBlock|DecorWorkbenchBlock)', SOURCE)
 IDS += (ASSETS / 'imported_ids.txt').read_text().splitlines()
 IDS += re.findall(r'case "([^"]+)" -> true;', (ROOT / 'src/main/java/com/personal/mizunocraft/VineDrawerIds.java').read_text())
 IDS = sorted(set(IDS))
+IDS.append('decor_workbench')
 FOLIAGE = set(re.findall(r'case "([^"]+)" -> true;', (ROOT / 'src/main/java/com/personal/mizunocraft/FoliageIds.java').read_text()))
 ATTACHMENT = FOLIAGE | set(re.findall(r'case "([^"]+)" -> true;', (ROOT / 'src/main/java/com/personal/mizunocraft/WallMountIds.java').read_text()))
 

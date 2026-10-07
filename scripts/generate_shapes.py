@@ -12,7 +12,7 @@ ASSETS = ROOT / 'src/main/resources/assets/mizunocraft'
 SOURCE = ROOT / 'src/main/java/com/personal/mizunocraft'
 OUTPUT = ASSETS / 'shapes.json'
 REPORT = ROOT / 'shape_report.txt'
-REGISTRATION = re.compile(r'(?:BLOCKS\.register|registerBlock)\("([^"]+)", \(\) -> new (SmallModelShapeBlock|ModelShapeBlock|ContentFrameBlock|VineDrawerBlock|AttachmentGeometryBlock)\(')
+REGISTRATION = re.compile(r'(?:BLOCKS\.register|registerBlock)\("([^"]+)", \(\) -> new (SmallModelShapeBlock|ModelShapeBlock|ContentFrameBlock|VineDrawerBlock|AttachmentGeometryBlock|DecorWorkbenchBlock)\(')
 EPSILON = 0.125  # pixels; gives flat model elements a selectable surface
 MAX_BOXES = 12
 
@@ -118,6 +118,7 @@ def main():
     for source_file in SOURCE.glob('*.java'):
         registrations.extend(REGISTRATION.findall(source_file.read_text()))
     registrations.extend((block_id, 'ModelShapeBlock') for block_id in (ASSETS / 'imported_ids.txt').read_text().splitlines())
+    registrations.append(('decor_workbench', 'DecorWorkbenchBlock'))
     result = {}
     simplified = []
     uncertain = []
@@ -127,7 +128,7 @@ def main():
     for block_id, block_class in registrations:
         if block_id in repaired_ids:
             continue  # Repaired attachments have independent per-state vertex data.
-        if block_class not in ('ModelShapeBlock', 'SmallModelShapeBlock', 'ContentFrameBlock', 'VineDrawerBlock', 'AttachmentGeometryBlock'):
+        if block_class not in ('ModelShapeBlock', 'SmallModelShapeBlock', 'ContentFrameBlock', 'VineDrawerBlock', 'AttachmentGeometryBlock', 'DecorWorkbenchBlock'):
             continue  # Do not change foliage, including leaves.
         elements, parent = model_elements(block_id)
         if elements:
@@ -167,6 +168,10 @@ def main():
         rotation_y = int(variant.get('y', 0))
         if rotation_x % 90 or rotation_y % 90:
             uncertain.append((block_id, f'non-quarter-turn blockstate rotation x={rotation_x}, y={rotation_y}'))
+        if block_id == 'decor_workbench':
+            # The stretched workbench renders beyond the block, but collision stays inside X=0..16.
+            reduced = [tuple(max(0, b[i]) if i == 0 else min(16, max(0, b[i])) if i == 3 else b[i] for i in range(6)) for b in reduced]
+            reduced = [b for b in reduced if b[3] > b[0] and b[4] > b[1] and b[5] > b[2]]
         passable = bool(re.search(r'(^|_)(carpet|painting|banner|bed)(_|$)', block_id))
         result[block_id] = {
             'boxes': reduced,

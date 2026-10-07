@@ -306,6 +306,25 @@ final class AttachmentGeometryIds {
             case "white_tulip_0_wall" -> true;
             case "white_tulip_0a" -> true;
             case "white_tulip_0a_wall" -> true;
+            case "barrel_0" -> true;
+            case "barrel_0a" -> true;
+            case "barrel_0b" -> true;
+            case "barrel_0c" -> true;
+            case "barrel_0d" -> true;
+            case "barrel_1" -> true;
+            case "barrel_1a" -> true;
+            case "barrel_1b" -> true;
+            case "barrel_1c" -> true;
+            case "barrel_1d" -> true;
+            case "barrel_2" -> true;
+            case "ghoulcraft_garden_greengrape_barrel" -> true;
+            case "ghoulcraft_garden_purplegrape_barrel" -> true;
+            case "ghoulcraft_garden_redgrape_barrel" -> true;
+            case "hananacraft_barrel_1_emptybasket" -> true;
+            case "hananacraft_barrel_1_picnicbox" -> true;
+            case "hananacraft_barrel_2_emptybasket" -> true;
+            case "hananacraft_barrel_3" -> true;
+            case "hananacraft_barrel_4" -> true;
             default -> false;
         };
     }

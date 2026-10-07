@@ -2768,5 +2768,16 @@
   "gui.mizunocraft.decor": "Декор",
   "gui.mizunocraft.raw": "Сырьё",
   "gui.mizunocraft.choices": "%s вариантов: выберите один",
-  "emi.category.mizunocraft.decor_workbench": "Верстак декора"
+  "emi.category.mizunocraft.decor_workbench": "Верстак декора",
+  "gui.mizunocraft.price": "Цена: %s",
+  "itemGroup.mizunocraft.furniture": "Мебель",
+  "itemGroup.mizunocraft.plants": "Растения",
+  "itemGroup.mizunocraft.textiles": "Текстиль",
+  "itemGroup.mizunocraft.frames": "Каркасы",
+  "itemGroup.mizunocraft.kitchen_food": "Кухня и еда",
+  "itemGroup.mizunocraft.lighting": "Освещение",
+  "itemGroup.mizunocraft.decor": "Декор",
+  "itemGroup.mizunocraft.workbench_tools": "Верстак и инструменты",
+  "itemGroup.mizunocraft.stone_metal": "Камень и металл",
+  "itemGroup.mizunocraft.misc": "Разное"
 }

@@ -50,9 +50,11 @@ def main():
                 'rescale_elements': sum(bool(e.get('rotation', {}).get('rescale')) for e in elements),
                 'base_out_of_range': bad_coordinates(base),
             }
-        if path.stem not in FIXED_IDS:
+        if not any(path.stem == fixed or (fixed.endswith('_') and path.stem.startswith(fixed[:-1])) for fixed in FIXED_IDS):
             unaffected[str(path.relative_to(ROOT))] = digest(path)
             for name in sorted(set.union(*names.values())):
+                if any(name == fixed or (fixed.endswith('_') and name.startswith(fixed[:-1])) for fixed in FIXED_IDS):
+                    continue
                 candidate = MODELS / f'{name}.json'
                 unaffected[str(candidate.relative_to(ROOT))] = digest(candidate)
     aggregate = hashlib.sha256()

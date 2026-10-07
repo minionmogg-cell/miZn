@@ -8,6 +8,7 @@ import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.player.Inventory;
 import net.neoforged.neoforge.network.PacketDistributor;
+import net.minecraft.resources.ResourceLocation;
 
 /** 24px recipe targets, category tabs, text search and explicit touch scroll controls. */
 public final class DecorWorkbenchScreen extends AbstractContainerScreen<DecorWorkbenchMenu> {
@@ -15,6 +16,8 @@ public final class DecorWorkbenchScreen extends AbstractContainerScreen<DecorWor
     private String category = "plants";
     private int row;
     private List<DecorWorkbenchCatalog.Entry> filtered = List.of();
+    private ResourceLocation selected;
+    private static final ResourceLocation GUI = ResourceLocation.fromNamespaceAndPath(MizunoCraft.MODID, "textures/gui/decor_workbench.png");
     public DecorWorkbenchScreen(DecorWorkbenchMenu menu, Inventory inventory, Component title) {
         super(menu, inventory, title); imageWidth=270; imageHeight=232; inventoryLabelY=138;
     }
@@ -51,6 +54,7 @@ public final class DecorWorkbenchScreen extends AbstractContainerScreen<DecorWor
     @Override public boolean mouseClicked(double x,double y,int button) {
         int i=cell(x,y);
         if(button==0 && i>=0) {
+            selected = filtered.get(i).id();
             PacketDistributor.sendToServer(new DecorWorkbenchNetwork.Select(filtered.get(i).id()));
             return true;
         }
@@ -70,19 +74,25 @@ public final class DecorWorkbenchScreen extends AbstractContainerScreen<DecorWor
         return super.isHovering(x,y,w,h,mx,my);
     }
     @Override protected void renderBg(GuiGraphics g,float partial,int mx,int my) {
-        g.fill(leftPos,topPos,leftPos+imageWidth,topPos+imageHeight,0xffc8b798);
-        for(var slot:menu.slots) g.fill(leftPos+slot.x-1,topPos+slot.y-1,leftPos+slot.x+17,topPos+slot.y+17,0xff706555);
+        g.blit(GUI, leftPos, topPos, 0, 0, imageWidth, imageHeight, 128, 128);
+        for(var slot:menu.slots) g.fill(leftPos+slot.x-1,topPos+slot.y-1,leftPos+slot.x+17,topPos+slot.y+17,0xff4d3d32);
         for(int i=0;i<14;i++) {
             int index=row*7+i;if(index>=filtered.size())break;
             var e=filtered.get(index);int x=leftPos+66+(i%7)*24,y=topPos+80+(i/7)*24;
             var recipe=DecorWorkbenchCatalog.recipe(minecraft.level,e.id());
             boolean available=recipe!=null && recipe.accepts(menu.input()) && menu.input().getCount()>=recipe.cost();
-            g.fill(x,y,x+23,y+23,available?0xffe9dfcb:0xffa79a84);
+            boolean chosen=selected!=null && selected.equals(e.id());
+            g.fill(x,y,x+23,y+23,chosen?0xffd9a63a:(available?0xffd5c09c:0xff765d4b));
+            if(chosen) g.renderOutline(x,y,24,24,0xffffe27a);
             g.renderItem(e.stack(),x+4,y+2);
             g.drawString(font,Integer.toString(recipe==null?0:recipe.cost()),x+16,y+15,available?0xffffff:0xff6b3838,false);
         }
         g.drawString(font,Component.translatable("gui.mizunocraft.raw"),leftPos+8,topPos+78,0xff30291f,false);
         g.drawString(font,Component.literal("↓"),leftPos+22,topPos+111,0xff30291f,false);
+        if (selected != null) {
+            var chosen = DecorWorkbenchCatalog.recipe(minecraft.level, selected);
+            if (chosen != null) g.drawString(font, Component.translatable("gui.mizunocraft.price", chosen.cost()), leftPos+180, topPos+139, 0xffffe0a0, false);
+        }
     }
     @Override protected void renderLabels(GuiGraphics g,int mx,int my) {
         g.drawString(font,Component.translatable("gui.mizunocraft.decor"),8,10,0xff30291f,false);

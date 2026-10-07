@@ -8,7 +8,7 @@ SOURCES = ROOT / 'scripts/attachment_sources'
 POSITIONS = ('floor', 'wall', 'ceiling')
 
 def scoped_ids():
-    return set(p.stem for p in SOURCES.glob('*.json'))
+    return set(p.stem for p in SOURCES.glob('*.json')) | {p.stem for p in (ASSETS / 'models/block').glob('*barrel*.json') if not p.stem.endswith('_y45')}
 
 def multiply(a, b):
     return [[sum(a[i][k]*b[k][j] for k in range(3)) for j in range(3)] for i in range(3)]

@@ -81,7 +81,7 @@ def main():
   for tier in range(1,4):
    # Category tag shared by tiers: configurable thresholds can reclassify size at runtime.
    write(DATA/'recipe/decor_workbench'/f'{cat}_{tier}.json',{'type':'mizunocraft:decor_workbench','category':cat,'tier':tier,'material':'mizunocraft:decor_inputs/'+cat,'results':'mizunocraft:decor_outputs/'+cat})
- write(DATA/'recipe/decor_workbench.json',{'type':'minecraft:crafting_shaped','pattern':['PP','PP'],'key':{'P':{'tag':'minecraft:planks'}},'result':{'id':'mizunocraft:decor_workbench','count':1}})
+ write(DATA/'recipe/decor_workbench.json',{'type':'minecraft:crafting_shaped','pattern':['PPP','AAA','PPP'],'key':{'P':{'tag':'minecraft:planks'},'A':{'item':'minecraft:amethyst_shard'}},'result':{'id':'mizunocraft:decor_workbench','count':1}})
  print(f'Decor cost thresholds: longest axis <= {small}px: 1, <= {medium}px: 2, otherwise 3. Foliage multiplier default 1.')
  print('Category review BEFORE registration:',', '.join(x['id']+' -> '+x['category'] for x in ambiguous))
  print(f'{len(entries)} outputs, {len(MATERIALS)*3} grouped recipes; self-drops for {len(ids)} blocks')

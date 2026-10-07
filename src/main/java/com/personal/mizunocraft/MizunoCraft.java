@@ -11,6 +11,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.Block;
@@ -33,7 +34,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 public final class MizunoCraft {
     public static final String MODID = "mizunocraft";
     private static final Logger LOGGER = LoggerFactory.getLogger(MODID);
-    private static final String VERSION = "1.4.0";
+    private static final String VERSION = "1.4.1";
     private static final long REGISTRATION_START = System.nanoTime();
     private static final RegistryTimer BLOCK_TIMER = new RegistryTimer("blocks", 2227);
     private static final RegistryTimer ITEM_TIMER = new RegistryTimer("items", 2228);
@@ -86,17 +87,17 @@ public final class MizunoCraft {
     public static final DeferredBlock<Block> AZURE_BLUET_0_WALL = registerBlock("azure_bluet_0_wall", () -> new AttachmentGeometryBlock("azure_bluet_0_wall", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> BAKED_POTATO_0 = registerBlock("baked_potato_0", () -> new SmallModelShapeBlock("baked_potato_0", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> BAMBOO_0 = registerBlock("bamboo_0", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
-    public static final DeferredBlock<Block> BARREL_0 = registerBlock("barrel_0", () -> new ModelShapeBlock("barrel_0", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
-    public static final DeferredBlock<Block> BARREL_0A = registerBlock("barrel_0a", () -> new ModelShapeBlock("barrel_0a", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
-    public static final DeferredBlock<Block> BARREL_0B = registerBlock("barrel_0b", () -> new ModelShapeBlock("barrel_0b", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
-    public static final DeferredBlock<Block> BARREL_0C = registerBlock("barrel_0c", () -> new ModelShapeBlock("barrel_0c", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
-    public static final DeferredBlock<Block> BARREL_0D = registerBlock("barrel_0d", () -> new ModelShapeBlock("barrel_0d", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
-    public static final DeferredBlock<Block> BARREL_1 = registerBlock("barrel_1", () -> new ModelShapeBlock("barrel_1", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
-    public static final DeferredBlock<Block> BARREL_1A = registerBlock("barrel_1a", () -> new ModelShapeBlock("barrel_1a", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
-    public static final DeferredBlock<Block> BARREL_1B = registerBlock("barrel_1b", () -> new ModelShapeBlock("barrel_1b", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
-    public static final DeferredBlock<Block> BARREL_1C = registerBlock("barrel_1c", () -> new ModelShapeBlock("barrel_1c", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
-    public static final DeferredBlock<Block> BARREL_1D = registerBlock("barrel_1d", () -> new ModelShapeBlock("barrel_1d", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
-    public static final DeferredBlock<Block> BARREL_2 = registerBlock("barrel_2", () -> new ModelShapeBlock("barrel_2", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
+    public static final DeferredBlock<Block> BARREL_0 = registerBlock("barrel_0", () -> new AttachmentGeometryBlock("barrel_0", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
+    public static final DeferredBlock<Block> BARREL_0A = registerBlock("barrel_0a", () -> new AttachmentGeometryBlock("barrel_0a", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
+    public static final DeferredBlock<Block> BARREL_0B = registerBlock("barrel_0b", () -> new AttachmentGeometryBlock("barrel_0b", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
+    public static final DeferredBlock<Block> BARREL_0C = registerBlock("barrel_0c", () -> new AttachmentGeometryBlock("barrel_0c", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
+    public static final DeferredBlock<Block> BARREL_0D = registerBlock("barrel_0d", () -> new AttachmentGeometryBlock("barrel_0d", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
+    public static final DeferredBlock<Block> BARREL_1 = registerBlock("barrel_1", () -> new AttachmentGeometryBlock("barrel_1", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
+    public static final DeferredBlock<Block> BARREL_1A = registerBlock("barrel_1a", () -> new AttachmentGeometryBlock("barrel_1a", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
+    public static final DeferredBlock<Block> BARREL_1B = registerBlock("barrel_1b", () -> new AttachmentGeometryBlock("barrel_1b", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
+    public static final DeferredBlock<Block> BARREL_1C = registerBlock("barrel_1c", () -> new AttachmentGeometryBlock("barrel_1c", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
+    public static final DeferredBlock<Block> BARREL_1D = registerBlock("barrel_1d", () -> new AttachmentGeometryBlock("barrel_1d", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
+    public static final DeferredBlock<Block> BARREL_2 = registerBlock("barrel_2", () -> new AttachmentGeometryBlock("barrel_2", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> BED_0 = registerBlock("bed_0", () -> new ContentFrameBlock("bed_0", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noCollission().noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> BED_1 = registerBlock("bed_1", () -> new ContentFrameBlock("bed_1", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noCollission().noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
     public static final DeferredBlock<Block> BED_2 = registerBlock("bed_2", () -> new ContentFrameBlock("bed_2", BlockBehaviour.Properties.ofFullCopy(Blocks.GRASS_BLOCK).noCollission().noOcclusion().isSuffocating((state, level, pos) -> false).isViewBlocking((state, level, pos) -> false)));
@@ -3197,10 +3198,22 @@ public final class MizunoCraft {
                     ? new BedFrameItem(block.get(), SHARED_ITEM_PROPS)
                     : new BlockItem(block.get(), SHARED_ITEM_PROPS));
         }
-        registerImportedTab("ghoulcraft_furniture", "Ghoulcraft Furniture");
-        registerImportedTab("ghoulcraft_garden", "Ghoulcraft Garden");
-        registerImportedTab("garden_breeze", "Garden Breeze");
-        registerImportedTab("hananacraft", "Hananacraft");
+        registerCategoryTab("furniture", () -> BARREL_0_ITEM.get().getDefaultInstance());
+        registerCategoryTab("plants", () -> OAK_LEAVES_2_ITEM.get().getDefaultInstance());
+        registerCategoryTab("textiles", () -> WHITE_WOOL_0_ITEM.get().getDefaultInstance());
+        registerCategoryTab("frames", () -> BED_0_ITEM.get().getDefaultInstance());
+        registerCategoryTab("kitchen_food", () -> APPLE_0_ITEM.get().getDefaultInstance());
+        registerCategoryTab("lighting", () -> TORCH_0_ITEM.get().getDefaultInstance());
+        registerCategoryTab("decor", () -> PAINTING_DECOR_33_ITEM.get().getDefaultInstance());
+        registerCategoryTab("workbench_tools", () -> DECOR_WORKBENCH_ITEM.get().getDefaultInstance());
+        registerCategoryTab("stone_metal", () -> CRAFTING_TABLE_0_ITEM.get().getDefaultInstance());
+        registerCategoryTab("misc", () -> ROTATION_KEY.get().getDefaultInstance());
+    }
+
+    private void registerCategoryTab(String category, java.util.function.Supplier<ItemStack> icon) {
+        registerTab(category, () -> CreativeModeTab.builder()
+                .title(Component.translatable("itemGroup.mizunocraft." + category))
+                .icon(icon).build());
     }
 
     private void registerImportedTab(String pack, String title) {
@@ -3213,18 +3226,27 @@ public final class MizunoCraft {
     private void buildCreativeTabContents(BuildCreativeModeTabContentsEvent event) {
         String tab = event.getTabKey().location().getPath();
         if (!event.getTabKey().location().getNamespace().equals(MODID)) return;
-        if (!tab.equals("blocks") && !tab.equals("ghoulcraft_furniture")
-                && !tab.equals("ghoulcraft_garden") && !tab.equals("garden_breeze")
-                && !tab.equals("hananacraft")) return;
+        if (!tab.equals("blocks") && !CATEGORY_TABS.contains(tab)) return;
         for (var entry : ITEMS.getEntries()) {
             String id = entry.getId().getPath();
-            boolean imported = id.startsWith("ghoulcraft_furniture_")
-                    || id.startsWith("ghoulcraft_garden_")
-                    || id.startsWith("garden_breeze_") || id.startsWith("hananacraft_");
-            if (tab.equals("blocks") ? !imported : id.startsWith(tab + "_")) {
+            if (tab.equals("blocks") ? !CATEGORY_TABS.contains(categoryFor(id)) : tab.equals(categoryFor(id))) {
                 event.accept(entry.get());
             }
         }
+    }
+
+    private static final java.util.Set<String> CATEGORY_TABS = java.util.Set.of(
+            "furniture", "plants", "textiles", "frames", "kitchen_food", "lighting", "decor", "workbench_tools", "stone_metal", "misc");
+    private static String categoryFor(String id) {
+        if (id.equals("decor_workbench") || id.equals("rotation_key")) return "workbench_tools";
+        if (id.matches(".*(vine|plant|flower|leaf|leaves|mushroom|sapling|fern|grass|wisteria|lilac|rose|tulip|orchid|daisy|poppy|lavender|hydrangea|cactus|bamboo).*")) return "plants";
+        if (id.matches(".*(wool|carpet|rug|pillow|cushion|curtain|cloth|banner|blanket|futon|leather|shirt|dress|hat).*")) return "textiles";
+        if (id.matches(".*(bed|canopy|frame|drawer|cabinet|chair|bench|stool|sofa|table|shelf|barrel|crate|chest|fence|counter|desk|piano).*")) return "furniture";
+        if (id.matches(".*(torch|lantern|candle|lamp|light|fireplace).*")) return "lighting";
+        if (id.matches(".*(apple|bread|cake|stew|soup|food|potato|carrot|berry|fish|meat|pie|cookie|wheat|cheese).*")) return "kitchen_food";
+        if (id.matches(".*(iron|gold|copper|stone|brick|anvil|metal|skillet).*")) return "stone_metal";
+        if (id.matches(".*(painting|sign|book|frame|clock|vase|pot|basket|display|decor).*")) return "decor";
+        return "misc";
     }
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String id, Supplier<T> factory) {
