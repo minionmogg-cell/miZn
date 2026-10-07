@@ -13,6 +13,10 @@ def inspect(name):
  if parent.startswith('mizunocraft:'):
   inspect(parent);inherited.update(resolve(parent))
  inherited.update(d.get('textures',{}))
+ particle=inherited.get('particle')
+ if particle:
+  while particle.startswith('#'):particle=inherited[particle[1:]]
+  textures.add(particle)
  for e in d.get('elements',[]):
   for face in e['faces'].values():
    ref=face['texture'];chain=set()

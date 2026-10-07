@@ -328,3 +328,15 @@ reference replacement. The aggregate was recomputed after that verification.
 Orange tablecloth and mushroom stew model chains/PNG CRCs and decompression are
 validated by check_target_textures.py. No missing/pixel-corrupt source PNG was
 found. No graphical client or Zalith visual verification has been performed yet.
+
+CI server smoke opts into -Dmizunocraft.verifyWorkbench=true. After actual
+server datapack loading it checks all 30 material tags, network recipe codec
+roundtrips, craftability of every output, payment and rejected unpaid repeats.
+The normal installed mod skips this verification unless explicitly enabled.
+
+A root cause of the orange tablecloth's missing model was found after the PNG
+check: the generator treated color names "orange"/"lime" as fruit and emitted
+FACE variants for yaw-only ContentFrameBlock registrations. Exactly 16 blockstates
+(two tablecloths and fourteen canopy/iron frames) had this mismatch. small_decor.py
+now excludes those classes from the fruit classifier. A JUnit test compares every
+shipped variant name/value/count with the actual registered StateDefinition.

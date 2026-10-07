@@ -19,7 +19,7 @@ public final class ContentFrameBlockEntity extends BlockEntity {
 
     @Override public void onLoad() {
         super.onLoad();
-        if (level != null && !level.isClientSide && ContentFrameIds.bed(
+        if (level != null && !level.isClientSide && (!content.isEmpty() || !underlay.isEmpty()) && ContentFrameIds.bed(
                 getBlockState().getBlock().builtInRegistryHolder().key().location().getPath())) {
             // Upgrade old holder blocks without deleting the player's stored bed/items.
             ItemStack oldContent=content.copy(), oldUnderlay=underlay.copy();

@@ -64,6 +64,8 @@ jobs:
       - name: Build
         run: gradle --no-daemon build
       - name: Start dedicated server smoke test
+        env:
+          JAVA_TOOL_OPTIONS: "-Dmizunocraft.verifyWorkbench=true"
         run: |
           set -euo pipefail
           rm -rf run
@@ -73,7 +75,7 @@ jobs:
           server_pid=$!
           reached_done=0
           for attempt in $(seq 1 180); do
-            if grep -q 'Done (' run/latest.log; then reached_done=1; break; fi
+            if grep -q 'Done (' run/latest.log && grep -q 'WORKBENCH_VERIFIED:' run/latest.log; then reached_done=1; break; fi
             if ! kill -0 "$server_pid" 2>/dev/null; then break; fi
             sleep 1
           done

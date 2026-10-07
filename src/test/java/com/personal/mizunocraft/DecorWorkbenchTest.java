@@ -38,6 +38,27 @@ class DecorWorkbenchTest {
         assertEquals("plants",DecorWorkbenchCatalog.get(ResourceLocation.fromNamespaceAndPath(MizunoCraft.MODID,"vine_0")).category());
         for(var e:DecorWorkbenchCatalog.entries())assertFalse(e.stack().isEmpty(),e.id().toString());
     }
+    @Test void generatedVariantPropertiesExistOnEveryRegisteredBlock() throws Exception {
+        for(var holder:MizunoCraft.BLOCKS.getEntries()) {
+            String path="/assets/mizunocraft/blockstates/"+holder.getId().getPath()+".json";
+            try(var stream=getClass().getResourceAsStream(path)) {
+                assertNotNull(stream,path);
+                var json=com.google.gson.JsonParser.parseReader(new java.io.InputStreamReader(stream,java.nio.charset.StandardCharsets.UTF_8)).getAsJsonObject();
+                if(!json.has("variants"))continue;
+                var variants=json.getAsJsonObject("variants");
+                if(!variants.has("")) assertEquals(holder.get().getStateDefinition().getPossibleStates().size(),variants.size(),path);
+                for(var variant:variants.keySet()) {
+                    if(variant.isEmpty())continue;
+                    for(var field:variant.split(",")) {
+                        var parts=field.split("=",2);
+                        var property=holder.get().getStateDefinition().getProperty(parts[0]);
+                        assertNotNull(property,path+": unsupported "+parts[0]);
+                        assertTrue(property.getValue(parts[1]).isPresent(),path+": invalid "+field);
+                    }
+                }
+            }
+        }
+    }
     @Test void configThresholdEdgesAndReversedThresholdsAreDefined() {
         assertEquals(1,DecorWorkbenchConfig.tier(16,16,21));assertEquals(2,DecorWorkbenchConfig.tier(16.1,16,21));
         assertEquals(2,DecorWorkbenchConfig.tier(21,16,21));assertEquals(3,DecorWorkbenchConfig.tier(22,16,21));

@@ -35,8 +35,8 @@ public final class MizunoCraft {
     private static final Logger LOGGER = LoggerFactory.getLogger(MODID);
     private static final String VERSION = "1.4.0";
     private static final long REGISTRATION_START = System.nanoTime();
-    private static final RegistryTimer BLOCK_TIMER = new RegistryTimer("blocks", 2226);
-    private static final RegistryTimer ITEM_TIMER = new RegistryTimer("items", 2227);
+    private static final RegistryTimer BLOCK_TIMER = new RegistryTimer("blocks", 2227);
+    private static final RegistryTimer ITEM_TIMER = new RegistryTimer("items", 2228);
     private static final RegistryTimer TAB_TIMER = new RegistryTimer("creative tabs", 5);
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(MODID);
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(MODID);

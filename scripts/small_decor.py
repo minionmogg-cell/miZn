@@ -6,5 +6,11 @@ OBJECT = re.compile(r'(?:^|_)(?:apple|bread|carrot|potato|beetroot|cookie|cake|e
 EXCLUDE = re.compile(r'(?:^|_)(?:sign|shelf|cabinet|table|chair|bench|display|rack|crate|barrel|basket|plant|flower|leaf|leaves)(?:_|[0-9]|$)')
 
 def is_small(block_id):
+    # Color words (orange/lime) are not fruit when naming a frame or cloth.
+    # These use ModelShapeBlock's yaw only, with no SmallModelShapeBlock.FACE.
+    if block_id.endswith('_tablecloth') or block_id.startswith((
+            'ghoulcraft_furniture_canopy_', 'ghoulcraft_furniture_bed_iron',
+            'ghoulcraft_furniture_bunkbed_', 'ghoulcraft_furniture_logbed_')):
+        return False
     raw = re.sub(r'^(?:ghoulcraft_furniture|ghoulcraft_garden|garden_breeze|hananacraft)_', '', block_id)
     return bool(OBJECT.search(raw)) and not EXCLUDE.search(raw)

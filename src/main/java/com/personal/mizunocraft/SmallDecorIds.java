@@ -5,20 +5,6 @@ final class SmallDecorIds {
         return switch (id) {
             case "garden_breeze_big_shovel" -> true;
             case "garden_breeze_seed_box" -> true;
-            case "ghoulcraft_furniture_bed_iron_orange" -> true;
-            case "ghoulcraft_furniture_canopy_acacia_lime" -> true;
-            case "ghoulcraft_furniture_canopy_acacia_orange" -> true;
-            case "ghoulcraft_furniture_canopy_birch_lime" -> true;
-            case "ghoulcraft_furniture_canopy_birch_orange" -> true;
-            case "ghoulcraft_furniture_canopy_dark_lime" -> true;
-            case "ghoulcraft_furniture_canopy_dark_orange" -> true;
-            case "ghoulcraft_furniture_canopy_junge_lime" -> true;
-            case "ghoulcraft_furniture_canopy_jungle_lime" -> true;
-            case "ghoulcraft_furniture_canopy_jungle_orange" -> true;
-            case "ghoulcraft_furniture_canopy_oak_lime" -> true;
-            case "ghoulcraft_furniture_canopy_oak_orange" -> true;
-            case "ghoulcraft_furniture_canopy_spruce_lime" -> true;
-            case "ghoulcraft_furniture_canopy_spruce_orange" -> true;
             case "ghoulcraft_furniture_tablecloth_lime" -> true;
             case "ghoulcraft_furniture_tablecloth_orange" -> true;
             case "ghoulcraft_furniture_utah_teapot" -> true;
@@ -38,9 +24,7 @@ final class SmallDecorIds {
             case "hananacraft_leather_boots_2_shoes" -> true;
             case "hananacraft_leather_boots_3_shoes" -> true;
             case "hananacraft_lime_carpet_1_stairs" -> true;
-            case "hananacraft_lime_wool_2_tablecloth" -> true;
             case "hananacraft_orange_carpet_1_stairs" -> true;
-            case "hananacraft_orange_wool_2_tablecloth" -> true;
             case "hananacraft_paper_1_polaroid" -> true;
             case "hananacraft_paper_2_polaroid" -> true;
             default -> false;

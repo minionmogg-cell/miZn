@@ -3,7 +3,8 @@
   "parent": "mizunocraft:block/cit_item",
   "textures": {
     "0": "mizunocraft:block/bowl_0",
-    "1": "mizunocraft:block/stew_0"
+    "1": "mizunocraft:block/stew_0",
+    "particle": "#0"
   },
   "elements": [
     {
