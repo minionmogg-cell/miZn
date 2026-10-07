@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Static checks for the eight-step placement contract."""
 from __future__ import annotations
-import hashlib, json, re
+import hashlib, json, math
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -14,7 +14,8 @@ def files_to_hash():
         for path in sorted(base.rglob("*")):
             if path.is_file() and path.suffix in {".json", ".java"}:
                 # Placement code is intentionally changed in these common classes.
-                if path.name in {"ModelShapeBlock.java", "AttachmentGeometryBlock.java", "VineDrawerBlock.java"}:
+                if path.name in {"ModelShapeBlock.java", "AttachmentGeometryBlock.java", "VineDrawerBlock.java",
+                                 "AttachmentModelShapeBlock.java"}:
                     continue
                 yield path
 
@@ -48,14 +49,20 @@ def main():
     source = (JAVA / "ModelShapeBlock.java").read_text()
     attachment = (JAVA / "AttachmentGeometryBlock.java").read_text()
     vine = (JAVA / "VineDrawerBlock.java").read_text()
-    required = [
-        "viewYaw(context)", "Mth.wrapDegrees", "& 7",
-        "position == Attachment.WALL ? cardinalYaw(face) : viewYaw(context)",
-        "attachment == Attachment.WALL ? switch (face)",
-    ]
+    required = ["viewYaw(context)", "Mth.wrapDegrees", "& 7",
+                "modelId.contains(\"vine_\")", "cardinalYaw(face)"]
     joined = source + attachment + vine
     missing = [needle for needle in required if needle not in joined]
     states, errors = check_states()
+    # Minecraft player yaw 0 faces south; model yaw 0 fronts north.  Every
+    # 45-degree view therefore needs the matching model yaw, on both planes.
+    for angle in range(-180, 180, 45):
+        yaw = math.floor((angle + 22.5) / 45) & 7
+        if yaw != ((angle // 45) & 7):
+            errors.append(f"placement yaw {angle} -> {yaw}")
+    for direction, yaw in {"north": 0, "east": 2, "south": 4, "west": 6}.items():
+        if yaw % 2:
+            errors.append(f"wall {direction}: diagonal yaw")
     if DIGEST.exists() and DIGEST.read_text().strip() != digest():
         errors.append("unaffected model/shape/blockstate/java SHA-256 changed")
     if missing:

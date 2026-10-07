@@ -29,6 +29,9 @@ public class AttachmentModelShapeBlock extends ModelShapeBlock {
         Attachment a = context.getClickedFace().getAxis().isVertical()
                 ? (context.getClickedFace().getStepY() > 0 ? Attachment.FLOOR : Attachment.CEILING)
                 : Attachment.WALL;
-        return defaultBlockState().setValue(ATTACHMENT, a);
+        int yaw = a == Attachment.WALL ? switch (context.getClickedFace()) {
+            case EAST -> 2; case SOUTH -> 4; case WEST -> 6; default -> 0;
+        } : viewYaw(context);
+        return defaultBlockState().setValue(ATTACHMENT, a).setValue(YAW, yaw);
     }
 }

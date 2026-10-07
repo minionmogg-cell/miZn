@@ -210,6 +210,17 @@ affected IDs are recorded in `yaw_intentional_ids.json`. The audit still
 reports zero invalid coordinates and the texture repair validator reports no
 missing faces.
 
+## 1.3.0 facing (in progress)
+
+The common placement code now quantizes player view to all eight yaw values for
+floor and ceiling attachments. Walls use the clicked support direction, so the
+back remains against the wall and the model stays upright. Generic model
+blocks, attachment blocks, wall mounts, beds, frames and seats use this path.
+The 38 vine IDs, including every `vine_8`, retain their previous cardinal yaw
+logic; foliage/leaf blocks remain special no-state blocks. The current static
+check covers 25,800 yaw variants, model references and the protected SHA-256
+set. Full Actions verification and the final exception report are pending.
+
 ## 1.0.25 seat registration and startup check
 
 The 1.0.24 client crash was caused by the seat `ENTITY_TYPE` DeferredRegister

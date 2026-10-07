@@ -21,7 +21,9 @@ public final class AttachmentGeometryBlock extends AttachmentModelShapeBlock {
         Direction face = context.getClickedFace();
         Attachment position = face == Direction.UP ? Attachment.FLOOR
                 : face == Direction.DOWN ? Attachment.CEILING : Attachment.WALL;
-        int yaw = position == Attachment.WALL ? cardinalYaw(face) : viewYaw(context);
+        int yaw = position == Attachment.WALL ? cardinalYaw(face)
+                : modelId.contains("vine_") ? cardinalYaw(context.getHorizontalDirection().getOpposite())
+                : viewYaw(context);
         return defaultBlockState().setValue(ATTACHMENT, position).setValue(YAW, yaw);
     }
 
