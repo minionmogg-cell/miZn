@@ -1,0 +1,1622 @@
+{
+  "selected": {
+    "garden_breeze_bench_log": {
+      "seat_elements": [
+        0,
+        1
+      ],
+      "anchor_px": [
+        8.0,
+        10.0,
+        8.0
+      ],
+      "seats": 2,
+      "states": 8
+    },
+    "garden_breeze_bench_planks": {
+      "seat_elements": [
+        0,
+        1
+      ],
+      "anchor_px": [
+        8.0,
+        10.0,
+        8.0
+      ],
+      "seats": 2,
+      "states": 8
+    },
+    "garden_breeze_bench_stone": {
+      "seat_elements": [
+        0,
+        1
+      ],
+      "anchor_px": [
+        8.0,
+        10.0,
+        8.0
+      ],
+      "seats": 2,
+      "states": 8
+    },
+    "garden_breeze_columpio_bench_acacia": {
+      "seat_elements": [
+        0,
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        -8.0,
+        8.5
+      ],
+      "seats": 2,
+      "states": 8
+    },
+    "garden_breeze_columpio_bench_birch": {
+      "seat_elements": [
+        0,
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        -8.0,
+        8.5
+      ],
+      "seats": 2,
+      "states": 8
+    },
+    "garden_breeze_columpio_bench_dark_oak": {
+      "seat_elements": [
+        0,
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        -8.0,
+        8.5
+      ],
+      "seats": 2,
+      "states": 8
+    },
+    "garden_breeze_columpio_bench_oak": {
+      "seat_elements": [
+        0,
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        -8.0,
+        8.5
+      ],
+      "seats": 2,
+      "states": 8
+    },
+    "garden_breeze_columpio_bench_spruce": {
+      "seat_elements": [
+        0,
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        -8.0,
+        8.5
+      ],
+      "seats": 2,
+      "states": 8
+    },
+    "garden_breeze_metal_bench_black": {
+      "seat_elements": [
+        80,
+        81
+      ],
+      "anchor_px": [
+        1.25,
+        8.74,
+        8.5
+      ],
+      "seats": 2,
+      "states": 8
+    },
+    "garden_breeze_metal_bench_green": {
+      "seat_elements": [
+        80,
+        81
+      ],
+      "anchor_px": [
+        1.25,
+        8.74,
+        8.5
+      ],
+      "seats": 2,
+      "states": 8
+    },
+    "garden_breeze_metal_bench_white": {
+      "seat_elements": [
+        80,
+        81
+      ],
+      "anchor_px": [
+        1.25,
+        8.74,
+        8.5
+      ],
+      "seats": 2,
+      "states": 8
+    },
+    "garden_breeze_metal_chair_black": {
+      "seat_elements": [
+        8
+      ],
+      "anchor_px": [
+        7.75,
+        8.74,
+        8.5
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "garden_breeze_metal_chair_green": {
+      "seat_elements": [
+        8
+      ],
+      "anchor_px": [
+        7.75,
+        8.74,
+        8.5
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "garden_breeze_metal_chair_white": {
+      "seat_elements": [
+        8
+      ],
+      "anchor_px": [
+        7.75,
+        8.74,
+        8.5
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "garden_breeze_outdoor_chair_pillow_acacia": {
+      "seat_elements": [
+        3,
+        4,
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        6.191854877903148,
+        4.778645522529058
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "garden_breeze_outdoor_chair_pillow_aqua": {
+      "seat_elements": [
+        3,
+        4,
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        6.191854877903148,
+        4.778645522529058
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "garden_breeze_outdoor_chair_pillow_birch": {
+      "seat_elements": [
+        3,
+        4,
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        6.191854877903148,
+        4.778645522529058
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "garden_breeze_outdoor_chair_pillow_blue": {
+      "seat_elements": [
+        3,
+        4,
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        6.191854877903148,
+        4.778645522529058
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "garden_breeze_outdoor_chair_pillow_darkoak": {
+      "seat_elements": [
+        3,
+        4,
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        6.191854877903148,
+        4.778645522529058
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "garden_breeze_outdoor_chair_pillow_lilac": {
+      "seat_elements": [
+        3,
+        4,
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        6.191854877903148,
+        4.778645522529058
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "garden_breeze_outdoor_chair_pillow_oak": {
+      "seat_elements": [
+        3,
+        4,
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        6.191854877903148,
+        4.778645522529058
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "garden_breeze_outdoor_chair_pillow_orange": {
+      "seat_elements": [
+        3,
+        4,
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        6.191854877903148,
+        4.778645522529058
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "garden_breeze_outdoor_chair_pillow_pink": {
+      "seat_elements": [
+        3,
+        4,
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        6.191854877903148,
+        4.778645522529058
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "garden_breeze_outdoor_chair_pillow_spruce": {
+      "seat_elements": [
+        3,
+        4,
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        6.191854877903148,
+        4.778645522529058
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "garden_breeze_outdoor_chair_pillow_yellow": {
+      "seat_elements": [
+        3,
+        4,
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        6.191854877903148,
+        4.778645522529058
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool1acacia": {
+      "seat_elements": [
+        24
+      ],
+      "anchor_px": [
+        8.0,
+        14.89,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool1birch": {
+      "seat_elements": [
+        24
+      ],
+      "anchor_px": [
+        8.0,
+        14.89,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool1darkoak": {
+      "seat_elements": [
+        24
+      ],
+      "anchor_px": [
+        8.0,
+        14.89,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool1jungle": {
+      "seat_elements": [
+        24
+      ],
+      "anchor_px": [
+        8.0,
+        14.89,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool1oak": {
+      "seat_elements": [
+        24
+      ],
+      "anchor_px": [
+        8.0,
+        14.89,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool1spruce": {
+      "seat_elements": [
+        24
+      ],
+      "anchor_px": [
+        8.0,
+        14.89,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool2acacia": {
+      "seat_elements": [
+        27
+      ],
+      "anchor_px": [
+        8.0,
+        14.8816,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool2birch": {
+      "seat_elements": [
+        27
+      ],
+      "anchor_px": [
+        8.0,
+        14.8816,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool2darkoak": {
+      "seat_elements": [
+        27
+      ],
+      "anchor_px": [
+        8.0,
+        14.8816,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool2jungle": {
+      "seat_elements": [
+        27
+      ],
+      "anchor_px": [
+        8.0,
+        14.8816,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool2oak": {
+      "seat_elements": [
+        27
+      ],
+      "anchor_px": [
+        8.0,
+        14.8816,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool2spruce": {
+      "seat_elements": [
+        27
+      ],
+      "anchor_px": [
+        8.0,
+        14.8816,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool3acacia": {
+      "seat_elements": [
+        24
+      ],
+      "anchor_px": [
+        8.0,
+        14.89,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool3birch": {
+      "seat_elements": [
+        24
+      ],
+      "anchor_px": [
+        8.0,
+        14.89,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool3darkoak": {
+      "seat_elements": [
+        24
+      ],
+      "anchor_px": [
+        8.0,
+        14.89,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool3jungle": {
+      "seat_elements": [
+        24
+      ],
+      "anchor_px": [
+        8.0,
+        14.89,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool3oak": {
+      "seat_elements": [
+        24
+      ],
+      "anchor_px": [
+        8.0,
+        14.89,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool3spruce": {
+      "seat_elements": [
+        24
+      ],
+      "anchor_px": [
+        8.0,
+        14.89,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool4acacia": {
+      "seat_elements": [
+        24
+      ],
+      "anchor_px": [
+        8.0,
+        14.94,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool4birch": {
+      "seat_elements": [
+        24
+      ],
+      "anchor_px": [
+        8.0,
+        14.94,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool4darkoak": {
+      "seat_elements": [
+        24
+      ],
+      "anchor_px": [
+        8.0,
+        14.94,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool4jungle": {
+      "seat_elements": [
+        24
+      ],
+      "anchor_px": [
+        8.0,
+        14.94,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool4oak": {
+      "seat_elements": [
+        24
+      ],
+      "anchor_px": [
+        8.0,
+        14.94,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_barstool4spruce": {
+      "seat_elements": [
+        24
+      ],
+      "anchor_px": [
+        8.0,
+        14.94,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_beachchair1blue": {
+      "seat_elements": [
+        2,
+        3,
+        4
+      ],
+      "anchor_px": [
+        8.0,
+        6.193474730505943,
+        7.910311590072694
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_beachchair1lblue": {
+      "seat_elements": [
+        2,
+        3,
+        4
+      ],
+      "anchor_px": [
+        8.0,
+        6.193474730505943,
+        7.910311590072694
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_beachchair1lime": {
+      "seat_elements": [
+        2,
+        3,
+        4
+      ],
+      "anchor_px": [
+        8.0,
+        6.193474730505943,
+        7.910311590072694
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_beachchair1pink": {
+      "seat_elements": [
+        2,
+        3,
+        4
+      ],
+      "anchor_px": [
+        8.0,
+        6.193474730505943,
+        7.910311590072694
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_beachchair1yellow": {
+      "seat_elements": [
+        2,
+        3,
+        4
+      ],
+      "anchor_px": [
+        8.0,
+        6.193474730505943,
+        7.910311590072694
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair1acacia": {
+      "seat_elements": [
+        4
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair1birch": {
+      "seat_elements": [
+        4
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair1darkoak": {
+      "seat_elements": [
+        4
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair1jungle": {
+      "seat_elements": [
+        4
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair1oak": {
+      "seat_elements": [
+        4
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair1spruce": {
+      "seat_elements": [
+        4
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair2acacia": {
+      "seat_elements": [
+        7
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair2birch": {
+      "seat_elements": [
+        7
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair2darkoak": {
+      "seat_elements": [
+        7
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair2jungle": {
+      "seat_elements": [
+        7
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair2oak": {
+      "seat_elements": [
+        7
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair2spruce": {
+      "seat_elements": [
+        7
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair3acacia": {
+      "seat_elements": [
+        2
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair3birch": {
+      "seat_elements": [
+        2
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair3darkoak": {
+      "seat_elements": [
+        2
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair3jungle": {
+      "seat_elements": [
+        2
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair3oak": {
+      "seat_elements": [
+        2
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair3spruce": {
+      "seat_elements": [
+        2
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair4acacia": {
+      "seat_elements": [
+        2
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair4birch": {
+      "seat_elements": [
+        2
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair4darkoak": {
+      "seat_elements": [
+        2
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair4jungle": {
+      "seat_elements": [
+        2
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair4oak": {
+      "seat_elements": [
+        2
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair4spruce": {
+      "seat_elements": [
+        2
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_chair4white": {
+      "seat_elements": [
+        9
+      ],
+      "anchor_px": [
+        8.0,
+        9.5,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_directorchair_black": {
+      "seat_elements": [
+        17
+      ],
+      "anchor_px": [
+        8.00368,
+        11.69975,
+        8.0625
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_directorchair_blue": {
+      "seat_elements": [
+        17
+      ],
+      "anchor_px": [
+        8.00368,
+        11.69975,
+        8.0625
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_directorchair_red": {
+      "seat_elements": [
+        17
+      ],
+      "anchor_px": [
+        8.00368,
+        11.69975,
+        8.0625
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_gamerchair_blue": {
+      "seat_elements": [
+        24
+      ],
+      "anchor_px": [
+        8.0,
+        9.0,
+        9.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_gamerchair_green": {
+      "seat_elements": [
+        24
+      ],
+      "anchor_px": [
+        8.0,
+        9.0,
+        9.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_gamerchair_red": {
+      "seat_elements": [
+        24
+      ],
+      "anchor_px": [
+        8.0,
+        9.0,
+        9.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_gamerchair_white": {
+      "seat_elements": [
+        24
+      ],
+      "anchor_px": [
+        8.0,
+        9.0,
+        9.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_loungechair1blue": {
+      "seat_elements": [
+        0,
+        12
+      ],
+      "anchor_px": [
+        8.0,
+        5.423088763468445,
+        7.2449615187275525
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "ghoulcraft_furniture_loungechair1white": {
+      "seat_elements": [
+        0,
+        12
+      ],
+      "anchor_px": [
+        8.0,
+        5.423088763468445,
+        7.2449615187275525
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_acacia_planks_gstool1": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_acacia_planks_gstool2": {
+      "seat_elements": [
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_acacia_planks_gstool3": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        10.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_acacia_planks_stool1": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_acacia_planks_stool2": {
+      "seat_elements": [
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_acacia_planks_stool3": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        10.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_birch_planks_stool1": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_birch_planks_stool2": {
+      "seat_elements": [
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_birch_planks_stool3": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        10.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_birch_planks_wstool1": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_birch_planks_wstool2": {
+      "seat_elements": [
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_birch_planks_wstool3": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        10.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_brown_wool_stool4": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        11.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_brown_wool_stool5": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        11.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_darkoak_planks_bstool1": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_darkoak_planks_bstool2": {
+      "seat_elements": [
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_darkoak_planks_bstool3": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        10.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_darkoak_planks_stool1": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_darkoak_planks_stool2": {
+      "seat_elements": [
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_darkoak_planks_stool3": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        10.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_green_wool_stool4": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        11.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_green_wool_stool5": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        11.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_jungle_planks_stool1": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_jungle_planks_stool2": {
+      "seat_elements": [
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_jungle_planks_stool3": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        10.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_mushstool": {
+      "seat_elements": [
+        0,
+        1
+      ],
+      "anchor_px": [
+        8.0,
+        9.390243902439025,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_oak_planks_1_bench": {
+      "seat_elements": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "anchor_px": [
+        16.0,
+        12.0,
+        7.0
+      ],
+      "seats": 2,
+      "states": 8
+    },
+    "hananacraft_oak_planks_2_bench": {
+      "seat_elements": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        12.0,
+        7.0
+      ],
+      "seats": 2,
+      "states": 8
+    },
+    "hananacraft_oak_planks_stool1": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_oak_planks_stool2": {
+      "seat_elements": [
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_oak_planks_stool3": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        10.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_red_mushroom_mushstool": {
+      "seat_elements": [
+        0,
+        1
+      ],
+      "anchor_px": [
+        8.0,
+        9.390243902439025,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_smooth_stone_stool6": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        10.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_spruce_planks_stool1": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_spruce_planks_stool2": {
+      "seat_elements": [
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_spruce_planks_stool3": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        10.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_stool1": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_stool2": {
+      "seat_elements": [
+        5
+      ],
+      "anchor_px": [
+        8.0,
+        8.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_stool3": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        10.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_stool4": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        11.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_stool5": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        11.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    },
+    "hananacraft_stool6": {
+      "seat_elements": [
+        0
+      ],
+      "anchor_px": [
+        8.0,
+        10.0,
+        8.0
+      ],
+      "seats": 1,
+      "states": 8
+    }
+  },
+  "skipped": {}
+}

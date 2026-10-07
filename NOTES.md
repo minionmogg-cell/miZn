@@ -12,7 +12,7 @@ Private original ZIPs are in the project root and must not be committed.
 1.0.20 is the reference artifact. 1.0.21 crashfix is the previous version.
 1.0.22 repairs plants, vines, drawers/cabinets, fireplaces, three upright pianos,
 remaining Garden Breeze outdoor pillow chairs/tables, and the wrench icon.
-1.0.23 is authorized next: sitting on suitable existing furniture and server
+1.0.23 adds sitting on geometry-qualified existing furniture and server
 synchronization. Do not restore removed ordinary `outdoor_chair_*` IDs.
 The 11 retained `outdoor_chair_pillow_*` variants ARE included.
 JARs must be downloaded to `build/v<version>/MizunoCraft-<version>.jar`.
@@ -109,3 +109,20 @@ Download with `gh run download <id> --repo gantefermeow/MizunoCraft-private
 --name mizunocraft-neoforge-1.21.1 --dir build/v<version>` and check JAR integrity.
 
 Build/artifact results will be appended after Actions completes.
+
+
+## 1.0.23 seating
+
+`generate_seats.py` selected 130 existing chair/bench/stool/sofa/seat blocks and
+143 places (1,144 transformed yaw locations). `seats.json` stores model-derived
+seat points for the eight floor yaw states; block attachments are excluded from
+seating. `SeatEntity` is a server-tracked invisible passenger vehicle.
+`SeatEvents` accepts an empty-hand right-click, checks distance/permissions and
+occupied seats on the server, then starts riding; vanilla entity packets sync it
+to clients. Breaking furniture, logging out or changing its block removes the
+seat. Dismount uses the recorded approach position then `DismountHelper`.
+Outdoor pillow chairs (11) are included; removed ordinary outdoor chairs are not.
+`check_seats.py` validates all 1,040 yaw states and 1,144 locations.
+
+1.0.22 artifact: `build/v1.0.22/MizunoCraft-1.0.22.jar`. 1.0.23 artifact is
+written only after its Actions build is green.
