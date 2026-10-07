@@ -42,6 +42,16 @@ underlay shape boxes and the original fabric model remains visible. No entity
 or ticker is created. Complex non-cuboid underlays use their vanilla voxel
 boxes, so the visual cover is a box approximation of their exact mesh.
 
+Step 3c (bed frames): six `bed_0..5`, 97 Ghoulcraft canopy variants and
+29 other Ghoulcraft bed/bunkbed/logbed variants now share the saved item slot.
+Vanilla bed item color is retained in the stack and its item renderer places
+the bed low inside the frame; other items are rendered smaller. The old
+`BedFrameItem` BlockDisplay placement was replaced with a placeable BlockItem,
+so new frames create no persistent display entities. Breaking a frame drops
+its inserted item. The six item IDs and all existing model IDs are preserved.
+Client visuals and dedicated-server behavior require the final Actions build
+and in-game inspection; no local Gradle build was run.
+
 Private personal NeoForge 1.21.1 mod. Build ONLY in private GitHub Actions;
 there is no local JDK. Workflow: `.github/workflows/build.yml`, repository
 `gantefermeow/MizunoCraft-private`, branch `main`. Code is under

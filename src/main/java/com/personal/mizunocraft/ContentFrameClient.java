@@ -10,6 +10,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.BedBlock;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.phys.AABB;
@@ -37,9 +38,14 @@ public final class ContentFrameClient {
                 return;
             }
             if (stack.isEmpty()) return;
-            float scale = id.contains("glass_2_display") ? .28F
+            boolean bed = ContentFrameIds.bed(id);
+            boolean vanillaBed = bed && stack.getItem() instanceof BlockItem block
+                    && block.getBlock() instanceof BedBlock;
+            float scale = vanillaBed ? 1.35F : bed ? .48F
+                    : id.contains("glass_2_display") ? .28F
                     : id.contains("glass_3_display") ? .48F : .38F;
-            float y = id.contains("glass_2_display") ? .27F
+            float y = vanillaBed ? .20F : bed ? .43F
+                    : id.contains("glass_2_display") ? .27F
                     : id.contains("glass_3_display") ? .57F : .48F;
             pose.pushPose();
             pose.translate(.5, y, .5);
