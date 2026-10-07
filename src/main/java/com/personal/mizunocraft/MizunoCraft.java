@@ -33,7 +33,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 public final class MizunoCraft {
     public static final String MODID = "mizunocraft";
     private static final Logger LOGGER = LoggerFactory.getLogger(MODID);
-    private static final String VERSION = "1.0.25";
+    private static final String VERSION = "1.1.0";
     private static final long REGISTRATION_START = System.nanoTime();
     private static final RegistryTimer BLOCK_TIMER = new RegistryTimer("blocks", 2226);
     private static final RegistryTimer ITEM_TIMER = new RegistryTimer("items", 2227);
