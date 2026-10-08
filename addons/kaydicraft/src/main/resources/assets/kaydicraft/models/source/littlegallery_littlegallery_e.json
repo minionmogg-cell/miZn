@@ -1,0 +1,167 @@
+{
+  "credit": "Made with Blockbench",
+  "elements": [
+    {
+      "from": [
+        7,
+        1,
+        1
+      ],
+      "to": [
+        15,
+        12,
+        2
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          14,
+          1,
+          0
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            4,
+            9,
+            15
+          ],
+          "texture": "#5"
+        },
+        "east": {
+          "uv": [
+            1,
+            4,
+            2,
+            15
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            1,
+            4,
+            2,
+            5
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            8,
+            4,
+            9,
+            15
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            1,
+            4,
+            9,
+            5
+          ],
+          "rotation": 180,
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            1,
+            14,
+            9,
+            15
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        8,
+        1
+      ],
+      "to": [
+        6,
+        15,
+        2
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7,
+          5,
+          0
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            10,
+            1,
+            15,
+            8
+          ],
+          "texture": "#5"
+        },
+        "east": {
+          "uv": [
+            14,
+            1,
+            15,
+            8
+          ],
+          "texture": "#7"
+        },
+        "south": {
+          "uv": [
+            10,
+            1,
+            11,
+            2.5
+          ],
+          "texture": "#7"
+        },
+        "west": {
+          "uv": [
+            14,
+            1,
+            15,
+            8
+          ],
+          "texture": "#7"
+        },
+        "up": {
+          "uv": [
+            10,
+            1,
+            15,
+            2
+          ],
+          "texture": "#7"
+        },
+        "down": {
+          "uv": [
+            10,
+            7,
+            15,
+            8
+          ],
+          "texture": "#7"
+        }
+      }
+    }
+  ],
+  "textures": {
+    "1": "kaydicraft:block/littlegallery2",
+    "5": "kaydicraft:block/littlegallery6",
+    "7": "kaydicraft:block/littlegallery8",
+    "particle": "kaydicraft:block/littlegallery1"
+  },
+  "render_type": "minecraft:cutout"
+}

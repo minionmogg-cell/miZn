@@ -1,1 +1,25 @@
-{"parent":"kaydicraft:block/colouredcupboards_yellow_yellow_cupboard_right","transform":{"matrix":[[-0.7071067811865477,0,-0.7071067811865475,19.31370849898476],[0,1,0,0],[0.7071067811865475,0,-0.7071067811865477,8.000000000000002]]}}
+{
+  "parent": "kaydicraft:block/colouredcupboards_yellow_yellow_cupboard_right",
+  "transform": {
+    "matrix": [
+      [
+        -0.7071067811865477,
+        0,
+        -0.7071067811865475,
+        19.31370849898476
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0.7071067811865475,
+        0,
+        -0.7071067811865477,
+        8.000000000000002
+      ]
+    ]
+  }
+}

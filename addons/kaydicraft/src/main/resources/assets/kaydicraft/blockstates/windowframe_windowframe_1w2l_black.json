@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=0": {
+      "model": "kaydicraft:block/windowframe_windowframe_1w2l_black",
+      "y": 0
+    },
+    "facing=1": {
+      "model": "kaydicraft:block/windowframe_windowframe_1w2l_black",
+      "y": 90
+    },
+    "facing=2": {
+      "model": "kaydicraft:block/windowframe_windowframe_1w2l_black",
+      "y": 180
+    },
+    "facing=3": {
+      "model": "kaydicraft:block/windowframe_windowframe_1w2l_black",
+      "y": 270
+    }
+  }
+}

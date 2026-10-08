@@ -1,1 +1,168 @@
-{"texture_size":[16,32],"textures":{"8":"kaydicraft:block/redsmallnarrowshutters","particle":"kaydicraft:block/acaciasmallnarrowshutters"},"elements":[{"from":[-7,0,0],"to":[0,16,1],"rotation":{"angle":0,"axis":"y","origin":[-2,0,0]},"faces":{"north":{"uv":[0,8,7,16],"texture":"#8"},"east":{"uv":[0,8,1,16],"texture":"#8"},"south":{"uv":[0,8,7,16],"texture":"#8"},"west":{"uv":[6,8,7,16],"texture":"#8"},"up":{"uv":[0,2,7,2.5],"texture":"#8"},"down":{"uv":[0,0,7,0.5],"texture":"#8"}}},{"from":[16,0,0],"to":[23,16,1],"rotation":{"angle":0,"axis":"y","origin":[21,0,0]},"faces":{"north":{"uv":[0,8,7,16],"texture":"#8"},"east":{"uv":[0,8,1,16],"texture":"#8"},"south":{"uv":[0,8,7,16],"texture":"#8"},"west":{"uv":[6,8,7,16],"texture":"#8"},"up":{"uv":[0,9,7,9.5],"texture":"#8"},"down":{"uv":[0,0,7,0.5],"texture":"#8"}}}],"display":{"thirdperson_righthand":{"translation":[2.25,0,2.25],"scale":[0.3,0.3,0.3]},"thirdperson_lefthand":{"translation":[0,0,3],"scale":[0.29,0.29,0.29]},"firstperson_righthand":{"translation":[6.25,0,0]},"firstperson_lefthand":{"translation":[8,0,0]},"ground":{"scale":[0.32,0.32,0.32]},"gui":{"translation":[0.25,-3.25,0],"scale":[0.42,0.42,0.42]},"fixed":{"translation":[0,0,16],"scale":[2,2,2]}}}
+{
+  "credit": "Made with Blockbench",
+  "texture_size": [
+    16,
+    32
+  ],
+  "elements": [
+    {
+      "from": [
+        -7,
+        0,
+        0
+      ],
+      "to": [
+        0,
+        16,
+        1
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          -2,
+          0,
+          0
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            8,
+            7,
+            16
+          ],
+          "texture": "#8"
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            1,
+            16
+          ],
+          "texture": "#8"
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            7,
+            16
+          ],
+          "texture": "#8"
+        },
+        "west": {
+          "uv": [
+            6,
+            8,
+            7,
+            16
+          ],
+          "texture": "#8"
+        },
+        "up": {
+          "uv": [
+            0,
+            2,
+            7,
+            2.5
+          ],
+          "texture": "#8"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            7,
+            0.5
+          ],
+          "texture": "#8"
+        }
+      }
+    },
+    {
+      "from": [
+        16,
+        0,
+        0
+      ],
+      "to": [
+        23,
+        16,
+        1
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          21,
+          0,
+          0
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            8,
+            7,
+            16
+          ],
+          "texture": "#8"
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            1,
+            16
+          ],
+          "texture": "#8"
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            7,
+            16
+          ],
+          "texture": "#8"
+        },
+        "west": {
+          "uv": [
+            6,
+            8,
+            7,
+            16
+          ],
+          "texture": "#8"
+        },
+        "up": {
+          "uv": [
+            0,
+            9,
+            7,
+            9.5
+          ],
+          "texture": "#8"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            7,
+            0.5
+          ],
+          "texture": "#8"
+        }
+      }
+    }
+  ],
+  "textures": {
+    "8": "kaydicraft:block/redsmallnarrowshutters",
+    "particle": "kaydicraft:block/acaciasmallnarrowshutters"
+  },
+  "render_type": "minecraft:cutout"
+}

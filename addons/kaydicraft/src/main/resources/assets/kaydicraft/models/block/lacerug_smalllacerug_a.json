@@ -1,1 +1,79 @@
-{"ambientocclusion":false,"textures":{"1":"kaydicraft:block/lacerugsmall","particle":"kaydicraft:block/lacerugbig"},"elements":[{"from":[-8,0,-8],"to":[24,0,24],"faces":{"north":{"uv":[0,0,16,0],"texture":"#missing"},"east":{"uv":[0,0,16,0],"texture":"#missing"},"south":{"uv":[0,0,16,0],"texture":"#missing"},"west":{"uv":[0,0,16,0],"texture":"#missing"},"up":{"uv":[0.33333,0.33333,10.33333,10.33333],"texture":"#1"},"down":{"uv":[0.33333,0.33333,10.33333,10.33333],"texture":"#1"}}}],"display":{"thirdperson_righthand":{"scale":[0.14,0.14,0.14]},"thirdperson_lefthand":{"scale":[0.12,0.12,0.12]},"firstperson_righthand":{"rotation":[58,-25,0],"translation":[0,0,-5],"scale":[0.41,0.41,0.41]},"firstperson_lefthand":{"rotation":[60,-2,2],"scale":[0.39,0.39,0.39]},"ground":{"translation":[0,-1,0],"scale":[0.17,0.17,0.17]},"gui":{"rotation":[91,0,0],"translation":[-0.5,0,0],"scale":[0.27,0.27,0.27]},"fixed":{"rotation":[90,0,0],"translation":[16,16,17.75],"scale":[2,2,2]}}}
+{
+  "credit": "Made with Blockbench",
+  "ambientocclusion": false,
+  "elements": [
+    {
+      "from": [
+        -8,
+        0,
+        -8
+      ],
+      "to": [
+        24,
+        0,
+        24
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            0
+          ],
+          "texture": "#missing"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            0
+          ],
+          "texture": "#missing"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            0
+          ],
+          "texture": "#missing"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            0
+          ],
+          "texture": "#missing"
+        },
+        "up": {
+          "uv": [
+            0.33333,
+            0.33333,
+            10.33333,
+            10.33333
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            0.33333,
+            0.33333,
+            10.33333,
+            10.33333
+          ],
+          "texture": "#1"
+        }
+      }
+    }
+  ],
+  "textures": {
+    "1": "kaydicraft:block/lacerugsmall",
+    "particle": "kaydicraft:block/lacerugbig"
+  },
+  "render_type": "minecraft:cutout"
+}
