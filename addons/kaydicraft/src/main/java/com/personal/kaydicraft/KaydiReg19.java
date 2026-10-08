@@ -1,4 +1,5 @@
 package com.personal.kaydicraft;
+import com.personal.mizunocraft.*;
 
 final class KaydiReg19 { static void register(){
 KaydicraftAddon.add("narrowshutters_yellow_narrowshuttersmall_yellow","furniture",new double[][]{new double[]{-7.0,16,0.0,0.0,32,1.0},new double[]{16.0,16,0.0,23.0,32,1.0}},()->new KaydiShutterBlock(KaydicraftAddon.MODID+":narrowshutters_yellow_narrowshuttersmall_yellow",KaydicraftAddon.props(),new double[][]{new double[]{-7.0,16,0.0,0.0,32,1.0},new double[]{16.0,16,0.0,23.0,32,1.0}}));

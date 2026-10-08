@@ -1,4 +1,5 @@
 package com.personal.kaydicraft;
+import com.personal.mizunocraft.*;
 
 final class KaydiReg14 { static void register(){
 KaydicraftAddon.add("littlegallery_littlegallery_g","paper",new double[][]{new double[]{7.0,1,1.0,15.0,12,2.0},new double[]{1.0,8,1.0,6.0,15,2.0}},()->new ModelShapeBlock(KaydicraftAddon.MODID+":littlegallery_littlegallery_g",KaydicraftAddon.props()));

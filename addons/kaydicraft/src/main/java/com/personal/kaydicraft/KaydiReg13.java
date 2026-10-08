@@ -1,4 +1,5 @@
 package com.personal.kaydicraft;
+import com.personal.mizunocraft.*;
 
 final class KaydiReg13 { static void register(){
 KaydicraftAddon.add("lacerug_smalllacerug","textiles",new double[][]{new double[]{-8,-0.0625,-8,24,0.0625,24}},()->new ModelShapeBlock(KaydicraftAddon.MODID+":lacerug_smalllacerug",KaydicraftAddon.props()));

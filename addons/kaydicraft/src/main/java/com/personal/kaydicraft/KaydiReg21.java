@@ -1,4 +1,5 @@
 package com.personal.kaydicraft;
+import com.personal.mizunocraft.*;
 
 final class KaydiReg21 { static void register(){
 KaydicraftAddon.add("rugs_patternedrugs_pink_strawb_rug_b","textiles",new double[][]{new double[]{-16,-0.0625,0,32,0.0625,32}},()->new ModelShapeBlock(KaydicraftAddon.MODID+":rugs_patternedrugs_pink_strawb_rug_b",KaydicraftAddon.props()));

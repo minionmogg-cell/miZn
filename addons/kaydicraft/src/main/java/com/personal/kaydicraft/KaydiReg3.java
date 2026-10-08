@@ -1,4 +1,5 @@
 package com.personal.kaydicraft;
+import com.personal.mizunocraft.*;
 
 final class KaydiReg3 { static void register(){
 KaydicraftAddon.add("banister_railings_spruce_banister_left_spruce","furniture",new double[][]{new double[]{3.0,0.0,10.75,16.0,2.0,12.25},new double[]{11.0,0.0,10.5,13.0,4.0,12.5},new double[]{11.25,4.0,10.75,12.75,5.0,12.25},new double[]{11.5,5.0,11.0,12.5,14.0,12.0},new double[]{2.5,13.5,10.5,16.0,15.5,12.5},new double[]{6.5,5.0,11.0,7.5,14.0,12.0},new double[]{6.25,4.0,10.75,7.75,5.0,12.25},new double[]{6.0,0.0,10.5,8.0,4.0,12.5},new double[]{0.5,6.0,10.5,2.5,12.0,12.5},new double[]{0.0,0,10.0,3.0,5,13.0},new double[]{0.25,5.0,10.25,2.75,6.0,12.75},new double[]{0.25,8.0,10.25,2.75,9.0,12.75},new double[]{0.25,12.0,10.25,2.75,13.0,12.75},new double[]{0.0,13,10.0,3.0,16,13.0}},()->new ModelShapeBlock(KaydicraftAddon.MODID+":banister_railings_spruce_banister_left_spruce",KaydicraftAddon.props()));

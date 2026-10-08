@@ -1,4 +1,5 @@
 package com.personal.kaydicraft;
+import com.personal.mizunocraft.*;
 
 final class KaydiReg9 { static void register(){
 KaydicraftAddon.add("colouredwallcabinets_blue_blue_wc_left","furniture",new double[][]{new double[]{1.87,6.4,-1.5,3.12,7.65,-1},new double[]{1.75,6.25,-2,3.25,7.75,-1.5},new double[]{1,0.5,-0.5,15,14.5,0},new double[]{2,2.5,-1,3,11.5,-0.5},new double[]{3,11.5,-1,4,12.5,-0.5},new double[]{4,12.5,-1,12,13.5,-0.5},new double[]{12,11.5,-1,13,12.5,-0.5},new double[]{13,2.5,-1,14,11.5,-0.5},new double[]{2,1.5,-1,14,2.5,-0.5},new double[]{0,0,0,16,15,8},new double[]{0,15,-1,16,16,8}},()->new ModelShapeBlock(KaydicraftAddon.MODID+":colouredwallcabinets_blue_blue_wc_left",KaydicraftAddon.props()));

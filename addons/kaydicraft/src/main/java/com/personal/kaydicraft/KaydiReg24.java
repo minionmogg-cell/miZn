@@ -1,4 +1,5 @@
 package com.personal.kaydicraft;
+import com.personal.mizunocraft.*;
 
 final class KaydiReg24 { static void register(){
 KaydicraftAddon.add("shelf_brackets_shelf_bracket_oak_l","furniture",new double[][]{new double[]{13.3,11.0,3.0,15.7,13.0,16.0},new double[]{14.0,10,5.0,15.0,11,14.0},new double[]{14.0,9,6.0,15.0,10,13.0},new double[]{14.0,8,8.0,15.0,9,13.0},new double[]{14.0,6,13.0,15.0,10,14.0},new double[]{13.3,5.0,14.0,15.7,11.0,16.0},new double[]{14.0,7,12.0,15.0,8,13.0}},()->new ModelShapeBlock(KaydicraftAddon.MODID+":shelf_brackets_shelf_bracket_oak_l",KaydicraftAddon.props()));

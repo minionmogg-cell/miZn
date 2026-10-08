@@ -1,4 +1,5 @@
 package com.personal.kaydicraft;
+import com.personal.mizunocraft.*;
 
 final class KaydiReg38 { static void register(){
 KaydicraftAddon.add("windowframekit_windowframe_mid_1w_white","furniture",new double[][]{new double[]{15.9,-9,0,18,7,2},new double[]{-2,-9,0,0.1,7,2},new double[]{-2,-9,2,0.1,7,9},new double[]{15.9,-9,2,18,7,9}},()->new KaydiWallBlock(KaydicraftAddon.MODID+":windowframekit_windowframe_mid_1w_white",KaydicraftAddon.props(),new double[][]{new double[]{15.9,-9,0,18,7,2},new double[]{-2,-9,0,0.1,7,2},new double[]{-2,-9,2,0.1,7,9},new double[]{15.9,-9,2,18,7,9}}));
