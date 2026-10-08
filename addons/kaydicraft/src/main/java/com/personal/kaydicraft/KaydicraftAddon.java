@@ -55,6 +55,7 @@ KaydiReg36.register();
 KaydiReg37.register();
 KaydiReg38.register();
 }
-static void add(String id,String cat,double[][] boxes,java.util.function.Supplier<Block> s){ModelShapeBlock.registerExternalShape(MODID+":"+id,boxes,0,0,false);DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(MODID,id),cat,16);var h=BLOCKS.register(id,s);var i=ITEMS.register(id,()->new BlockItem(h.get(),new Item.Properties()));DISPLAY.add(i);SHAPES.put(id,boxes);CATS.put(id,cat);}
+static double[][] compact(double[][] b){if(b.length<=32)return b;double[] x={Double.POSITIVE_INFINITY,Double.POSITIVE_INFINITY,Double.POSITIVE_INFINITY,Double.NEGATIVE_INFINITY,Double.NEGATIVE_INFINITY,Double.NEGATIVE_INFINITY};for(double[] q:b){for(int i=0;i<3;i++){x[i]=Math.min(x[i],q[i]);x[i+3]=Math.max(x[i+3],q[i+3]);}}return new double[][]{x};}
+static void add(String id,String cat,double[][] boxes,java.util.function.Supplier<Block> s){boxes=compact(boxes);ModelShapeBlock.registerExternalShape(MODID+":"+id,boxes,0,0,false);DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(MODID,id),cat,16);var h=BLOCKS.register(id,s);var i=ITEMS.register(id,()->new BlockItem(h.get(),new Item.Properties()));DISPLAY.add(i);SHAPES.put(id,boxes);CATS.put(id,cat);}
 private void setup(FMLCommonSetupEvent e){e.enqueueWork(()->System.out.println("KAYDICRAFT_VERIFIED: blocks="+SHAPES.size()+" states="+SHAPES.values().stream().mapToInt(x->8).sum()));}
 }
