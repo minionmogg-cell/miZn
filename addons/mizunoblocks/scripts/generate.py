@@ -44,8 +44,15 @@ for block_id in ids:
     if block_id.endswith("_slab") and ('"type": "double"' not in text or '"count": 2' not in text):
         raise SystemExit(f"slab loot is not double=2: {block_id}")
 
-tag_path = CORE_DATA / "tags/block/decor_outputs/stone.json"
-tag_path.parent.mkdir(parents=True, exist_ok=True)
-tag_path.write_text(json.dumps({"replace": False, "values": [f"mizunoblocks:{i}" for i in ids]}, indent=2) + "\n", encoding="utf-8")
+tag_dir = CORE_DATA / "tags/block/decor_outputs"
+tag_dir.mkdir(parents=True, exist_ok=True)
+def category(block_id):
+    if block_id == "glass" or block_id.endswith("_stained_glass") or block_id == "glass_pane" or block_id.endswith("_stained_glass_pane"):
+        return "glass"
+    wood = ("oak_", "spruce_", "birch_", "jungle_", "acacia_", "dark_oak_", "mangrove_", "cherry_", "bamboo_", "crimson_", "warped_", "pale_oak_", "stripped_")
+    return "furniture" if block_id.startswith(wood) else "stone"
+for group in ("stone", "furniture", "glass"):
+    values = [f"mizunoblocks:{i}" for i in ids if category(i) == group]
+    (tag_dir / f"{group}.json").write_text(json.dumps({"replace": False, "values": values}, indent=2) + "\n", encoding="utf-8")
 (ROOT / "mizuno_blocks_report.json").write_text(json.dumps({"blocks": len(ids), "states_expected": 12964, "workbench_category": "stone"}, indent=2) + "\n", encoding="utf-8")
 print(f"validated {len(ids)} registrations, workbench output tag and state-aware loot")
