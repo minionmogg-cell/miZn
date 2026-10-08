@@ -26,7 +26,8 @@ public class ModelShapeBlock extends Block {
     private volatile ShapeSpec shape;
 
     public ModelShapeBlock(String id, BlockBehaviour.Properties properties) {
-        super(properties.noOcclusion().sound(SoundType.WOOD));
+        super((id.contains("torch") ? properties.lightLevel(state -> 14) : properties)
+                .noOcclusion().sound(SoundType.WOOD));
         this.shapeId = id;
         this.passThrough = FoliageIds.contains(id) || FlatIds.contains(id)
                 || (VineDrawerIds.contains(id) && id.contains("vine"));

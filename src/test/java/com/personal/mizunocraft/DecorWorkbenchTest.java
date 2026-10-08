@@ -65,4 +65,15 @@ class DecorWorkbenchTest {
         assertEquals(3,DecorWorkbenchConfig.tier(22,21,16));
         assertThrows(IllegalArgumentException.class,()->DecorWorkbenchConfig.tier(Double.NaN,16,21));
     }
+    @Test void allTorchStatesEmitVanillaTorchLight() {
+        int count = 0;
+        for (var holder : MizunoCraft.BLOCKS.getEntries()) {
+            if (!holder.getId().getPath().contains("torch")) continue;
+            for (var state : holder.get().getStateDefinition().getPossibleStates()) {
+                assertEquals(14, state.getLightEmission(), holder.getId().toString());
+            }
+            count++;
+        }
+        assertTrue(count > 0);
+    }
 }
