@@ -8,3 +8,6 @@ run/
 latest.log
 
 __pycache__/
+
+# Private source archives for addon conversion; never commit pack inputs.
+source-packs/

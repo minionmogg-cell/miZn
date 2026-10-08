@@ -12,14 +12,26 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.Level;
 
-/** Immutable pack metadata; membership in result tags and prices are checked at use time. */
+/** Pack metadata; membership in result tags and prices are checked at use time. */
 public final class DecorWorkbenchCatalog {
     public record Entry(ResourceLocation id, String category, double extent) {
         public int tier() { return DecorWorkbenchConfig.tier(extent); }
         public ItemStack stack() { return new ItemStack(BuiltInRegistries.ITEM.get(id)); }
     }
-    private static final Map<ResourceLocation, Entry> ENTRIES = load();
+    private static final Map<ResourceLocation, Entry> ENTRIES = new java.util.concurrent.ConcurrentHashMap<>(load());
     private DecorWorkbenchCatalog() { }
+
+    /** Add an addon block to the existing workbench catalog after registry initialization. */
+    public static void registerExternal(ResourceLocation id, String category, double extent) {
+        Objects.requireNonNull(id, "id");
+        Objects.requireNonNull(category, "category");
+        if (extent < 0.0 || !Double.isFinite(extent)) throw new IllegalArgumentException("Invalid extent: " + extent);
+        if (!Set.of(DecorWorkbenchConfig.CATEGORIES).contains(category)) {
+            throw new IllegalArgumentException("Unknown workbench category: " + category);
+        }
+        Entry previous = ENTRIES.putIfAbsent(id, new Entry(id, category, extent));
+        if (previous != null) throw new IllegalArgumentException("Catalog ID already registered: " + id);
+    }
     private static Map<ResourceLocation, Entry> load() {
         var entries = new LinkedHashMap<ResourceLocation, Entry>();
         try (var stream = DecorWorkbenchCatalog.class.getResourceAsStream("/assets/mizunocraft/decor_catalog.json")) {
@@ -31,7 +43,7 @@ public final class DecorWorkbenchCatalog {
                 entries.put(id, new Entry(id, value.get("category").getAsString(), value.get("extent").getAsDouble()));
             }
         } catch (Exception e) { throw new IllegalStateException("Invalid decoration catalog", e); }
-        return Collections.unmodifiableMap(entries);
+        return entries;
     }
     public static Entry get(ResourceLocation id) { return ENTRIES.get(id); }
     public static Collection<Entry> entries() { return ENTRIES.values(); }

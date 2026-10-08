@@ -1,7 +1,18 @@
 package com.personal.mizunocraft;
+import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.ConcurrentMap;
 final class ShapeCatalog {
+    private static final ConcurrentMap<String, ModelShapeBlock.ShapeSpec> EXTERNAL = new ConcurrentHashMap<>();
     private ShapeCatalog() {}
+    static void registerExternal(String id, ModelShapeBlock.ShapeSpec spec) {
+        if (find(id) != null) throw new IllegalArgumentException("Shape ID already exists: " + id);
+        if (EXTERNAL.putIfAbsent(id, spec) != null) {
+            throw new IllegalArgumentException("Shape ID already registered: " + id);
+        }
+    }
     static ModelShapeBlock.ShapeSpec find(String id) {
+        ModelShapeBlock.ShapeSpec external = EXTERNAL.get(id);
+        if (external != null) return external;
         return switch (id.hashCode() & 255) {
             case 0 -> ShapeBucket0.find(id);
             case 1 -> ShapeBucket1.find(id);

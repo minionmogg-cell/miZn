@@ -33,6 +33,16 @@ public class ModelShapeBlock extends Block {
         registerDefaultState(stateDefinition.any().setValue(YAW, 0));
     }
 
+    /** Register a shape owned by an addon without adding it to the generated core catalog. */
+    public static void registerExternalShape(String id, double[][] boxes, int modelX, int modelY, boolean passable) {
+        if (id == null || id.isBlank()) throw new IllegalArgumentException("Shape ID is blank");
+        if (boxes == null || boxes.length == 0) throw new IllegalArgumentException("Shape boxes are empty: " + id);
+        for (double[] box : boxes) {
+            if (box == null || box.length != 6) throw new IllegalArgumentException("Shape box must have six coordinates: " + id);
+        }
+        ShapeCatalog.registerExternal(id, new ShapeSpec(boxes, modelX, modelY, passable));
+    }
+
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
         builder.add(YAW);
