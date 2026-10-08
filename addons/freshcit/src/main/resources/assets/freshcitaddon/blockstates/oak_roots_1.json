@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "yaw=0": {
+      "model": "freshcitaddon:block/oak_roots_1"
+    },
+    "yaw=1": {
+      "model": "freshcitaddon:block/oak_roots_1_y45"
+    },
+    "yaw=2": {
+      "model": "freshcitaddon:block/oak_roots_1",
+      "y": 90
+    },
+    "yaw=3": {
+      "model": "freshcitaddon:block/oak_roots_1_y45",
+      "y": 90
+    },
+    "yaw=4": {
+      "model": "freshcitaddon:block/oak_roots_1",
+      "y": 180
+    },
+    "yaw=5": {
+      "model": "freshcitaddon:block/oak_roots_1_y45",
+      "y": 180
+    },
+    "yaw=6": {
+      "model": "freshcitaddon:block/oak_roots_1",
+      "y": 270
+    },
+    "yaw=7": {
+      "model": "freshcitaddon:block/oak_roots_1_y45",
+      "y": 270
+    }
+  }
+}

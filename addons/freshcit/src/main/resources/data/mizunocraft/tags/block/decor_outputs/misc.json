@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "freshcitaddon:andesite_edge_1",
+    "freshcitaddon:andesite_path_1",
+    "freshcitaddon:andesite_path_2",
+    "freshcitaddon:bumbo_face",
+    "freshcitaddon:bumbo_hat",
+    "freshcitaddon:cart_buffers_1",
+    "freshcitaddon:cart_buffers_1a",
+    "freshcitaddon:cart_trusses_1",
+    "freshcitaddon:cart_trusses_1a",
+    "freshcitaddon:crop_frame_1",
+    "freshcitaddon:diorite_edge_1",
+    "freshcitaddon:diorite_path_1",
+    "freshcitaddon:diorite_path_2",
+    "freshcitaddon:granite_edge_1",
+    "freshcitaddon:granite_path_1",
+    "freshcitaddon:granite_path_2",
+    "freshcitaddon:large_saw_1",
+    "freshcitaddon:pot_1",
+    "freshcitaddon:rake_1",
+    "freshcitaddon:rotisserie_1",
+    "freshcitaddon:rotisserie_1a"
+  ]
+}

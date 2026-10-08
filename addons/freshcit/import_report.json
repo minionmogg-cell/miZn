@@ -1,0 +1,1273 @@
+{
+  "archive_sha256": "b594c22dc9048dd6e79c972cd5abfb46998354799d6512a30af0c8ba78f1159b",
+  "transferred": [
+    {
+      "id": "anvil_cloth_1",
+      "source": "assets/minecraft/optifine/cit/anvil cloth/anvil_cloth_1.json"
+    },
+    {
+      "id": "acacia_bracing",
+      "source": "assets/minecraft/optifine/cit/bracing/acacia_bracing.json"
+    },
+    {
+      "id": "birch_bracing",
+      "source": "assets/minecraft/optifine/cit/bracing/birch_bracing.json"
+    },
+    {
+      "id": "chain_bracing",
+      "source": "assets/minecraft/optifine/cit/bracing/chain_bracing.json"
+    },
+    {
+      "id": "dark_oak_bracing",
+      "source": "assets/minecraft/optifine/cit/bracing/dark_oak_bracing.json"
+    },
+    {
+      "id": "jungle_bracing",
+      "source": "assets/minecraft/optifine/cit/bracing/jungle_bracing.json"
+    },
+    {
+      "id": "oak_bracing",
+      "source": "assets/minecraft/optifine/cit/bracing/oak_bracing.json"
+    },
+    {
+      "id": "spruce_bracing",
+      "source": "assets/minecraft/optifine/cit/bracing/spruce_bracing.json"
+    },
+    {
+      "id": "bumbo_face",
+      "source": "assets/minecraft/optifine/cit/bumbo_face.json"
+    },
+    {
+      "id": "bumbo_hat",
+      "source": "assets/minecraft/optifine/cit/bumbo_hat.json"
+    },
+    {
+      "id": "camera_1",
+      "source": "assets/minecraft/optifine/cit/camera_1.json"
+    },
+    {
+      "id": "firewood_1",
+      "source": "assets/minecraft/optifine/cit/campfire/firewood_1.json"
+    },
+    {
+      "id": "firewood_2",
+      "source": "assets/minecraft/optifine/cit/campfire/firewood_2.json"
+    },
+    {
+      "id": "firewood_3",
+      "source": "assets/minecraft/optifine/cit/campfire/firewood_3.json"
+    },
+    {
+      "id": "pot_1",
+      "source": "assets/minecraft/optifine/cit/campfire/pot_1.json"
+    },
+    {
+      "id": "rotisserie_1",
+      "source": "assets/minecraft/optifine/cit/campfire/rotisserie_1.json"
+    },
+    {
+      "id": "rotisserie_1a",
+      "source": "assets/minecraft/optifine/cit/campfire/rotisserie_1a.json"
+    },
+    {
+      "id": "tripod_1",
+      "source": "assets/minecraft/optifine/cit/campfire/tripod_1.json"
+    },
+    {
+      "id": "tripod_1a",
+      "source": "assets/minecraft/optifine/cit/campfire/tripod_1a.json"
+    },
+    {
+      "id": "couch_black_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_black_1_left.json"
+    },
+    {
+      "id": "couch_black_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_black_1_middle.json"
+    },
+    {
+      "id": "couch_black_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_black_1_right.json"
+    },
+    {
+      "id": "couch_black_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_black_1a_left.json"
+    },
+    {
+      "id": "couch_black_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_black_1a_middle.json"
+    },
+    {
+      "id": "couch_black_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_black_1a_right.json"
+    },
+    {
+      "id": "couch_black_1b_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_black_1b_left.json"
+    },
+    {
+      "id": "couch_black_1b_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_black_1b_middle.json"
+    },
+    {
+      "id": "couch_black_1b_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_black_1b_right.json"
+    },
+    {
+      "id": "couch_blue_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1_left.json"
+    },
+    {
+      "id": "couch_blue_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1_middle.json"
+    },
+    {
+      "id": "couch_blue_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1_right.json"
+    },
+    {
+      "id": "couch_blue_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1a_left.json"
+    },
+    {
+      "id": "couch_blue_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1a_middle.json"
+    },
+    {
+      "id": "couch_blue_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1a_right.json"
+    },
+    {
+      "id": "couch_blue_1b_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1b_left.json"
+    },
+    {
+      "id": "couch_blue_1b_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1b_middle.json"
+    },
+    {
+      "id": "couch_blue_1b_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1b_right.json"
+    },
+    {
+      "id": "couch_brown_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1_left.json"
+    },
+    {
+      "id": "couch_brown_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1_middle.json"
+    },
+    {
+      "id": "couch_brown_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1_right.json"
+    },
+    {
+      "id": "couch_brown_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1a_left.json"
+    },
+    {
+      "id": "couch_brown_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1a_middle.json"
+    },
+    {
+      "id": "couch_brown_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1a_right.json"
+    },
+    {
+      "id": "couch_brown_1b_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1b_left.json"
+    },
+    {
+      "id": "couch_brown_1b_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1b_middle.json"
+    },
+    {
+      "id": "couch_brown_1b_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1b_right.json"
+    },
+    {
+      "id": "couch_cyan_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_cyan_1_left.json"
+    },
+    {
+      "id": "couch_cyan_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_cyan_1_middle.json"
+    },
+    {
+      "id": "couch_cyan_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_cyan_1_right.json"
+    },
+    {
+      "id": "couch_cyan_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_cyan_1a_left.json"
+    },
+    {
+      "id": "couch_cyan_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_cyan_1a_middle.json"
+    },
+    {
+      "id": "couch_cyan_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_cyan_1a_right.json"
+    },
+    {
+      "id": "couch_gray_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1_left.json"
+    },
+    {
+      "id": "couch_gray_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1_middle.json"
+    },
+    {
+      "id": "couch_gray_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1_right.json"
+    },
+    {
+      "id": "couch_gray_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1a_left.json"
+    },
+    {
+      "id": "couch_gray_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1a_middle.json"
+    },
+    {
+      "id": "couch_gray_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1a_right.json"
+    },
+    {
+      "id": "couch_gray_1b_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1b_left.json"
+    },
+    {
+      "id": "couch_gray_1b_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1b_middle.json"
+    },
+    {
+      "id": "couch_gray_1b_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1b_right.json"
+    },
+    {
+      "id": "couch_green_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_green_1_left.json"
+    },
+    {
+      "id": "couch_green_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_green_1_middle.json"
+    },
+    {
+      "id": "couch_green_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_green_1_right.json"
+    },
+    {
+      "id": "couch_green_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_green_1a_left.json"
+    },
+    {
+      "id": "couch_green_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_green_1a_middle.json"
+    },
+    {
+      "id": "couch_green_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_green_1a_right.json"
+    },
+    {
+      "id": "couch_light_blue_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_blue_1_left.json"
+    },
+    {
+      "id": "couch_light_blue_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_blue_1_middle.json"
+    },
+    {
+      "id": "couch_light_blue_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_blue_1_right.json"
+    },
+    {
+      "id": "couch_light_blue_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_blue_1a_left.json"
+    },
+    {
+      "id": "couch_light_blue_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_blue_1a_middle.json"
+    },
+    {
+      "id": "couch_light_blue_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_blue_1a_right.json"
+    },
+    {
+      "id": "couch_light_gray_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_gray_1_left.json"
+    },
+    {
+      "id": "couch_light_gray_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_gray_1_middle.json"
+    },
+    {
+      "id": "couch_light_gray_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_gray_1_right.json"
+    },
+    {
+      "id": "couch_light_gray_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_gray_1a_left.json"
+    },
+    {
+      "id": "couch_light_gray_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_gray_1a_middle.json"
+    },
+    {
+      "id": "couch_light_gray_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_gray_1a_right.json"
+    },
+    {
+      "id": "couch_lime_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1_left.json"
+    },
+    {
+      "id": "couch_lime_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1_middle.json"
+    },
+    {
+      "id": "couch_lime_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1_right.json"
+    },
+    {
+      "id": "couch_lime_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1a_left.json"
+    },
+    {
+      "id": "couch_lime_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1a_middle.json"
+    },
+    {
+      "id": "couch_lime_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1a_right.json"
+    },
+    {
+      "id": "couch_lime_1b_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1b_left.json"
+    },
+    {
+      "id": "couch_lime_1b_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1b_middle.json"
+    },
+    {
+      "id": "couch_lime_1b_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1b_right.json"
+    },
+    {
+      "id": "couch_magenta_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1_left.json"
+    },
+    {
+      "id": "couch_magenta_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1_middle.json"
+    },
+    {
+      "id": "couch_magenta_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1_right.json"
+    },
+    {
+      "id": "couch_magenta_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1a_left.json"
+    },
+    {
+      "id": "couch_magenta_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1a_middle.json"
+    },
+    {
+      "id": "couch_magenta_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1a_right.json"
+    },
+    {
+      "id": "couch_magenta_1b_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1b_left.json"
+    },
+    {
+      "id": "couch_magenta_1b_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1b_middle.json"
+    },
+    {
+      "id": "couch_magenta_1b_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1b_right.json"
+    },
+    {
+      "id": "couch_orange_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_orange_1_left.json"
+    },
+    {
+      "id": "couch_orange_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_orange_1_middle.json"
+    },
+    {
+      "id": "couch_orange_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_orange_1_right.json"
+    },
+    {
+      "id": "couch_orange_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_orange_1a_left.json"
+    },
+    {
+      "id": "couch_orange_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_orange_1a_middle.json"
+    },
+    {
+      "id": "couch_orange_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_orange_1a_right.json"
+    },
+    {
+      "id": "couch_pink_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1_left.json"
+    },
+    {
+      "id": "couch_pink_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1_middle.json"
+    },
+    {
+      "id": "couch_pink_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1_right.json"
+    },
+    {
+      "id": "couch_pink_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1a_left.json"
+    },
+    {
+      "id": "couch_pink_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1a_middle.json"
+    },
+    {
+      "id": "couch_pink_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1a_right.json"
+    },
+    {
+      "id": "couch_pink_1b_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1b_left.json"
+    },
+    {
+      "id": "couch_pink_1b_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1b_middle.json"
+    },
+    {
+      "id": "couch_pink_1b_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1b_right.json"
+    },
+    {
+      "id": "couch_purple_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1_left.json"
+    },
+    {
+      "id": "couch_purple_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1_middle.json"
+    },
+    {
+      "id": "couch_purple_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1_right.json"
+    },
+    {
+      "id": "couch_purple_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1a_left.json"
+    },
+    {
+      "id": "couch_purple_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1a_middle.json"
+    },
+    {
+      "id": "couch_purple_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1a_right.json"
+    },
+    {
+      "id": "couch_purple_1b_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1b_left.json"
+    },
+    {
+      "id": "couch_purple_1b_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1b_middle.json"
+    },
+    {
+      "id": "couch_purple_1b_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1b_right.json"
+    },
+    {
+      "id": "couch_red_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_red_1_left.json"
+    },
+    {
+      "id": "couch_red_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_red_1_middle.json"
+    },
+    {
+      "id": "couch_red_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_red_1_right.json"
+    },
+    {
+      "id": "couch_red_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_red_1a_left.json"
+    },
+    {
+      "id": "couch_red_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_red_1a_middle.json"
+    },
+    {
+      "id": "couch_red_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_red_1a_right.json"
+    },
+    {
+      "id": "couch_white_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_white_1_left.json"
+    },
+    {
+      "id": "couch_white_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_white_1_middle.json"
+    },
+    {
+      "id": "couch_white_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_white_1_right.json"
+    },
+    {
+      "id": "couch_white_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_white_1a_left.json"
+    },
+    {
+      "id": "couch_white_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_white_1a_middle.json"
+    },
+    {
+      "id": "couch_white_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_white_1a_right.json"
+    },
+    {
+      "id": "couch_white_1b_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_white_1b_left.json"
+    },
+    {
+      "id": "couch_white_1b_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_white_1b_middle.json"
+    },
+    {
+      "id": "couch_white_1b_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_white_1b_right.json"
+    },
+    {
+      "id": "couch_yellow_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1_left.json"
+    },
+    {
+      "id": "couch_yellow_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1_middle.json"
+    },
+    {
+      "id": "couch_yellow_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1_right.json"
+    },
+    {
+      "id": "couch_yellow_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1a_left.json"
+    },
+    {
+      "id": "couch_yellow_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1a_middle.json"
+    },
+    {
+      "id": "couch_yellow_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1a_right.json"
+    },
+    {
+      "id": "couch_yellow_1b_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1b_left.json"
+    },
+    {
+      "id": "couch_yellow_1b_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1b_middle.json"
+    },
+    {
+      "id": "couch_yellow_1b_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1b_right.json"
+    },
+    {
+      "id": "crop_frame_1",
+      "source": "assets/minecraft/optifine/cit/crop_frame_1.json"
+    },
+    {
+      "id": "ceiling_fan_1",
+      "source": "assets/minecraft/optifine/cit/fans/ceiling_fan_1.json"
+    },
+    {
+      "id": "ceiling_fan_1a",
+      "source": "assets/minecraft/optifine/cit/fans/ceiling_fan_1a.json"
+    },
+    {
+      "id": "ceiling_fan_1b",
+      "source": "assets/minecraft/optifine/cit/fans/ceiling_fan_1b.json"
+    },
+    {
+      "id": "ceiling_fan_2",
+      "source": "assets/minecraft/optifine/cit/fans/ceiling_fan_2.json"
+    },
+    {
+      "id": "ceiling_fan_2a",
+      "source": "assets/minecraft/optifine/cit/fans/ceiling_fan_2a.json"
+    },
+    {
+      "id": "ceiling_fan_2b",
+      "source": "assets/minecraft/optifine/cit/fans/ceiling_fan_2b.json"
+    },
+    {
+      "id": "mini_fan_1",
+      "source": "assets/minecraft/optifine/cit/fans/mini/mini_fan_1.json"
+    },
+    {
+      "id": "mini_fan_1a",
+      "source": "assets/minecraft/optifine/cit/fans/mini/mini_fan_1a.json"
+    },
+    {
+      "id": "lamp_1",
+      "source": "assets/minecraft/optifine/cit/lamp_1.json"
+    },
+    {
+      "id": "lamp_1a",
+      "source": "assets/minecraft/optifine/cit/lamp_1a.json"
+    },
+    {
+      "id": "leaf_pile_1",
+      "source": "assets/minecraft/optifine/cit/leaves/leaf_pile_1.json"
+    },
+    {
+      "id": "leaf_pile_1a",
+      "source": "assets/minecraft/optifine/cit/leaves/leaf_pile_1a.json"
+    },
+    {
+      "id": "leaf_pile_1b",
+      "source": "assets/minecraft/optifine/cit/leaves/leaf_pile_1b.json"
+    },
+    {
+      "id": "leaf_pile_2",
+      "source": "assets/minecraft/optifine/cit/leaves/leaf_pile_2.json"
+    },
+    {
+      "id": "leaf_pile_2a",
+      "source": "assets/minecraft/optifine/cit/leaves/leaf_pile_2a.json"
+    },
+    {
+      "id": "leaf_pile_2b",
+      "source": "assets/minecraft/optifine/cit/leaves/leaf_pile_2b.json"
+    },
+    {
+      "id": "leaf_pile_3",
+      "source": "assets/minecraft/optifine/cit/leaves/leaf_pile_3.json"
+    },
+    {
+      "id": "leaf_pile_3a",
+      "source": "assets/minecraft/optifine/cit/leaves/leaf_pile_3a.json"
+    },
+    {
+      "id": "leaf_pile_3b",
+      "source": "assets/minecraft/optifine/cit/leaves/leaf_pile_3b.json"
+    },
+    {
+      "id": "macaw_painting_1",
+      "source": "assets/minecraft/optifine/cit/macaw_painting_1.json"
+    },
+    {
+      "id": "macaw_painting_2",
+      "source": "assets/minecraft/optifine/cit/macaw_painting_2.json"
+    },
+    {
+      "id": "cart_buffers_1",
+      "source": "assets/minecraft/optifine/cit/rails/cart_buffers_1.json"
+    },
+    {
+      "id": "cart_buffers_1a",
+      "source": "assets/minecraft/optifine/cit/rails/cart_buffers_1a.json"
+    },
+    {
+      "id": "cart_trusses_1",
+      "source": "assets/minecraft/optifine/cit/rails/cart_trusses_1.json"
+    },
+    {
+      "id": "cart_trusses_1a",
+      "source": "assets/minecraft/optifine/cit/rails/cart_trusses_1a.json"
+    },
+    {
+      "id": "rail_buffers_1",
+      "source": "assets/minecraft/optifine/cit/rails/large/rail_buffers_1.json"
+    },
+    {
+      "id": "rail_buffers_1a",
+      "source": "assets/minecraft/optifine/cit/rails/large/rail_buffers_1a.json"
+    },
+    {
+      "id": "rail_cross_1",
+      "source": "assets/minecraft/optifine/cit/rails/large/rail_cross_1.json"
+    },
+    {
+      "id": "rail_cross_2",
+      "source": "assets/minecraft/optifine/cit/rails/large/rail_cross_2.json"
+    },
+    {
+      "id": "rail_large_1",
+      "source": "assets/minecraft/optifine/cit/rails/large/rail_large_1.json"
+    },
+    {
+      "id": "rail_large_1a",
+      "source": "assets/minecraft/optifine/cit/rails/large/rail_large_1a.json"
+    },
+    {
+      "id": "rail_large_1b",
+      "source": "assets/minecraft/optifine/cit/rails/large/rail_large_1b.json"
+    },
+    {
+      "id": "rail_large_2",
+      "source": "assets/minecraft/optifine/cit/rails/large/rail_large_2.json"
+    },
+    {
+      "id": "rail_large_2a",
+      "source": "assets/minecraft/optifine/cit/rails/large/rail_large_2a.json"
+    },
+    {
+      "id": "rail_large_2b",
+      "source": "assets/minecraft/optifine/cit/rails/large/rail_large_2b.json"
+    },
+    {
+      "id": "rail_large_451",
+      "source": "assets/minecraft/optifine/cit/rails/large/rail_large_451.json"
+    },
+    {
+      "id": "rail_large_452",
+      "source": "assets/minecraft/optifine/cit/rails/large/rail_large_452.json"
+    },
+    {
+      "id": "rail_walk_1",
+      "source": "assets/minecraft/optifine/cit/rails/large/rail_walk_1.json"
+    },
+    {
+      "id": "rail_walk_1a",
+      "source": "assets/minecraft/optifine/cit/rails/large/rail_walk_1a.json"
+    },
+    {
+      "id": "acacia_retaining_1",
+      "source": "assets/minecraft/optifine/cit/retaining/acacia_retaining_1.json"
+    },
+    {
+      "id": "acacia_retaining_1a",
+      "source": "assets/minecraft/optifine/cit/retaining/acacia_retaining_1a.json"
+    },
+    {
+      "id": "birch_retaining_1",
+      "source": "assets/minecraft/optifine/cit/retaining/birch_retaining_1.json"
+    },
+    {
+      "id": "birch_retaining_1a",
+      "source": "assets/minecraft/optifine/cit/retaining/birch_retaining_1a.json"
+    },
+    {
+      "id": "dark_oak_retaining_1",
+      "source": "assets/minecraft/optifine/cit/retaining/dark_oak_retaining_1.json"
+    },
+    {
+      "id": "dark_oak_retaining_1a",
+      "source": "assets/minecraft/optifine/cit/retaining/dark_oak_retaining_1a.json"
+    },
+    {
+      "id": "jungle_retaining_1",
+      "source": "assets/minecraft/optifine/cit/retaining/jungle_retaining_1.json"
+    },
+    {
+      "id": "jungle_retaining_1a",
+      "source": "assets/minecraft/optifine/cit/retaining/jungle_retaining_1a.json"
+    },
+    {
+      "id": "oak_retaining_1",
+      "source": "assets/minecraft/optifine/cit/retaining/oak_retaining_1.json"
+    },
+    {
+      "id": "oak_retaining_1a",
+      "source": "assets/minecraft/optifine/cit/retaining/oak_retaining_1a.json"
+    },
+    {
+      "id": "spruce_retaining_1",
+      "source": "assets/minecraft/optifine/cit/retaining/spruce_retaining_1.json"
+    },
+    {
+      "id": "spruce_retaining_1a",
+      "source": "assets/minecraft/optifine/cit/retaining/spruce_retaining_1a.json"
+    },
+    {
+      "id": "andesite_edge_1",
+      "source": "assets/minecraft/optifine/cit/stones/andesite_edge_1.json"
+    },
+    {
+      "id": "andesite_path_1",
+      "source": "assets/minecraft/optifine/cit/stones/andesite_path_1.json"
+    },
+    {
+      "id": "andesite_path_2",
+      "source": "assets/minecraft/optifine/cit/stones/andesite_path_2.json"
+    },
+    {
+      "id": "blackstone_edge_1",
+      "source": "assets/minecraft/optifine/cit/stones/blackstone_edge_1.json"
+    },
+    {
+      "id": "blackstone_path_1",
+      "source": "assets/minecraft/optifine/cit/stones/blackstone_path_1.json"
+    },
+    {
+      "id": "blackstone_path_2",
+      "source": "assets/minecraft/optifine/cit/stones/blackstone_path_2.json"
+    },
+    {
+      "id": "cobblestone_edge_1",
+      "source": "assets/minecraft/optifine/cit/stones/cobblestone_edge_1.json"
+    },
+    {
+      "id": "cobblestone_path_1",
+      "source": "assets/minecraft/optifine/cit/stones/cobblestone_path_1.json"
+    },
+    {
+      "id": "cobblestone_path_2",
+      "source": "assets/minecraft/optifine/cit/stones/cobblestone_path_2.json"
+    },
+    {
+      "id": "diorite_edge_1",
+      "source": "assets/minecraft/optifine/cit/stones/diorite_edge_1.json"
+    },
+    {
+      "id": "diorite_path_1",
+      "source": "assets/minecraft/optifine/cit/stones/diorite_path_1.json"
+    },
+    {
+      "id": "diorite_path_2",
+      "source": "assets/minecraft/optifine/cit/stones/diorite_path_2.json"
+    },
+    {
+      "id": "granite_edge_1",
+      "source": "assets/minecraft/optifine/cit/stones/granite_edge_1.json"
+    },
+    {
+      "id": "granite_path_1",
+      "source": "assets/minecraft/optifine/cit/stones/granite_path_1.json"
+    },
+    {
+      "id": "granite_path_2",
+      "source": "assets/minecraft/optifine/cit/stones/granite_path_2.json"
+    },
+    {
+      "id": "stone_edge_1",
+      "source": "assets/minecraft/optifine/cit/stones/stone_edge_1.json"
+    },
+    {
+      "id": "stone_path_1",
+      "source": "assets/minecraft/optifine/cit/stones/stone_path_1.json"
+    },
+    {
+      "id": "stone_path_2",
+      "source": "assets/minecraft/optifine/cit/stones/stone_path_2.json"
+    },
+    {
+      "id": "faucet_1",
+      "source": "assets/minecraft/optifine/cit/taps/faucet_1.json"
+    },
+    {
+      "id": "faucet_1a",
+      "source": "assets/minecraft/optifine/cit/taps/faucet_1a.json"
+    },
+    {
+      "id": "faucet_1b",
+      "source": "assets/minecraft/optifine/cit/taps/faucet_1b.json"
+    },
+    {
+      "id": "faucet_1c",
+      "source": "assets/minecraft/optifine/cit/taps/faucet_1c.json"
+    },
+    {
+      "id": "diamond_hammer_1",
+      "source": "assets/minecraft/optifine/cit/tools/hammer/diamond_hammer_1.json"
+    },
+    {
+      "id": "golden_hammer_1",
+      "source": "assets/minecraft/optifine/cit/tools/hammer/golden_hammer_1.json"
+    },
+    {
+      "id": "iron_hammer_1",
+      "source": "assets/minecraft/optifine/cit/tools/hammer/iron_hammer_1.json"
+    },
+    {
+      "id": "netherite_hammer_1",
+      "source": "assets/minecraft/optifine/cit/tools/hammer/netherite_hammer_1.json"
+    },
+    {
+      "id": "stone_hammer_1",
+      "source": "assets/minecraft/optifine/cit/tools/hammer/stone_hammer_1.json"
+    },
+    {
+      "id": "wooden_hammer_1",
+      "source": "assets/minecraft/optifine/cit/tools/hammer/wooden_hammer_1.json"
+    },
+    {
+      "id": "large_saw_1",
+      "source": "assets/minecraft/optifine/cit/tools/large_saw_1.json"
+    },
+    {
+      "id": "rake_1",
+      "source": "assets/minecraft/optifine/cit/tools/rake_1.json"
+    },
+    {
+      "id": "acacia_branch_1",
+      "source": "assets/minecraft/optifine/cit/tree branches/1/acacia_branch_1.json"
+    },
+    {
+      "id": "birch_branch_1",
+      "source": "assets/minecraft/optifine/cit/tree branches/1/birch_branch_1.json"
+    },
+    {
+      "id": "dark_oak_branch_1",
+      "source": "assets/minecraft/optifine/cit/tree branches/1/dark_oak_branch_1.json"
+    },
+    {
+      "id": "jungle_branch_1",
+      "source": "assets/minecraft/optifine/cit/tree branches/1/jungle_branch_1.json"
+    },
+    {
+      "id": "oak_branch_1",
+      "source": "assets/minecraft/optifine/cit/tree branches/1/oak_branch_1.json"
+    },
+    {
+      "id": "spruce_branch_1",
+      "source": "assets/minecraft/optifine/cit/tree branches/1/spruce_branch_1.json"
+    },
+    {
+      "id": "acacia_branch_10",
+      "source": "assets/minecraft/optifine/cit/tree branches/10/acacia_branch_10.json"
+    },
+    {
+      "id": "birch_branch_10",
+      "source": "assets/minecraft/optifine/cit/tree branches/10/birch_branch_10.json"
+    },
+    {
+      "id": "branch_10",
+      "source": "assets/minecraft/optifine/cit/tree branches/10/branch_10.json"
+    },
+    {
+      "id": "dark_oak_branch_10",
+      "source": "assets/minecraft/optifine/cit/tree branches/10/dark_oak_branch_10.json"
+    },
+    {
+      "id": "jungle_branch_10",
+      "source": "assets/minecraft/optifine/cit/tree branches/10/jungle_branch_10.json"
+    },
+    {
+      "id": "oak_branch_10",
+      "source": "assets/minecraft/optifine/cit/tree branches/10/oak_branch_10.json"
+    },
+    {
+      "id": "spruce_branch_10",
+      "source": "assets/minecraft/optifine/cit/tree branches/10/spruce_branch_10.json"
+    },
+    {
+      "id": "acacia_branch_2",
+      "source": "assets/minecraft/optifine/cit/tree branches/2/acacia_branch_2.json"
+    },
+    {
+      "id": "birch_branch_2",
+      "source": "assets/minecraft/optifine/cit/tree branches/2/birch_branch_2.json"
+    },
+    {
+      "id": "dark_oak_branch_2",
+      "source": "assets/minecraft/optifine/cit/tree branches/2/dark_oak_branch_2.json"
+    },
+    {
+      "id": "jungle_branch_2",
+      "source": "assets/minecraft/optifine/cit/tree branches/2/jungle_branch_2.json"
+    },
+    {
+      "id": "oak_branch_2",
+      "source": "assets/minecraft/optifine/cit/tree branches/2/oak_branch_2.json"
+    },
+    {
+      "id": "spruce_branch_2",
+      "source": "assets/minecraft/optifine/cit/tree branches/2/spruce_branch_2.json"
+    },
+    {
+      "id": "acacia_branch_3",
+      "source": "assets/minecraft/optifine/cit/tree branches/3/acacia_branch_3.json"
+    },
+    {
+      "id": "birch_branch_3",
+      "source": "assets/minecraft/optifine/cit/tree branches/3/birch_branch_3.json"
+    },
+    {
+      "id": "dark_oak_branch_3",
+      "source": "assets/minecraft/optifine/cit/tree branches/3/dark_oak_branch_3.json"
+    },
+    {
+      "id": "jungle_branch_3",
+      "source": "assets/minecraft/optifine/cit/tree branches/3/jungle_branch_3.json"
+    },
+    {
+      "id": "oak_branch_3",
+      "source": "assets/minecraft/optifine/cit/tree branches/3/oak_branch_3.json"
+    },
+    {
+      "id": "spruce_branch_3",
+      "source": "assets/minecraft/optifine/cit/tree branches/3/spruce_branch_3.json"
+    },
+    {
+      "id": "acacia_branch_4",
+      "source": "assets/minecraft/optifine/cit/tree branches/4/acacia_branch_4.json"
+    },
+    {
+      "id": "birch_branch_4",
+      "source": "assets/minecraft/optifine/cit/tree branches/4/birch_branch_4.json"
+    },
+    {
+      "id": "dark_oak_branch_4",
+      "source": "assets/minecraft/optifine/cit/tree branches/4/dark_oak_branch_4.json"
+    },
+    {
+      "id": "jungle_branch_4",
+      "source": "assets/minecraft/optifine/cit/tree branches/4/jungle_branch_4.json"
+    },
+    {
+      "id": "oak_branch_4",
+      "source": "assets/minecraft/optifine/cit/tree branches/4/oak_branch_4.json"
+    },
+    {
+      "id": "spruce_branch_4",
+      "source": "assets/minecraft/optifine/cit/tree branches/4/spruce_branch_4.json"
+    },
+    {
+      "id": "acacia_branch_5",
+      "source": "assets/minecraft/optifine/cit/tree branches/5/acacia_branch_5.json"
+    },
+    {
+      "id": "birch_branch_5",
+      "source": "assets/minecraft/optifine/cit/tree branches/5/birch_branch_5.json"
+    },
+    {
+      "id": "dark_oak_branch_5",
+      "source": "assets/minecraft/optifine/cit/tree branches/5/dark_oak_branch_5.json"
+    },
+    {
+      "id": "jungle_branch_5",
+      "source": "assets/minecraft/optifine/cit/tree branches/5/jungle_branch_5.json"
+    },
+    {
+      "id": "oak_branch_5",
+      "source": "assets/minecraft/optifine/cit/tree branches/5/oak_branch_5.json"
+    },
+    {
+      "id": "spruce_branch_5",
+      "source": "assets/minecraft/optifine/cit/tree branches/5/spruce_branch_5.json"
+    },
+    {
+      "id": "acacia_branch_6",
+      "source": "assets/minecraft/optifine/cit/tree branches/6/acacia_branch_6.json"
+    },
+    {
+      "id": "birch_branch_6",
+      "source": "assets/minecraft/optifine/cit/tree branches/6/birch_branch_6.json"
+    },
+    {
+      "id": "dark_oak_branch_6",
+      "source": "assets/minecraft/optifine/cit/tree branches/6/dark_oak_branch_6.json"
+    },
+    {
+      "id": "jungle_branch_6",
+      "source": "assets/minecraft/optifine/cit/tree branches/6/jungle_branch_6.json"
+    },
+    {
+      "id": "oak_branch_6",
+      "source": "assets/minecraft/optifine/cit/tree branches/6/oak_branch_6.json"
+    },
+    {
+      "id": "spruce_branch_6",
+      "source": "assets/minecraft/optifine/cit/tree branches/6/spruce_branch_6.json"
+    },
+    {
+      "id": "acacia_branch_7",
+      "source": "assets/minecraft/optifine/cit/tree branches/7/acacia_branch_7.json"
+    },
+    {
+      "id": "birch_branch_7",
+      "source": "assets/minecraft/optifine/cit/tree branches/7/birch_branch_7.json"
+    },
+    {
+      "id": "dark_oak_branch_7",
+      "source": "assets/minecraft/optifine/cit/tree branches/7/dark_oak_branch_7.json"
+    },
+    {
+      "id": "jungle_branch_7",
+      "source": "assets/minecraft/optifine/cit/tree branches/7/jungle_branch_7.json"
+    },
+    {
+      "id": "oak_branch_7",
+      "source": "assets/minecraft/optifine/cit/tree branches/7/oak_branch_7.json"
+    },
+    {
+      "id": "spruce_branch_7",
+      "source": "assets/minecraft/optifine/cit/tree branches/7/spruce_branch_7.json"
+    },
+    {
+      "id": "acacia_branch_8",
+      "source": "assets/minecraft/optifine/cit/tree branches/8/acacia_branch_8.json"
+    },
+    {
+      "id": "birch_branch_8",
+      "source": "assets/minecraft/optifine/cit/tree branches/8/birch_branch_8.json"
+    },
+    {
+      "id": "dark_oak_branch_8",
+      "source": "assets/minecraft/optifine/cit/tree branches/8/dark_oak_branch_8.json"
+    },
+    {
+      "id": "jungle_branch_8",
+      "source": "assets/minecraft/optifine/cit/tree branches/8/jungle_branch_8.json"
+    },
+    {
+      "id": "oak_branch_8",
+      "source": "assets/minecraft/optifine/cit/tree branches/8/oak_branch_8.json"
+    },
+    {
+      "id": "spruce_branch_8",
+      "source": "assets/minecraft/optifine/cit/tree branches/8/spruce_branch_8.json"
+    },
+    {
+      "id": "acacia_branch_9",
+      "source": "assets/minecraft/optifine/cit/tree branches/9/acacia_branch_9.json"
+    },
+    {
+      "id": "birch_branch_9",
+      "source": "assets/minecraft/optifine/cit/tree branches/9/birch_branch_9.json"
+    },
+    {
+      "id": "dark_oak_branch_9",
+      "source": "assets/minecraft/optifine/cit/tree branches/9/dark_oak_branch_9.json"
+    },
+    {
+      "id": "jungle_branch_9",
+      "source": "assets/minecraft/optifine/cit/tree branches/9/jungle_branch_9.json"
+    },
+    {
+      "id": "oak_branch_9",
+      "source": "assets/minecraft/optifine/cit/tree branches/9/oak_branch_9.json"
+    },
+    {
+      "id": "spruce_branch_9",
+      "source": "assets/minecraft/optifine/cit/tree branches/9/spruce_branch_9.json"
+    },
+    {
+      "id": "cactus_branch_1",
+      "source": "assets/minecraft/optifine/cit/tree branches/cactus_branch_1.json"
+    },
+    {
+      "id": "cactus_branch_2",
+      "source": "assets/minecraft/optifine/cit/tree branches/cactus_branch_2.json"
+    },
+    {
+      "id": "acacia_roots_1",
+      "source": "assets/minecraft/optifine/cit/tree roots/acacia_roots_1.json"
+    },
+    {
+      "id": "acacia_roots_2",
+      "source": "assets/minecraft/optifine/cit/tree roots/acacia_roots_2.json"
+    },
+    {
+      "id": "birch_roots_1",
+      "source": "assets/minecraft/optifine/cit/tree roots/birch_roots_1.json"
+    },
+    {
+      "id": "birch_roots_2",
+      "source": "assets/minecraft/optifine/cit/tree roots/birch_roots_2.json"
+    },
+    {
+      "id": "dark_oak_roots_1",
+      "source": "assets/minecraft/optifine/cit/tree roots/dark_oak_roots_1.json"
+    },
+    {
+      "id": "dark_oak_roots_2",
+      "source": "assets/minecraft/optifine/cit/tree roots/dark_oak_roots_2.json"
+    },
+    {
+      "id": "jungle_roots_1",
+      "source": "assets/minecraft/optifine/cit/tree roots/jungle_roots_1.json"
+    },
+    {
+      "id": "jungle_roots_2",
+      "source": "assets/minecraft/optifine/cit/tree roots/jungle_roots_2.json"
+    },
+    {
+      "id": "oak_roots_1",
+      "source": "assets/minecraft/optifine/cit/tree roots/oak_roots_1.json"
+    },
+    {
+      "id": "oak_roots_2",
+      "source": "assets/minecraft/optifine/cit/tree roots/oak_roots_2.json"
+    },
+    {
+      "id": "spruce_roots_1",
+      "source": "assets/minecraft/optifine/cit/tree roots/spruce_roots_1.json"
+    },
+    {
+      "id": "spruce_roots_2",
+      "source": "assets/minecraft/optifine/cit/tree roots/spruce_roots_2.json"
+    }
+  ],
+  "untransferred": [
+    {
+      "source": "assets/minecraft/optifine/cit/clock_1.json",
+      "reason": "Missing parent: item/clock_1"
+    },
+    {
+      "source": "assets/minecraft/optifine/cit/couches/couch_1_left.json",
+      "reason": "Missing texture: ./couch_1 in assets/minecraft/optifine/cit/couches/couch_1_left.json"
+    },
+    {
+      "source": "assets/minecraft/optifine/cit/couches/couch_1_middle.json",
+      "reason": "Missing texture: ./couch_1 in assets/minecraft/optifine/cit/couches/couch_1_middle.json"
+    },
+    {
+      "source": "assets/minecraft/optifine/cit/couches/couch_1_right.json",
+      "reason": "Missing texture: ./couch_1 in assets/minecraft/optifine/cit/couches/couch_1_right.json"
+    },
+    {
+      "source": "assets/minecraft/optifine/cit/tree branches/1/branch_1.json",
+      "reason": "Unresolved texture alias #0"
+    },
+    {
+      "source": "assets/minecraft/optifine/cit/tree branches/2/branch_2.json",
+      "reason": "Unresolved texture alias #0"
+    },
+    {
+      "source": "assets/minecraft/optifine/cit/tree branches/3/branch_3.json",
+      "reason": "Unresolved texture alias #0"
+    },
+    {
+      "source": "assets/minecraft/optifine/cit/tree branches/4/branch_4.json",
+      "reason": "Unresolved texture alias #0"
+    },
+    {
+      "source": "assets/minecraft/optifine/cit/tree branches/5/branch_5.json",
+      "reason": "Unresolved texture alias #0"
+    },
+    {
+      "source": "assets/minecraft/optifine/cit/tree branches/6/branch_6.json",
+      "reason": "Unresolved texture alias #0"
+    },
+    {
+      "source": "assets/minecraft/optifine/cit/tree branches/7/branch_7.json",
+      "reason": "Unresolved texture alias #0"
+    },
+    {
+      "source": "assets/minecraft/optifine/cit/tree branches/8/branch_8.json",
+      "reason": "Unresolved texture alias #0"
+    },
+    {
+      "source": "assets/minecraft/optifine/cit/tree branches/9/branch_9.json",
+      "reason": "Unresolved texture alias #0"
+    }
+  ],
+  "unsupported_pack_features": [
+    "OptiFine name-triggered item overrides replaced by distinct BlockItems",
+    "Random entity textures and vanilla item-frame override are not decoration blocks",
+    "Dynamic clock override is not emulated"
+  ],
+  "cit_definitions": 302
+}

@@ -113,3 +113,92 @@ jobs:
           path: run/latest.log
           if-no-files-found: warn
           retention-days: 7
+  freshcit:
+    needs: build
+    timeout-minutes: 20
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: addons/freshcit
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.10'
+      - name: Get tested core JAR
+        uses: actions/download-artifact@v4
+        with:
+          name: mizunocraft-neoforge-1.21.1
+          path: addons/freshcit/libs
+      - name: Verify reproducible addon assets
+        run: |
+          python3 scripts/generate.py
+          git diff --exit-code -- src content_report.json
+          python3 scripts/check.py
+      - name: Build independent addon against core JAR
+        run: gradle --no-daemon build
+      - name: Start server with both mods
+        env:
+          JAVA_TOOL_OPTIONS: "-Dmizunocraft.verifyWorkbench=true -Dfreshcitaddon.verify=true"
+        run: |
+          set -euo pipefail
+          mkdir -p run
+          printf 'eula=true\n' > run/eula.txt
+          gradle --no-daemon runServer > run/latest.log 2>&1 &
+          server_pid=$!
+          reached_done=0
+          for attempt in $(seq 1 180); do
+            if grep -q 'Done (' run/latest.log && grep -q 'WORKBENCH_VERIFIED:' run/latest.log && grep -q 'FRESHCIT_VERIFIED:' run/latest.log; then reached_done=1; break; fi
+            if ! kill -0 "$server_pid" 2>/dev/null; then break; fi
+            sleep 1
+          done
+          if [ "$reached_done" -ne 1 ]; then
+            cat run/latest.log
+            kill "$server_pid" 2>/dev/null || true
+            wait "$server_pid" || true
+            exit 1
+          fi
+          kill "$server_pid" 2>/dev/null || true
+          wait "$server_pid" || true
+          if grep -Eq 'ModLoadingException|Failed to load mod|Exception during mod loading' run/latest.log; then cat run/latest.log; exit 1; fi
+      - name: Load client models and texture atlas
+        run: |
+          set -euo pipefail
+          xvfb-run -a gradle --no-daemon runClient > run/client.log 2>&1 &
+          client_pid=$!
+          atlas_done=0
+          for attempt in $(seq 1 240); do
+            if grep -q 'Created:.*minecraft:textures/atlas/blocks' run/client.log; then atlas_done=1; break; fi
+            if ! kill -0 "$client_pid" 2>/dev/null; then break; fi
+            sleep 1
+          done
+          kill "$client_pid" 2>/dev/null || true
+          wait "$client_pid" || true
+          if [ "$atlas_done" -ne 1 ]; then cat run/client.log; exit 1; fi
+          if grep -Ei '(Unable to load|Failed to load|Exception loading|Missing textures|Using missing texture).*(freshcitaddon|chair4white)|(freshcitaddon|chair4white).*(Unable to load|Failed to load|Exception loading|Missing textures|Using missing texture)' run/client.log; then cat run/client.log; exit 1; fi
+      - name: Upload client log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: freshcit-client-log
+          path: addons/freshcit/run/client.log
+          if-no-files-found: warn
+      - name: Upload addon JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: freshcit-addon-neoforge-1.21.1
+          path: addons/freshcit/build/libs/*.jar
+          if-no-files-found: error
+      - name: Upload addon server log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: freshcit-server-log
+          path: addons/freshcit/run/latest.log
+          if-no-files-found: warn

@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Personal use only; original FreshCIT pack license applies"
+[[mods]]
+modId="freshcitaddon"
+version="0.1.0"
+displayName="FreshCIT Addon"
+description="Separate FreshCIT decoration addon for MizunoCraft."
+[[dependencies.freshcitaddon]]
+modId="mizunocraft"
+type="required"
+versionRange="[1.4.2,1.5)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.freshcitaddon]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.233,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.freshcitaddon]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"

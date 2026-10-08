@@ -1,0 +1,27 @@
+{
+  "replace": false,
+  "values": [
+    "freshcitaddon:acacia_retaining_1",
+    "freshcitaddon:acacia_retaining_1a",
+    "freshcitaddon:birch_retaining_1",
+    "freshcitaddon:birch_retaining_1a",
+    "freshcitaddon:blackstone_edge_1",
+    "freshcitaddon:blackstone_path_1",
+    "freshcitaddon:blackstone_path_2",
+    "freshcitaddon:cobblestone_edge_1",
+    "freshcitaddon:cobblestone_path_1",
+    "freshcitaddon:cobblestone_path_2",
+    "freshcitaddon:dark_oak_retaining_1",
+    "freshcitaddon:dark_oak_retaining_1a",
+    "freshcitaddon:jungle_retaining_1",
+    "freshcitaddon:jungle_retaining_1a",
+    "freshcitaddon:oak_retaining_1",
+    "freshcitaddon:oak_retaining_1a",
+    "freshcitaddon:spruce_retaining_1",
+    "freshcitaddon:spruce_retaining_1a",
+    "freshcitaddon:stone_edge_1",
+    "freshcitaddon:stone_hammer_1",
+    "freshcitaddon:stone_path_1",
+    "freshcitaddon:stone_path_2"
+  ]
+}
