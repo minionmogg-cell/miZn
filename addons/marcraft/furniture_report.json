@@ -1,0 +1,47 @@
+{
+  "acacia_daybed_white": {
+    "capacity": 2,
+    "shelves": 0,
+    "source_sha256": "a168b1e9070e3d4bc9cd6e86151c2dd20aa2f7751251b0d33409c82f21cc1326"
+  },
+  "birch_daybed_white": {
+    "capacity": 2,
+    "shelves": 0,
+    "source_sha256": "3d8138ee959436d407eed3c08113699d5ca3403972a6495eb036d9e5830ecc55"
+  },
+  "dark_oak_daybed_white": {
+    "capacity": 2,
+    "shelves": 0,
+    "source_sha256": "77d80ccc9b74055e418c6fa808a2041bbb1b642a7ef6ae48a5bf993b67a2013a"
+  },
+  "jungle_daybed_white": {
+    "capacity": 2,
+    "shelves": 0,
+    "source_sha256": "e3c3e478ecef2f9104d9cd66044987a7575658f9edec74c9893b258dba4b6ebf"
+  },
+  "oak_daybed_white": {
+    "capacity": 2,
+    "shelves": 0,
+    "source_sha256": "c4c7bf71d0303164cf3fa962ef95020d201e42e69a7c899e4f12ae861b5bc1ae"
+  },
+  "spruce_daybed_white": {
+    "capacity": 2,
+    "shelves": 0,
+    "source_sha256": "664110fc466e47743aab0de074098407286281c9ad289c2e97feeacaefd3f015"
+  },
+  "tray_rack": {
+    "capacity": 4,
+    "shelves": 4,
+    "source_sha256": "bcfbd8ebe7e2083979c764239bbef0da0d7a088205ae38887db60b1113d20081"
+  },
+  "tray_rack_dual_a": {
+    "capacity": 12,
+    "shelves": 4,
+    "source_sha256": "cb0e8e965263ed312f329d9822cd48ebe86c8d4568a4417ba0e9aeff0fc2c0ce"
+  },
+  "tray_rack_dual_b": {
+    "capacity": 12,
+    "shelves": 4,
+    "source_sha256": "88d44672701adb8446a18a79f896f7d4a78ebb4a5235fb9841e9c0e1d0b7f626"
+  }
+}

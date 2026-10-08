@@ -37,3 +37,13 @@ for png in (A/'textures').rglob('*.png'):
   offset+=size+12
   if kind==b'IEND':ended=True;break
  assert ended and compressed and zlib.decompress(compressed),png
+
+# Every previous model, state definition and localized name stays byte-identical.
+for path,digest in json.loads((ROOT/'furniture_unchanged_sha256.json').read_text()).items():
+ assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest()==digest,path
+furniture=json.loads((ROOT/'furniture_report.json').read_text())
+assert len(furniture)==9
+for bid,details in furniture.items():
+ assert hashlib.sha256((A/'models/source'/f'{bid}.json').read_bytes()).hexdigest()==details['source_sha256'],bid
+ assert details['capacity']==(4 if bid=='tray_rack' else 12 if bid.startswith('tray_rack') else 2),bid
+print('PASS: furniture capacities, source geometry and protected SHA-256 model/state/name baseline')

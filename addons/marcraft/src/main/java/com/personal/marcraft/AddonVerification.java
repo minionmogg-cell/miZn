@@ -30,6 +30,7 @@ public final class AddonVerification {
             blocks++;
         }
         if (blocks != 59 || states != 472) throw new IllegalStateException("Addon registry incomplete");
+        FurnitureVerification.verify(level);
         org.slf4j.LoggerFactory.getLogger(MarcraftAddon.MODID).info("MARCRAFT_VERIFIED: {} blocks, {} states; catalog, recipes and runtime shapes pass", blocks, states);
     }
 }

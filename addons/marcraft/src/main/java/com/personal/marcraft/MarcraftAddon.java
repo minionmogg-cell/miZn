@@ -31,7 +31,7 @@ public final class MarcraftAddon {
             .icon(() -> DISPLAY.get(0).get().getDefaultInstance())
             .displayItems((parameters, output) -> DISPLAY.forEach(item -> output.accept(item.get())))
             .build());
-        BLOCKS.register(bus); ITEMS.register(bus); TABS.register(bus);
+        BLOCKS.register(bus); ITEMS.register(bus); TABS.register(bus); FurnitureRegistration.register(bus);
         bus.addListener(this::setup);
     }
     private void setup(FMLCommonSetupEvent event) {
@@ -43,7 +43,9 @@ public final class MarcraftAddon {
                 .isSuffocating((state, level, pos) -> false)
                 .isViewBlocking((state, level, pos) -> false).lightLevel(state -> light);
             if (passable) properties.noCollission();
-            return new ModelShapeBlock(MODID + ":" + id, properties);
+            return id.startsWith("tray_rack") ? new TrayBlock(MODID + ":" + id, properties)
+                : id.contains("_daybed_") ? new DaybedBlock(MODID + ":" + id, properties)
+                : new ModelShapeBlock(MODID + ":" + id, properties);
         });
         DISPLAY.add(ITEMS.register(id, () -> new BlockItem(block.get(), new Item.Properties())));
     }

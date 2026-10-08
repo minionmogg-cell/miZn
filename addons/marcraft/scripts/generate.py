@@ -51,4 +51,7 @@ def main():
  for cat,ids in groups.items():write(ROOT/'src/main/resources/data/mizunocraft/tags/block/decor_outputs'/f'{cat}.json',{'replace':False,'values':ids})
  write(A/'catalog.json',entries);write(ROOT/'content_report.json',{'blocks':len(entries),'items':len(entries),'states':len(entries)*8,'categories':{k:len(v) for k,v in groups.items()},'shape_policy':'At most 12 spatial envelopes per model; 8 existing yaw states; plants have no collision'})
  print('Generated',len(entries),'blocks /',len(entries)*8,'states')
-if __name__=='__main__':main()
+if __name__=='__main__':
+ main()
+ from generate_furniture import generate
+ generate()
