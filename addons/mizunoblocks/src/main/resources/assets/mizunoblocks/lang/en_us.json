@@ -260,5 +260,11 @@
   "block.mizunoblocks.brown_stained_glass_pane": "Brown Stained Glass Pane",
   "block.mizunoblocks.green_stained_glass_pane": "Green Stained Glass Pane",
   "block.mizunoblocks.red_stained_glass_pane": "Red Stained Glass Pane",
-  "block.mizunoblocks.black_stained_glass_pane": "Black Stained Glass Pane"
+  "block.mizunoblocks.black_stained_glass_pane": "Black Stained Glass Pane",
+  "block.mizunoblocks.basalt": "Mizuno Basalt",
+  "block.mizunoblocks.polished_basalt": "Mizuno Polished Basalt",
+  "block.mizunoblocks.smooth_basalt": "Mizuno Smooth Basalt",
+  "block.mizunoblocks.nether_brick_fence": "Mizuno Nether Brick Fence",
+  "block.mizunoblocks.iron_door": "Mizuno Iron Door",
+  "block.mizunoblocks.iron_trapdoor": "Mizuno Iron Trapdoor"
 }

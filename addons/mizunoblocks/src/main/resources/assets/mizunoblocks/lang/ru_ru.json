@@ -260,5 +260,11 @@
   "block.mizunoblocks.brown_stained_glass_pane": "Brown Stained Glass Pane",
   "block.mizunoblocks.green_stained_glass_pane": "Green Stained Glass Pane",
   "block.mizunoblocks.red_stained_glass_pane": "Red Stained Glass Pane",
-  "block.mizunoblocks.black_stained_glass_pane": "Black Stained Glass Pane"
+  "block.mizunoblocks.black_stained_glass_pane": "Black Stained Glass Pane",
+  "block.mizunoblocks.basalt": "Базальт Мидзуно",
+  "block.mizunoblocks.polished_basalt": "Полированный базальт Мидзуно",
+  "block.mizunoblocks.smooth_basalt": "Гладкий базальт Мидзуно",
+  "block.mizunoblocks.nether_brick_fence": "Забор из незерского кирпича Мидзуно",
+  "block.mizunoblocks.iron_door": "Железная дверь Мидзуно",
+  "block.mizunoblocks.iron_trapdoor": "Железный люк Мидзуно"
 }
