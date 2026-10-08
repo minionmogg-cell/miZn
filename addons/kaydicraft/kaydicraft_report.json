@@ -1,56 +1,3888 @@
 {
   "source_models_total": 463,
-  "included_blocks": 278,
+  "included_blocks": 312,
   "excluded_by_category": 151,
   "excluded_breakdown": {
-    "blankets_quilts": 40,
-    "cushions": 23,
-    "beds_daybeds_canopybeds": 8,
-    "sofas_couches_loveseats": 48,
-    "chairs_armchairs_stools_chaiselounges": 32
+    "chairs": 32,
+    "beds": 8,
+    "sofas": 48,
+    "cushions": 31,
+    "blankets": 32
   },
-  "benches_included": 4,
-  "states_rule": 2224,
-  "states_registry": 2224,
-  "textures_copied": 118,
-  "texture_refs": 119,
-  "missing_textures": [],
+  "benches": 4,
+  "states_by_schema": 2808,
+  "states_by_registry": "Actions runtime marker required; schema predicts 2808",
   "groups": {
-    "siding_white.json": 1,
-    "strawberry_table.json": 1,
-    "sink.json": 1,
-    "siding_black.json": 1,
-    "strawberry_planter.json": 1,
-    "cornerbricks_black.json": 1,
-    "cornerbricks_white.json": 1,
-    "ginghamart": 5,
-    "windowframe": 5,
-    "narrowshutters": 33,
-    "shutters": 22,
-    "littlegallery": 7,
-    "whitewallcupboards": 6,
-    "longart": 1,
-    "colouredcupboards": 12,
-    "windowframekit": 11,
-    "stair_railings": 30,
-    "galleryart": 8,
-    "tuftedbench": 4,
-    "baths": 10,
-    "shelf_brackets": 12,
-    "whitecupboards": 6,
-    "roundtable": 2,
-    "rugs": 22,
-    "coffeetable": 20,
-    "banister_railings": 30,
-    "woodensinktable": 1,
-    "vintagetowelrack": 5,
-    "lacerug": 3,
-    "doorframe": 4,
-    "colouredwallcabinets": 12
+    "banister_railings": {
+      "blocks": 30,
+      "states": 240,
+      "workbench_categories": {
+        "furniture": 30
+      }
+    },
+    "baths": {
+      "blocks": 10,
+      "states": 80,
+      "workbench_categories": {
+        "ceramic": 10
+      }
+    },
+    "coffeetable": {
+      "blocks": 20,
+      "states": 160,
+      "workbench_categories": {
+        "furniture": 20
+      }
+    },
+    "colouredcupboards": {
+      "blocks": 12,
+      "states": 96,
+      "workbench_categories": {
+        "furniture": 12
+      }
+    },
+    "colouredwallcabinets": {
+      "blocks": 12,
+      "states": 96,
+      "workbench_categories": {
+        "furniture": 12
+      }
+    },
+    "other": {
+      "blocks": 7,
+      "states": 56,
+      "workbench_categories": {
+        "stone": 4,
+        "ceramic": 1,
+        "furniture": 2
+      }
+    },
+    "doorframe": {
+      "blocks": 4,
+      "states": 32,
+      "workbench_categories": {
+        "furniture": 4
+      }
+    },
+    "galleryart": {
+      "blocks": 8,
+      "states": 64,
+      "workbench_categories": {
+        "paper": 8
+      }
+    },
+    "ginghamart": {
+      "blocks": 5,
+      "states": 40,
+      "workbench_categories": {
+        "textiles": 5
+      }
+    },
+    "lacerug": {
+      "blocks": 3,
+      "states": 24,
+      "workbench_categories": {
+        "textiles": 3
+      }
+    },
+    "littlegallery": {
+      "blocks": 7,
+      "states": 56,
+      "workbench_categories": {
+        "paper": 7
+      }
+    },
+    "longart": {
+      "blocks": 7,
+      "states": 56,
+      "workbench_categories": {
+        "paper": 7
+      }
+    },
+    "narrowshutters": {
+      "blocks": 33,
+      "states": 528,
+      "workbench_categories": {
+        "furniture": 33
+      }
+    },
+    "roundtable": {
+      "blocks": 10,
+      "states": 80,
+      "workbench_categories": {
+        "furniture": 10
+      }
+    },
+    "rugs": {
+      "blocks": 22,
+      "states": 176,
+      "workbench_categories": {
+        "textiles": 22
+      }
+    },
+    "shelf_brackets": {
+      "blocks": 12,
+      "states": 96,
+      "workbench_categories": {
+        "furniture": 12
+      }
+    },
+    "shutters": {
+      "blocks": 22,
+      "states": 352,
+      "workbench_categories": {
+        "furniture": 22
+      }
+    },
+    "stair_railings": {
+      "blocks": 30,
+      "states": 240,
+      "workbench_categories": {
+        "furniture": 30
+      }
+    },
+    "tuftedbench": {
+      "blocks": 4,
+      "states": 32,
+      "workbench_categories": {
+        "furniture": 4
+      }
+    },
+    "vintagetowelrack": {
+      "blocks": 5,
+      "states": 40,
+      "workbench_categories": {
+        "furniture": 5
+      }
+    },
+    "whitecupboards": {
+      "blocks": 6,
+      "states": 48,
+      "workbench_categories": {
+        "furniture": 6
+      }
+    },
+    "whitewallcupboards": {
+      "blocks": 6,
+      "states": 48,
+      "workbench_categories": {
+        "furniture": 6
+      }
+    },
+    "windowframe": {
+      "blocks": 10,
+      "states": 40,
+      "workbench_categories": {
+        "furniture": 5,
+        "stone": 5
+      }
+    },
+    "windowframekit": {
+      "blocks": 22,
+      "states": 88,
+      "workbench_categories": {
+        "furniture": 11,
+        "stone": 11
+      }
+    },
+    "woodensinktable": {
+      "blocks": 5,
+      "states": 40,
+      "workbench_categories": {
+        "furniture": 5
+      }
+    }
   },
-  "special_shutters_window_frames": "included as clicked-face cardinal yaw placements; open/closed states omitted (would add 2x per shutter/frame variant)",
+  "bounds_overflow": [
+    {
+      "id": "banister_railings_acacia_cornerrailing_right_acacia",
+      "source_bounds": [
+        -3.0,
+        0.0,
+        -16.0,
+        16.0,
+        16.0,
+        3.0
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            3.7573593128807143,
+            0.0,
+            -16.39518395093589,
+            19.31370849898476,
+            16.0,
+            10.121320343559642
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            5.878679656440358,
+            0.0,
+            3.7573593128807143,
+            32.39518395093589,
+            16.0,
+            19.31370849898476
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -3.313708498984761,
+            0.0,
+            5.878679656440359,
+            12.242640687119287,
+            16.0,
+            32.39518395093589
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -16.395183950935888,
+            0.0,
+            -3.3137084989847594,
+            10.12132034355964,
+            16.0,
+            12.242640687119287
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "banister_railings_birch_cornerrailing_right_birch",
+      "source_bounds": [
+        -3.0,
+        0.0,
+        -16.0,
+        16.0,
+        16.0,
+        3.0
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            3.7573593128807143,
+            0.0,
+            -16.39518395093589,
+            19.31370849898476,
+            16.0,
+            10.121320343559642
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            5.878679656440358,
+            0.0,
+            3.7573593128807143,
+            32.39518395093589,
+            16.0,
+            19.31370849898476
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -3.313708498984761,
+            0.0,
+            5.878679656440359,
+            12.242640687119287,
+            16.0,
+            32.39518395093589
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -16.395183950935888,
+            0.0,
+            -3.3137084989847594,
+            10.12132034355964,
+            16.0,
+            12.242640687119287
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "banister_railings_doak_cornerrailing_right_doak",
+      "source_bounds": [
+        -3.0,
+        0.0,
+        -16.0,
+        16.0,
+        16.0,
+        3.0
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            3.7573593128807143,
+            0.0,
+            -16.39518395093589,
+            19.31370849898476,
+            16.0,
+            10.121320343559642
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            5.878679656440358,
+            0.0,
+            3.7573593128807143,
+            32.39518395093589,
+            16.0,
+            19.31370849898476
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -3.313708498984761,
+            0.0,
+            5.878679656440359,
+            12.242640687119287,
+            16.0,
+            32.39518395093589
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -16.395183950935888,
+            0.0,
+            -3.3137084989847594,
+            10.12132034355964,
+            16.0,
+            12.242640687119287
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "banister_railings_oak_cornerrailing_right_oak",
+      "source_bounds": [
+        -3.0,
+        0.0,
+        -16.0,
+        16.0,
+        16.0,
+        3.0
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            3.7573593128807143,
+            0.0,
+            -16.39518395093589,
+            19.31370849898476,
+            16.0,
+            10.121320343559642
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            5.878679656440358,
+            0.0,
+            3.7573593128807143,
+            32.39518395093589,
+            16.0,
+            19.31370849898476
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -3.313708498984761,
+            0.0,
+            5.878679656440359,
+            12.242640687119287,
+            16.0,
+            32.39518395093589
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -16.395183950935888,
+            0.0,
+            -3.3137084989847594,
+            10.12132034355964,
+            16.0,
+            12.242640687119287
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "banister_railings_spruce_cornerrailing_right_spruce",
+      "source_bounds": [
+        -3.0,
+        0.0,
+        -16.0,
+        16.0,
+        16.0,
+        3.0
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            3.7573593128807143,
+            0.0,
+            -16.39518395093589,
+            19.31370849898476,
+            16.0,
+            10.121320343559642
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            5.878679656440358,
+            0.0,
+            3.7573593128807143,
+            32.39518395093589,
+            16.0,
+            19.31370849898476
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -3.313708498984761,
+            0.0,
+            5.878679656440359,
+            12.242640687119287,
+            16.0,
+            32.39518395093589
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -16.395183950935888,
+            0.0,
+            -3.3137084989847594,
+            10.12132034355964,
+            16.0,
+            12.242640687119287
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "lacerug_biglacerug",
+      "source_bounds": [
+        -16,
+        0,
+        -16,
+        32,
+        0,
+        32
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -25.941125496954278,
+            0,
+            -25.941125496954278,
+            41.94112549695428,
+            0,
+            41.94112549695428
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "rugs_patternedrugs_blue_floral_rug_a",
+      "source_bounds": [
+        -16,
+        0,
+        0,
+        32,
+        0,
+        32
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -14.627416997969519,
+            30.627416997969522,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            30.62741699796952,
+            0,
+            30.627416997969522
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -14.627416997969522,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            30.62741699796952
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -14.627416997969519,
+            0,
+            -14.627416997969522,
+            41.94112549695428,
+            0,
+            41.94112549695428
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "rugs_patternedrugs_blue_floral_rug_b",
+      "source_bounds": [
+        -16,
+        0,
+        0,
+        32,
+        0,
+        32
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -14.627416997969519,
+            30.627416997969522,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            30.62741699796952,
+            0,
+            30.627416997969522
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -14.627416997969522,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            30.62741699796952
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -14.627416997969519,
+            0,
+            -14.627416997969522,
+            41.94112549695428,
+            0,
+            41.94112549695428
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "rugs_patternedrugs_green_strawb_rug_a",
+      "source_bounds": [
+        -16,
+        0,
+        0,
+        32,
+        0,
+        32
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -14.627416997969519,
+            30.627416997969522,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            30.62741699796952,
+            0,
+            30.627416997969522
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -14.627416997969522,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            30.62741699796952
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -14.627416997969519,
+            0,
+            -14.627416997969522,
+            41.94112549695428,
+            0,
+            41.94112549695428
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "rugs_patternedrugs_green_strawb_rug_b",
+      "source_bounds": [
+        -16,
+        0,
+        0,
+        32,
+        0,
+        32
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -14.627416997969519,
+            30.627416997969522,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            30.62741699796952,
+            0,
+            30.627416997969522
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -14.627416997969522,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            30.62741699796952
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -14.627416997969519,
+            0,
+            -14.627416997969522,
+            41.94112549695428,
+            0,
+            41.94112549695428
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "rugs_patternedrugs_pink_strawb_rug_a",
+      "source_bounds": [
+        -16,
+        0,
+        0,
+        32,
+        0,
+        32
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -14.627416997969519,
+            30.627416997969522,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            30.62741699796952,
+            0,
+            30.627416997969522
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -14.627416997969522,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            30.62741699796952
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -14.627416997969519,
+            0,
+            -14.627416997969522,
+            41.94112549695428,
+            0,
+            41.94112549695428
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "rugs_patternedrugs_pink_strawb_rug_b",
+      "source_bounds": [
+        -16,
+        0,
+        0,
+        32,
+        0,
+        32
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -14.627416997969519,
+            30.627416997969522,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            30.62741699796952,
+            0,
+            30.627416997969522
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -14.627416997969522,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            30.62741699796952
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -14.627416997969519,
+            0,
+            -14.627416997969522,
+            41.94112549695428,
+            0,
+            41.94112549695428
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "rugs_plaincolourrugs_vintage_blue_rug_a",
+      "source_bounds": [
+        -16,
+        0,
+        0,
+        32,
+        0,
+        32
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -14.627416997969519,
+            30.627416997969522,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            30.62741699796952,
+            0,
+            30.627416997969522
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -14.627416997969522,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            30.62741699796952
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -14.627416997969519,
+            0,
+            -14.627416997969522,
+            41.94112549695428,
+            0,
+            41.94112549695428
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "rugs_plaincolourrugs_vintage_blue_rug_b",
+      "source_bounds": [
+        -16,
+        0,
+        0,
+        32,
+        0,
+        32
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -14.627416997969519,
+            30.627416997969522,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            30.62741699796952,
+            0,
+            30.627416997969522
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -14.627416997969522,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            30.62741699796952
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -14.627416997969519,
+            0,
+            -14.627416997969522,
+            41.94112549695428,
+            0,
+            41.94112549695428
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "rugs_plaincolourrugs_vintage_brown_rug_a",
+      "source_bounds": [
+        -16,
+        0,
+        0,
+        32,
+        0,
+        32
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -14.627416997969519,
+            30.627416997969522,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            30.62741699796952,
+            0,
+            30.627416997969522
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -14.627416997969522,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            30.62741699796952
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -14.627416997969519,
+            0,
+            -14.627416997969522,
+            41.94112549695428,
+            0,
+            41.94112549695428
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "rugs_plaincolourrugs_vintage_brown_rug_b",
+      "source_bounds": [
+        -16,
+        0,
+        0,
+        32,
+        0,
+        32
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -14.627416997969519,
+            30.627416997969522,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            30.62741699796952,
+            0,
+            30.627416997969522
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -14.627416997969522,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            30.62741699796952
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -14.627416997969519,
+            0,
+            -14.627416997969522,
+            41.94112549695428,
+            0,
+            41.94112549695428
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "rugs_plaincolourrugs_vintage_green_rug_a",
+      "source_bounds": [
+        -16,
+        0,
+        0,
+        32,
+        0,
+        32
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -14.627416997969519,
+            30.627416997969522,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            30.62741699796952,
+            0,
+            30.627416997969522
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -14.627416997969522,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            30.62741699796952
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -14.627416997969519,
+            0,
+            -14.627416997969522,
+            41.94112549695428,
+            0,
+            41.94112549695428
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "rugs_plaincolourrugs_vintage_green_rug_b",
+      "source_bounds": [
+        -16,
+        0,
+        0,
+        32,
+        0,
+        32
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -14.627416997969519,
+            30.627416997969522,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            30.62741699796952,
+            0,
+            30.627416997969522
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -14.627416997969522,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            30.62741699796952
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -14.627416997969519,
+            0,
+            -14.627416997969522,
+            41.94112549695428,
+            0,
+            41.94112549695428
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "rugs_plaincolourrugs_vintage_lime_rug_a",
+      "source_bounds": [
+        -16,
+        0,
+        0,
+        32,
+        0,
+        32
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -14.627416997969519,
+            30.627416997969522,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            30.62741699796952,
+            0,
+            30.627416997969522
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -14.627416997969522,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            30.62741699796952
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -14.627416997969519,
+            0,
+            -14.627416997969522,
+            41.94112549695428,
+            0,
+            41.94112549695428
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "rugs_plaincolourrugs_vintage_lime_rug_b",
+      "source_bounds": [
+        -16,
+        0,
+        0,
+        32,
+        0,
+        32
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -14.627416997969519,
+            30.627416997969522,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            30.62741699796952,
+            0,
+            30.627416997969522
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -14.627416997969522,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            30.62741699796952
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -14.627416997969519,
+            0,
+            -14.627416997969522,
+            41.94112549695428,
+            0,
+            41.94112549695428
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "rugs_plaincolourrugs_vintage_pink_rug_a",
+      "source_bounds": [
+        -16,
+        0,
+        0,
+        32,
+        0,
+        32
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -14.627416997969519,
+            30.627416997969522,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            30.62741699796952,
+            0,
+            30.627416997969522
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -14.627416997969522,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            30.62741699796952
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -14.627416997969519,
+            0,
+            -14.627416997969522,
+            41.94112549695428,
+            0,
+            41.94112549695428
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "rugs_plaincolourrugs_vintage_pink_rug_b",
+      "source_bounds": [
+        -16,
+        0,
+        0,
+        32,
+        0,
+        32
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -14.627416997969519,
+            30.627416997969522,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            30.62741699796952,
+            0,
+            30.627416997969522
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -14.627416997969522,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            30.62741699796952
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -14.627416997969519,
+            0,
+            -14.627416997969522,
+            41.94112549695428,
+            0,
+            41.94112549695428
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "rugs_plaincolourrugs_vintage_purple_rug_a",
+      "source_bounds": [
+        -16,
+        0,
+        0,
+        32,
+        0,
+        32
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -14.627416997969519,
+            30.627416997969522,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            30.62741699796952,
+            0,
+            30.627416997969522
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -14.627416997969522,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            30.62741699796952
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -14.627416997969519,
+            0,
+            -14.627416997969522,
+            41.94112549695428,
+            0,
+            41.94112549695428
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "rugs_plaincolourrugs_vintage_purple_rug_b",
+      "source_bounds": [
+        -16,
+        0,
+        0,
+        32,
+        0,
+        32
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -14.627416997969519,
+            30.627416997969522,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            30.62741699796952,
+            0,
+            30.627416997969522
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -14.627416997969522,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            30.62741699796952
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -14.627416997969519,
+            0,
+            -14.627416997969522,
+            41.94112549695428,
+            0,
+            41.94112549695428
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "rugs_plaincolourrugs_vintage_red_rug_a",
+      "source_bounds": [
+        -16,
+        0,
+        0,
+        32,
+        0,
+        32
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -14.627416997969519,
+            30.627416997969522,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            30.62741699796952,
+            0,
+            30.627416997969522
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -14.627416997969522,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            30.62741699796952
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -14.627416997969519,
+            0,
+            -14.627416997969522,
+            41.94112549695428,
+            0,
+            41.94112549695428
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "rugs_plaincolourrugs_vintage_red_rug_b",
+      "source_bounds": [
+        -16,
+        0,
+        0,
+        32,
+        0,
+        32
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -14.627416997969519,
+            30.627416997969522,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            30.62741699796952,
+            0,
+            30.627416997969522
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -14.627416997969522,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            30.62741699796952
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -14.627416997969519,
+            0,
+            -14.627416997969522,
+            41.94112549695428,
+            0,
+            41.94112549695428
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "rugs_plaincolourrugs_vintage_yellow_rug_a",
+      "source_bounds": [
+        -16,
+        0,
+        0,
+        32,
+        0,
+        32
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -14.627416997969519,
+            30.627416997969522,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            30.62741699796952,
+            0,
+            30.627416997969522
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -14.627416997969522,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            30.62741699796952
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -14.627416997969519,
+            0,
+            -14.627416997969522,
+            41.94112549695428,
+            0,
+            41.94112549695428
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "rugs_plaincolourrugs_vintage_yellow_rug_b",
+      "source_bounds": [
+        -16,
+        0,
+        0,
+        32,
+        0,
+        32
+      ],
+      "states": [
+        {
+          "rotation": 45,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -14.627416997969519,
+            30.627416997969522,
+            0,
+            41.941125496954285
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -25.941125496954285,
+            0,
+            -25.941125496954285,
+            30.62741699796952,
+            0,
+            30.627416997969522
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -14.627416997969522,
+            0,
+            -25.941125496954285,
+            41.941125496954285,
+            0,
+            30.62741699796952
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            -14.627416997969519,
+            0,
+            -14.627416997969522,
+            41.94112549695428,
+            0,
+            41.94112549695428
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "stair_railings_acacia_stairrailing_bot_left_acacia",
+      "source_bounds": [
+        10.0,
+        -16.031730858899106,
+        9.0,
+        29.0,
+        13.5,
+        12.0
+      ],
+      "states": [
+        {
+          "rotation": 0,
+          "bounds": [
+            10.0,
+            -16.031730858899106,
+            9.0,
+            29.0,
+            13.5,
+            12.0
+          ]
+        },
+        {
+          "rotation": 45,
+          "bounds": [
+            6.585786437626905,
+            -16.031730858899106,
+            10.121320343559642,
+            22.14213562373095,
+            13.5,
+            25.67766952966369
+          ]
+        },
+        {
+          "rotation": 90,
+          "bounds": [
+            4.0,
+            -16.031730858899106,
+            10.0,
+            7.000000000000002,
+            13.5,
+            29.0
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -9.677669529663689,
+            -16.031730858899106,
+            6.585786437626905,
+            5.878679656440358,
+            13.5,
+            22.14213562373095
+          ]
+        },
+        {
+          "rotation": 180,
+          "bounds": [
+            -13.0,
+            -16.031730858899106,
+            4.0,
+            6.0,
+            13.5,
+            7.000000000000003
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -6.142135623730953,
+            -16.031730858899106,
+            -9.677669529663689,
+            9.414213562373094,
+            13.5,
+            5.878679656440357
+          ]
+        },
+        {
+          "rotation": 270,
+          "bounds": [
+            8.999999999999996,
+            -16.031730858899106,
+            -13.0,
+            12.0,
+            13.5,
+            6.0
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            10.121320343559642,
+            -16.031730858899106,
+            -6.142135623730953,
+            25.677669529663685,
+            13.5,
+            9.414213562373094
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "stair_railings_acacia_stairrailing_bot_right_acacia",
+      "source_bounds": [
+        10.0,
+        -16.031730858899106,
+        9.0,
+        29.0,
+        13.5,
+        12.0
+      ],
+      "states": [
+        {
+          "rotation": 0,
+          "bounds": [
+            10.0,
+            -16.031730858899106,
+            9.0,
+            29.0,
+            13.5,
+            12.0
+          ]
+        },
+        {
+          "rotation": 45,
+          "bounds": [
+            6.585786437626905,
+            -16.031730858899106,
+            10.121320343559642,
+            22.14213562373095,
+            13.5,
+            25.67766952966369
+          ]
+        },
+        {
+          "rotation": 90,
+          "bounds": [
+            4.0,
+            -16.031730858899106,
+            10.0,
+            7.000000000000002,
+            13.5,
+            29.0
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -9.677669529663689,
+            -16.031730858899106,
+            6.585786437626905,
+            5.878679656440358,
+            13.5,
+            22.14213562373095
+          ]
+        },
+        {
+          "rotation": 180,
+          "bounds": [
+            -13.0,
+            -16.031730858899106,
+            4.0,
+            6.0,
+            13.5,
+            7.000000000000003
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -6.142135623730953,
+            -16.031730858899106,
+            -9.677669529663689,
+            9.414213562373094,
+            13.5,
+            5.878679656440357
+          ]
+        },
+        {
+          "rotation": 270,
+          "bounds": [
+            8.999999999999996,
+            -16.031730858899106,
+            -13.0,
+            12.0,
+            13.5,
+            6.0
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            10.121320343559642,
+            -16.031730858899106,
+            -6.142135623730953,
+            25.677669529663685,
+            13.5,
+            9.414213562373094
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "stair_railings_birch_stairrailing_bot_left_birch",
+      "source_bounds": [
+        10.0,
+        -16.031730858899106,
+        9.0,
+        29.0,
+        13.5,
+        12.0
+      ],
+      "states": [
+        {
+          "rotation": 0,
+          "bounds": [
+            10.0,
+            -16.031730858899106,
+            9.0,
+            29.0,
+            13.5,
+            12.0
+          ]
+        },
+        {
+          "rotation": 45,
+          "bounds": [
+            6.585786437626905,
+            -16.031730858899106,
+            10.121320343559642,
+            22.14213562373095,
+            13.5,
+            25.67766952966369
+          ]
+        },
+        {
+          "rotation": 90,
+          "bounds": [
+            4.0,
+            -16.031730858899106,
+            10.0,
+            7.000000000000002,
+            13.5,
+            29.0
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -9.677669529663689,
+            -16.031730858899106,
+            6.585786437626905,
+            5.878679656440358,
+            13.5,
+            22.14213562373095
+          ]
+        },
+        {
+          "rotation": 180,
+          "bounds": [
+            -13.0,
+            -16.031730858899106,
+            4.0,
+            6.0,
+            13.5,
+            7.000000000000003
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -6.142135623730953,
+            -16.031730858899106,
+            -9.677669529663689,
+            9.414213562373094,
+            13.5,
+            5.878679656440357
+          ]
+        },
+        {
+          "rotation": 270,
+          "bounds": [
+            8.999999999999996,
+            -16.031730858899106,
+            -13.0,
+            12.0,
+            13.5,
+            6.0
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            10.121320343559642,
+            -16.031730858899106,
+            -6.142135623730953,
+            25.677669529663685,
+            13.5,
+            9.414213562373094
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "stair_railings_birch_stairrailing_bot_right_birch",
+      "source_bounds": [
+        10.0,
+        -16.031730858899106,
+        9.0,
+        29.0,
+        13.5,
+        12.0
+      ],
+      "states": [
+        {
+          "rotation": 0,
+          "bounds": [
+            10.0,
+            -16.031730858899106,
+            9.0,
+            29.0,
+            13.5,
+            12.0
+          ]
+        },
+        {
+          "rotation": 45,
+          "bounds": [
+            6.585786437626905,
+            -16.031730858899106,
+            10.121320343559642,
+            22.14213562373095,
+            13.5,
+            25.67766952966369
+          ]
+        },
+        {
+          "rotation": 90,
+          "bounds": [
+            4.0,
+            -16.031730858899106,
+            10.0,
+            7.000000000000002,
+            13.5,
+            29.0
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -9.677669529663689,
+            -16.031730858899106,
+            6.585786437626905,
+            5.878679656440358,
+            13.5,
+            22.14213562373095
+          ]
+        },
+        {
+          "rotation": 180,
+          "bounds": [
+            -13.0,
+            -16.031730858899106,
+            4.0,
+            6.0,
+            13.5,
+            7.000000000000003
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -6.142135623730953,
+            -16.031730858899106,
+            -9.677669529663689,
+            9.414213562373094,
+            13.5,
+            5.878679656440357
+          ]
+        },
+        {
+          "rotation": 270,
+          "bounds": [
+            8.999999999999996,
+            -16.031730858899106,
+            -13.0,
+            12.0,
+            13.5,
+            6.0
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            10.121320343559642,
+            -16.031730858899106,
+            -6.142135623730953,
+            25.677669529663685,
+            13.5,
+            9.414213562373094
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "stair_railings_doak_stairrailing_bot_left_doak",
+      "source_bounds": [
+        10.0,
+        -16.031730858899106,
+        9.0,
+        29.0,
+        13.5,
+        12.0
+      ],
+      "states": [
+        {
+          "rotation": 0,
+          "bounds": [
+            10.0,
+            -16.031730858899106,
+            9.0,
+            29.0,
+            13.5,
+            12.0
+          ]
+        },
+        {
+          "rotation": 45,
+          "bounds": [
+            6.585786437626905,
+            -16.031730858899106,
+            10.121320343559642,
+            22.14213562373095,
+            13.5,
+            25.67766952966369
+          ]
+        },
+        {
+          "rotation": 90,
+          "bounds": [
+            4.0,
+            -16.031730858899106,
+            10.0,
+            7.000000000000002,
+            13.5,
+            29.0
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -9.677669529663689,
+            -16.031730858899106,
+            6.585786437626905,
+            5.878679656440358,
+            13.5,
+            22.14213562373095
+          ]
+        },
+        {
+          "rotation": 180,
+          "bounds": [
+            -13.0,
+            -16.031730858899106,
+            4.0,
+            6.0,
+            13.5,
+            7.000000000000003
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -6.142135623730953,
+            -16.031730858899106,
+            -9.677669529663689,
+            9.414213562373094,
+            13.5,
+            5.878679656440357
+          ]
+        },
+        {
+          "rotation": 270,
+          "bounds": [
+            8.999999999999996,
+            -16.031730858899106,
+            -13.0,
+            12.0,
+            13.5,
+            6.0
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            10.121320343559642,
+            -16.031730858899106,
+            -6.142135623730953,
+            25.677669529663685,
+            13.5,
+            9.414213562373094
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "stair_railings_doak_stairrailing_bot_right_doak",
+      "source_bounds": [
+        10.0,
+        -16.031730858899106,
+        9.0,
+        29.0,
+        13.5,
+        12.0
+      ],
+      "states": [
+        {
+          "rotation": 0,
+          "bounds": [
+            10.0,
+            -16.031730858899106,
+            9.0,
+            29.0,
+            13.5,
+            12.0
+          ]
+        },
+        {
+          "rotation": 45,
+          "bounds": [
+            6.585786437626905,
+            -16.031730858899106,
+            10.121320343559642,
+            22.14213562373095,
+            13.5,
+            25.67766952966369
+          ]
+        },
+        {
+          "rotation": 90,
+          "bounds": [
+            4.0,
+            -16.031730858899106,
+            10.0,
+            7.000000000000002,
+            13.5,
+            29.0
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -9.677669529663689,
+            -16.031730858899106,
+            6.585786437626905,
+            5.878679656440358,
+            13.5,
+            22.14213562373095
+          ]
+        },
+        {
+          "rotation": 180,
+          "bounds": [
+            -13.0,
+            -16.031730858899106,
+            4.0,
+            6.0,
+            13.5,
+            7.000000000000003
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -6.142135623730953,
+            -16.031730858899106,
+            -9.677669529663689,
+            9.414213562373094,
+            13.5,
+            5.878679656440357
+          ]
+        },
+        {
+          "rotation": 270,
+          "bounds": [
+            8.999999999999996,
+            -16.031730858899106,
+            -13.0,
+            12.0,
+            13.5,
+            6.0
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            10.121320343559642,
+            -16.031730858899106,
+            -6.142135623730953,
+            25.677669529663685,
+            13.5,
+            9.414213562373094
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "stair_railings_oak_stairrailing_bot_left_oak",
+      "source_bounds": [
+        10.0,
+        -16.031730858899106,
+        9.0,
+        29.0,
+        13.5,
+        12.0
+      ],
+      "states": [
+        {
+          "rotation": 0,
+          "bounds": [
+            10.0,
+            -16.031730858899106,
+            9.0,
+            29.0,
+            13.5,
+            12.0
+          ]
+        },
+        {
+          "rotation": 45,
+          "bounds": [
+            6.585786437626905,
+            -16.031730858899106,
+            10.121320343559642,
+            22.14213562373095,
+            13.5,
+            25.67766952966369
+          ]
+        },
+        {
+          "rotation": 90,
+          "bounds": [
+            4.0,
+            -16.031730858899106,
+            10.0,
+            7.000000000000002,
+            13.5,
+            29.0
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -9.677669529663689,
+            -16.031730858899106,
+            6.585786437626905,
+            5.878679656440358,
+            13.5,
+            22.14213562373095
+          ]
+        },
+        {
+          "rotation": 180,
+          "bounds": [
+            -13.0,
+            -16.031730858899106,
+            4.0,
+            6.0,
+            13.5,
+            7.000000000000003
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -6.142135623730953,
+            -16.031730858899106,
+            -9.677669529663689,
+            9.414213562373094,
+            13.5,
+            5.878679656440357
+          ]
+        },
+        {
+          "rotation": 270,
+          "bounds": [
+            8.999999999999996,
+            -16.031730858899106,
+            -13.0,
+            12.0,
+            13.5,
+            6.0
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            10.121320343559642,
+            -16.031730858899106,
+            -6.142135623730953,
+            25.677669529663685,
+            13.5,
+            9.414213562373094
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "stair_railings_oak_stairrailing_bot_right_oak",
+      "source_bounds": [
+        10.0,
+        -16.031730858899106,
+        9.0,
+        29.0,
+        13.5,
+        12.0
+      ],
+      "states": [
+        {
+          "rotation": 0,
+          "bounds": [
+            10.0,
+            -16.031730858899106,
+            9.0,
+            29.0,
+            13.5,
+            12.0
+          ]
+        },
+        {
+          "rotation": 45,
+          "bounds": [
+            6.585786437626905,
+            -16.031730858899106,
+            10.121320343559642,
+            22.14213562373095,
+            13.5,
+            25.67766952966369
+          ]
+        },
+        {
+          "rotation": 90,
+          "bounds": [
+            4.0,
+            -16.031730858899106,
+            10.0,
+            7.000000000000002,
+            13.5,
+            29.0
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -9.677669529663689,
+            -16.031730858899106,
+            6.585786437626905,
+            5.878679656440358,
+            13.5,
+            22.14213562373095
+          ]
+        },
+        {
+          "rotation": 180,
+          "bounds": [
+            -13.0,
+            -16.031730858899106,
+            4.0,
+            6.0,
+            13.5,
+            7.000000000000003
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -6.142135623730953,
+            -16.031730858899106,
+            -9.677669529663689,
+            9.414213562373094,
+            13.5,
+            5.878679656440357
+          ]
+        },
+        {
+          "rotation": 270,
+          "bounds": [
+            8.999999999999996,
+            -16.031730858899106,
+            -13.0,
+            12.0,
+            13.5,
+            6.0
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            10.121320343559642,
+            -16.031730858899106,
+            -6.142135623730953,
+            25.677669529663685,
+            13.5,
+            9.414213562373094
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "stair_railings_spruce_stairrailing_bot_left_spruce",
+      "source_bounds": [
+        10.0,
+        -16.031730858899106,
+        9.0,
+        29.0,
+        13.5,
+        12.0
+      ],
+      "states": [
+        {
+          "rotation": 0,
+          "bounds": [
+            10.0,
+            -16.031730858899106,
+            9.0,
+            29.0,
+            13.5,
+            12.0
+          ]
+        },
+        {
+          "rotation": 45,
+          "bounds": [
+            6.585786437626905,
+            -16.031730858899106,
+            10.121320343559642,
+            22.14213562373095,
+            13.5,
+            25.67766952966369
+          ]
+        },
+        {
+          "rotation": 90,
+          "bounds": [
+            4.0,
+            -16.031730858899106,
+            10.0,
+            7.000000000000002,
+            13.5,
+            29.0
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -9.677669529663689,
+            -16.031730858899106,
+            6.585786437626905,
+            5.878679656440358,
+            13.5,
+            22.14213562373095
+          ]
+        },
+        {
+          "rotation": 180,
+          "bounds": [
+            -13.0,
+            -16.031730858899106,
+            4.0,
+            6.0,
+            13.5,
+            7.000000000000003
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -6.142135623730953,
+            -16.031730858899106,
+            -9.677669529663689,
+            9.414213562373094,
+            13.5,
+            5.878679656440357
+          ]
+        },
+        {
+          "rotation": 270,
+          "bounds": [
+            8.999999999999996,
+            -16.031730858899106,
+            -13.0,
+            12.0,
+            13.5,
+            6.0
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            10.121320343559642,
+            -16.031730858899106,
+            -6.142135623730953,
+            25.677669529663685,
+            13.5,
+            9.414213562373094
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    },
+    {
+      "id": "stair_railings_spruce_stairrailing_bot_right_spruce",
+      "source_bounds": [
+        10.0,
+        -16.031730858899106,
+        9.0,
+        29.0,
+        13.5,
+        12.0
+      ],
+      "states": [
+        {
+          "rotation": 0,
+          "bounds": [
+            10.0,
+            -16.031730858899106,
+            9.0,
+            29.0,
+            13.5,
+            12.0
+          ]
+        },
+        {
+          "rotation": 45,
+          "bounds": [
+            6.585786437626905,
+            -16.031730858899106,
+            10.121320343559642,
+            22.14213562373095,
+            13.5,
+            25.67766952966369
+          ]
+        },
+        {
+          "rotation": 90,
+          "bounds": [
+            4.0,
+            -16.031730858899106,
+            10.0,
+            7.000000000000002,
+            13.5,
+            29.0
+          ]
+        },
+        {
+          "rotation": 135,
+          "bounds": [
+            -9.677669529663689,
+            -16.031730858899106,
+            6.585786437626905,
+            5.878679656440358,
+            13.5,
+            22.14213562373095
+          ]
+        },
+        {
+          "rotation": 180,
+          "bounds": [
+            -13.0,
+            -16.031730858899106,
+            4.0,
+            6.0,
+            13.5,
+            7.000000000000003
+          ]
+        },
+        {
+          "rotation": 225,
+          "bounds": [
+            -6.142135623730953,
+            -16.031730858899106,
+            -9.677669529663689,
+            9.414213562373094,
+            13.5,
+            5.878679656440357
+          ]
+        },
+        {
+          "rotation": 270,
+          "bounds": [
+            8.999999999999996,
+            -16.031730858899106,
+            -13.0,
+            12.0,
+            13.5,
+            6.0
+          ]
+        },
+        {
+          "rotation": 315,
+          "bounds": [
+            10.121320343559642,
+            -16.031730858899106,
+            -6.142135623730953,
+            25.677669529663685,
+            13.5,
+            9.414213562373094
+          ]
+        }
+      ],
+      "solution": "NeoForge whole-model root rotation: JSON cuboids remain in -16..32, rendered dimensions preserved"
+    }
+  ],
+  "textures_copied": 124,
   "texture_replacements": {
-    "minecraft:block/*": "kaydicraft:block/* for all 119 referenced block textures",
-    "acacicaheartshutters": "acaciaheartshutters"
-  }
+    "kaydicraft:block/kb_acaciawood": {
+      "source": "assets/minecraft/textures/block/kb_acaciawood.png",
+      "pack": "Kaydicraft",
+      "sha256": "ed5bdde29e20122d2441cb6f860be35fea65dfe05287ea638669c9a04615d622",
+      "original_references": [
+        "block/kb_acaciawood"
+      ]
+    },
+    "kaydicraft:block/kb_doakwood": {
+      "source": "assets/minecraft/textures/block/kb_doakwood.png",
+      "pack": "Kaydicraft",
+      "sha256": "2e38511655cb9005c3c9831d1f988ef9032db30efb3458ffbf0df503a7283d0c",
+      "original_references": [
+        "block/kb_doakwood"
+      ]
+    },
+    "kaydicraft:block/kb_birchwood": {
+      "source": "assets/minecraft/textures/block/kb_birchwood.png",
+      "pack": "Kaydicraft",
+      "sha256": "f5295c516a9bc9eeed38f67e0666b667f36e41e1201f409487e6f1252b9177ed",
+      "original_references": [
+        "block/kb_birchwood"
+      ]
+    },
+    "kaydicraft:block/kb_oakwood": {
+      "source": "assets/minecraft/textures/block/kb_oakwood.png",
+      "pack": "Kaydicraft",
+      "sha256": "464f940c94ba8c3b92552db40104fc8fe866867cc737baa59ce76e24eadc4ccc",
+      "original_references": [
+        "block/kb_oakwood"
+      ]
+    },
+    "kaydicraft:block/kb_sprucewood": {
+      "source": "assets/minecraft/textures/block/kb_sprucewood.png",
+      "pack": "Kaydicraft",
+      "sha256": "c878ae2306ee7877f27ddce70978d0850b22143329eea951ae9b98291a9a248e",
+      "original_references": [
+        "block/kb_sprucewood"
+      ]
+    },
+    "kaydicraft:block/quartz_block_bottom": {
+      "source": "assets/minecraft/textures/block/quartz_block_bottom.png",
+      "pack": "Mizuno 16 Craft",
+      "sha256": "9d7f72516e9ffc03b92765eefc10c88aa88eb3bea20152fc273b0671b2c0f10f",
+      "original_references": [
+        "block/quartz_block_bottom"
+      ]
+    },
+    "kaydicraft:block/kb_bathtap": {
+      "source": "assets/minecraft/textures/block/kb_bathtap.png",
+      "pack": "Kaydicraft",
+      "sha256": "1463027bf7cff684165b71e07735a984210483c194fd548cc43d82d354e07e74",
+      "original_references": [
+        "block/kb_bathtap"
+      ]
+    },
+    "kaydicraft:block/blackbath": {
+      "source": "assets/minecraft/textures/block/blackbath.png",
+      "pack": "Kaydicraft",
+      "sha256": "efd89adb6388ed646addcaecb078d3cebc51ae72fd79adaca0f3141f5e09bc82",
+      "original_references": [
+        "block/blackbath"
+      ]
+    },
+    "kaydicraft:block/stripped_spruce_log": {
+      "source": "assets/minecraft/textures/block/stripped_spruce_log.png",
+      "pack": "Mizuno 16 Craft",
+      "sha256": "8e5e2556a8f2c19d2d39ad6b1f62b2fd3b842a1d3df0a4462436c4e5182b161c",
+      "original_references": [
+        "block/stripped_spruce_log"
+      ]
+    },
+    "kaydicraft:block/bathcaddy": {
+      "source": "assets/minecraft/textures/block/bathcaddy.png",
+      "pack": "Kaydicraft",
+      "sha256": "ff9bd058c5feb5de6acf12e8e164305374e3e806a181d2c83847fd5053ae3aa9",
+      "original_references": [
+        "block/bathcaddy"
+      ]
+    },
+    "kaydicraft:block/kbcandletex": {
+      "source": "assets/minecraft/textures/block/kbcandletex.png",
+      "pack": "Kaydicraft",
+      "sha256": "a8c744de89ac2ae371983874cd0eb098ee061cb878621b6eb885a84b182ea3eb",
+      "original_references": [
+        "block/kbcandletex"
+      ]
+    },
+    "kaydicraft:block/bluebath": {
+      "source": "assets/minecraft/textures/block/bluebath.png",
+      "pack": "Kaydicraft",
+      "sha256": "5e0f0cb4a063e12c15065fb5205352d606cd1f5fcf59f95b9e6859f9feb6d7c8",
+      "original_references": [
+        "block/bluebath"
+      ]
+    },
+    "kaydicraft:block/greenbath": {
+      "source": "assets/minecraft/textures/block/greenbath.png",
+      "pack": "Kaydicraft",
+      "sha256": "5ac0c91941d3cf21aed9c8945611d58d418138c9d98562d24bda704a95a2ae24",
+      "original_references": [
+        "block/greenbath"
+      ]
+    },
+    "kaydicraft:block/pinkbath": {
+      "source": "assets/minecraft/textures/block/pinkbath.png",
+      "pack": "Kaydicraft",
+      "sha256": "55a7d93d6b2211cd2e038e3c0b4aecb7381a9e1cc416b2e03fbe7a3fa3c01c96",
+      "original_references": [
+        "block/pinkbath"
+      ]
+    },
+    "kaydicraft:block/stripped_acacia_log": {
+      "source": "assets/minecraft/textures/block/stripped_acacia_log.png",
+      "pack": "Mizuno 16 Craft",
+      "sha256": "9dded6c95b72bb0ed83cefe1cb4166825dfe981b028746b25f4a9ab2b15e40d7",
+      "original_references": [
+        "block/stripped_acacia_log",
+        "block/stripped_acacica_log"
+      ]
+    },
+    "kaydicraft:block/stripped_dark_oak_log": {
+      "source": "assets/minecraft/textures/block/stripped_dark_oak_log.png",
+      "pack": "Mizuno 16 Craft",
+      "sha256": "95ccf9cb15bf642f84cfb1888064d8dc3a7a4211b47f786f2767d77c35204669",
+      "original_references": [
+        "block/stripped_dark_oak_log"
+      ]
+    },
+    "kaydicraft:block/stripped_birch_log": {
+      "source": "assets/minecraft/textures/block/stripped_birch_log.png",
+      "pack": "Mizuno 16 Craft",
+      "sha256": "f9b8590ce5050a6274499c9e181f0638eb52ada2c2e9212b94c160c71d24e4c5",
+      "original_references": [
+        "block/stripped_birch_log"
+      ]
+    },
+    "kaydicraft:block/stripped_oak_log": {
+      "source": "assets/minecraft/textures/block/stripped_oak_log.png",
+      "pack": "Mizuno 16 Craft",
+      "sha256": "6abb9d288369ff7945574dca67fc06a25ef98a9499faa81b8de1261a280e4440",
+      "original_references": [
+        "block/stripped_oak_log"
+      ]
+    },
+    "kaydicraft:block/mugtexture": {
+      "source": "assets/minecraft/textures/block/mugtexture.png",
+      "pack": "Kaydicraft",
+      "sha256": "b0036c683e6d39a03c9b67957252bdc7a59da628bd0f9846443587ab292f1556",
+      "original_references": [
+        "block/mugtexture"
+      ]
+    },
+    "kaydicraft:block/bell_side": {
+      "source": "assets/minecraft/textures/block/bell_side.png",
+      "pack": "Mizuno 16 Craft",
+      "sha256": "142626b6087dc9e1005b93518f7e668cfd50d2512c42cf8b24aab3c0e7cec6b1",
+      "original_references": [
+        "block/bell_side"
+      ]
+    },
+    "kaydicraft:block/bluecupboarddetail": {
+      "source": "assets/minecraft/textures/block/bluecupboarddetail.png",
+      "pack": "Kaydicraft",
+      "sha256": "802f6d29cc9b9ba5decc216ca4cc0a1b8608b012f54a0da620b475a4a3c25f1f",
+      "original_references": [
+        "block/bluecupboarddetail"
+      ]
+    },
+    "kaydicraft:block/bluecupboardbase": {
+      "source": "assets/minecraft/textures/block/bluecupboardbase.png",
+      "pack": "Kaydicraft",
+      "sha256": "ca4d30869585c8bd67e84b627a0a870ec258f1fabf9ebc4f8c8384a7f22d2230",
+      "original_references": [
+        "block/bluecupboardbase"
+      ]
+    },
+    "kaydicraft:block/bone_block_side": {
+      "source": "assets/minecraft/textures/block/bone_block_side.png",
+      "pack": "Mizuno 16 Craft",
+      "sha256": "f0e3cb18c5270401ebb5a9a625d31fcc9d42156b5f491a0ffe4876892fddc74a",
+      "original_references": [
+        "block/bone_block_side"
+      ]
+    },
+    "kaydicraft:block/pinkcupboarddetail": {
+      "source": "assets/minecraft/textures/block/pinkcupboarddetail.png",
+      "pack": "Kaydicraft",
+      "sha256": "18887ec41d55d27e5477e1c1ea032055e84d5af687e6344dd9a0fdb14a45a545",
+      "original_references": [
+        "block/pinkcupboarddetail"
+      ]
+    },
+    "kaydicraft:block/pinkcupboardbase": {
+      "source": "assets/minecraft/textures/block/pinkcupboardbase.png",
+      "pack": "Kaydicraft",
+      "sha256": "5d0a0acd3bdc99ddce86177d9efebbe1943f9190854b29bd2b150b8a16fe826e",
+      "original_references": [
+        "block/pinkcupboardbase"
+      ]
+    },
+    "kaydicraft:block/purplecupboarddetail": {
+      "source": "assets/minecraft/textures/block/purplecupboarddetail.png",
+      "pack": "Kaydicraft",
+      "sha256": "f27d4b00ebf947aa61abd2e3d9a4451978091f64b93ab23a7b78dbf8e1e66c7d",
+      "original_references": [
+        "block/purplecupboarddetail"
+      ]
+    },
+    "kaydicraft:block/purplecupboardbase": {
+      "source": "assets/minecraft/textures/block/purplecupboardbase.png",
+      "pack": "Kaydicraft",
+      "sha256": "5ad3deab856683f3d2feb5d98a1cdfbee01db47445a7823610eb6b2bfd3e93d8",
+      "original_references": [
+        "block/purplecupboardbase"
+      ]
+    },
+    "kaydicraft:block/redcupboarddetail": {
+      "source": "assets/minecraft/textures/block/redcupboarddetail.png",
+      "pack": "Kaydicraft",
+      "sha256": "d834a32479cddda73138fb4004717ac1d7d22a39f8d32329edcf4d4b7d2a1a02",
+      "original_references": [
+        "block/redcupboarddetail"
+      ]
+    },
+    "kaydicraft:block/redcupboardbase": {
+      "source": "assets/minecraft/textures/block/redcupboardbase.png",
+      "pack": "Kaydicraft",
+      "sha256": "efd359c3fc176a055367082f3e738a56b8716b5e8c1dcba6b3abfffedc3a6365",
+      "original_references": [
+        "block/redcupboardbase"
+      ]
+    },
+    "kaydicraft:block/tealcupboard": {
+      "source": "assets/minecraft/textures/block/tealcupboard.png",
+      "pack": "Kaydicraft",
+      "sha256": "1528fe3d484e5db6e719a370071e8864a94a4c413965b08e42884ee4d515bcd5",
+      "original_references": [
+        "block/tealcupboard"
+      ]
+    },
+    "kaydicraft:block/tealcupboardbase": {
+      "source": "assets/minecraft/textures/block/tealcupboardbase.png",
+      "pack": "Kaydicraft",
+      "sha256": "7f893370a4bbf7cf989723d913f2a487cd5ab74627209f67bb4e45e93a76a783",
+      "original_references": [
+        "block/tealcupboardbase"
+      ]
+    },
+    "kaydicraft:block/yellowcupboarddetail": {
+      "source": "assets/minecraft/textures/block/yellowcupboarddetail.png",
+      "pack": "Kaydicraft",
+      "sha256": "b10747d75d472ab910ab65e432550ddfa7ad8d4b5ee9a616c90ca5f546cf5b1c",
+      "original_references": [
+        "block/yellowcupboarddetail"
+      ]
+    },
+    "kaydicraft:block/yellowcupboardbase": {
+      "source": "assets/minecraft/textures/block/yellowcupboardbase.png",
+      "pack": "Kaydicraft",
+      "sha256": "7520174928222ed920a4988dd9ef8b6ff1ef70f0de0fb39019a64ed55e03cba7",
+      "original_references": [
+        "block/yellowcupboardbase"
+      ]
+    },
+    "kaydicraft:block/kb_blackwindowframe": {
+      "source": "assets/minecraft/textures/block/kb_blackwindowframe.png",
+      "pack": "Kaydicraft",
+      "sha256": "e85fe72f4ef48cbbc6c6885d6d04bf1a3133d75289ba088a8b4ee5295077e740",
+      "original_references": [
+        "block/kb_blackwindowframe"
+      ]
+    },
+    "kaydicraft:block/end_stone": {
+      "source": "assets/minecraft/textures/block/end_stone.png",
+      "pack": "Mizuno 16 Craft",
+      "sha256": "8dc7f2f51b44ef2910af2a668f77dbb392c903a5857b24dfcd8abc268cf0c94e",
+      "original_references": [
+        "block/end_stone"
+      ]
+    },
+    "kaydicraft:block/kb_gallery": {
+      "source": "assets/minecraft/textures/block/kb_gallery.png",
+      "pack": "Kaydicraft",
+      "sha256": "f3bf099e926d7dd9599dea7f96cbeb7e407139166c50d3d4392f017372a0dde5",
+      "original_references": [
+        "block/kb_gallery"
+      ]
+    },
+    "kaydicraft:block/kb_gallery1": {
+      "source": "assets/minecraft/textures/block/kb_gallery1.png",
+      "pack": "Kaydicraft",
+      "sha256": "56acda320684db299b53c84e332edfdacdb3151edf4b9d618b0e0ea7f561d399",
+      "original_references": [
+        "block/kb_gallery1"
+      ]
+    },
+    "kaydicraft:block/kb_gallery2": {
+      "source": "assets/minecraft/textures/block/kb_gallery2.png",
+      "pack": "Kaydicraft",
+      "sha256": "1bfb242a1b94bce3004ba0da447de4f69b9fbd05675e2abc323e8e377754d290",
+      "original_references": [
+        "block/kb_gallery2"
+      ]
+    },
+    "kaydicraft:block/kb_gallery3": {
+      "source": "assets/minecraft/textures/block/kb_gallery3.png",
+      "pack": "Kaydicraft",
+      "sha256": "becd4979c0234b01a68043d8ec188c45ee2e4d9a203ad6bb827935dfad1d0eae",
+      "original_references": [
+        "block/kb_gallery3"
+      ]
+    },
+    "kaydicraft:block/gart1": {
+      "source": "assets/minecraft/textures/block/gart1.png",
+      "pack": "Kaydicraft",
+      "sha256": "f8aa2f9deba35a7726d8ea504598b68b728361ec9b76b1cd5f4b066b2ee3666f",
+      "original_references": [
+        "block/gart1"
+      ]
+    },
+    "kaydicraft:block/gart2": {
+      "source": "assets/minecraft/textures/block/gart2.png",
+      "pack": "Kaydicraft",
+      "sha256": "cf90194ef257cead3e04245717b9f9a9fa2c86caeb8507695cfefb85a9357e30",
+      "original_references": [
+        "block/gart2"
+      ]
+    },
+    "kaydicraft:block/gart3": {
+      "source": "assets/minecraft/textures/block/gart3.png",
+      "pack": "Kaydicraft",
+      "sha256": "6e702cf9e646c81bfebed2ac467e0c7eebeea3033b7cdf4234c0a16754b6942e",
+      "original_references": [
+        "block/gart3"
+      ]
+    },
+    "kaydicraft:block/gart4": {
+      "source": "assets/minecraft/textures/block/gart4.png",
+      "pack": "Kaydicraft",
+      "sha256": "631806e410febd15f8f4d96b5461fe05893140e112ed1d238797942d8444e342",
+      "original_references": [
+        "block/gart4"
+      ]
+    },
+    "kaydicraft:block/gart5": {
+      "source": "assets/minecraft/textures/block/gart5.png",
+      "pack": "Kaydicraft",
+      "sha256": "8d9566f843a16417096c21d739b094bb946675b90ee286d3fec5ffb7c1f312e4",
+      "original_references": [
+        "block/gart5"
+      ]
+    },
+    "kaydicraft:block/gart6": {
+      "source": "assets/minecraft/textures/block/gart6.png",
+      "pack": "Kaydicraft",
+      "sha256": "dbd3d060392db9f8374620ad85f942f10cd9f8e8c5c66267c972fb0a021d5f0e",
+      "original_references": [
+        "block/gart6"
+      ]
+    },
+    "kaydicraft:block/gart7": {
+      "source": "assets/minecraft/textures/block/gart7.png",
+      "pack": "Kaydicraft",
+      "sha256": "75f208f61edb84c49468dc13b552c410c36b0279f0fea43585f5ae8f769acdee",
+      "original_references": [
+        "block/gart7"
+      ]
+    },
+    "kaydicraft:block/gart8": {
+      "source": "assets/minecraft/textures/block/gart8.png",
+      "pack": "Kaydicraft",
+      "sha256": "0ccf76922cfdc46620be4e0a91c3032240f750cec6782979faac75f45a829e95",
+      "original_references": [
+        "block/gart8"
+      ]
+    },
+    "kaydicraft:block/gart9": {
+      "source": "assets/minecraft/textures/block/gart9.png",
+      "pack": "Kaydicraft",
+      "sha256": "c69172f1556e982a662f6c400e34b0e3c5e4f1424cece543cbf7426062a84903",
+      "original_references": [
+        "block/gart9"
+      ]
+    },
+    "kaydicraft:block/gart10": {
+      "source": "assets/minecraft/textures/block/gart10.png",
+      "pack": "Kaydicraft",
+      "sha256": "8866316569d7e88c953d6e51e19c947cf519582feed3ebeab2eb19f34a538852",
+      "original_references": [
+        "block/gart10"
+      ]
+    },
+    "kaydicraft:block/lacerugbig": {
+      "source": "assets/minecraft/textures/block/lacerugbig.png",
+      "pack": "Kaydicraft",
+      "sha256": "a60204ab7a02d8aa5c05ad97b416a9da5805dc109c915bc3453ff24484346627",
+      "original_references": [
+        "block/lacerugbig"
+      ]
+    },
+    "kaydicraft:block/lacerugsmall": {
+      "source": "assets/minecraft/textures/block/lacerugsmall.png",
+      "pack": "Kaydicraft",
+      "sha256": "3d2fe09052604fcf2bac72cc502dc4f326994c73caa7961905b1ad46386c439b",
+      "original_references": [
+        "block/lacerugsmall"
+      ]
+    },
+    "kaydicraft:block/littlegallery1": {
+      "source": "assets/minecraft/textures/block/littlegallery1.png",
+      "pack": "Kaydicraft",
+      "sha256": "21e5534a9df6582aef2fc282c13f41055d5df33320a461e485da23dfc572f087",
+      "original_references": [
+        "block/littlegallery1"
+      ]
+    },
+    "kaydicraft:block/littlegallery2": {
+      "source": "assets/minecraft/textures/block/littlegallery2.png",
+      "pack": "Kaydicraft",
+      "sha256": "21646f3864f1cba14936aa217a24c6ab1edc8dcc34d7d0d27c81e0dc2ef5653b",
+      "original_references": [
+        "block/littlegallery2"
+      ]
+    },
+    "kaydicraft:block/littlegallery3": {
+      "source": "assets/minecraft/textures/block/littlegallery3.png",
+      "pack": "Kaydicraft",
+      "sha256": "0c76e60ed7271afe8897976e160c76c7bcd0e6282f02c70bcfea25020d04a329",
+      "original_references": [
+        "block/littlegallery3"
+      ]
+    },
+    "kaydicraft:block/littlegallery8": {
+      "source": "assets/minecraft/textures/block/littlegallery8.png",
+      "pack": "Kaydicraft",
+      "sha256": "e83421a832e24bdda96b5d79785e75a4a690121e61dc0f3b595745cdaa70d1dd",
+      "original_references": [
+        "block/littlegallery8"
+      ]
+    },
+    "kaydicraft:block/littlegallery4": {
+      "source": "assets/minecraft/textures/block/littlegallery4.png",
+      "pack": "Kaydicraft",
+      "sha256": "82e81e90ea5701351d78919edf8f77eeff13fb1ea39f016331ce121dbff390a9",
+      "original_references": [
+        "block/littlegallery4"
+      ]
+    },
+    "kaydicraft:block/littlegallery5": {
+      "source": "assets/minecraft/textures/block/littlegallery5.png",
+      "pack": "Kaydicraft",
+      "sha256": "f9623f60c896753aa6ebdfa9f46ab6118a3d30fe582d805200c4a19f164791eb",
+      "original_references": [
+        "block/littlegallery5"
+      ]
+    },
+    "kaydicraft:block/littlegallery6": {
+      "source": "assets/minecraft/textures/block/littlegallery6.png",
+      "pack": "Kaydicraft",
+      "sha256": "9d09011681fd77deb685c3cb83b087746ff2700eb42575aaa975244fd9993e4c",
+      "original_references": [
+        "block/littlegallery6"
+      ]
+    },
+    "kaydicraft:block/littlegallery7": {
+      "source": "assets/minecraft/textures/block/littlegallery7.png",
+      "pack": "Kaydicraft",
+      "sha256": "67a0fe055aa42c888265a6fe7df555133ced72da075b1bae274a5ddaa7ea8db5",
+      "original_references": [
+        "block/littlegallery7"
+      ]
+    },
+    "kaydicraft:block/longart1": {
+      "source": "assets/minecraft/textures/block/longart1.png",
+      "pack": "Kaydicraft",
+      "sha256": "6ff1cbb8a04fbfecf57e8485f7a970e520b0116cccd7b1aed675ca3b43d984ee",
+      "original_references": [
+        "block/longart1"
+      ]
+    },
+    "kaydicraft:block/longart2": {
+      "source": "assets/minecraft/textures/block/longart2.png",
+      "pack": "Kaydicraft",
+      "sha256": "0893a1365df2034c871dc99881b13444a06b4b26a64bae5866ee5f361dd11829",
+      "original_references": [
+        "block/longart2"
+      ]
+    },
+    "kaydicraft:block/longart3": {
+      "source": "assets/minecraft/textures/block/longart3.png",
+      "pack": "Kaydicraft",
+      "sha256": "f9dc43446ce5d92d36d2334b6ee2a67981eb8aa5f939463cbfa5a428ddd7c008",
+      "original_references": [
+        "block/longart3"
+      ]
+    },
+    "kaydicraft:block/longart4": {
+      "source": "assets/minecraft/textures/block/longart4.png",
+      "pack": "Kaydicraft",
+      "sha256": "6393ca847c7a13a0fa7b38b5998a6c76c55842b0132272df1d0cd91e67502535",
+      "original_references": [
+        "block/longart4"
+      ]
+    },
+    "kaydicraft:block/longart5": {
+      "source": "assets/minecraft/textures/block/longart5.png",
+      "pack": "Kaydicraft",
+      "sha256": "f397e887aa90386c760aebc546cf713529c1ef9c69162e5826541aaa597234bd",
+      "original_references": [
+        "block/longart5"
+      ]
+    },
+    "kaydicraft:block/longart6": {
+      "source": "assets/minecraft/textures/block/longart6.png",
+      "pack": "Kaydicraft",
+      "sha256": "73626bd1320aff03f962ed75843538be45b2d00993b78353e045c68cbbba30f3",
+      "original_references": [
+        "block/longart6"
+      ]
+    },
+    "kaydicraft:block/longart7": {
+      "source": "assets/minecraft/textures/block/longart7.png",
+      "pack": "Kaydicraft",
+      "sha256": "2d8ab3a35f521651edbf5f84cf7c8b311211c5b11a0a6389c905dfb50be44d12",
+      "original_references": [
+        "block/longart7"
+      ]
+    },
+    "kaydicraft:block/acacianarrowshutters": {
+      "source": "assets/minecraft/textures/block/acacianarrowshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "39db0b53488392aece92804b351eae557ca022cb2bcc8a00acf97a6a975edcee",
+      "original_references": [
+        "block/acacianarrowshutters"
+      ]
+    },
+    "kaydicraft:block/acaciasmallnarrowshutters": {
+      "source": "assets/minecraft/textures/block/acaciasmallnarrowshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "c0ed02a122e567f2d20bf2941432541be73a8aec6d69af5db2e3087d9888535d",
+      "original_references": [
+        "block/acaciasmallnarrowshutters"
+      ]
+    },
+    "kaydicraft:block/birchnarrowshutters": {
+      "source": "assets/minecraft/textures/block/birchnarrowshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "ca64916ec19a294e9afcc8b886208e3568bda69ac4f70248d59b8cdf73793e5e",
+      "original_references": [
+        "block/birchnarrowshutters"
+      ]
+    },
+    "kaydicraft:block/birchsmallnarrowshutters": {
+      "source": "assets/minecraft/textures/block/birchsmallnarrowshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "d7a9792ad458d76bd94fa54fa2dcf5138a057ddf7903faf28be160560324d673",
+      "original_references": [
+        "block/birchsmallnarrowshutters"
+      ]
+    },
+    "kaydicraft:block/bluenarrowshutters": {
+      "source": "assets/minecraft/textures/block/bluenarrowshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "b95869fef6042943fdee29be1cbe0f75411414aaddb123833924f4e0d31cb259",
+      "original_references": [
+        "block/bluenarrowshutters"
+      ]
+    },
+    "kaydicraft:block/bluesmallnarrowshutters": {
+      "source": "assets/minecraft/textures/block/bluesmallnarrowshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "6f24bdf6bb8b6b03894966bf235093bb972af9df680a5191120d86f3c964057c",
+      "original_references": [
+        "block/bluesmallnarrowshutters"
+      ]
+    },
+    "kaydicraft:block/doaknarrowshutters": {
+      "source": "assets/minecraft/textures/block/doaknarrowshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "f1cf546213acf1e6c088317015869dbc67e448a0e072ca3c1d47067d1eeddd55",
+      "original_references": [
+        "block/doaknarrowshutters"
+      ]
+    },
+    "kaydicraft:block/doaksmallnarrowshutters": {
+      "source": "assets/minecraft/textures/block/doaksmallnarrowshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "2580edc0ea6460de4c44f03e948bc51f455a060841d48bc0ec7820e6bc40aa9b",
+      "original_references": [
+        "block/doaksmallnarrowshutters"
+      ]
+    },
+    "kaydicraft:block/greennarrowshutters": {
+      "source": "assets/minecraft/textures/block/greennarrowshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "6ecd77043f07096234c3e7cdf966da9382c48cf7b8a02bba016723b1521e7678",
+      "original_references": [
+        "block/greennarrowshutters"
+      ]
+    },
+    "kaydicraft:block/greensmallnarrowshutters": {
+      "source": "assets/minecraft/textures/block/greensmallnarrowshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "ef77467572c0ff7b7b09b3e3411b400955daa08fcae853c4e20bd5df466d3eef",
+      "original_references": [
+        "block/greensmallnarrowshutters"
+      ]
+    },
+    "kaydicraft:block/oaknarrowshutters": {
+      "source": "assets/minecraft/textures/block/oaknarrowshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "75f31c3a704fbd74e95052bdb142aebf0238daea6d8ff60a43a301eeed5edad6",
+      "original_references": [
+        "block/oaknarrowshutters"
+      ]
+    },
+    "kaydicraft:block/oaksmallnarrowshutters": {
+      "source": "assets/minecraft/textures/block/oaksmallnarrowshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "64536dbe2512f5368ce9693acb7c6d8b729a19c354f157423e46b26f2cb333a1",
+      "original_references": [
+        "block/oaksmallnarrowshutters"
+      ]
+    },
+    "kaydicraft:block/pinknarrowshutters": {
+      "source": "assets/minecraft/textures/block/pinknarrowshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "8b9dda36e6fdc25d8c17e934147f3467bfc964d973ce054669635c70567e23cf",
+      "original_references": [
+        "block/pinknarrowshutters"
+      ]
+    },
+    "kaydicraft:block/pinksmallnarrowshutters": {
+      "source": "assets/minecraft/textures/block/pinksmallnarrowshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "6ad7061eec456812b56c4e578c1052b38e50b1f2e75ca9335f147dafd9ed6a20",
+      "original_references": [
+        "block/pinksmallnarrowshutters"
+      ]
+    },
+    "kaydicraft:block/purplenarrowshutters": {
+      "source": "assets/minecraft/textures/block/purplenarrowshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "a8a6451037e13f121ef3e4950d3c3c3cf07eaba39f364d0c4be3d7d479b5d234",
+      "original_references": [
+        "block/purplenarrowshutters"
+      ]
+    },
+    "kaydicraft:block/purplesmallnarrowshutters": {
+      "source": "assets/minecraft/textures/block/purplesmallnarrowshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "5cfbb57d1bad557704a631970ddbb93a7f28865c0b01fbe66a8a767e221e8e02",
+      "original_references": [
+        "block/purplesmallnarrowshutters"
+      ]
+    },
+    "kaydicraft:block/rednarrowshutters": {
+      "source": "assets/minecraft/textures/block/rednarrowshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "d907e3a6f02af22d8ab025b4278e74936ed17656127f60de58aad9ad6dcfef3e",
+      "original_references": [
+        "block/rednarrowshutters"
+      ]
+    },
+    "kaydicraft:block/redsmallnarrowshutters": {
+      "source": "assets/minecraft/textures/block/redsmallnarrowshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "da5c89ceb3599a95e246e043fb38c41d71b9d3dbb00e205ed73f1d811151d148",
+      "original_references": [
+        "block/redsmallnarrowshutters"
+      ]
+    },
+    "kaydicraft:block/sprucenarrowshutters": {
+      "source": "assets/minecraft/textures/block/sprucenarrowshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "1ab83e447fb3193efbc420e9df9a007b1659f335fa471220fd53e18a30a9d0d2",
+      "original_references": [
+        "block/sprucenarrowshutters"
+      ]
+    },
+    "kaydicraft:block/sprucesmallnarrowshutters": {
+      "source": "assets/minecraft/textures/block/sprucesmallnarrowshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "405b0b6e2b8587f20d10366319c54906cf8244867dde5c7d8a3fbbd685a41ac9",
+      "original_references": [
+        "block/sprucesmallnarrowshutters"
+      ]
+    },
+    "kaydicraft:block/yellownarrowshutters": {
+      "source": "assets/minecraft/textures/block/yellownarrowshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "133975d7f387049f4c328acc79ec36df079003390ccfd9605ba3e831808222ee",
+      "original_references": [
+        "block/yellownarrowshutters"
+      ]
+    },
+    "kaydicraft:block/yellowsmallnarrowshutters": {
+      "source": "assets/minecraft/textures/block/yellowsmallnarrowshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "908ac0a7666a36a1e3d53f572469c35305d8ddd11ba468aec3858c5c34ae5b78",
+      "original_references": [
+        "block/yellowsmallnarrowshutters"
+      ]
+    },
+    "kaydicraft:block/bluefloralrug": {
+      "source": "assets/minecraft/textures/block/bluefloralrug.png",
+      "pack": "Kaydicraft",
+      "sha256": "7eecfa220ffebfb2982c78e5d33260fb08d723fb4ca3a6bade986d7552c964d1",
+      "original_references": [
+        "block/bluefloralrug"
+      ]
+    },
+    "kaydicraft:block/kbvintagerug_purple": {
+      "source": "assets/minecraft/textures/block/kbvintagerug_purple.png",
+      "pack": "Kaydicraft",
+      "sha256": "bdd8c313358f3b9bee2ba5d2d78e55b6902f74fd313838c56357c9670a15ef3f",
+      "original_references": [
+        "block/kbvintagerug_purple"
+      ]
+    },
+    "kaydicraft:block/strawbrug2": {
+      "source": "assets/minecraft/textures/block/strawbrug2.png",
+      "pack": "Kaydicraft",
+      "sha256": "95a36819a1bdbd12794c9fba94a740a47d2a6f5a6edace6caa60ccb13ddc2055",
+      "original_references": [
+        "block/strawbrug2"
+      ]
+    },
+    "kaydicraft:block/strawbrug1": {
+      "source": "assets/minecraft/textures/block/strawbrug1.png",
+      "pack": "Kaydicraft",
+      "sha256": "47008a2e3fb2c1bd4cc41333e36c6fa2369408f2663e045db437a9cbfaffe3ec",
+      "original_references": [
+        "block/strawbrug1"
+      ]
+    },
+    "kaydicraft:block/kbvintagerug4": {
+      "source": "assets/minecraft/textures/block/kbvintagerug4.png",
+      "pack": "Kaydicraft",
+      "sha256": "835129055c6e629964d0d6b38f965e788a2c56ec376b4b3fcf96106cce5d3037",
+      "original_references": [
+        "block/kbvintagerug4"
+      ]
+    },
+    "kaydicraft:block/kbvintagerug_brown": {
+      "source": "assets/minecraft/textures/block/kbvintagerug_brown.png",
+      "pack": "Kaydicraft",
+      "sha256": "608e8ab53f141b4f2f5db406dfb139dff1d2f4170645ac5e0604aa602cc43550",
+      "original_references": [
+        "block/kbvintagerug_brown"
+      ]
+    },
+    "kaydicraft:block/kbvintagerug2": {
+      "source": "assets/minecraft/textures/block/kbvintagerug2.png",
+      "pack": "Kaydicraft",
+      "sha256": "60d6e4a3425a7e22a5e6d5d43b2e3de10e7d2f787796ae1ded8930cd4ea23b88",
+      "original_references": [
+        "block/kbvintagerug2"
+      ]
+    },
+    "kaydicraft:block/kbvintagerug6": {
+      "source": "assets/minecraft/textures/block/kbvintagerug6.png",
+      "pack": "Kaydicraft",
+      "sha256": "ba38029d0cb30cac1f9e1e865a89dba0b675fb74ba77f53c886806c7ffdbf023",
+      "original_references": [
+        "block/kbvintagerug6"
+      ]
+    },
+    "kaydicraft:block/kbvintagerug5": {
+      "source": "assets/minecraft/textures/block/kbvintagerug5.png",
+      "pack": "Kaydicraft",
+      "sha256": "6ec171cc03c09d116f1932ea1770fe52461875506f3c11b8b3606f312a81b952",
+      "original_references": [
+        "block/kbvintagerug5"
+      ]
+    },
+    "kaydicraft:block/kbvintagerug7": {
+      "source": "assets/minecraft/textures/block/kbvintagerug7.png",
+      "pack": "Kaydicraft",
+      "sha256": "94cf2e2c554ba50a02bb3a7b2192a8bdbb2342f26dc338e6210d0ad18bdfb1c4",
+      "original_references": [
+        "block/kbvintagerug7"
+      ]
+    },
+    "kaydicraft:block/kbvintagerug3": {
+      "source": "assets/minecraft/textures/block/kbvintagerug3.png",
+      "pack": "Kaydicraft",
+      "sha256": "71830b166a05d296a591b903ed3d917f0ed2c98d7b707f3d409541ba4674cecc",
+      "original_references": [
+        "block/kbvintagerug3"
+      ]
+    },
+    "kaydicraft:block/acacia_trapdoor_0": {
+      "source": "assets/minecraft/textures/block/acacia_trapdoor_0.png",
+      "pack": "Mizuno 16 Craft",
+      "sha256": "0fceba12d85267802e6ce3efd106827334529ea9e0c6f083ce9f8f6dee135c68",
+      "original_references": [
+        "block/acacia_trapdoor_0"
+      ]
+    },
+    "kaydicraft:block/oak_trapdoor": {
+      "source": "assets/minecraft/textures/block/oak_trapdoor.png",
+      "pack": "Mizuno 16 Craft",
+      "sha256": "9b7eba1f9ef6c7c8a105bb002376fc981ff64e45a71a19e4063d122c62e61c48",
+      "original_references": [
+        "block/oak_trapdoor"
+      ]
+    },
+    "kaydicraft:block/birch_trapdoor": {
+      "source": "assets/minecraft/textures/block/birch_trapdoor.png",
+      "pack": "Mizuno 16 Craft",
+      "sha256": "cbd21c7f81688f3f267ca9ba8c31242cdd493d217a265a9799a8efef46d06795",
+      "original_references": [
+        "block/birch_trapdoor"
+      ]
+    },
+    "kaydicraft:block/spruce_trapdoor": {
+      "source": "assets/minecraft/textures/block/spruce_trapdoor.png",
+      "pack": "Mizuno 16 Craft",
+      "sha256": "5fc5f99636e3034a27317310bbaf56c7269a9bbfa16359a78ed4af9486959609",
+      "original_references": [
+        "block/spruce_trapdoor"
+      ]
+    },
+    "kaydicraft:block/acaciaheartshutters": {
+      "source": "assets/minecraft/textures/block/acaciaheartshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "a8ef024854cb99e33a6b54cdceda9288d8bd86d2ee03a46b7faa1e7cfc08ad01",
+      "original_references": [
+        "block/acaciaheartshutters",
+        "block/acacicaheartshutters"
+      ]
+    },
+    "kaydicraft:block/birchheartshutters": {
+      "source": "assets/minecraft/textures/block/birchheartshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "b3f757e867804025620b0da103e5527602aafac5111ee42c0a8541d3781ee164",
+      "original_references": [
+        "block/birchheartshutters"
+      ]
+    },
+    "kaydicraft:block/blueheartshutters": {
+      "source": "assets/minecraft/textures/block/blueheartshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "d729d202f17b856a1116a8ab756b414d470adad313df45097e2753f4360d33ce",
+      "original_references": [
+        "block/blueheartshutters"
+      ]
+    },
+    "kaydicraft:block/doakheartshutters": {
+      "source": "assets/minecraft/textures/block/doakheartshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "c2fd7112a7f22913ebf6129102e8b2f9b430390c2062b99ec3b144898a891448",
+      "original_references": [
+        "block/doakheartshutters"
+      ]
+    },
+    "kaydicraft:block/greenheartshutters": {
+      "source": "assets/minecraft/textures/block/greenheartshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "23473cbcff4f55c3a460199ce8e00ca08ad3a7c69a2924dc0bb7f07e2bac78df",
+      "original_references": [
+        "block/greenheartshutters"
+      ]
+    },
+    "kaydicraft:block/oakheartshutters": {
+      "source": "assets/minecraft/textures/block/oakheartshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "6b24ba0601c26282779e18985651273300b4183a722e90c1116cbfaca8102861",
+      "original_references": [
+        "block/oakheartshutters"
+      ]
+    },
+    "kaydicraft:block/pinkheartshutters": {
+      "source": "assets/minecraft/textures/block/pinkheartshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "7f6f6d92bf7d5eeb59c9234d42b670fe39e04fb40f772910f9f4486fb5df3e95",
+      "original_references": [
+        "block/pinkheartshutters"
+      ]
+    },
+    "kaydicraft:block/purpleheartshutters": {
+      "source": "assets/minecraft/textures/block/purpleheartshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "fac0023b7dbda6a84cf46699b388d9271afaa4e729c7f4fac0287811d2eb75e6",
+      "original_references": [
+        "block/purpleheartshutters"
+      ]
+    },
+    "kaydicraft:block/redheartshutters": {
+      "source": "assets/minecraft/textures/block/redheartshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "ba75fad5e1d7534495220a674a8641509cb7e8a3f6ff2e14f609d42fe0ec47bd",
+      "original_references": [
+        "block/redheartshutters"
+      ]
+    },
+    "kaydicraft:block/spruceheartshutters": {
+      "source": "assets/minecraft/textures/block/spruceheartshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "d44789fe4f964d3035660a79a5eec1d728919029ed3319230c9a7ae046b54cb1",
+      "original_references": [
+        "block/spruceheartshutters"
+      ]
+    },
+    "kaydicraft:block/yellowheartshutters": {
+      "source": "assets/minecraft/textures/block/yellowheartshutters.png",
+      "pack": "Kaydicraft",
+      "sha256": "c2f1f98c501729083853770c6ee3dcc83c38af4e0c67269a8c47dc3e239145b2",
+      "original_references": [
+        "block/yellowheartshutters"
+      ]
+    },
+    "kaydicraft:block/texture": {
+      "source": "assets/minecraft/textures/block/texture.png",
+      "pack": "Kaydicraft",
+      "sha256": "3aa7b8050ab24617ff3c4b6195c60ced4c4c74094d712676e50ff8d5c9e21732",
+      "original_references": [
+        "block/texture"
+      ]
+    },
+    "kaydicraft:block/kb_strawberrytable": {
+      "source": "assets/minecraft/textures/block/kb_strawberrytable.png",
+      "pack": "Kaydicraft",
+      "sha256": "e028be0e18dcb57c7f460fbc913e9f1e9621d7bc299b96f8e9b9934e15353aee",
+      "original_references": [
+        "block/kb_strawberrytable"
+      ]
+    },
+    "kaydicraft:block/kbtuftedcushionleft": {
+      "source": "assets/minecraft/textures/block/kbtuftedcushionleft.png",
+      "pack": "Kaydicraft",
+      "sha256": "5f0277e4af5da9ae4784e15231edce9ab880583c8805d08e91bc7b1decfaa780",
+      "original_references": [
+        "block/kbtuftedcushionleft"
+      ]
+    },
+    "kaydicraft:block/kbtuftedcushionright": {
+      "source": "assets/minecraft/textures/block/kbtuftedcushionright.png",
+      "pack": "Kaydicraft",
+      "sha256": "eb6dc002f61f389a7e24a52374ca4fe6ba8fdb795f90319ac3bd6f73ec99ecaa",
+      "original_references": [
+        "block/kbtuftedcushionright"
+      ]
+    },
+    "kaydicraft:block/white_wool": {
+      "source": "assets/minecraft/textures/block/white_wool.png",
+      "pack": "Mizuno 16 Craft",
+      "sha256": "d3425805ccfdda4d941df8c95cba05d962b666eef612f4c97654f84b16eeb114",
+      "original_references": [
+        "block/white_wool"
+      ]
+    },
+    "kaydicraft:block/whitecupboardbase": {
+      "source": "assets/minecraft/textures/block/whitecupboardbase.png",
+      "pack": "Kaydicraft",
+      "sha256": "3411e2814e296289fc97ee8ccae701ca024defe243fc30953c5a30955da73aff",
+      "original_references": [
+        "block/whitecupboardbase"
+      ]
+    },
+    "kaydicraft:block/white_cupboard": {
+      "source": "assets/minecraft/textures/block/white_cupboard.png",
+      "pack": "Kaydicraft",
+      "sha256": "d358e909f720e2ffd4e6cb366b40971baedea9efe8075fdcd223d64eda894c6e",
+      "original_references": [
+        "block/white_cupboard"
+      ]
+    },
+    "kaydicraft:block/kblittlebasket": {
+      "source": "assets/minecraft/textures/block/kblittlebasket.png",
+      "pack": "Kaydicraft",
+      "sha256": "579ac289b981d9925fbd2a4b288a30ad2acb355060e3543b1966c1c587a08972",
+      "original_references": [
+        "block/kblittlebasket"
+      ]
+    },
+    "kaydicraft:block/light_gray_wool": {
+      "source": "assets/minecraft/textures/block/light_gray_wool.png",
+      "pack": "Mizuno 16 Craft",
+      "sha256": "2257b906f1228ea92304c4222ee4663c16200172b35e8b93fe0fad1e6de0fe2a",
+      "original_references": [
+        "block/light_gray_wool"
+      ]
+    },
+    "kaydicraft:block/smallmirror": {
+      "source": "assets/minecraft/textures/block/smallmirror.png",
+      "pack": "Kaydicraft",
+      "sha256": "51fdddd4034aaba97fce0ebe2959327c6572f1b59feb2e3ed9fd05b41c33e0f1",
+      "original_references": [
+        "block/smallmirror"
+      ]
+    }
+  },
+  "repairs": [
+    {
+      "source": "galleryart/kb_gallery_1.json",
+      "repair": "removed unused unresolved slot particle: gallery"
+    },
+    {
+      "source": "galleryart/kb_gallery_1a.json",
+      "repair": "removed unused unresolved slot particle: gallery"
+    },
+    {
+      "source": "galleryart/kb_gallery_2.json",
+      "repair": "removed unused unresolved slot particle: gallery"
+    },
+    {
+      "source": "galleryart/kb_gallery_2a.json",
+      "repair": "removed unused unresolved slot particle: gallery"
+    },
+    {
+      "source": "galleryart/kb_gallery_3.json",
+      "repair": "removed unused unresolved slot particle: gallery"
+    },
+    {
+      "source": "galleryart/kb_gallery_3a.json",
+      "repair": "removed unused unresolved slot particle: gallery"
+    },
+    {
+      "source": "galleryart/kb_gallery_4.json",
+      "repair": "removed unused unresolved slot particle: gallery"
+    },
+    {
+      "source": "galleryart/kb_gallery_4a.json",
+      "repair": "removed unused unresolved slot particle: gallery"
+    },
+    {
+      "source": "roundtable/kb_roundtable_acacia.json",
+      "repair": "block/stripped_acacica_log -> kaydicraft:block/stripped_acacia_log"
+    },
+    {
+      "source": "shutters/right/acacia_r_shutters.json",
+      "repair": "block/acacicaheartshutters -> kaydicraft:block/acaciaheartshutters"
+    },
+    {
+      "source": "strawberry_table.json",
+      "repair": "removed unused unresolved slot particle: kb_strawberrytable"
+    }
+  ],
+  "missing_textures": [],
+  "open_closed_additional_states": 880,
+  "core_changes": []
 }
