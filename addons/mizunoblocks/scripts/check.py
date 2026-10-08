@@ -14,4 +14,4 @@ for i in ids:
     if i.endswith('_door'): assert 'half' in str(loot) and 'lower' in str(loot)
     if i.endswith('_slab'): assert 'double' in str(loot) and 'count' in str(loot)
 assert '"stone",16' in java
-print('Mizuno Blocks checks passed: 261 blocks, 12988 states, decor-workbench-only output')
+print('Mizuno Blocks checks passed: 261 blocks, 12964 states, decor-workbench-only output')

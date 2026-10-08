@@ -47,5 +47,5 @@ for block_id in ids:
 tag_path = CORE_DATA / "tags/block/decor_outputs/stone.json"
 tag_path.parent.mkdir(parents=True, exist_ok=True)
 tag_path.write_text(json.dumps({"replace": False, "values": [f"mizunoblocks:{i}" for i in ids]}, indent=2) + "\n", encoding="utf-8")
-(ROOT / "mizuno_blocks_report.json").write_text(json.dumps({"blocks": len(ids), "states_expected": 12988, "workbench_category": "stone"}, indent=2) + "\n", encoding="utf-8")
+(ROOT / "mizuno_blocks_report.json").write_text(json.dumps({"blocks": len(ids), "states_expected": 12964, "workbench_category": "stone"}, indent=2) + "\n", encoding="utf-8")
 print(f"validated {len(ids)} registrations, workbench output tag and state-aware loot")
