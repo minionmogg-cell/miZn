@@ -1,7 +1,13 @@
 {
   "variants": {
-    "": {
-      "model": "mizunoblocks:block/stripped_cherry_log"
+    "axis=x": {
+      "model": "mizunoblocks:block/stripped_cherry_log_x"
+    },
+    "axis=y": {
+      "model": "mizunoblocks:block/stripped_cherry_log_y"
+    },
+    "axis=z": {
+      "model": "mizunoblocks:block/stripped_cherry_log_z"
     }
   }
 }

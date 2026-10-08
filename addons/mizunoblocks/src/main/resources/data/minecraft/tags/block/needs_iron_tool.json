@@ -1,4 +1,7 @@
 {
   "replace": false,
-  "values": []
+  "values": [
+    "mizunoblocks:iron_door",
+    "mizunoblocks:iron_trapdoor"
+  ]
 }

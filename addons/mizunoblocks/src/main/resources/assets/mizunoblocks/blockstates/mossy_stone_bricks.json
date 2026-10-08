@@ -2,7 +2,7 @@
   "variants": {
     "": [
       {
-        "model": "block/mossy_stone_bricks"
+        "model": "mizunoblocks:block/mossy_stone_bricks"
       },
       {
         "model": "mizunoblocks:block/mossy_stone_bricks_0"

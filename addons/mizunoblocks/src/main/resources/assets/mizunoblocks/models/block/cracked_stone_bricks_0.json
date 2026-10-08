@@ -1,5 +1,5 @@
 {
-  "parent": "block/cube_all",
+  "parent": "mizunoblocks:block/cube_all",
   "textures": {
     "all": "mizunoblocks:block/cracked_stone_bricks_0"
   }

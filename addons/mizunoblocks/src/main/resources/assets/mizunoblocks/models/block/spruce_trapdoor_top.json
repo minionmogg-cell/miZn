@@ -1,0 +1,6 @@
+{
+  "parent": "mizunoblocks:block/template_orientable_trapdoor_top",
+  "textures": {
+    "texture": "mizunoblocks:block/spruce_trapdoor"
+  }
+}

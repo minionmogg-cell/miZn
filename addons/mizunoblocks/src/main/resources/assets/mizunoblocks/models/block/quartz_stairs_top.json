@@ -1,5 +1,5 @@
 {
-  "parent": "block/stairs",
+  "parent": "mizunoblocks:block/stairs",
   "textures": {
     "bottom": "mizunoblocks:block/quartz_block_bottom",
     "top": "mizunoblocks:block/quartz_block_top",

@@ -1,0 +1,7 @@
+{
+  "parent": "mizunoblocks:block/template_glass_pane_post",
+  "textures": {
+    "edge": "mizunoblocks:block/magenta_stained_glass_pane_top",
+    "pane": "mizunoblocks:block/magenta_stained_glass"
+  }
+}

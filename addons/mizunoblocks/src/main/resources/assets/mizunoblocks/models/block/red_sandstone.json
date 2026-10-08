@@ -1,6 +1,8 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunoblocks:block/cube_bottom_top",
   "textures": {
-    "all": "mizunoblocks:block/red_sandstone"
+    "bottom": "mizunoblocks:block/red_sandstone_bottom",
+    "side": "mizunoblocks:block/red_sandstone",
+    "top": "mizunoblocks:block/red_sandstone_top"
   }
 }

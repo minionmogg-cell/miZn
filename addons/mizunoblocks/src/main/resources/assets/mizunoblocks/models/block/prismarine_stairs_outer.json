@@ -1,0 +1,8 @@
+{
+  "parent": "mizunoblocks:block/outer_stairs",
+  "textures": {
+    "bottom": "mizunoblocks:block/prismarine",
+    "side": "mizunoblocks:block/prismarine",
+    "top": "mizunoblocks:block/prismarine"
+  }
+}

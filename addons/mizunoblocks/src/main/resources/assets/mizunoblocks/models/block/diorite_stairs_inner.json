@@ -1,0 +1,8 @@
+{
+  "parent": "mizunoblocks:block/inner_stairs",
+  "textures": {
+    "bottom": "mizunoblocks:block/diorite",
+    "side": "mizunoblocks:block/diorite",
+    "top": "mizunoblocks:block/diorite"
+  }
+}

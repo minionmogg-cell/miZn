@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/cube_column",
-  "textures": {
-    "end": "mizunoblocks:block/warped_log_top",
-    "side": "mizunoblocks:block/warped_log"
-  }
-}

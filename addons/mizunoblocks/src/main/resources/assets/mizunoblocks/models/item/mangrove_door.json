@@ -1,3 +1,6 @@
 {
-  "parent": "mizunoblocks:block/mangrove_door"
+  "parent": "mizunoblocks:item/generated",
+  "textures": {
+    "layer0": "mizunoblocks:item/mangrove_door"
+  }
 }

@@ -1,0 +1,7 @@
+{
+  "parent": "mizunoblocks:block/cube_column",
+  "textures": {
+    "end": "mizunoblocks:block/basalt_top",
+    "side": "mizunoblocks:block/basalt_side"
+  }
+}

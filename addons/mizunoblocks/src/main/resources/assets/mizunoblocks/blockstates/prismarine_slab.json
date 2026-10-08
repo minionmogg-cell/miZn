@@ -3,12 +3,11 @@
     "type=bottom": {
       "model": "mizunoblocks:block/prismarine_slab"
     },
-    "type=top": {
-      "model": "mizunoblocks:block/prismarine_slab",
-      "x": 180
-    },
     "type=double": {
-      "model": "mizunoblocks:block/prismarine_slab"
+      "model": "mizunoblocks:block/prismarine"
+    },
+    "type=top": {
+      "model": "mizunoblocks:block/prismarine_slab_top"
     }
   }
 }

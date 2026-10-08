@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab_top",
-  "textures": {
-    "bottom": "mizunoblocks:block/deepslate_slab",
-    "top": "mizunoblocks:block/deepslate_slab",
-    "side": "mizunoblocks:block/deepslate_slab"
-  }
-}

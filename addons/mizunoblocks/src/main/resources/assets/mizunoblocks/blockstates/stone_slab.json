@@ -3,12 +3,11 @@
     "type=bottom": {
       "model": "mizunoblocks:block/stone_slab"
     },
-    "type=top": {
-      "model": "mizunoblocks:block/stone_slab",
-      "x": 180
-    },
     "type=double": {
-      "model": "mizunoblocks:block/stone_slab"
+      "model": "mizunoblocks:block/stone"
+    },
+    "type=top": {
+      "model": "mizunoblocks:block/stone_slab_top"
     }
   }
 }

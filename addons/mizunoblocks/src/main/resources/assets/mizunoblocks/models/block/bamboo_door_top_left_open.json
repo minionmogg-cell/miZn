@@ -1,0 +1,7 @@
+{
+  "parent": "mizunoblocks:block/door_top_left_open",
+  "textures": {
+    "bottom": "mizunoblocks:block/bamboo_door_bottom",
+    "top": "mizunoblocks:block/bamboo_door_top"
+  }
+}

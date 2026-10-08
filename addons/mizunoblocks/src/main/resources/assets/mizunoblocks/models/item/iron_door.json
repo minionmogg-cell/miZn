@@ -1,0 +1,6 @@
+{
+  "parent": "mizunoblocks:item/generated",
+  "textures": {
+    "layer0": "mizunoblocks:item/iron_door"
+  }
+}

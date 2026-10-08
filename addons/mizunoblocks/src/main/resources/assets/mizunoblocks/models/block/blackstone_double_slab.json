@@ -1,5 +1,5 @@
 {
-  "parent": "minecraft:block/cube_column",
+  "parent": "mizunoblocks:block/cube_column",
   "textures": {
     "end": "mizunoblocks:block/double_slab/double_slab_blackstone_top",
     "side": "mizunoblocks:block/double_slab/double_slab_blackstone_side"

@@ -1,0 +1,8 @@
+{
+  "parent": "mizunoblocks:block/inner_stairs",
+  "textures": {
+    "bottom": "mizunoblocks:block/andesite",
+    "side": "mizunoblocks:block/andesite",
+    "top": "mizunoblocks:block/andesite"
+  }
+}

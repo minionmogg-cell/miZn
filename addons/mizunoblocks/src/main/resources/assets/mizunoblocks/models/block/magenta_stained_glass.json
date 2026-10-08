@@ -1,5 +1,5 @@
 {
-  "parent": "block/cube_column",
+  "parent": "mizunoblocks:block/cube_column",
   "textures": {
     "end": "mizunoblocks:block/magenta_stained_glass_top",
     "side": "mizunoblocks:block/magenta_stained_glass"

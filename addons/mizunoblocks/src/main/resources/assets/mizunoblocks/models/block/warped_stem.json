@@ -1,0 +1,7 @@
+{
+  "parent": "mizunoblocks:block/cube_column",
+  "textures": {
+    "end": "mizunoblocks:block/warped_stem_top",
+    "side": "mizunoblocks:block/warped_stem"
+  }
+}

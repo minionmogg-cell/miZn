@@ -1,5 +1,5 @@
 {
-  "parent": "block/slab",
+  "parent": "mizunoblocks:block/slab",
   "textures": {
     "bottom": "mizunoblocks:block/dark_prismarine_top",
     "top": "mizunoblocks:block/dark_prismarine_top",

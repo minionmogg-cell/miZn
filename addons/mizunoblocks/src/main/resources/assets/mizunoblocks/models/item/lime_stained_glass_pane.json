@@ -1,3 +1,6 @@
 {
-  "parent": "mizunoblocks:block/lime_stained_glass_pane"
+  "parent": "mizunoblocks:item/generated",
+  "textures": {
+    "layer0": "mizunoblocks:block/lime_stained_glass"
+  }
 }

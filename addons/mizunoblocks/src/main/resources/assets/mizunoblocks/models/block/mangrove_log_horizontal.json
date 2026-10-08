@@ -1,0 +1,7 @@
+{
+  "parent": "mizunoblocks:block/cube_column_horizontal",
+  "textures": {
+    "end": "mizunoblocks:block/mangrove_log_top",
+    "side": "mizunoblocks:block/mangrove_log"
+  }
+}

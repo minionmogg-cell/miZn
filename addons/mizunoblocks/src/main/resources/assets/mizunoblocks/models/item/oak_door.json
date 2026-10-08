@@ -1,3 +1,6 @@
 {
-  "parent": "mizunoblocks:block/oak_door"
+  "parent": "mizunoblocks:item/generated",
+  "textures": {
+    "layer0": "mizunoblocks:item/oak_door"
+  }
 }

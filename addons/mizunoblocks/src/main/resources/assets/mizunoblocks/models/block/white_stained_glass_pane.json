@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/glass_pane_post",
-  "textures": {
-    "pane": "mizunoblocks:block/white_stained_glass_pane",
-    "edge": "mizunoblocks:block/white_stained_glass_pane"
-  }
-}

@@ -1,14 +1,13 @@
 {
   "variants": {
     "type=bottom": {
-      "model": "mizunoblocks:block/deepslate_slab"
-    },
-    "type=top": {
-      "model": "mizunoblocks:block/deepslate_slab",
-      "x": 180
+      "model": "mizunoblocks:block/cobbled_deepslate_slab"
     },
     "type=double": {
-      "model": "mizunoblocks:block/deepslate_slab"
+      "model": "mizunoblocks:block/cobbled_deepslate"
+    },
+    "type=top": {
+      "model": "mizunoblocks:block/cobbled_deepslate_slab_top"
     }
   }
 }

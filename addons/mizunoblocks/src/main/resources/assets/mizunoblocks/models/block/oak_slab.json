@@ -1,6 +1,8 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunoblocks:block/slab",
   "textures": {
-    "all": "mizunoblocks:block/oak_slab"
+    "bottom": "mizunoblocks:block/oak_planks",
+    "side": "mizunoblocks:block/oak_planks",
+    "top": "mizunoblocks:block/oak_planks"
   }
 }

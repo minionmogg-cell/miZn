@@ -3,12 +3,11 @@
     "type=bottom": {
       "model": "mizunoblocks:block/deepslate_brick_slab"
     },
-    "type=top": {
-      "model": "mizunoblocks:block/deepslate_brick_slab",
-      "x": 180
-    },
     "type=double": {
-      "model": "mizunoblocks:block/deepslate_brick_slab"
+      "model": "mizunoblocks:block/deepslate_bricks"
+    },
+    "type=top": {
+      "model": "mizunoblocks:block/deepslate_brick_slab_top"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "mizunoblocks:block/mud_bricks"
+      "model": "mizunoblocks:block/mud_bricks_north_west_mirrored"
     }
   }
 }

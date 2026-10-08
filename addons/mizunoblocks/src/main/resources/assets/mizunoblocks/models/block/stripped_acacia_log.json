@@ -1,5 +1,5 @@
 {
-  "parent": "minecraft:block/cube_column",
+  "parent": "mizunoblocks:block/cube_column",
   "textures": {
     "end": "mizunoblocks:block/stripped_acacia_log_top",
     "side": "mizunoblocks:block/stripped_acacia_log"

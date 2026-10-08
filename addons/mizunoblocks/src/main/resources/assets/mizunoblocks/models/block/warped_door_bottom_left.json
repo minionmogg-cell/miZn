@@ -1,0 +1,7 @@
+{
+  "parent": "mizunoblocks:block/door_bottom_left",
+  "textures": {
+    "bottom": "mizunoblocks:block/warped_door_bottom",
+    "top": "mizunoblocks:block/warped_door_top"
+  }
+}

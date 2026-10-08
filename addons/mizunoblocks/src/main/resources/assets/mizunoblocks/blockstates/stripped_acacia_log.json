@@ -1,7 +1,16 @@
 {
   "variants": {
-    "": {
+    "axis=x": {
+      "model": "mizunoblocks:block/stripped_acacia_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
       "model": "mizunoblocks:block/stripped_acacia_log"
+    },
+    "axis=z": {
+      "model": "mizunoblocks:block/stripped_acacia_log_horizontal",
+      "x": 90
     }
   }
 }

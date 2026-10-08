@@ -1,0 +1,7 @@
+{
+  "parent": "mizunoblocks:block/custom_fence_post",
+  "textures": {
+    "particle": "mizunoblocks:block/bamboo_fence_particle",
+    "texture": "mizunoblocks:block/bamboo_fence"
+  }
+}

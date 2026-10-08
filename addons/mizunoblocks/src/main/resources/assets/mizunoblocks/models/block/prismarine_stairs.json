@@ -1,6 +1,8 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunoblocks:block/stairs",
   "textures": {
-    "all": "mizunoblocks:block/prismarine_stairs"
+    "bottom": "mizunoblocks:block/prismarine",
+    "side": "mizunoblocks:block/prismarine",
+    "top": "mizunoblocks:block/prismarine"
   }
 }

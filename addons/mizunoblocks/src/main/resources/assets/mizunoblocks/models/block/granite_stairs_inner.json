@@ -1,0 +1,8 @@
+{
+  "parent": "mizunoblocks:block/inner_stairs",
+  "textures": {
+    "bottom": "mizunoblocks:block/granite",
+    "side": "mizunoblocks:block/granite",
+    "top": "mizunoblocks:block/granite"
+  }
+}

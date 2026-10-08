@@ -1,0 +1,6 @@
+{
+  "parent": "mizunoblocks:block/template_trapdoor_bottom",
+  "textures": {
+    "texture": "mizunoblocks:block/iron_trapdoor"
+  }
+}

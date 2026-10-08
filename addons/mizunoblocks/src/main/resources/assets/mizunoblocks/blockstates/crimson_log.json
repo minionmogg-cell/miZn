@@ -1,7 +1,16 @@
 {
   "variants": {
-    "": {
-      "model": "mizunoblocks:block/crimson_log"
+    "axis=x": {
+      "model": "mizunoblocks:block/crimson_stem",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "mizunoblocks:block/crimson_stem"
+    },
+    "axis=z": {
+      "model": "mizunoblocks:block/crimson_stem",
+      "x": 90
     }
   }
 }

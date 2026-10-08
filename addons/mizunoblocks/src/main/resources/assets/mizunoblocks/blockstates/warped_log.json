@@ -1,7 +1,16 @@
 {
   "variants": {
-    "": {
-      "model": "mizunoblocks:block/warped_log"
+    "axis=x": {
+      "model": "mizunoblocks:block/warped_stem",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "mizunoblocks:block/warped_stem"
+    },
+    "axis=z": {
+      "model": "mizunoblocks:block/warped_stem",
+      "x": 90
     }
   }
 }

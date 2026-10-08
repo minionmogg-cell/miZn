@@ -1,7 +1,13 @@
 {
   "variants": {
-    "": {
-      "model": "mizunoblocks:block/bamboo_block"
+    "axis=x": {
+      "model": "mizunoblocks:block/bamboo_block_x"
+    },
+    "axis=y": {
+      "model": "mizunoblocks:block/bamboo_block_y"
+    },
+    "axis=z": {
+      "model": "mizunoblocks:block/bamboo_block_z"
     }
   }
 }

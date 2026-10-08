@@ -9,7 +9,7 @@ DATA = ROOT / "src/main/resources/data/mizunoblocks"
 CORE_DATA = ROOT / "src/main/resources/data/mizunocraft"
 
 ids = re.findall(r'add\("([^"]+)"', JAVA.read_text(encoding="utf-8"))
-if len(ids) != 261 or len(set(ids)) != len(ids):
+if len(ids) != 267 or len(set(ids)) != len(ids):
     raise SystemExit(f"unexpected block registry: {len(ids)}")
 
 def loot_for(block_id):
@@ -54,5 +54,5 @@ def category(block_id):
 for group in ("stone", "furniture", "glass"):
     values = [f"mizunoblocks:{i}" for i in ids if category(i) == group]
     (tag_dir / f"{group}.json").write_text(json.dumps({"replace": False, "values": values}, indent=2) + "\n", encoding="utf-8")
-(ROOT / "mizuno_blocks_report.json").write_text(json.dumps({"blocks": len(ids), "states_expected": 12964, "workbench_category": "stone"}, indent=2) + "\n", encoding="utf-8")
+(ROOT / "mizuno_blocks_report.json").write_text(json.dumps({"blocks": len(ids), "workbench_category": "stone"}, indent=2) + "\n", encoding="utf-8")
 print(f"validated {len(ids)} registrations, workbench output tag and state-aware loot")

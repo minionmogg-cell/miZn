@@ -1,6 +1,6 @@
 {
   "credit": "Made with Blockbench",
-  "parent": "block/block",
+  "parent": "mizunoblocks:block/block",
   "textures": {
     "0": "mizunoblocks:block/fence/fence_gate_crimson",
     "particle": "mizunoblocks:block/crimson_planks"

@@ -1,6 +1,6 @@
 {
-  "parent": "minecraft:block/template_wall_side_tall",
+  "parent": "mizunoblocks:block/template_wall_side_tall",
   "textures": {
-    "wall": "mizunoblocks:block/sandstone"
+    "wall": "mizunoblocks:block/sandstone_wall"
   }
 }

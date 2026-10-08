@@ -1,10 +1,10 @@
 {
   "variants": {
     "type=bottom": {
-      "model": "block/polished_diorite_slab"
+      "model": "mizunoblocks:block/polished_diorite_slab"
     },
     "type=top": {
-      "model": "block/polished_diorite_slab_top"
+      "model": "mizunoblocks:block/polished_diorite_slab_top"
     },
     "type=double": {
       "model": "mizunoblocks:block/polished_diorite_double_slab"

@@ -1,6 +1,6 @@
 {
   "credit": "Made with Blockbench",
-  "parent": "block/block",
+  "parent": "mizunoblocks:block/block",
   "textures": {
     "fence": "mizunoblocks:block/fence/fence_mangrove",
     "particle": "mizunoblocks:block/fence/fence_gate_mangrove"

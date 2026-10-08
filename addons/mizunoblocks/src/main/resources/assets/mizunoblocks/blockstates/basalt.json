@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "mizunoblocks:block/basalt",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "mizunoblocks:block/basalt"
+    },
+    "axis=z": {
+      "model": "mizunoblocks:block/basalt",
+      "x": 90
+    }
+  }
+}

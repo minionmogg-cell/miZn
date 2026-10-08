@@ -1,0 +1,8 @@
+{
+  "parent": "mizunoblocks:block/outer_stairs",
+  "textures": {
+    "bottom": "mizunoblocks:block/mossy_cobblestone",
+    "side": "mizunoblocks:block/mossy_cobblestone",
+    "top": "mizunoblocks:block/mossy_cobblestone"
+  }
+}

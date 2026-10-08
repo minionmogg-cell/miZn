@@ -1,0 +1,8 @@
+{
+  "parent": "mizunoblocks:block/outer_stairs",
+  "textures": {
+    "bottom": "mizunoblocks:block/quartz_block_top",
+    "side": "mizunoblocks:block/quartz_block_side",
+    "top": "mizunoblocks:block/quartz_block_top"
+  }
+}

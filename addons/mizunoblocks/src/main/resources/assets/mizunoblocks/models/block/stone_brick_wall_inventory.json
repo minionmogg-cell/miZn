@@ -1,0 +1,6 @@
+{
+  "parent": "mizunoblocks:block/wall_inventory",
+  "textures": {
+    "wall": "mizunoblocks:block/stone_bricks"
+  }
+}

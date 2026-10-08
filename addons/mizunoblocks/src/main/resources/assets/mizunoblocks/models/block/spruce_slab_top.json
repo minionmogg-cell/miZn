@@ -1,8 +1,8 @@
 {
-  "parent": "minecraft:block/slab_top",
+  "parent": "mizunoblocks:block/slab_top",
   "textures": {
-    "bottom": "mizunoblocks:block/spruce_slab",
-    "top": "mizunoblocks:block/spruce_slab",
-    "side": "mizunoblocks:block/spruce_slab"
+    "bottom": "mizunoblocks:block/spruce_planks",
+    "side": "mizunoblocks:block/spruce_planks",
+    "top": "mizunoblocks:block/spruce_planks"
   }
 }

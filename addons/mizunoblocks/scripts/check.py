@@ -7,7 +7,7 @@ resources = root / 'src/main/resources'
 assets = resources / 'assets/mizunoblocks'
 java = (root / 'src/main/java/com/personal/mizunoblocks/MizunoBlocksAddon.java').read_text()
 ids = re.findall(r'add\("([^\"]+)"', java)
-assert len(ids) == 261 and len(set(ids)) == 261
+assert len(ids) == 267 and len(set(ids)) == 267
 for folder in ('recipe', 'recipes'):
     assert not (resources / 'data/mizunoblocks' / folder).exists(), 'Ordinary crafting recipes forbidden'
 
@@ -68,4 +68,4 @@ def check_references(node):
 for directory in ('blockstates', 'models/block', 'models/item'):
     for path in (assets / directory).glob('*.json'):
         check_references(json.loads(path.read_text()))
-print('Mizuno Blocks checks passed: 261 blocks; expected runtime states 12964; category tags, loot conditions and model dependencies verified')
+print('Mizuno Blocks checks passed: 267 blocks; runtime state count is verified by the dedicated-server log; category tags, loot conditions and model dependencies verified')

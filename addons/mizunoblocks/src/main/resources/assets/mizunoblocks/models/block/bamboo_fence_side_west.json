@@ -1,0 +1,6 @@
+{
+  "parent": "mizunoblocks:block/custom_fence_side_west",
+  "textures": {
+    "texture": "mizunoblocks:block/bamboo_fence"
+  }
+}

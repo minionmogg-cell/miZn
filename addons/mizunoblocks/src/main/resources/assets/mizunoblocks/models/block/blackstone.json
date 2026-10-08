@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunoblocks:block/cube_column",
   "textures": {
-    "all": "mizunoblocks:block/blackstone"
+    "end": "mizunoblocks:block/blackstone_top",
+    "side": "mizunoblocks:block/blackstone"
   }
 }

@@ -121,6 +121,12 @@
     "mizunoblocks:nether_bricks",
     "mizunoblocks:red_nether_bricks",
     "mizunoblocks:mud_bricks",
-    "mizunoblocks:resin_bricks"
+    "mizunoblocks:basalt",
+    "mizunoblocks:polished_basalt",
+    "mizunoblocks:smooth_basalt",
+    "mizunoblocks:resin_bricks",
+    "mizunoblocks:nether_brick_fence",
+    "mizunoblocks:iron_door",
+    "mizunoblocks:iron_trapdoor"
   ]
 }

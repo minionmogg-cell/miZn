@@ -1,6 +1,8 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunoblocks:block/stairs",
   "textures": {
-    "all": "mizunoblocks:block/blackstone_stairs"
+    "bottom": "mizunoblocks:block/blackstone_top",
+    "side": "mizunoblocks:block/blackstone",
+    "top": "mizunoblocks:block/blackstone_top"
   }
 }

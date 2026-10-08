@@ -1,6 +1,7 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunoblocks:block/template_custom_fence_gate",
   "textures": {
-    "all": "mizunoblocks:block/bamboo_fence_gate"
+    "particle": "mizunoblocks:block/bamboo_fence_gate_particle",
+    "texture": "mizunoblocks:block/bamboo_fence_gate"
   }
 }

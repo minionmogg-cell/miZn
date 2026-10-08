@@ -2,7 +2,7 @@
   "variants": {
     "type=bottom": [
       {
-        "model": "block/mossy_stone_brick_slab"
+        "model": "mizunoblocks:block/mossy_stone_brick_slab"
       },
       {
         "model": "mizunoblocks:block/mossy_stone_brick_slab_0"
@@ -13,7 +13,7 @@
     ],
     "type=top": [
       {
-        "model": "block/mossy_stone_brick_slab_top"
+        "model": "mizunoblocks:block/mossy_stone_brick_slab_top"
       },
       {
         "model": "mizunoblocks:block/mossy_stone_brick_slab_top_0"

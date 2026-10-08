@@ -2,7 +2,7 @@
   "variants": {
     "": [
       {
-        "model": "block/cracked_stone_bricks"
+        "model": "mizunoblocks:block/cracked_stone_bricks"
       },
       {
         "model": "mizunoblocks:block/cracked_stone_bricks_0"

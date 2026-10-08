@@ -1,5 +1,5 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunoblocks:block/cube_all",
   "textures": {
     "all": "mizunoblocks:block/deepslate_bricks"
   }

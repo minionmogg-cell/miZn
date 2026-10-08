@@ -1,0 +1,6 @@
+{
+  "parent": "mizunoblocks:block/template_glass_pane_noside",
+  "textures": {
+    "pane": "mizunoblocks:block/red_stained_glass"
+  }
+}

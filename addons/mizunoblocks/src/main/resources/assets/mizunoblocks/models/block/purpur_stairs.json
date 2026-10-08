@@ -1,6 +1,8 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunoblocks:block/stairs",
   "textures": {
-    "all": "mizunoblocks:block/purpur_stairs"
+    "bottom": "mizunoblocks:block/purpur_block",
+    "side": "mizunoblocks:block/purpur_block",
+    "top": "mizunoblocks:block/purpur_block"
   }
 }

@@ -1,10 +1,10 @@
 {
   "variants": {
     "type=bottom": {
-      "model": "block/purpur_slab"
+      "model": "mizunoblocks:block/purpur_slab"
     },
     "type=top": {
-      "model": "block/purpur_slab_top"
+      "model": "mizunoblocks:block/purpur_slab_top"
     },
     "type=double": {
       "model": "mizunoblocks:block/purpur_block_double_slab"

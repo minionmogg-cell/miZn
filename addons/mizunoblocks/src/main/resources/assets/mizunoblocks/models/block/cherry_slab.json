@@ -1,6 +1,8 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunoblocks:block/slab",
   "textures": {
-    "all": "mizunoblocks:block/cherry_slab"
+    "bottom": "mizunoblocks:block/cherry_planks",
+    "side": "mizunoblocks:block/cherry_planks",
+    "top": "mizunoblocks:block/cherry_planks"
   }
 }

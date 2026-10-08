@@ -1,3 +1,6 @@
 {
-  "parent": "mizunoblocks:block/warped_door"
+  "parent": "mizunoblocks:item/generated",
+  "textures": {
+    "layer0": "mizunoblocks:item/warped_door"
+  }
 }

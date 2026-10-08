@@ -1,0 +1,6 @@
+{
+  "parent": "mizunoblocks:block/template_glass_pane_noside_alt",
+  "textures": {
+    "pane": "mizunoblocks:block/glass"
+  }
+}

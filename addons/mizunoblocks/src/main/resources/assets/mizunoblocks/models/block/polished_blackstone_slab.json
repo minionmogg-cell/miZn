@@ -1,6 +1,8 @@
 {
-  "parent": "minecraft:block/cube_all",
+  "parent": "mizunoblocks:block/slab",
   "textures": {
-    "all": "mizunoblocks:block/polished_blackstone_slab"
+    "bottom": "mizunoblocks:block/polished_blackstone",
+    "side": "mizunoblocks:block/polished_blackstone",
+    "top": "mizunoblocks:block/polished_blackstone"
   }
 }
