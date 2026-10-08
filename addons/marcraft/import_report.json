@@ -278,6 +278,10 @@
     {
       "source": "assets/minecraft/optifine/cit/blanket/black_blanket.json",
       "repair": "particle uses the resolved visible fabric texture"
+    },
+    {
+      "source": "assets/minecraft/textures/block/mirror.png",
+      "repair": "decode mislabeled image and encode a real PNG without resizing"
     }
   ],
   "cit_definitions": 60

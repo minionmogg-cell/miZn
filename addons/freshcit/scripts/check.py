@@ -32,3 +32,17 @@ m=json.loads((A/'models/block/tripod_1.json').read_text());assert all(f['texture
 for bid in ('leaf_pile_1','leaf_pile_1a','leaf_pile_1b'):
  m=json.loads((A/'models/item'/f'{bid}.json').read_text());base=json.loads((A/'models/block'/f'{bid}.json').read_text());assert base['display']['gui']['rotation'][0]==60
 print('PASS: complete firewood faces, visible tripod pot texture, leaf GUI transform; couch IDs retired')
+
+# Validate actual image encoding, chunk CRCs and compressed pixel data.
+import struct,zlib
+for png in (A/'textures').rglob('*.png'):
+ data=png.read_bytes();assert data.startswith(b'\x89PNG\r\n\x1a\n'),png
+ offset=8;compressed=b'';ended=False
+ while offset<len(data):
+  size=struct.unpack('>I',data[offset:offset+4])[0];kind=data[offset+4:offset+8]
+  payload=data[offset+8:offset+8+size];crc=data[offset+8+size:offset+12+size]
+  assert len(crc)==4 and zlib.crc32(kind+payload)&0xffffffff==struct.unpack('>I',crc)[0],png
+  if kind==b'IDAT':compressed+=payload
+  offset+=size+12
+  if kind==b'IEND':ended=True;break
+ assert ended and compressed and zlib.decompress(compressed),png

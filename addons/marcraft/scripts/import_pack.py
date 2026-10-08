@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Private one-time import. ZIP is read only; CI uses committed converted assets."""
-import argparse,copy,json,posixpath,re,zipfile,hashlib
+import argparse,copy,json,posixpath,re,zipfile,hashlib,subprocess
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 NS='marcraftaddon'
@@ -42,7 +42,13 @@ def main():
   actual=lookup.get(wanted.lower())
   if actual:
    rel=actual.split('assets/minecraft/',1)[1].removeprefix('textures/')
-   dest=sid(rel[:-4]);out=A/'textures/block'/f'{dest}.png';out.parent.mkdir(parents=True,exist_ok=True);out.write_bytes(z.read(actual))
+   dest=sid(rel[:-4]);out=A/'textures/block'/f'{dest}.png';out.parent.mkdir(parents=True,exist_ok=True)
+   pixels=z.read(actual)
+   if not pixels.startswith(b'\x89PNG\r\n\x1a\n'):
+    pixels=subprocess.run(['ffmpeg','-loglevel','error','-f','image2pipe','-i','pipe:0','-frames:v','1','-f','image2pipe','-vcodec','png','pipe:1'],input=pixels,capture_output=True,check=True).stdout
+    repair={'source':actual,'repair':'decode mislabeled image and encode a real PNG without resizing'}
+    if repair not in report.setdefault('repairs',[]):report['repairs'].append(repair)
+   out.write_bytes(pixels)
    meta=actual+'.mcmeta'
    if meta in names:out.with_suffix('.png.mcmeta').write_bytes(z.read(meta))
    return NS+':block/'+dest

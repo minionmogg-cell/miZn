@@ -15,4 +15,4 @@ dependencies {
     implementation files('libs/MizunoCraft-1.4.2.jar')
     if (providers.gradleProperty('allAddons').isPresent()) runtimeOnly fileTree(dir: 'integration-libs', include: ['*.jar'])
 }
-jar { manifest { attributes('Implementation-Title': 'Vanis' Pans Addon', 'Implementation-Version': project.version) } }
+jar { manifest { attributes('Implementation-Title': "Vanis' Pans Addon", 'Implementation-Version': project.version) } }

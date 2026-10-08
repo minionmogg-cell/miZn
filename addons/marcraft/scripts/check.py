@@ -23,3 +23,17 @@ for bid,entry in entries.items():
 assert len(report['transferred'])+len(report['untransferred'])==report['source_models']
 java=(ROOT/'src/main/java/com/personal/marcraft/GeneratedContent.java').read_text();assert len(re.findall('MarcraftAddon.register\\(',java))==len(entries)
 print(f'PASS: {len(entries)} blocks/items, {total} states, loot, langs, core result tags and catalog; vanilla textures {sorted(vanilla)}')
+
+# Validate actual image encoding, chunk CRCs and compressed pixel data.
+import struct,zlib
+for png in (A/'textures').rglob('*.png'):
+ data=png.read_bytes();assert data.startswith(b'\x89PNG\r\n\x1a\n'),png
+ offset=8;compressed=b'';ended=False
+ while offset<len(data):
+  size=struct.unpack('>I',data[offset:offset+4])[0];kind=data[offset+4:offset+8]
+  payload=data[offset+8:offset+8+size];crc=data[offset+8+size:offset+12+size]
+  assert len(crc)==4 and zlib.crc32(kind+payload)&0xffffffff==struct.unpack('>I',crc)[0],png
+  if kind==b'IDAT':compressed+=payload
+  offset+=size+12
+  if kind==b'IEND':ended=True;break
+ assert ended and compressed and zlib.decompress(compressed),png
