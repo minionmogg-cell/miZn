@@ -2,7 +2,7 @@
 
 Building-block addon for MizunoCraft 1.4.2. Source ZIPs are private inputs under `source-packs/` and are ignored; no ZIP is packaged in the JAR.
 
-Registered content: 267 blocks, 13,133 vanilla block states (the state total is emitted from the runtime registry).
+Registered content: 267 blocks, 13,135 vanilla block states (the state total is emitted from the runtime registry).
 
 | Group | Blocks | States |
 |---|---:|---:|

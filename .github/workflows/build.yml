@@ -184,7 +184,7 @@ jobs:
             summary=$(grep 'MIZUNOBLOCKS_VERIFIED:' run/latest.log | tail -1)
             actual_blocks=$(printf '%s\n' "$summary" | sed -n 's/.*blocks=\([0-9][0-9]*\).*/\1/p')
             actual_states=$(printf '%s\n' "$summary" | sed -n 's/.*states=\([0-9][0-9]*\).*/\1/p')
-            [ "$actual_blocks" = "267" ] && [ "$actual_states" = "13133" ] || { echo "unexpected Mizuno Blocks registry: $summary"; exit 1; }
+            [ "$actual_blocks" = "267" ] && [ "$actual_states" = "13135" ] || { echo "unexpected Mizuno Blocks registry: $summary"; exit 1; }
           fi
           kill "$server_pid" 2>/dev/null || true
           wait "$server_pid" || true

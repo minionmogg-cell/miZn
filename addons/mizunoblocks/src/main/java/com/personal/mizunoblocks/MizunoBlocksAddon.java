@@ -209,7 +209,7 @@ import net.neoforged.bus.api.IEventBus; import net.neoforged.fml.ModList; import
   add("stone_bricks",()->new Block(props(Blocks.STONE_BRICKS)));
   add("mossy_stone_bricks",()->new Block(props(Blocks.MOSSY_STONE_BRICKS)));
   add("cracked_stone_bricks",()->new Block(props(Blocks.CRACKED_STONE_BRICKS)));
-  add("deepslate",()->new Block(props(Blocks.DEEPSLATE)));
+  add("deepslate",()->new RotatedPillarBlock(props(Blocks.DEEPSLATE)));
   add("cobbled_deepslate",()->new Block(props(Blocks.COBBLED_DEEPSLATE)));
   add("deepslate_bricks",()->new Block(props(Blocks.DEEPSLATE_BRICKS)));
   add("deepslate_tiles",()->new Block(props(Blocks.DEEPSLATE_TILES)));
