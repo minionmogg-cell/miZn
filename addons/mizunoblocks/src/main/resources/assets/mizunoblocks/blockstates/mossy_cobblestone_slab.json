@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mizunoblocks:block/mossy_cobblestone_slab"
+    },
+    "type=top": {
+      "model": "mizunoblocks:block/mossy_cobblestone_slab",
+      "x": 180
+    },
+    "type=double": {
+      "model": "mizunoblocks:block/mossy_cobblestone_slab"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:granite_stairs"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:granite_stairs",
+    "count": 1
+  }
+}

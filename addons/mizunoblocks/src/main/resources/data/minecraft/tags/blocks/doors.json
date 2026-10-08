@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "mizunoblocks:oak_door",
+    "mizunoblocks:spruce_door",
+    "mizunoblocks:birch_door",
+    "mizunoblocks:jungle_door",
+    "mizunoblocks:acacia_door",
+    "mizunoblocks:dark_oak_door",
+    "mizunoblocks:mangrove_door",
+    "mizunoblocks:cherry_door",
+    "mizunoblocks:bamboo_door",
+    "mizunoblocks:crimson_door",
+    "mizunoblocks:warped_door",
+    "mizunoblocks:pale_oak_door"
+  ]
+}

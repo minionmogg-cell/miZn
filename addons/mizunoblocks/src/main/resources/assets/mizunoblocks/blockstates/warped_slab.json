@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mizunoblocks:block/warped_slab"
+    },
+    "type=double": {
+      "model": "mizunoblocks:block/warped_double_slab"
+    },
+    "type=top": {
+      "model": "mizunoblocks:block/warped_slab_top"
+    }
+  }
+}

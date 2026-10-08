@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:crimson_fence_gate"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:crimson_fence_gate",
+    "count": 1
+  }
+}

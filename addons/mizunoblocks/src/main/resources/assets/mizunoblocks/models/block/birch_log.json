@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "mizunoblocks:block/birch_log_top",
+    "side": "mizunoblocks:block/birch_log"
+  }
+}

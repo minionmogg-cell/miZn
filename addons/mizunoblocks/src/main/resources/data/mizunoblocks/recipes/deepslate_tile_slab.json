@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:deepslate_tile_slab"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:deepslate_tile_slab",
+    "count": 1
+  }
+}

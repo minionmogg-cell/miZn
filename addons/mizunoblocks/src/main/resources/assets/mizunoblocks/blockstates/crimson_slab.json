@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mizunoblocks:block/crimson_slab"
+    },
+    "type=double": {
+      "model": "mizunoblocks:block/crimson_double_slab"
+    },
+    "type=top": {
+      "model": "mizunoblocks:block/crimson_slab_top"
+    }
+  }
+}

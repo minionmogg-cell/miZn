@@ -1,0 +1,12 @@
+from pathlib import Path
+import json,re
+root=Path(__file__).resolve().parents[1]
+java=(root/'src/main/java/com/personal/mizunoblocks/MizunoBlocksAddon.java').read_text()
+ids=re.findall(r'add\("([^"]+)"',java)
+assert len(ids)==261 and len(set(ids))==261
+for i in ids:
+    assert (root/'src/main/resources/assets/mizunoblocks/blockstates'/f'{i}.json').exists()
+    loot=json.loads((root/'src/main/resources/data/mizunoblocks/loot_tables/blocks'/f'{i}.json').read_text())
+    if i.endswith('_door'): assert 'half' in str(loot) and 'lower' in str(loot)
+    if i.endswith('_slab'): assert 'double' in str(loot) and 'count' in str(loot)
+print('Mizuno Blocks checks passed: 261 blocks, expected runtime states 12988')

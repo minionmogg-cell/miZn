@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:pink_stained_glass"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:pink_stained_glass",
+    "count": 1
+  }
+}

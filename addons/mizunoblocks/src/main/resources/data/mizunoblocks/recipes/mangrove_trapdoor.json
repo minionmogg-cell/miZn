@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:mangrove_trapdoor"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:mangrove_trapdoor",
+    "count": 1
+  }
+}

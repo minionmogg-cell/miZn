@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mizunoblocks:block/polished_blackstone_brick_slab"
+    },
+    "type=double": {
+      "model": "mizunoblocks:block/polished_blackstone_bricks_double_slab"
+    },
+    "type=top": {
+      "model": "mizunoblocks:block/polished_blackstone_brick_slab_top"
+    }
+  }
+}

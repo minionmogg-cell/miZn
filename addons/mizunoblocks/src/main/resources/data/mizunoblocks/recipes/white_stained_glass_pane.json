@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:white_stained_glass_pane"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:white_stained_glass_pane",
+    "count": 1
+  }
+}

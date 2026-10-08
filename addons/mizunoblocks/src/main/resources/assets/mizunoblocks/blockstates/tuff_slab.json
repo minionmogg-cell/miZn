@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mizunoblocks:block/tuff_slab"
+    },
+    "type=top": {
+      "model": "mizunoblocks:block/tuff_slab",
+      "x": 180
+    },
+    "type=double": {
+      "model": "mizunoblocks:block/tuff_slab"
+    }
+  }
+}

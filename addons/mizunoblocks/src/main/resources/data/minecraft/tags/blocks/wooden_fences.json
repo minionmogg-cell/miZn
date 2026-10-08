@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "mizunoblocks:oak_fence",
+    "mizunoblocks:spruce_fence",
+    "mizunoblocks:birch_fence",
+    "mizunoblocks:jungle_fence",
+    "mizunoblocks:acacia_fence",
+    "mizunoblocks:dark_oak_fence",
+    "mizunoblocks:mangrove_fence",
+    "mizunoblocks:cherry_fence",
+    "mizunoblocks:bamboo_fence",
+    "mizunoblocks:crimson_fence",
+    "mizunoblocks:warped_fence"
+  ]
+}

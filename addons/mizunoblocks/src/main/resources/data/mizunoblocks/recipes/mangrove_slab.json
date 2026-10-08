@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:mangrove_slab"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:mangrove_slab",
+    "count": 1
+  }
+}

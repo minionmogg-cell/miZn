@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:quartz_slab"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:quartz_slab",
+    "count": 1
+  }
+}

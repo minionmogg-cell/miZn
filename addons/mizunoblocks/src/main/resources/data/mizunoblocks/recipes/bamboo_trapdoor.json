@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:bamboo_trapdoor"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:bamboo_trapdoor",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:cut_sandstone_slab"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:cut_sandstone_slab",
+    "count": 1
+  }
+}

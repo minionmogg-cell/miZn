@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "mizunoblocks:block/bamboo_block_top",
+    "side": "mizunoblocks:block/bamboo_block"
+  }
+}

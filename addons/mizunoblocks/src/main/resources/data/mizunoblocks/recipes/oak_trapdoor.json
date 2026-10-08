@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:oak_trapdoor"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:oak_trapdoor",
+    "count": 1
+  }
+}

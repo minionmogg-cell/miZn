@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:jungle_door"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:jungle_door",
+    "count": 1
+  }
+}

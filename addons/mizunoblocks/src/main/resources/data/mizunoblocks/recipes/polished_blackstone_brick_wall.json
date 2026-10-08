@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:polished_blackstone_brick_wall"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:polished_blackstone_brick_wall",
+    "count": 1
+  }
+}

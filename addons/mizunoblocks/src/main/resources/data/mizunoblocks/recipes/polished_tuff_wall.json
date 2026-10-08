@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:polished_tuff_wall"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:polished_tuff_wall",
+    "count": 1
+  }
+}

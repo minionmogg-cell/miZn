@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:birch_door"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:birch_door",
+    "count": 1
+  }
+}

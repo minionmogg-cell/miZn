@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mizunoblocks:block/blackstone_slab"
+    },
+    "type=double": {
+      "model": "mizunoblocks:block/blackstone_double_slab"
+    },
+    "type=top": {
+      "model": "mizunoblocks:block/blackstone_slab_top"
+    }
+  }
+}

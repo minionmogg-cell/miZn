@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mizunoblocks:block/mangrove_slab"
+    },
+    "type=double": {
+      "model": "mizunoblocks:block/mangrove_double_slab"
+    },
+    "type=top": {
+      "model": "mizunoblocks:block/mangrove_slab_top"
+    }
+  }
+}

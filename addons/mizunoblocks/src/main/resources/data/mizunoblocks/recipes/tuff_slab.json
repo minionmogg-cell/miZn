@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:tuff_slab"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:tuff_slab",
+    "count": 1
+  }
+}

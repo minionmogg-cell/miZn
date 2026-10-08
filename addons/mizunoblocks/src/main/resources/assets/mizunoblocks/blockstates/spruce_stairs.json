@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north,half=bottom,shape=straight,waterlogged=false": {
+      "model": "mizunoblocks:block/spruce_stairs"
+    },
+    "facing=south,half=bottom,shape=straight,waterlogged=false": {
+      "model": "mizunoblocks:block/spruce_stairs",
+      "y": 180
+    },
+    "facing=east,half=bottom,shape=straight,waterlogged=false": {
+      "model": "mizunoblocks:block/spruce_stairs",
+      "y": 90
+    },
+    "facing=west,half=bottom,shape=straight,waterlogged=false": {
+      "model": "mizunoblocks:block/spruce_stairs",
+      "y": 270
+    }
+  }
+}

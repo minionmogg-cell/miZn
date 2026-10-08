@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:bamboo_fence"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:bamboo_fence",
+    "count": 1
+  }
+}

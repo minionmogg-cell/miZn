@@ -1,0 +1,44 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "mizunoblocks:block/mossy_cobblestone_wall_post"
+      }
+    },
+    {
+      "when": {
+        "north": "low"
+      },
+      "apply": {
+        "model": "mizunoblocks:block/mossy_cobblestone_wall_side"
+      }
+    },
+    {
+      "when": {
+        "south": "low"
+      },
+      "apply": {
+        "model": "mizunoblocks:block/mossy_cobblestone_wall_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "east": "low"
+      },
+      "apply": {
+        "model": "mizunoblocks:block/mossy_cobblestone_wall_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "west": "low"
+      },
+      "apply": {
+        "model": "mizunoblocks:block/mossy_cobblestone_wall_side",
+        "y": 270
+      }
+    }
+  ]
+}

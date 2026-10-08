@@ -1,0 +1,21 @@
+# Mizuno Blocks
+
+Building-block addon for MizunoCraft 1.4.2. Source ZIPs are private inputs under `source-packs/` and are ignored; no ZIP is packaged in the JAR.
+
+Registered content: 261 blocks, 12,988 vanilla block states.
+
+| Group | Blocks | States |
+|---|---:|---:|
+| Logs, stripped logs, planks | 36 | 108 |
+| Slabs | 47 | 282 |
+| Stairs | 41 | 3,280 |
+| Doors | 12 | 768 |
+| Trapdoors | 12 | 768 |
+| Fences | 11 | 352 |
+| Fence gates | 11 | 352 |
+| Walls | 20 | 6,480 |
+| Full stone/building blocks | 37 | 37 |
+| Glass | 17 | 17 |
+| Glass panes | 17 | 544 |
+
+Pale Oak and resin recipes are wrapped in `neoforge:mod_loaded` for `perfectparitypg`; their blocks remain registered and creative-only when the optional backport is absent. Functional blocks, biome-tinted blocks, ores, Nether and End families outside the selected building variants are skipped.

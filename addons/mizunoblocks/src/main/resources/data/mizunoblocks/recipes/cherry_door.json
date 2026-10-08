@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:cherry_door"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:cherry_door",
+    "count": 1
+  }
+}

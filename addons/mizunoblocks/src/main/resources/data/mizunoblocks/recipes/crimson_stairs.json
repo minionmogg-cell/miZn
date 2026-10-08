@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:crimson_stairs"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:crimson_stairs",
+    "count": 1
+  }
+}

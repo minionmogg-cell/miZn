@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:polished_andesite_slab"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:polished_andesite_slab",
+    "count": 1
+  }
+}

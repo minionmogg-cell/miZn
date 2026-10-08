@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mizunoblocks:block/bamboo_slab"
+    },
+    "type=double": {
+      "model": "mizunoblocks:block/bamboo_double_slab"
+    },
+    "type=top": {
+      "model": "mizunoblocks:block/bamboo_slab_top"
+    }
+  }
+}

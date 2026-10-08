@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:stripped_warped_log"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:stripped_warped_log",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:acacia_trapdoor"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:acacia_trapdoor",
+    "count": 1
+  }
+}

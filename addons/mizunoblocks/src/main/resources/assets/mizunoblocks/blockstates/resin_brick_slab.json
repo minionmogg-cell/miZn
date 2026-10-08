@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mizunoblocks:block/resin_brick_slab"
+    },
+    "type=double": {
+      "model": "mizunoblocks:block/resin_brick_slab_double"
+    },
+    "type=top": {
+      "model": "mizunoblocks:block/resin_brick_slab_top"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:mud_brick_stairs"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:mud_brick_stairs",
+    "count": 1
+  }
+}

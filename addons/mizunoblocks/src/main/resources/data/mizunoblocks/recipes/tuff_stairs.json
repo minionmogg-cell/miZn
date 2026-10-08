@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:tuff_stairs"
+    }
+  ],
+  "result": {
+    "id": "mizunoblocks:tuff_stairs",
+    "count": 1
+  }
+}
