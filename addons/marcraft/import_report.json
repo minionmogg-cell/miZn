@@ -1,0 +1,284 @@
+{
+  "archive_sha256": "5878693fa250da3b792ad97e3999751d92e5f4bed6a7d8add4d2edb7ab09a93d",
+  "transferred": [
+    {
+      "id": "black_blanket",
+      "source": "assets/minecraft/optifine/cit/blanket/black_blanket.json"
+    },
+    {
+      "id": "blue_blanket",
+      "source": "assets/minecraft/optifine/cit/blanket/blue_blanket.json"
+    },
+    {
+      "id": "brown_blanket",
+      "source": "assets/minecraft/optifine/cit/blanket/brown_blanket.json"
+    },
+    {
+      "id": "cyan_blanket",
+      "source": "assets/minecraft/optifine/cit/blanket/cyan_blanket.json"
+    },
+    {
+      "id": "gray_blanket",
+      "source": "assets/minecraft/optifine/cit/blanket/gray_blanket.json"
+    },
+    {
+      "id": "green_blanket",
+      "source": "assets/minecraft/optifine/cit/blanket/green_blanket.json"
+    },
+    {
+      "id": "light_blue_blanket",
+      "source": "assets/minecraft/optifine/cit/blanket/light_blue_blanket.json"
+    },
+    {
+      "id": "light_gray_blanket",
+      "source": "assets/minecraft/optifine/cit/blanket/light_gray_blanket.json"
+    },
+    {
+      "id": "lime_blanket",
+      "source": "assets/minecraft/optifine/cit/blanket/lime_blanket.json"
+    },
+    {
+      "id": "magenta_blanket",
+      "source": "assets/minecraft/optifine/cit/blanket/magenta_blanket.json"
+    },
+    {
+      "id": "orange_blanket",
+      "source": "assets/minecraft/optifine/cit/blanket/orange_blanket.json"
+    },
+    {
+      "id": "pink_blanket",
+      "source": "assets/minecraft/optifine/cit/blanket/pink_blanket.json"
+    },
+    {
+      "id": "purple_blanket",
+      "source": "assets/minecraft/optifine/cit/blanket/purple_blanket.json"
+    },
+    {
+      "id": "red_blanket",
+      "source": "assets/minecraft/optifine/cit/blanket/red_blanket.json"
+    },
+    {
+      "id": "white_blanket",
+      "source": "assets/minecraft/optifine/cit/blanket/white_blanket.json"
+    },
+    {
+      "id": "yellow_blanket",
+      "source": "assets/minecraft/optifine/cit/blanket/yellow_blanket.json"
+    },
+    {
+      "id": "curtain1",
+      "source": "assets/minecraft/optifine/cit/curtain/curtain1.json"
+    },
+    {
+      "id": "curtain2",
+      "source": "assets/minecraft/optifine/cit/curtain/curtain2.json"
+    },
+    {
+      "id": "acacia_daybed_white",
+      "source": "assets/minecraft/optifine/cit/daybed/acacia_daybed_white.json"
+    },
+    {
+      "id": "birch_daybed_white",
+      "source": "assets/minecraft/optifine/cit/daybed/birch_daybed_white.json"
+    },
+    {
+      "id": "dark_oak_daybed_white",
+      "source": "assets/minecraft/optifine/cit/daybed/dark_oak_daybed_white.json"
+    },
+    {
+      "id": "jungle_daybed_white",
+      "source": "assets/minecraft/optifine/cit/daybed/jungle_daybed_white.json"
+    },
+    {
+      "id": "oak_daybed_white",
+      "source": "assets/minecraft/optifine/cit/daybed/oak_daybed_white.json"
+    },
+    {
+      "id": "spruce_daybed_white",
+      "source": "assets/minecraft/optifine/cit/daybed/spruce_daybed_white.json"
+    },
+    {
+      "id": "acacia_slab_1desk",
+      "source": "assets/minecraft/optifine/cit/desk_1/acacia_slab_1desk.json"
+    },
+    {
+      "id": "birch_slab_1desk",
+      "source": "assets/minecraft/optifine/cit/desk_1/birch_slab_1desk.json"
+    },
+    {
+      "id": "dark_oak_slab_1desk",
+      "source": "assets/minecraft/optifine/cit/desk_1/dark_oak_slab_1desk.json"
+    },
+    {
+      "id": "jungle_slab_1desk",
+      "source": "assets/minecraft/optifine/cit/desk_1/jungle_slab_1desk.json"
+    },
+    {
+      "id": "oak_slab_1desk",
+      "source": "assets/minecraft/optifine/cit/desk_1/oak_slab_1desk.json"
+    },
+    {
+      "id": "spruce_slab_1desk",
+      "source": "assets/minecraft/optifine/cit/desk_1/spruce_slab_1desk.json"
+    },
+    {
+      "id": "acacia_slab_2desk",
+      "source": "assets/minecraft/optifine/cit/desk_2/acacia_slab_2desk.json"
+    },
+    {
+      "id": "birch_slab_2desk",
+      "source": "assets/minecraft/optifine/cit/desk_2/birch_slab_2desk.json"
+    },
+    {
+      "id": "dark_oak_slab_2desk",
+      "source": "assets/minecraft/optifine/cit/desk_2/dark_oak_slab_2desk.json"
+    },
+    {
+      "id": "jungle_slab_2desk",
+      "source": "assets/minecraft/optifine/cit/desk_2/jungle_slab_2desk.json"
+    },
+    {
+      "id": "oak_slab_2desk",
+      "source": "assets/minecraft/optifine/cit/desk_2/oak_slab_2desk.json"
+    },
+    {
+      "id": "spruce_slab_2desk",
+      "source": "assets/minecraft/optifine/cit/desk_2/spruce_slab_2desk.json"
+    },
+    {
+      "id": "acacia_planks_fdresser",
+      "source": "assets/minecraft/optifine/cit/fdresser/acacia_planks_fdresser.json"
+    },
+    {
+      "id": "birch_planks_fdresser",
+      "source": "assets/minecraft/optifine/cit/fdresser/birch_planks_fdresser.json"
+    },
+    {
+      "id": "dark_oak_planks_fdresser",
+      "source": "assets/minecraft/optifine/cit/fdresser/dark_oak_planks_fdresser.json"
+    },
+    {
+      "id": "jungle_planks_fdresser",
+      "source": "assets/minecraft/optifine/cit/fdresser/jungle_planks_fdresser.json"
+    },
+    {
+      "id": "oak_planks_fdresser",
+      "source": "assets/minecraft/optifine/cit/fdresser/oak_planks_fdresser.json"
+    },
+    {
+      "id": "spruce_planks_fdresser",
+      "source": "assets/minecraft/optifine/cit/fdresser/spruce_planks_fdresser.json"
+    },
+    {
+      "id": "mirror",
+      "source": "assets/minecraft/optifine/cit/mirror/mirror.json"
+    },
+    {
+      "id": "mirror_ikuyuk",
+      "source": "assets/minecraft/optifine/cit/mirror/mirror_ikuyuk.json"
+    },
+    {
+      "id": "acacia_shelf_box",
+      "source": "assets/minecraft/optifine/cit/shelf_box/acacia_shelf_box.json"
+    },
+    {
+      "id": "birch_shelf_box",
+      "source": "assets/minecraft/optifine/cit/shelf_box/birch_shelf_box.json"
+    },
+    {
+      "id": "dark_oak_shelf_box",
+      "source": "assets/minecraft/optifine/cit/shelf_box/dark_oak_shelf_box.json"
+    },
+    {
+      "id": "jungle_shelf_box",
+      "source": "assets/minecraft/optifine/cit/shelf_box/jungle_shelf_box.json"
+    },
+    {
+      "id": "oak_shelf_box",
+      "source": "assets/minecraft/optifine/cit/shelf_box/oak_shelf_box.json"
+    },
+    {
+      "id": "spruce_shelf_box",
+      "source": "assets/minecraft/optifine/cit/shelf_box/spruce_shelf_box.json"
+    },
+    {
+      "id": "acacia_side_table",
+      "source": "assets/minecraft/optifine/cit/side_table/acacia_side_table.json"
+    },
+    {
+      "id": "birch_side_table",
+      "source": "assets/minecraft/optifine/cit/side_table/birch_side_table.json"
+    },
+    {
+      "id": "dark_oak_side_table",
+      "source": "assets/minecraft/optifine/cit/side_table/dark_oak_side_table.json"
+    },
+    {
+      "id": "jungle_side_table",
+      "source": "assets/minecraft/optifine/cit/side_table/jungle_side_table.json"
+    },
+    {
+      "id": "oak_side_table",
+      "source": "assets/minecraft/optifine/cit/side_table/oak_side_table.json"
+    },
+    {
+      "id": "spruce_side_table",
+      "source": "assets/minecraft/optifine/cit/side_table/spruce_side_table.json"
+    },
+    {
+      "id": "tray_rack",
+      "source": "assets/minecraft/optifine/cit/tray/tray_rack.json"
+    },
+    {
+      "id": "tray_rack_dual_a",
+      "source": "assets/minecraft/optifine/cit/tray/tray_rack_dual_a.json"
+    },
+    {
+      "id": "tray_rack_dual_b",
+      "source": "assets/minecraft/optifine/cit/tray/tray_rack_dual_b.json"
+    }
+  ],
+  "untransferred": [
+    {
+      "source": "assets/minecraft/optifine/cit/blanket/blanket.json",
+      "reason": "Unresolved texture alias #0"
+    },
+    {
+      "source": "assets/minecraft/optifine/cit/daybed/daybed.json",
+      "reason": "Unresolved texture alias #0"
+    },
+    {
+      "source": "assets/minecraft/optifine/cit/desk_1/1desk.json",
+      "reason": "Unresolved texture alias #0"
+    },
+    {
+      "source": "assets/minecraft/optifine/cit/desk_2/2desk.json",
+      "reason": "Unresolved texture alias #0"
+    },
+    {
+      "source": "assets/minecraft/optifine/cit/fdresser/fdresser.json",
+      "reason": "Unresolved texture alias #0"
+    },
+    {
+      "source": "assets/minecraft/optifine/cit/shelf_box/shelf_box.json",
+      "reason": "Unresolved texture alias #0"
+    },
+    {
+      "source": "assets/minecraft/optifine/cit/side_table/side_table.json",
+      "reason": "Unresolved texture alias #0"
+    }
+  ],
+  "unsupported_pack_features": [
+    "OptiFine name-triggered item overrides replaced by distinct BlockItems",
+    "Random entity textures and vanilla item-frame override are not decoration blocks",
+    "OptiFine template/example definitions are not content"
+  ],
+  "source_models": 66,
+  "repairs": [
+    {
+      "source": "assets/minecraft/optifine/cit/blanket/black_blanket.json",
+      "repair": "particle uses the resolved visible fabric texture"
+    }
+  ],
+  "cit_definitions": 60
+}

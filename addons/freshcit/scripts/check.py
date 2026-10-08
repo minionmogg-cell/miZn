@@ -4,7 +4,8 @@ import json,re,hashlib
 from pathlib import Path
 from geometry import element_vertices,bounds
 ROOT=Path(__file__).resolve().parents[1];A=ROOT/'src/main/resources/assets/freshcitaddon';D=ROOT/'src/main/resources/data/freshcitaddon'
-report=json.loads((ROOT/'import_report.json').read_text());entries=json.loads((A/'catalog.json').read_text());assert set(entries)=={e['id'] for e in report['transferred']}
+report=json.loads((ROOT/'import_report.json').read_text());entries=json.loads((A/'catalog.json').read_text());retired=set(json.loads((ROOT/'retired_ids.json').read_text()));assert set(entries)=={e['id'] for e in report['transferred']}-retired;assert len(retired)==126
+assert not any(bid.startswith('couch') for bid in entries)
 vanilla=set();total=0
 for bid,entry in entries.items():
  model=json.loads((A/'models/block'/f'{bid}.json').read_text()); original=json.loads((A/'models/source'/f'{bid}.json').read_text())
@@ -20,6 +21,14 @@ for bid,entry in entries.items():
  loot=json.loads((D/'loot_table/blocks'/f'{bid}.json').read_text());assert loot['pools'][0]['entries'][0]['name']=='freshcitaddon:'+bid
  tag=json.loads((ROOT/'src/main/resources/data/mizunocraft/tags/block/decor_outputs'/f"{entry['category']}.json").read_text());assert not tag['replace'];assert 'freshcitaddon:'+bid in tag['values']
  for lang in ('en_us','ru_ru'):assert 'block.freshcitaddon.'+bid in json.loads((A/'lang'/f'{lang}.json').read_text())
-assert len(report['transferred'])+len(report['untransferred'])==315
+assert len(report['transferred'])+len(report['untransferred'])+len(report['retired'])==315
 java=(ROOT/'src/main/java/com/personal/freshcit/GeneratedContent.java').read_text();assert len(re.findall('FreshCitAddon.register\\(',java))==len(entries)
 print(f'PASS: {len(entries)} blocks/items, {total} states, loot, langs, core result tags and catalog; vanilla textures {sorted(vanilla)}')
+
+for bid in ('firewood_1','firewood_2','firewood_3'):
+ m=json.loads((A/'models/block'/f'{bid}.json').read_text())
+ assert all(len(e['faces'])==6 and all('cullface' not in f and f['texture'] in ('#wood_bark','#wood_end') for f in e['faces'].values()) for e in m['elements'])
+m=json.loads((A/'models/block/tripod_1.json').read_text());assert all(f['texture']=='#pot' for e in m['elements'][6:] for f in e['faces'].values())
+for bid in ('leaf_pile_1','leaf_pile_1a','leaf_pile_1b'):
+ m=json.loads((A/'models/item'/f'{bid}.json').read_text());base=json.loads((A/'models/block'/f'{bid}.json').read_text());assert base['display']['gui']['rotation'][0]==60
+print('PASS: complete firewood faces, visible tripod pot texture, leaf GUI transform; couch IDs retired')

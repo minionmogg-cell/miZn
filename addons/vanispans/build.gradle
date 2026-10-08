@@ -1,0 +1,18 @@
+plugins { id 'net.neoforged.moddev' version '2.0.107' }
+version = '0.1.0'
+group = 'com.personal.vanispans'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge {
+    version = '21.1.233'
+    parchment { minecraftVersion = '1.21.1'; mappingsVersion = '2024.11.17' }
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui' }
+    }
+    mods { vanispansaddon { sourceSet sourceSets.main } }
+}
+dependencies {
+    implementation files('libs/MizunoCraft-1.4.2.jar')
+    if (providers.gradleProperty('allAddons').isPresent()) runtimeOnly fileTree(dir: 'integration-libs', include: ['*.jar'])
+}
+jar { manifest { attributes('Implementation-Title': 'Vanis' Pans Addon', 'Implementation-Version': project.version) } }

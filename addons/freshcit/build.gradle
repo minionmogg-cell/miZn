@@ -1,5 +1,5 @@
 plugins { id 'net.neoforged.moddev' version '2.0.107' }
-version = '0.1.0'
+version = '0.2.0'
 group = 'com.personal.freshcit'
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 neoForge {
@@ -11,5 +11,8 @@ neoForge {
     }
     mods { freshcitaddon { sourceSet sourceSets.main } }
 }
-dependencies { implementation files('libs/MizunoCraft-1.4.2.jar') }
+dependencies {
+    implementation files('libs/MizunoCraft-1.4.2.jar')
+    if (providers.gradleProperty('allAddons').isPresent()) runtimeOnly fileTree(dir: 'integration-libs', include: ['*.jar'])
+}
 jar { manifest { attributes('Implementation-Title': 'FreshCIT Addon', 'Implementation-Version': project.version) } }

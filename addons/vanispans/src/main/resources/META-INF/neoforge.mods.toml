@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Personal use only; original Vanis' Pans pack license applies"
+[[mods]]
+modId="vanispansaddon"
+version="0.1.0"
+displayName="Vanis' Pans Addon"
+description="Separate Vanis' Pans decoration addon for MizunoCraft."
+[[dependencies.vanispansaddon]]
+modId="mizunocraft"
+type="required"
+versionRange="[1.4.2,1.5)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.vanispansaddon]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.233,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.vanispansaddon]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"

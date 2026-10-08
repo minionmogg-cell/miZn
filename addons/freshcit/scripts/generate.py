@@ -14,10 +14,28 @@ def compact(points,maxboxes=12):
  if len(points)<=maxboxes:return [shape_box(ps) for ps in points]
  ordered=sorted(points,key=lambda ps:bounds(ps)[0]+bounds(ps)[3]);size=math.ceil(len(ordered)/maxboxes)
  return [shape_box([p for ps in ordered[i:i+size] for p in ps]) for i in range(0,len(ordered),size)]
+def repair_model(bid, model):
+ if bid.startswith('firewood_'):
+  model['textures'].update({'wood_bark':'minecraft:block/oak_log','wood_end':'minecraft:block/oak_log_top'})
+  for element in model['elements']:
+   length_axis=max(range(3),key=lambda i:element['to'][i]-element['from'][i])
+   end_faces=(('west','east'),('down','up'),('north','south'))[length_axis]
+   for side,face in element['faces'].items():
+    face.pop('cullface',None)
+    face['texture']='#wood_end' if side in end_faces else '#wood_bark'
+    if side in end_faces:face['uv']=[6,6,10,10]
+ if bid=='tripod_1':
+  model['textures']['pot']='freshcitaddon:block/optifine_cit_campfire_tripod_1a'
+  for element in model['elements'][6:]:
+   for face in element['faces'].values():face['texture']='#pot'
+ if bid.startswith('leaf_pile_1'):
+  model.setdefault('display',{})['gui']={'rotation':[60,0,0],'translation':[0,5,0],'scale':[0.85,0.85,0.85]}
+ return model
+
 def main():
  entries={};java=['package com.personal.freshcit;','import com.personal.mizunocraft.ModelShapeBlock;','import com.personal.mizunocraft.DecorWorkbenchCatalog;','import net.minecraft.resources.ResourceLocation;','final class GeneratedContent {','    static void register() {']; registermeta=[];groups={}
  for path in sorted((A/'models/source').glob('*.json')):
-  bid=path.stem;m=json.loads(path.read_text());ps=[element_vertices(e) for e in m['elements'] if e.get('faces')];flat=[p for es in ps for p in es];bb=bounds(flat);extent=max(bb[i+3]-bb[i] for i in range(3));cat=category(bid)
+  bid=path.stem;m=repair_model(bid,json.loads(path.read_text()));ps=[element_vertices(e) for e in m['elements'] if e.get('faces')];flat=[p for es in ps for p in es];bb=bounds(flat);extent=max(bb[i+3]-bb[i] for i in range(3));cat=category(bid)
   # Normalize only the JSON coordinate representation; invert the scale in the root matrix.
   raw=[v for e in m['elements'] for side in ('from','to') for v in e[side]];lo=min(raw);hi=max(raw);scale=min(1,48/(hi-lo)) if hi>lo else 1;offset=(8-(lo+hi)*scale/2) if lo < -16 or hi >32 else 0
   if offset or scale!=1:

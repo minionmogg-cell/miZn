@@ -30,8 +30,7 @@
             10
           ],
           "rotation": 90,
-          "texture": "#1",
-          "cullface": "north"
+          "texture": "#wood_end"
         },
         "east": {
           "uv": [
@@ -41,8 +40,7 @@
             14
           ],
           "rotation": 90,
-          "texture": "#2",
-          "cullface": "down"
+          "texture": "#wood_bark"
         },
         "south": {
           "uv": [
@@ -52,8 +50,7 @@
             10
           ],
           "rotation": 270,
-          "texture": "#1",
-          "cullface": "south"
+          "texture": "#wood_end"
         },
         "west": {
           "uv": [
@@ -63,7 +60,7 @@
             14
           ],
           "rotation": 270,
-          "texture": "#2"
+          "texture": "#wood_bark"
         },
         "up": {
           "uv": [
@@ -72,7 +69,7 @@
             4,
             14
           ],
-          "texture": "#2"
+          "texture": "#wood_bark"
         },
         "down": {
           "uv": [
@@ -81,7 +78,7 @@
             0,
             14
           ],
-          "texture": "#2"
+          "texture": "#wood_bark"
         }
       }
     },
@@ -108,13 +105,12 @@
       "faces": {
         "north": {
           "uv": [
-            12,
-            0,
-            16,
-            4
+            6,
+            6,
+            10,
+            10
           ],
-          "texture": "#1",
-          "cullface": "south"
+          "texture": "#wood_end"
         },
         "east": {
           "uv": [
@@ -123,17 +119,16 @@
             3,
             4
           ],
-          "texture": "#1"
+          "texture": "#wood_bark"
         },
         "south": {
           "uv": [
-            0,
-            0,
-            4,
-            4
+            6,
+            6,
+            10,
+            10
           ],
-          "texture": "#1",
-          "cullface": "north"
+          "texture": "#wood_end"
         },
         "west": {
           "uv": [
@@ -143,7 +138,7 @@
             10
           ],
           "rotation": 90,
-          "texture": "#2"
+          "texture": "#wood_bark"
         },
         "up": {
           "uv": [
@@ -152,7 +147,7 @@
             8,
             10
           ],
-          "texture": "#2"
+          "texture": "#wood_bark"
         },
         "down": {
           "uv": [
@@ -162,8 +157,7 @@
             4
           ],
           "rotation": 270,
-          "texture": "#1",
-          "cullface": "down"
+          "texture": "#wood_bark"
         }
       }
     },
@@ -195,19 +189,17 @@
             16,
             4
           ],
-          "texture": "#0",
-          "cullface": "down"
+          "texture": "#wood_bark"
         },
         "east": {
           "uv": [
-            0,
-            4,
-            4,
-            8
+            6,
+            6,
+            10,
+            10
           ],
           "rotation": 270,
-          "texture": "#0",
-          "cullface": "south"
+          "texture": "#wood_end"
         },
         "south": {
           "uv": [
@@ -216,18 +208,17 @@
             16,
             4
           ],
-          "texture": "#0"
+          "texture": "#wood_bark"
         },
         "west": {
           "uv": [
-            0,
-            4,
-            4,
-            8
+            6,
+            6,
+            10,
+            10
           ],
           "rotation": 90,
-          "texture": "#0",
-          "cullface": "north"
+          "texture": "#wood_end"
         },
         "up": {
           "uv": [
@@ -237,7 +228,7 @@
             4
           ],
           "rotation": 180,
-          "texture": "#0"
+          "texture": "#wood_bark"
         },
         "down": {
           "uv": [
@@ -246,7 +237,7 @@
             0,
             4
           ],
-          "texture": "#0"
+          "texture": "#wood_bark"
         }
       }
     }
@@ -281,7 +272,9 @@
     "0": "minecraft:block/campfire_log",
     "1": "minecraft:block/stripped_oak_log_top",
     "2": "minecraft:block/oak_log",
-    "particle": "minecraft:block/campfire_log"
+    "particle": "minecraft:block/campfire_log",
+    "wood_bark": "minecraft:block/oak_log",
+    "wood_end": "minecraft:block/oak_log_top"
   },
   "render_type": "minecraft:cutout"
 }

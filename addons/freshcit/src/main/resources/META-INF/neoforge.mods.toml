@@ -3,7 +3,7 @@ loaderVersion="[4,)"
 license="Personal use only; original FreshCIT pack license applies"
 [[mods]]
 modId="freshcitaddon"
-version="0.1.0"
+version="0.2.0"
 displayName="FreshCIT Addon"
 description="Separate FreshCIT decoration addon for MizunoCraft."
 [[dependencies.freshcitaddon]]

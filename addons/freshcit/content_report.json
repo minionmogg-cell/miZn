@@ -1,13 +1,13 @@
 {
-  "blocks": 302,
-  "items": 302,
-  "states": 2416,
+  "blocks": 176,
+  "items": 176,
+  "states": 1408,
   "categories": {
     "furniture": 16,
     "plants": 75,
     "stone": 22,
     "misc": 21,
-    "textiles": 136,
+    "textiles": 10,
     "metal": 30,
     "paper": 2
   },

@@ -24,13 +24,12 @@
       "faces": {
         "north": {
           "uv": [
-            0,
-            4,
-            4,
-            8
+            6,
+            6,
+            10,
+            10
           ],
-          "texture": "#log",
-          "cullface": "north"
+          "texture": "#wood_end"
         },
         "east": {
           "uv": [
@@ -39,17 +38,16 @@
             16,
             4
           ],
-          "texture": "#log"
+          "texture": "#wood_bark"
         },
         "south": {
           "uv": [
-            0,
-            4,
-            4,
-            8
+            6,
+            6,
+            10,
+            10
           ],
-          "texture": "#log",
-          "cullface": "south"
+          "texture": "#wood_end"
         },
         "west": {
           "uv": [
@@ -58,7 +56,7 @@
             0,
             4
           ],
-          "texture": "#log"
+          "texture": "#wood_bark"
         },
         "up": {
           "uv": [
@@ -68,7 +66,7 @@
             4
           ],
           "rotation": 90,
-          "texture": "#log"
+          "texture": "#wood_bark"
         },
         "down": {
           "uv": [
@@ -78,8 +76,7 @@
             4
           ],
           "rotation": 90,
-          "texture": "#log",
-          "cullface": "down"
+          "texture": "#wood_bark"
         }
       }
     },
@@ -111,17 +108,16 @@
             0,
             4
           ],
-          "texture": "#log"
+          "texture": "#wood_bark"
         },
         "east": {
           "uv": [
-            0,
-            4,
-            4,
-            8
+            6,
+            6,
+            10,
+            10
           ],
-          "texture": "#log",
-          "cullface": "east"
+          "texture": "#wood_end"
         },
         "south": {
           "uv": [
@@ -130,17 +126,16 @@
             16,
             4
           ],
-          "texture": "#log"
+          "texture": "#wood_bark"
         },
         "west": {
           "uv": [
-            0,
-            4,
-            4,
-            8
+            6,
+            6,
+            10,
+            10
           ],
-          "texture": "#log",
-          "cullface": "west"
+          "texture": "#wood_end"
         },
         "up": {
           "uv": [
@@ -150,7 +145,7 @@
             4
           ],
           "rotation": 180,
-          "texture": "#log"
+          "texture": "#wood_bark"
         },
         "down": {
           "uv": [
@@ -159,7 +154,7 @@
             16,
             4
           ],
-          "texture": "#log"
+          "texture": "#wood_bark"
         }
       }
     },
@@ -186,13 +181,12 @@
       "faces": {
         "north": {
           "uv": [
-            0,
-            4,
-            4,
-            8
+            6,
+            6,
+            10,
+            10
           ],
-          "texture": "#log",
-          "cullface": "north"
+          "texture": "#wood_end"
         },
         "east": {
           "uv": [
@@ -201,17 +195,16 @@
             16,
             4
           ],
-          "texture": "#log"
+          "texture": "#wood_bark"
         },
         "south": {
           "uv": [
-            0,
-            4,
-            4,
-            8
+            6,
+            6,
+            10,
+            10
           ],
-          "texture": "#log",
-          "cullface": "south"
+          "texture": "#wood_end"
         },
         "west": {
           "uv": [
@@ -220,7 +213,7 @@
             0,
             4
           ],
-          "texture": "#log"
+          "texture": "#wood_bark"
         },
         "up": {
           "uv": [
@@ -230,7 +223,7 @@
             4
           ],
           "rotation": 90,
-          "texture": "#log"
+          "texture": "#wood_bark"
         },
         "down": {
           "uv": [
@@ -240,8 +233,7 @@
             4
           ],
           "rotation": 90,
-          "texture": "#log",
-          "cullface": "down"
+          "texture": "#wood_bark"
         }
       }
     },
@@ -273,17 +265,16 @@
             16,
             4
           ],
-          "texture": "#log"
+          "texture": "#wood_bark"
         },
         "east": {
           "uv": [
-            0,
-            4,
-            4,
-            8
+            6,
+            6,
+            10,
+            10
           ],
-          "texture": "#log",
-          "cullface": "east"
+          "texture": "#wood_end"
         },
         "south": {
           "uv": [
@@ -292,17 +283,16 @@
             0,
             4
           ],
-          "texture": "#log"
+          "texture": "#wood_bark"
         },
         "west": {
           "uv": [
-            0,
-            4,
-            4,
-            8
+            6,
+            6,
+            10,
+            10
           ],
-          "texture": "#log",
-          "cullface": "west"
+          "texture": "#wood_end"
         },
         "up": {
           "uv": [
@@ -312,7 +302,7 @@
             4
           ],
           "rotation": 180,
-          "texture": "#log"
+          "texture": "#wood_bark"
         },
         "down": {
           "uv": [
@@ -321,7 +311,7 @@
             16,
             4
           ],
-          "texture": "#log"
+          "texture": "#wood_bark"
         }
       }
     }
@@ -354,7 +344,9 @@
   },
   "textures": {
     "particle": "minecraft:block/campfire_log",
-    "log": "minecraft:block/campfire_log"
+    "log": "minecraft:block/campfire_log",
+    "wood_bark": "minecraft:block/oak_log",
+    "wood_end": "minecraft:block/oak_log_top"
   },
   "render_type": "minecraft:cutout"
 }

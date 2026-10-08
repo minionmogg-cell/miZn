@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Personal use only; original Marcraft pack license applies"
+[[mods]]
+modId="marcraftaddon"
+version="0.1.0"
+displayName="Marcraft Addon"
+description="Separate Marcraft decoration addon for MizunoCraft."
+[[dependencies.marcraftaddon]]
+modId="mizunocraft"
+type="required"
+versionRange="[1.4.2,1.5)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.marcraftaddon]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.233,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.marcraftaddon]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"

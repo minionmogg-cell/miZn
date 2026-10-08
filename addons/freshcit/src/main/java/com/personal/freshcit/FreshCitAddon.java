@@ -31,7 +31,7 @@ public final class FreshCitAddon {
             .icon(() -> DISPLAY.get(0).get().getDefaultInstance())
             .displayItems((parameters, output) -> DISPLAY.forEach(item -> output.accept(item.get())))
             .build());
-        BLOCKS.register(bus); ITEMS.register(bus); TABS.register(bus);
+        BLOCKS.register(bus); ITEMS.register(bus); TABS.register(bus); CropFrameRegistration.register(bus);
         bus.addListener(this::setup);
     }
     private void setup(FMLCommonSetupEvent event) {
@@ -43,7 +43,8 @@ public final class FreshCitAddon {
                 .isSuffocating((state, level, pos) -> false)
                 .isViewBlocking((state, level, pos) -> false).lightLevel(state -> light);
             if (passable) properties.noCollission();
-            return new ModelShapeBlock(MODID + ":" + id, properties);
+            return id.equals("crop_frame_1") ? new CropFrameBlock(MODID + ":" + id, properties)
+                : new ModelShapeBlock(MODID + ":" + id, properties);
         });
         DISPLAY.add(ITEMS.register(id, () -> new BlockItem(block.get(), new Item.Properties())));
     }

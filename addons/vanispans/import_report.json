@@ -1,0 +1,133 @@
+{
+  "archive_sha256": "597881de40b3a6afe5930c47346cfd99da611f4097129c6e395b49b1f04cf0a0",
+  "transferred": [
+    {
+      "id": "baguette_basket",
+      "source": "assets/minecraft/optifine/cit/baskets/baguette_basket.json"
+    },
+    {
+      "id": "blueberry_basket",
+      "source": "assets/minecraft/optifine/cit/baskets/blueberry_basket.json"
+    },
+    {
+      "id": "empty_basket",
+      "source": "assets/minecraft/optifine/cit/baskets/empty_basket.json"
+    },
+    {
+      "id": "strawberry_basket",
+      "source": "assets/minecraft/optifine/cit/baskets/strawberry_basket.json"
+    },
+    {
+      "id": "black_forest",
+      "source": "assets/minecraft/optifine/cit/cakes/black_forest.json"
+    },
+    {
+      "id": "cakeroll",
+      "source": "assets/minecraft/optifine/cit/cakes/cakeroll.json"
+    },
+    {
+      "id": "cheesecake_jp",
+      "source": "assets/minecraft/optifine/cit/cakes/cheesecake_jp.json"
+    },
+    {
+      "id": "cheesecake_ny",
+      "source": "assets/minecraft/optifine/cit/cakes/cheesecake_ny.json"
+    },
+    {
+      "id": "choco_cake",
+      "source": "assets/minecraft/optifine/cit/cakes/choco_cake.json"
+    },
+    {
+      "id": "fruit_tart",
+      "source": "assets/minecraft/optifine/cit/cakes/fruit_tart.json"
+    },
+    {
+      "id": "red_velvet",
+      "source": "assets/minecraft/optifine/cit/cakes/red_velvet.json"
+    },
+    {
+      "id": "strawberry_pie",
+      "source": "assets/minecraft/optifine/cit/cakes/strawberry_pie.json"
+    },
+    {
+      "id": "strawberry_shortcake",
+      "source": "assets/minecraft/optifine/cit/cakes/strawberry_shortcake.json"
+    },
+    {
+      "id": "blueberry_jam",
+      "source": "assets/minecraft/optifine/cit/jars/blueberry_jam.json"
+    },
+    {
+      "id": "cookie_jar",
+      "source": "assets/minecraft/optifine/cit/jars/cookie_jar.json"
+    },
+    {
+      "id": "honey_jar",
+      "source": "assets/minecraft/optifine/cit/jars/honey_jar.json"
+    },
+    {
+      "id": "strawberry_jam",
+      "source": "assets/minecraft/optifine/cit/jars/strawberry_jam.json"
+    },
+    {
+      "id": "bread_loaf",
+      "source": "assets/minecraft/optifine/cit/standalone/bread_loaf.json"
+    },
+    {
+      "id": "cream_puff",
+      "source": "assets/minecraft/optifine/cit/standalone/cream_puff.json"
+    },
+    {
+      "id": "croissant",
+      "source": "assets/minecraft/optifine/cit/standalone/croissant.json"
+    },
+    {
+      "id": "fruit_danish",
+      "source": "assets/minecraft/optifine/cit/standalone/fruit_danish.json"
+    },
+    {
+      "id": "melon_pan",
+      "source": "assets/minecraft/optifine/cit/standalone/melon_pan.json"
+    },
+    {
+      "id": "bread_tray",
+      "source": "assets/minecraft/optifine/cit/trays/bread_tray.json"
+    },
+    {
+      "id": "creampuff_tray",
+      "source": "assets/minecraft/optifine/cit/trays/creampuff_tray.json"
+    },
+    {
+      "id": "croissant_tray",
+      "source": "assets/minecraft/optifine/cit/trays/croissant_tray.json"
+    },
+    {
+      "id": "danish_tray",
+      "source": "assets/minecraft/optifine/cit/trays/danish_tray.json"
+    },
+    {
+      "id": "melonpan_tray",
+      "source": "assets/minecraft/optifine/cit/trays/melonpan_tray.json"
+    },
+    {
+      "id": "muffin_tray",
+      "source": "assets/minecraft/optifine/cit/trays/muffin_tray.json"
+    },
+    {
+      "id": "sausage_tray",
+      "source": "assets/minecraft/optifine/cit/trays/sausage_tray.json"
+    },
+    {
+      "id": "wooden_tray",
+      "source": "assets/minecraft/optifine/cit/trays/wooden_tray.json"
+    }
+  ],
+  "untransferred": [],
+  "unsupported_pack_features": [
+    "OptiFine name-triggered item overrides replaced by distinct BlockItems",
+    "Random entity textures and vanilla item-frame override are not decoration blocks",
+    "OptiFine template/example definitions are not content"
+  ],
+  "source_models": 30,
+  "cit_definitions": 31
+}

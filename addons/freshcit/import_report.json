@@ -78,510 +78,6 @@
       "source": "assets/minecraft/optifine/cit/campfire/tripod_1a.json"
     },
     {
-      "id": "couch_black_1_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_black_1_left.json"
-    },
-    {
-      "id": "couch_black_1_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_black_1_middle.json"
-    },
-    {
-      "id": "couch_black_1_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_black_1_right.json"
-    },
-    {
-      "id": "couch_black_1a_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_black_1a_left.json"
-    },
-    {
-      "id": "couch_black_1a_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_black_1a_middle.json"
-    },
-    {
-      "id": "couch_black_1a_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_black_1a_right.json"
-    },
-    {
-      "id": "couch_black_1b_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_black_1b_left.json"
-    },
-    {
-      "id": "couch_black_1b_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_black_1b_middle.json"
-    },
-    {
-      "id": "couch_black_1b_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_black_1b_right.json"
-    },
-    {
-      "id": "couch_blue_1_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1_left.json"
-    },
-    {
-      "id": "couch_blue_1_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1_middle.json"
-    },
-    {
-      "id": "couch_blue_1_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1_right.json"
-    },
-    {
-      "id": "couch_blue_1a_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1a_left.json"
-    },
-    {
-      "id": "couch_blue_1a_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1a_middle.json"
-    },
-    {
-      "id": "couch_blue_1a_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1a_right.json"
-    },
-    {
-      "id": "couch_blue_1b_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1b_left.json"
-    },
-    {
-      "id": "couch_blue_1b_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1b_middle.json"
-    },
-    {
-      "id": "couch_blue_1b_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1b_right.json"
-    },
-    {
-      "id": "couch_brown_1_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1_left.json"
-    },
-    {
-      "id": "couch_brown_1_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1_middle.json"
-    },
-    {
-      "id": "couch_brown_1_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1_right.json"
-    },
-    {
-      "id": "couch_brown_1a_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1a_left.json"
-    },
-    {
-      "id": "couch_brown_1a_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1a_middle.json"
-    },
-    {
-      "id": "couch_brown_1a_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1a_right.json"
-    },
-    {
-      "id": "couch_brown_1b_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1b_left.json"
-    },
-    {
-      "id": "couch_brown_1b_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1b_middle.json"
-    },
-    {
-      "id": "couch_brown_1b_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1b_right.json"
-    },
-    {
-      "id": "couch_cyan_1_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_cyan_1_left.json"
-    },
-    {
-      "id": "couch_cyan_1_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_cyan_1_middle.json"
-    },
-    {
-      "id": "couch_cyan_1_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_cyan_1_right.json"
-    },
-    {
-      "id": "couch_cyan_1a_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_cyan_1a_left.json"
-    },
-    {
-      "id": "couch_cyan_1a_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_cyan_1a_middle.json"
-    },
-    {
-      "id": "couch_cyan_1a_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_cyan_1a_right.json"
-    },
-    {
-      "id": "couch_gray_1_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1_left.json"
-    },
-    {
-      "id": "couch_gray_1_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1_middle.json"
-    },
-    {
-      "id": "couch_gray_1_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1_right.json"
-    },
-    {
-      "id": "couch_gray_1a_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1a_left.json"
-    },
-    {
-      "id": "couch_gray_1a_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1a_middle.json"
-    },
-    {
-      "id": "couch_gray_1a_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1a_right.json"
-    },
-    {
-      "id": "couch_gray_1b_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1b_left.json"
-    },
-    {
-      "id": "couch_gray_1b_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1b_middle.json"
-    },
-    {
-      "id": "couch_gray_1b_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1b_right.json"
-    },
-    {
-      "id": "couch_green_1_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_green_1_left.json"
-    },
-    {
-      "id": "couch_green_1_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_green_1_middle.json"
-    },
-    {
-      "id": "couch_green_1_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_green_1_right.json"
-    },
-    {
-      "id": "couch_green_1a_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_green_1a_left.json"
-    },
-    {
-      "id": "couch_green_1a_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_green_1a_middle.json"
-    },
-    {
-      "id": "couch_green_1a_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_green_1a_right.json"
-    },
-    {
-      "id": "couch_light_blue_1_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_light_blue_1_left.json"
-    },
-    {
-      "id": "couch_light_blue_1_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_light_blue_1_middle.json"
-    },
-    {
-      "id": "couch_light_blue_1_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_light_blue_1_right.json"
-    },
-    {
-      "id": "couch_light_blue_1a_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_light_blue_1a_left.json"
-    },
-    {
-      "id": "couch_light_blue_1a_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_light_blue_1a_middle.json"
-    },
-    {
-      "id": "couch_light_blue_1a_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_light_blue_1a_right.json"
-    },
-    {
-      "id": "couch_light_gray_1_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_light_gray_1_left.json"
-    },
-    {
-      "id": "couch_light_gray_1_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_light_gray_1_middle.json"
-    },
-    {
-      "id": "couch_light_gray_1_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_light_gray_1_right.json"
-    },
-    {
-      "id": "couch_light_gray_1a_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_light_gray_1a_left.json"
-    },
-    {
-      "id": "couch_light_gray_1a_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_light_gray_1a_middle.json"
-    },
-    {
-      "id": "couch_light_gray_1a_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_light_gray_1a_right.json"
-    },
-    {
-      "id": "couch_lime_1_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1_left.json"
-    },
-    {
-      "id": "couch_lime_1_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1_middle.json"
-    },
-    {
-      "id": "couch_lime_1_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1_right.json"
-    },
-    {
-      "id": "couch_lime_1a_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1a_left.json"
-    },
-    {
-      "id": "couch_lime_1a_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1a_middle.json"
-    },
-    {
-      "id": "couch_lime_1a_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1a_right.json"
-    },
-    {
-      "id": "couch_lime_1b_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1b_left.json"
-    },
-    {
-      "id": "couch_lime_1b_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1b_middle.json"
-    },
-    {
-      "id": "couch_lime_1b_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1b_right.json"
-    },
-    {
-      "id": "couch_magenta_1_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1_left.json"
-    },
-    {
-      "id": "couch_magenta_1_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1_middle.json"
-    },
-    {
-      "id": "couch_magenta_1_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1_right.json"
-    },
-    {
-      "id": "couch_magenta_1a_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1a_left.json"
-    },
-    {
-      "id": "couch_magenta_1a_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1a_middle.json"
-    },
-    {
-      "id": "couch_magenta_1a_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1a_right.json"
-    },
-    {
-      "id": "couch_magenta_1b_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1b_left.json"
-    },
-    {
-      "id": "couch_magenta_1b_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1b_middle.json"
-    },
-    {
-      "id": "couch_magenta_1b_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1b_right.json"
-    },
-    {
-      "id": "couch_orange_1_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_orange_1_left.json"
-    },
-    {
-      "id": "couch_orange_1_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_orange_1_middle.json"
-    },
-    {
-      "id": "couch_orange_1_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_orange_1_right.json"
-    },
-    {
-      "id": "couch_orange_1a_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_orange_1a_left.json"
-    },
-    {
-      "id": "couch_orange_1a_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_orange_1a_middle.json"
-    },
-    {
-      "id": "couch_orange_1a_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_orange_1a_right.json"
-    },
-    {
-      "id": "couch_pink_1_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1_left.json"
-    },
-    {
-      "id": "couch_pink_1_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1_middle.json"
-    },
-    {
-      "id": "couch_pink_1_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1_right.json"
-    },
-    {
-      "id": "couch_pink_1a_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1a_left.json"
-    },
-    {
-      "id": "couch_pink_1a_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1a_middle.json"
-    },
-    {
-      "id": "couch_pink_1a_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1a_right.json"
-    },
-    {
-      "id": "couch_pink_1b_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1b_left.json"
-    },
-    {
-      "id": "couch_pink_1b_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1b_middle.json"
-    },
-    {
-      "id": "couch_pink_1b_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1b_right.json"
-    },
-    {
-      "id": "couch_purple_1_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1_left.json"
-    },
-    {
-      "id": "couch_purple_1_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1_middle.json"
-    },
-    {
-      "id": "couch_purple_1_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1_right.json"
-    },
-    {
-      "id": "couch_purple_1a_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1a_left.json"
-    },
-    {
-      "id": "couch_purple_1a_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1a_middle.json"
-    },
-    {
-      "id": "couch_purple_1a_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1a_right.json"
-    },
-    {
-      "id": "couch_purple_1b_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1b_left.json"
-    },
-    {
-      "id": "couch_purple_1b_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1b_middle.json"
-    },
-    {
-      "id": "couch_purple_1b_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1b_right.json"
-    },
-    {
-      "id": "couch_red_1_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_red_1_left.json"
-    },
-    {
-      "id": "couch_red_1_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_red_1_middle.json"
-    },
-    {
-      "id": "couch_red_1_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_red_1_right.json"
-    },
-    {
-      "id": "couch_red_1a_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_red_1a_left.json"
-    },
-    {
-      "id": "couch_red_1a_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_red_1a_middle.json"
-    },
-    {
-      "id": "couch_red_1a_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_red_1a_right.json"
-    },
-    {
-      "id": "couch_white_1_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_white_1_left.json"
-    },
-    {
-      "id": "couch_white_1_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_white_1_middle.json"
-    },
-    {
-      "id": "couch_white_1_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_white_1_right.json"
-    },
-    {
-      "id": "couch_white_1a_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_white_1a_left.json"
-    },
-    {
-      "id": "couch_white_1a_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_white_1a_middle.json"
-    },
-    {
-      "id": "couch_white_1a_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_white_1a_right.json"
-    },
-    {
-      "id": "couch_white_1b_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_white_1b_left.json"
-    },
-    {
-      "id": "couch_white_1b_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_white_1b_middle.json"
-    },
-    {
-      "id": "couch_white_1b_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_white_1b_right.json"
-    },
-    {
-      "id": "couch_yellow_1_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1_left.json"
-    },
-    {
-      "id": "couch_yellow_1_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1_middle.json"
-    },
-    {
-      "id": "couch_yellow_1_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1_right.json"
-    },
-    {
-      "id": "couch_yellow_1a_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1a_left.json"
-    },
-    {
-      "id": "couch_yellow_1a_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1a_middle.json"
-    },
-    {
-      "id": "couch_yellow_1a_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1a_right.json"
-    },
-    {
-      "id": "couch_yellow_1b_left",
-      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1b_left.json"
-    },
-    {
-      "id": "couch_yellow_1b_middle",
-      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1b_middle.json"
-    },
-    {
-      "id": "couch_yellow_1b_right",
-      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1b_right.json"
-    },
-    {
       "id": "crop_frame_1",
       "source": "assets/minecraft/optifine/cit/crop_frame_1.json"
     },
@@ -1269,5 +765,511 @@
     "Random entity textures and vanilla item-frame override are not decoration blocks",
     "Dynamic clock override is not emulated"
   ],
-  "cit_definitions": 302
+  "cit_definitions": 302,
+  "retired": [
+    {
+      "id": "couch_black_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_black_1_left.json"
+    },
+    {
+      "id": "couch_black_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_black_1_middle.json"
+    },
+    {
+      "id": "couch_black_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_black_1_right.json"
+    },
+    {
+      "id": "couch_black_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_black_1a_left.json"
+    },
+    {
+      "id": "couch_black_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_black_1a_middle.json"
+    },
+    {
+      "id": "couch_black_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_black_1a_right.json"
+    },
+    {
+      "id": "couch_black_1b_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_black_1b_left.json"
+    },
+    {
+      "id": "couch_black_1b_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_black_1b_middle.json"
+    },
+    {
+      "id": "couch_black_1b_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_black_1b_right.json"
+    },
+    {
+      "id": "couch_blue_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1_left.json"
+    },
+    {
+      "id": "couch_blue_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1_middle.json"
+    },
+    {
+      "id": "couch_blue_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1_right.json"
+    },
+    {
+      "id": "couch_blue_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1a_left.json"
+    },
+    {
+      "id": "couch_blue_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1a_middle.json"
+    },
+    {
+      "id": "couch_blue_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1a_right.json"
+    },
+    {
+      "id": "couch_blue_1b_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1b_left.json"
+    },
+    {
+      "id": "couch_blue_1b_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1b_middle.json"
+    },
+    {
+      "id": "couch_blue_1b_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_blue_1b_right.json"
+    },
+    {
+      "id": "couch_brown_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1_left.json"
+    },
+    {
+      "id": "couch_brown_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1_middle.json"
+    },
+    {
+      "id": "couch_brown_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1_right.json"
+    },
+    {
+      "id": "couch_brown_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1a_left.json"
+    },
+    {
+      "id": "couch_brown_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1a_middle.json"
+    },
+    {
+      "id": "couch_brown_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1a_right.json"
+    },
+    {
+      "id": "couch_brown_1b_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1b_left.json"
+    },
+    {
+      "id": "couch_brown_1b_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1b_middle.json"
+    },
+    {
+      "id": "couch_brown_1b_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_brown_1b_right.json"
+    },
+    {
+      "id": "couch_cyan_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_cyan_1_left.json"
+    },
+    {
+      "id": "couch_cyan_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_cyan_1_middle.json"
+    },
+    {
+      "id": "couch_cyan_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_cyan_1_right.json"
+    },
+    {
+      "id": "couch_cyan_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_cyan_1a_left.json"
+    },
+    {
+      "id": "couch_cyan_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_cyan_1a_middle.json"
+    },
+    {
+      "id": "couch_cyan_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_cyan_1a_right.json"
+    },
+    {
+      "id": "couch_gray_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1_left.json"
+    },
+    {
+      "id": "couch_gray_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1_middle.json"
+    },
+    {
+      "id": "couch_gray_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1_right.json"
+    },
+    {
+      "id": "couch_gray_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1a_left.json"
+    },
+    {
+      "id": "couch_gray_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1a_middle.json"
+    },
+    {
+      "id": "couch_gray_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1a_right.json"
+    },
+    {
+      "id": "couch_gray_1b_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1b_left.json"
+    },
+    {
+      "id": "couch_gray_1b_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1b_middle.json"
+    },
+    {
+      "id": "couch_gray_1b_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_gray_1b_right.json"
+    },
+    {
+      "id": "couch_green_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_green_1_left.json"
+    },
+    {
+      "id": "couch_green_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_green_1_middle.json"
+    },
+    {
+      "id": "couch_green_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_green_1_right.json"
+    },
+    {
+      "id": "couch_green_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_green_1a_left.json"
+    },
+    {
+      "id": "couch_green_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_green_1a_middle.json"
+    },
+    {
+      "id": "couch_green_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_green_1a_right.json"
+    },
+    {
+      "id": "couch_light_blue_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_blue_1_left.json"
+    },
+    {
+      "id": "couch_light_blue_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_blue_1_middle.json"
+    },
+    {
+      "id": "couch_light_blue_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_blue_1_right.json"
+    },
+    {
+      "id": "couch_light_blue_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_blue_1a_left.json"
+    },
+    {
+      "id": "couch_light_blue_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_blue_1a_middle.json"
+    },
+    {
+      "id": "couch_light_blue_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_blue_1a_right.json"
+    },
+    {
+      "id": "couch_light_gray_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_gray_1_left.json"
+    },
+    {
+      "id": "couch_light_gray_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_gray_1_middle.json"
+    },
+    {
+      "id": "couch_light_gray_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_gray_1_right.json"
+    },
+    {
+      "id": "couch_light_gray_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_gray_1a_left.json"
+    },
+    {
+      "id": "couch_light_gray_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_gray_1a_middle.json"
+    },
+    {
+      "id": "couch_light_gray_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_light_gray_1a_right.json"
+    },
+    {
+      "id": "couch_lime_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1_left.json"
+    },
+    {
+      "id": "couch_lime_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1_middle.json"
+    },
+    {
+      "id": "couch_lime_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1_right.json"
+    },
+    {
+      "id": "couch_lime_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1a_left.json"
+    },
+    {
+      "id": "couch_lime_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1a_middle.json"
+    },
+    {
+      "id": "couch_lime_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1a_right.json"
+    },
+    {
+      "id": "couch_lime_1b_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1b_left.json"
+    },
+    {
+      "id": "couch_lime_1b_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1b_middle.json"
+    },
+    {
+      "id": "couch_lime_1b_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_lime_1b_right.json"
+    },
+    {
+      "id": "couch_magenta_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1_left.json"
+    },
+    {
+      "id": "couch_magenta_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1_middle.json"
+    },
+    {
+      "id": "couch_magenta_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1_right.json"
+    },
+    {
+      "id": "couch_magenta_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1a_left.json"
+    },
+    {
+      "id": "couch_magenta_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1a_middle.json"
+    },
+    {
+      "id": "couch_magenta_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1a_right.json"
+    },
+    {
+      "id": "couch_magenta_1b_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1b_left.json"
+    },
+    {
+      "id": "couch_magenta_1b_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1b_middle.json"
+    },
+    {
+      "id": "couch_magenta_1b_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_magenta_1b_right.json"
+    },
+    {
+      "id": "couch_orange_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_orange_1_left.json"
+    },
+    {
+      "id": "couch_orange_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_orange_1_middle.json"
+    },
+    {
+      "id": "couch_orange_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_orange_1_right.json"
+    },
+    {
+      "id": "couch_orange_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_orange_1a_left.json"
+    },
+    {
+      "id": "couch_orange_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_orange_1a_middle.json"
+    },
+    {
+      "id": "couch_orange_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_orange_1a_right.json"
+    },
+    {
+      "id": "couch_pink_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1_left.json"
+    },
+    {
+      "id": "couch_pink_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1_middle.json"
+    },
+    {
+      "id": "couch_pink_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1_right.json"
+    },
+    {
+      "id": "couch_pink_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1a_left.json"
+    },
+    {
+      "id": "couch_pink_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1a_middle.json"
+    },
+    {
+      "id": "couch_pink_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1a_right.json"
+    },
+    {
+      "id": "couch_pink_1b_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1b_left.json"
+    },
+    {
+      "id": "couch_pink_1b_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1b_middle.json"
+    },
+    {
+      "id": "couch_pink_1b_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_pink_1b_right.json"
+    },
+    {
+      "id": "couch_purple_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1_left.json"
+    },
+    {
+      "id": "couch_purple_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1_middle.json"
+    },
+    {
+      "id": "couch_purple_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1_right.json"
+    },
+    {
+      "id": "couch_purple_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1a_left.json"
+    },
+    {
+      "id": "couch_purple_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1a_middle.json"
+    },
+    {
+      "id": "couch_purple_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1a_right.json"
+    },
+    {
+      "id": "couch_purple_1b_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1b_left.json"
+    },
+    {
+      "id": "couch_purple_1b_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1b_middle.json"
+    },
+    {
+      "id": "couch_purple_1b_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_purple_1b_right.json"
+    },
+    {
+      "id": "couch_red_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_red_1_left.json"
+    },
+    {
+      "id": "couch_red_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_red_1_middle.json"
+    },
+    {
+      "id": "couch_red_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_red_1_right.json"
+    },
+    {
+      "id": "couch_red_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_red_1a_left.json"
+    },
+    {
+      "id": "couch_red_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_red_1a_middle.json"
+    },
+    {
+      "id": "couch_red_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_red_1a_right.json"
+    },
+    {
+      "id": "couch_white_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_white_1_left.json"
+    },
+    {
+      "id": "couch_white_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_white_1_middle.json"
+    },
+    {
+      "id": "couch_white_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_white_1_right.json"
+    },
+    {
+      "id": "couch_white_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_white_1a_left.json"
+    },
+    {
+      "id": "couch_white_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_white_1a_middle.json"
+    },
+    {
+      "id": "couch_white_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_white_1a_right.json"
+    },
+    {
+      "id": "couch_white_1b_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_white_1b_left.json"
+    },
+    {
+      "id": "couch_white_1b_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_white_1b_middle.json"
+    },
+    {
+      "id": "couch_white_1b_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_white_1b_right.json"
+    },
+    {
+      "id": "couch_yellow_1_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1_left.json"
+    },
+    {
+      "id": "couch_yellow_1_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1_middle.json"
+    },
+    {
+      "id": "couch_yellow_1_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1_right.json"
+    },
+    {
+      "id": "couch_yellow_1a_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1a_left.json"
+    },
+    {
+      "id": "couch_yellow_1a_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1a_middle.json"
+    },
+    {
+      "id": "couch_yellow_1a_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1a_right.json"
+    },
+    {
+      "id": "couch_yellow_1b_left",
+      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1b_left.json"
+    },
+    {
+      "id": "couch_yellow_1b_middle",
+      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1b_middle.json"
+    },
+    {
+      "id": "couch_yellow_1b_right",
+      "source": "assets/minecraft/optifine/cit/couches/couch_yellow_1b_right.json"
+    }
+  ]
 }

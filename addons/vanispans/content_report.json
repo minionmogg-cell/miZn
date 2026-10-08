@@ -1,0 +1,10 @@
+{
+  "blocks": 30,
+  "items": 30,
+  "states": 240,
+  "categories": {
+    "food": 28,
+    "furniture": 2
+  },
+  "shape_policy": "At most 12 spatial envelopes per model; 8 existing yaw states; plants have no collision"
+}

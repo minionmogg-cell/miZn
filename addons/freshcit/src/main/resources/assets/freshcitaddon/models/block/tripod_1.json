@@ -421,7 +421,7 @@
             10.5,
             10
           ],
-          "texture": "#0"
+          "texture": "#pot"
         },
         "south": {
           "uv": [
@@ -430,7 +430,7 @@
             5.5,
             10
           ],
-          "texture": "#0"
+          "texture": "#pot"
         }
       }
     },
@@ -462,7 +462,7 @@
             5.5,
             13.5
           ],
-          "texture": "#0"
+          "texture": "#pot"
         },
         "down": {
           "uv": [
@@ -471,7 +471,7 @@
             5.5,
             10
           ],
-          "texture": "#0"
+          "texture": "#pot"
         }
       }
     },
@@ -503,7 +503,7 @@
             3,
             13.5
           ],
-          "texture": "#0"
+          "texture": "#pot"
         },
         "down": {
           "uv": [
@@ -512,7 +512,7 @@
             3,
             10
           ],
-          "texture": "#0"
+          "texture": "#pot"
         }
       }
     },
@@ -544,7 +544,7 @@
             9,
             16
           ],
-          "texture": "#0"
+          "texture": "#pot"
         },
         "east": {
           "uv": [
@@ -553,7 +553,7 @@
             5.5,
             16
           ],
-          "texture": "#0"
+          "texture": "#pot"
         },
         "south": {
           "uv": [
@@ -562,7 +562,7 @@
             16,
             16
           ],
-          "texture": "#0"
+          "texture": "#pot"
         },
         "west": {
           "uv": [
@@ -571,7 +571,7 @@
             12.5,
             16
           ],
-          "texture": "#0"
+          "texture": "#pot"
         },
         "up": {
           "uv": [
@@ -580,7 +580,7 @@
             9,
             13.5
           ],
-          "texture": "#0"
+          "texture": "#pot"
         },
         "down": {
           "uv": [
@@ -589,7 +589,7 @@
             12.5,
             13.5
           ],
-          "texture": "#0"
+          "texture": "#pot"
         }
       }
     }
@@ -615,7 +615,8 @@
   },
   "textures": {
     "0": "freshcitaddon:block/optifine_cit_campfire_tripod_1",
-    "particle": "freshcitaddon:block/optifine_cit_campfire_tripod_1"
+    "particle": "freshcitaddon:block/optifine_cit_campfire_tripod_1",
+    "pot": "freshcitaddon:block/optifine_cit_campfire_tripod_1a"
   },
   "render_type": "minecraft:cutout"
 }

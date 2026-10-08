@@ -5,3 +5,4 @@ libs/
 source-packs/
 *.zip
 __pycache__/
+integration-libs/

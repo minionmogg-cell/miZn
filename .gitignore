@@ -11,3 +11,6 @@ __pycache__/
 
 # Private source archives for addon conversion; never commit pack inputs.
 source-packs/
+
+# Private CIT archives uploaded beside the projects.
+/*.zip

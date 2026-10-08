@@ -1,0 +1,7 @@
+.gradle/
+build/
+run/
+libs/
+source-packs/
+*.zip
+__pycache__/

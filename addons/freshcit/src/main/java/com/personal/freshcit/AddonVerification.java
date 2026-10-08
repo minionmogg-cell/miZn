@@ -29,7 +29,8 @@ public final class AddonVerification {
             }
             blocks++;
         }
-        if (blocks != 302 || states != 2416) throw new IllegalStateException("Addon registry incomplete");
+        if (blocks != 176 || states != 1408) throw new IllegalStateException("Addon registry incomplete");
+        CropFrameVerification.verify(level);
         org.slf4j.LoggerFactory.getLogger(FreshCitAddon.MODID).info("FRESHCIT_VERIFIED: {} blocks, {} states; catalog, recipes and runtime shapes pass", blocks, states);
     }
 }

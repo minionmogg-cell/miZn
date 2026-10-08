@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "marcraftaddon:black_blanket",
+    "marcraftaddon:blue_blanket",
+    "marcraftaddon:brown_blanket",
+    "marcraftaddon:curtain1",
+    "marcraftaddon:curtain2",
+    "marcraftaddon:cyan_blanket",
+    "marcraftaddon:gray_blanket",
+    "marcraftaddon:green_blanket",
+    "marcraftaddon:light_blue_blanket",
+    "marcraftaddon:light_gray_blanket",
+    "marcraftaddon:lime_blanket",
+    "marcraftaddon:magenta_blanket",
+    "marcraftaddon:orange_blanket",
+    "marcraftaddon:pink_blanket",
+    "marcraftaddon:purple_blanket",
+    "marcraftaddon:red_blanket",
+    "marcraftaddon:white_blanket",
+    "marcraftaddon:yellow_blanket"
+  ]
+}

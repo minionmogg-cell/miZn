@@ -1,0 +1,202 @@
+{
+  "credit": "Made with Blockbench",
+  "texture_size": [
+    32,
+    32
+  ],
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        2
+      ],
+      "to": [
+        14,
+        7,
+        14
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          2,
+          0,
+          2
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.016,
+            0.016,
+            11.984,
+            3.484
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            6.016,
+            3.516,
+            11.984,
+            6.984
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            6.016,
+            7.016,
+            11.984,
+            10.484
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            6.016,
+            10.516,
+            11.984,
+            13.984
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            5.984,
+            5.984,
+            0.016,
+            0.016
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            5.984,
+            6.016,
+            0.016,
+            11.984
+          ],
+          "texture": "#1"
+        }
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        90,
+        55
+      ],
+      "translation": [
+        0,
+        4,
+        2.5
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        -90,
+        -55
+      ],
+      "translation": [
+        0,
+        4,
+        2.5
+      ],
+      "scale": [
+        0.85,
+        0.85,
+        0.85
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        90,
+        25
+      ],
+      "translation": [
+        0,
+        1.6,
+        0.8
+      ],
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        -90,
+        -25
+      ],
+      "translation": [
+        0,
+        1.6,
+        0.8
+      ],
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        4.25,
+        0
+      ]
+    },
+    "gui": {
+      "rotation": [
+        -151.5,
+        50.75,
+        -180
+      ],
+      "translation": [
+        0,
+        2.75,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        -90,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        -14
+      ],
+      "scale": [
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "textures": {
+    "1": "vanispansaddon:block/block_cheesecake_jp",
+    "particle": "vanispansaddon:block/block_cheesecake_jp"
+  },
+  "render_type": "minecraft:cutout"
+}

@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "yaw=0": {
+      "model": "vanispansaddon:block/strawberry_pie"
+    },
+    "yaw=1": {
+      "model": "vanispansaddon:block/strawberry_pie_y45"
+    },
+    "yaw=2": {
+      "model": "vanispansaddon:block/strawberry_pie",
+      "y": 90
+    },
+    "yaw=3": {
+      "model": "vanispansaddon:block/strawberry_pie_y45",
+      "y": 90
+    },
+    "yaw=4": {
+      "model": "vanispansaddon:block/strawberry_pie",
+      "y": 180
+    },
+    "yaw=5": {
+      "model": "vanispansaddon:block/strawberry_pie_y45",
+      "y": 180
+    },
+    "yaw=6": {
+      "model": "vanispansaddon:block/strawberry_pie",
+      "y": 270
+    },
+    "yaw=7": {
+      "model": "vanispansaddon:block/strawberry_pie_y45",
+      "y": 270
+    }
+  }
+}

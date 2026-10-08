@@ -48,6 +48,8 @@ def main():
   raise ValueError('Missing texture: '+ref+' in '+modelpath)
  for path in sorted(n for n in names if '/optifine/cit/' in n and n.endswith('.json')):
   bid=sid(Path(path).stem)
+  if bid in json.loads((ROOT/'retired_ids.json').read_text()):
+   report.setdefault('retired',[]).append({'id':bid,'source':path});continue
   try:
    m,sources=resolve(path)
    if not m.get('elements'):raise ValueError('No cuboid elements')
