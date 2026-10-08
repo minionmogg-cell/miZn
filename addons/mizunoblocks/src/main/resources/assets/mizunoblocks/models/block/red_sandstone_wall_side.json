@@ -1,0 +1,7 @@
+{
+  "parent": "mizunoblocks:block/template_wall_side_sand",
+  "textures": {
+    "0": "mizunoblocks:block/red_sandstone_wall",
+    "1": "mizunoblocks:block/red_sandstone_top"
+  }
+}

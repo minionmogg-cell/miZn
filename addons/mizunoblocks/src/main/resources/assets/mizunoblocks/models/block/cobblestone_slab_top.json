@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "mizunoblocks:block/cobblestone_slab",
+    "top": "mizunoblocks:block/cobblestone_slab",
+    "side": "mizunoblocks:block/cobblestone_slab"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/outer_stairs",
+  "textures": {
+    "bottom": "mizunoblocks:block/red_sandstone_bottom",
+    "top": "mizunoblocks:block/red_sandstone_top",
+    "side": "mizunoblocks:block/red_sandstone_stair_1"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "mizunoblocks:block/fence_post",
+  "textures": {
+    "texture": "mizunoblocks:block/fence/fence_dark_oak"
+  }
+}

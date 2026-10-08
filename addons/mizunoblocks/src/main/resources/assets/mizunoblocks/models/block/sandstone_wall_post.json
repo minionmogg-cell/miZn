@@ -1,0 +1,7 @@
+{
+  "parent": "mizunoblocks:block/template_wall_post_sand",
+  "textures": {
+    "0": "mizunoblocks:block/sandstone_stair",
+    "1": "mizunoblocks:block/sandstone_top"
+  }
+}

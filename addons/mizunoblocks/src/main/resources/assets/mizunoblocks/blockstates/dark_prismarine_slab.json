@@ -1,7 +1,13 @@
 {
-    "variants": {
-        "type=bottom": { "model": "block/dark_prismarine_slab" },
-        "type=top": { "model": "block/dark_prismarine_slab_top" },
-        "type=double": { "model": "block/dark_prismarine_double_slab" }
+  "variants": {
+    "type=bottom": {
+      "model": "mizunoblocks:block/dark_prismarine_slab"
+    },
+    "type=top": {
+      "model": "mizunoblocks:block/dark_prismarine_slab_top"
+    },
+    "type=double": {
+      "model": "mizunoblocks:block/dark_prismarine_double_slab"
     }
+  }
 }

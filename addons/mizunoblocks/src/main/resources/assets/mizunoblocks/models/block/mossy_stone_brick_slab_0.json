@@ -1,0 +1,8 @@
+{
+  "parent": "block/slab",
+  "textures": {
+    "bottom": "mizunoblocks:block/mossy_stone_bricks_0",
+    "top": "mizunoblocks:block/mossy_stone_bricks_0",
+    "side": "mizunoblocks:block/mossy_stone_bricks_0"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "parent": "block/stairs_0",
+  "parent": "mizunoblocks:block/stairs_0",
   "textures": {
     "bottom": "mizunoblocks:block/jungle_planks",
     "top": "mizunoblocks:block/jungle_planks",

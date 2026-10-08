@@ -10,9 +10,21 @@
         "north": "true"
       },
       "apply": [
-        { "model": "mizunoblocks:block/crimson_fence_side", "uvlock": false, "weight": 1 },
-		{ "model": "mizunoblocks:block/crimson_fence_side_0", "uvlock": false, "weight": 1 },
-		{ "model": "mizunoblocks:block/crimson_fence_side_1", "uvlock": false, "weight": 1 }
+        {
+          "model": "mizunoblocks:block/crimson_fence_side",
+          "uvlock": false,
+          "weight": 1
+        },
+        {
+          "model": "mizunoblocks:block/crimson_fence_side_0",
+          "uvlock": false,
+          "weight": 1
+        },
+        {
+          "model": "mizunoblocks:block/crimson_fence_side_1",
+          "uvlock": false,
+          "weight": 1
+        }
       ]
     },
     {
@@ -20,9 +32,24 @@
         "east": "true"
       },
       "apply": [
-        { "model": "mizunoblocks:block/crimson_fence_side", "y": 90, "uvlock": false, "weight": 1 },
-		{ "model": "mizunoblocks:block/crimson_fence_side_0", "y": 90, "uvlock": false, "weight": 1 },
-		{ "model": "mizunoblocks:block/crimson_fence_side_1", "y": 90, "uvlock": false, "weight": 1 }
+        {
+          "model": "mizunoblocks:block/crimson_fence_side",
+          "y": 90,
+          "uvlock": false,
+          "weight": 1
+        },
+        {
+          "model": "mizunoblocks:block/crimson_fence_side_0",
+          "y": 90,
+          "uvlock": false,
+          "weight": 1
+        },
+        {
+          "model": "mizunoblocks:block/crimson_fence_side_1",
+          "y": 90,
+          "uvlock": false,
+          "weight": 1
+        }
       ]
     },
     {
@@ -30,9 +57,24 @@
         "south": "true"
       },
       "apply": [
-        { "model": "mizunoblocks:block/crimson_fence_side", "y": 180, "uvlock": false, "weight": 1 },
-		{ "model": "mizunoblocks:block/crimson_fence_side_0", "y": 180, "uvlock": false, "weight": 1 },
-		{ "model": "mizunoblocks:block/crimson_fence_side_1", "y": 180, "uvlock": false, "weight": 1 }
+        {
+          "model": "mizunoblocks:block/crimson_fence_side",
+          "y": 180,
+          "uvlock": false,
+          "weight": 1
+        },
+        {
+          "model": "mizunoblocks:block/crimson_fence_side_0",
+          "y": 180,
+          "uvlock": false,
+          "weight": 1
+        },
+        {
+          "model": "mizunoblocks:block/crimson_fence_side_1",
+          "y": 180,
+          "uvlock": false,
+          "weight": 1
+        }
       ]
     },
     {
@@ -40,9 +82,24 @@
         "west": "true"
       },
       "apply": [
-        { "model": "mizunoblocks:block/crimson_fence_side", "y": 270, "uvlock": false, "weight": 1 },
-		{ "model": "mizunoblocks:block/crimson_fence_side_0", "y": 270, "uvlock": false, "weight": 1 },
-		{ "model": "mizunoblocks:block/crimson_fence_side_1", "y": 270, "uvlock": false, "weight": 1 }
+        {
+          "model": "mizunoblocks:block/crimson_fence_side",
+          "y": 270,
+          "uvlock": false,
+          "weight": 1
+        },
+        {
+          "model": "mizunoblocks:block/crimson_fence_side_0",
+          "y": 270,
+          "uvlock": false,
+          "weight": 1
+        },
+        {
+          "model": "mizunoblocks:block/crimson_fence_side_1",
+          "y": 270,
+          "uvlock": false,
+          "weight": 1
+        }
       ]
     }
   ]

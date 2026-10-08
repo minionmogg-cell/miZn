@@ -1,9 +1,15 @@
 {
-    "variants": {
-        "": [
-            { "model": "block/cracked_stone_bricks" },
-            { "model": "block/cracked_stone_bricks_0" },
-            { "model": "block/cracked_stone_bricks_1" }
-        ]
-    }
+  "variants": {
+    "": [
+      {
+        "model": "block/cracked_stone_bricks"
+      },
+      {
+        "model": "mizunoblocks:block/cracked_stone_bricks_0"
+      },
+      {
+        "model": "mizunoblocks:block/cracked_stone_bricks_1"
+      }
+    ]
+  }
 }

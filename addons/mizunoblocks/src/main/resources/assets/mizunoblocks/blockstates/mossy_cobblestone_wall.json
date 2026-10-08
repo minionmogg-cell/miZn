@@ -1,6 +1,9 @@
 {
   "multipart": [
     {
+      "when": {
+        "up": "true"
+      },
       "apply": {
         "model": "mizunoblocks:block/mossy_cobblestone_wall_post"
       }
@@ -10,16 +13,19 @@
         "north": "low"
       },
       "apply": {
-        "model": "mizunoblocks:block/mossy_cobblestone_wall_side"
+        "model": "mizunoblocks:block/mossy_cobblestone_wall_side",
+        "y": 0,
+        "uvlock": true
       }
     },
     {
       "when": {
-        "south": "low"
+        "north": "tall"
       },
       "apply": {
-        "model": "mizunoblocks:block/mossy_cobblestone_wall_side",
-        "y": 180
+        "model": "mizunoblocks:block/mossy_cobblestone_wall_side_tall",
+        "y": 0,
+        "uvlock": true
       }
     },
     {
@@ -28,7 +34,38 @@
       },
       "apply": {
         "model": "mizunoblocks:block/mossy_cobblestone_wall_side",
-        "y": 90
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "east": "tall"
+      },
+      "apply": {
+        "model": "mizunoblocks:block/mossy_cobblestone_wall_side_tall",
+        "y": 90,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "low"
+      },
+      "apply": {
+        "model": "mizunoblocks:block/mossy_cobblestone_wall_side",
+        "y": 180,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "south": "tall"
+      },
+      "apply": {
+        "model": "mizunoblocks:block/mossy_cobblestone_wall_side_tall",
+        "y": 180,
+        "uvlock": true
       }
     },
     {
@@ -37,7 +74,18 @@
       },
       "apply": {
         "model": "mizunoblocks:block/mossy_cobblestone_wall_side",
-        "y": 270
+        "y": 270,
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "west": "tall"
+      },
+      "apply": {
+        "model": "mizunoblocks:block/mossy_cobblestone_wall_side_tall",
+        "y": 270,
+        "uvlock": true
       }
     }
   ]

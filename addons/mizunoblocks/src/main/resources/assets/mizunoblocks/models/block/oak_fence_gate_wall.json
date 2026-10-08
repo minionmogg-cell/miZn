@@ -1,0 +1,6 @@
+{
+  "parent": "mizunoblocks:block/template_fence_gate_wall",
+  "textures": {
+    "texture": "mizunoblocks:block/fence/fence_gate_oak"
+  }
+}

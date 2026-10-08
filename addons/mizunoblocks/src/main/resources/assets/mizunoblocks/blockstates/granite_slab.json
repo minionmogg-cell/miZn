@@ -1,7 +1,13 @@
 {
-    "variants": {
-        "type=bottom": { "model": "block/granite_slab" },
-        "type=top": { "model": "block/granite_slab_top" },
-        "type=double": { "model": "block/granite_double_slab" }
+  "variants": {
+    "type=bottom": {
+      "model": "block/granite_slab"
+    },
+    "type=top": {
+      "model": "block/granite_slab_top"
+    },
+    "type=double": {
+      "model": "mizunoblocks:block/granite_double_slab"
     }
+  }
 }

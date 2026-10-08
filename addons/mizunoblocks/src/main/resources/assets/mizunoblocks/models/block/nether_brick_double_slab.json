@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "mizunoblocks:block/double_slab/double_slab_nether_brick_top",
+    "side": "mizunoblocks:block/double_slab/double_slab_nether_brick_side"
+  }
+}

@@ -1,7 +1,13 @@
 {
-    "variants": {
-        "type=bottom": { "model": "block/purpur_slab" },
-        "type=top": { "model": "block/purpur_slab_top" },
-        "type=double": { "model": "block/purpur_block_double_slab" }
+  "variants": {
+    "type=bottom": {
+      "model": "block/purpur_slab"
+    },
+    "type=top": {
+      "model": "block/purpur_slab_top"
+    },
+    "type=double": {
+      "model": "mizunoblocks:block/purpur_block_double_slab"
     }
+  }
 }

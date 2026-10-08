@@ -1,0 +1,8 @@
+{
+  "parent": "block/slab_top",
+  "textures": {
+    "bottom": "mizunoblocks:block/sandstone",
+    "top": "mizunoblocks:block/cut_sandstone",
+    "side": "mizunoblocks:block/cut_sandstone"
+  }
+}

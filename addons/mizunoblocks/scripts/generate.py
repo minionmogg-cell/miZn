@@ -32,7 +32,7 @@ def find_condition(node, name):
 
 for block_id in ids:
     blockstate = ASSETS / "blockstates" / f"{block_id}.json"
-    loot_path = DATA / "loot_tables/blocks" / f"{block_id}.json"
+    loot_path = DATA / "loot_table/blocks" / f"{block_id}.json"
     if not blockstate.is_file():
         raise SystemExit(f"missing generated asset: {blockstate}")
     loot_path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,8 @@
+{
+  "parent": "mizunoblocks:block/outer_stairs_0",
+  "textures": {
+    "bottom": "mizunoblocks:block/acacia_planks",
+    "top": "mizunoblocks:block/acacia_planks",
+    "side": "mizunoblocks:block/acacia_planks"
+  }
+}

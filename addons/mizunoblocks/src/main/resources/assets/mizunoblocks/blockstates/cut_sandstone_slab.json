@@ -1,7 +1,13 @@
 {
-    "variants": {
-        "type=bottom": { "model": "block/cut_sandstone_slab" },
-        "type=top": { "model": "block/cut_sandstone_slab_top" },
-        "type=double": { "model": "block/cut_sandstone_double_slab" }
+  "variants": {
+    "type=bottom": {
+      "model": "mizunoblocks:block/cut_sandstone_slab"
+    },
+    "type=top": {
+      "model": "mizunoblocks:block/cut_sandstone_slab_top"
+    },
+    "type=double": {
+      "model": "mizunoblocks:block/cut_sandstone_double_slab"
     }
+  }
 }
