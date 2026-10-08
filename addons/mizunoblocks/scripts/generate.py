@@ -6,23 +6,11 @@ ROOT = Path(__file__).resolve().parents[1]
 JAVA = ROOT / "src/main/java/com/personal/mizunoblocks/MizunoBlocksAddon.java"
 ASSETS = ROOT / "src/main/resources/assets/mizunoblocks"
 DATA = ROOT / "src/main/resources/data/mizunoblocks"
+CORE_DATA = ROOT / "src/main/resources/data/mizunocraft"
 
 ids = re.findall(r'add\("([^"]+)"', JAVA.read_text(encoding="utf-8"))
 if len(ids) != 261 or len(set(ids)) != len(ids):
     raise SystemExit(f"unexpected block registry: {len(ids)}")
-
-optional_prefixes = ("pale_oak_", "stripped_pale_oak_", "resin_", "chiseled_resin_")
-def recipe_for(block_id):
-    recipe = {
-        "type": "minecraft:crafting_shapeless",
-        "ingredients": [{"item": f"minecraft:{block_id}"}],
-        "result": {"id": f"mizunoblocks:{block_id}", "count": 1},
-    }
-    if block_id.startswith(optional_prefixes):
-        recipe["neoforge:conditions"] = [
-            {"type": "neoforge:mod_loaded", "modid": "perfectparitypg"}
-        ]
-    return recipe
 
 def loot_for(block_id):
     item = {"type": "minecraft:item", "name": f"mizunoblocks:{block_id}"}
@@ -44,23 +32,20 @@ def find_condition(node, name):
 
 for block_id in ids:
     blockstate = ASSETS / "blockstates" / f"{block_id}.json"
-    recipe_path = DATA / "recipes" / f"{block_id}.json"
     loot_path = DATA / "loot_tables/blocks" / f"{block_id}.json"
     if not blockstate.is_file():
         raise SystemExit(f"missing generated asset: {blockstate}")
-    recipe_path.parent.mkdir(parents=True, exist_ok=True)
     loot_path.parent.mkdir(parents=True, exist_ok=True)
-    recipe_path.write_text(json.dumps(recipe_for(block_id), indent=2) + "\n", encoding="utf-8")
     loot_path.write_text(json.dumps(loot_for(block_id), indent=2) + "\n", encoding="utf-8")
-    recipe = json.loads(recipe_path.read_text(encoding="utf-8"))
-    if block_id.startswith(optional_prefixes) and recipe.get("neoforge:conditions") != [{"type": "neoforge:mod_loaded", "modid": "perfectparitypg"}]:
-        raise SystemExit(f"optional recipe lost mod_loaded condition: {block_id}")
     loot = json.loads(loot_path.read_text(encoding="utf-8"))
+    text = loot_path.read_text(encoding="utf-8")
     if block_id.endswith("_door") and not find_condition(loot, "minecraft:block_state_property"):
         raise SystemExit(f"door loot is not lower-half-only: {block_id}")
-    if block_id.endswith("_slab") and ('"type": "double"' not in loot_path.read_text() or '"count": 2' not in loot_path.read_text()):
+    if block_id.endswith("_slab") and ('"type": "double"' not in text or '"count": 2' not in text):
         raise SystemExit(f"slab loot is not double=2: {block_id}")
 
-report = {"blocks": len(ids), "states_expected": 12988, "optional_backport_modid": "perfectparitypg"}
-(ROOT / "mizuno_blocks_report.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
-print(f"validated {len(ids)} registrations, optional recipes and state-aware loot")
+tag_path = CORE_DATA / "tags/block/decor_outputs/stone.json"
+tag_path.parent.mkdir(parents=True, exist_ok=True)
+tag_path.write_text(json.dumps({"replace": False, "values": [f"mizunoblocks:{i}" for i in ids]}, indent=2) + "\n", encoding="utf-8")
+(ROOT / "mizuno_blocks_report.json").write_text(json.dumps({"blocks": len(ids), "states_expected": 12988, "workbench_category": "stone"}, indent=2) + "\n", encoding="utf-8")
+print(f"validated {len(ids)} registrations, workbench output tag and state-aware loot")

@@ -18,4 +18,4 @@ Registered content: 261 blocks, 12,988 vanilla block states.
 | Glass | 17 | 17 |
 | Glass panes | 17 | 544 |
 
-Pale Oak and resin recipes are wrapped in `neoforge:mod_loaded` for `perfectparitypg`; their blocks remain registered and creative-only when the optional backport is absent. Functional blocks, biome-tinted blocks, ores, Nether and End families outside the selected building variants are skipped.
+All outputs are registered in the core `stone` decor-workbench output tag and have no ordinary crafting recipes. Pale Oak and resin remain registered and creative-only when `perfectparitypg` is absent; the decor workbench can produce them when that backport is loaded. Functional blocks, biome-tinted blocks, ores, Nether and End families outside the selected building variants are skipped.
