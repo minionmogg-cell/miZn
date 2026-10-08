@@ -21,8 +21,19 @@ for index, entries in enumerate(buckets):
         lines.append(f'            case "{name}" -> new ModelShapeBlock.ShapeSpec(new double[][]{{{boxes}}}, {shape["x"]}, {shape["y"]}, {str(shape["passable"]).lower()});')
     lines += ['            default -> null;', '        };', '    }', '}']
     (source / f'ShapeBucket{index}.java').write_text('\n'.join(lines) + '\n')
-lines = ['package com.personal.mizunocraft;', 'final class ShapeCatalog {',
-         '    private ShapeCatalog() {}', '    static ModelShapeBlock.ShapeSpec find(String id) {',
+lines = ['package com.personal.mizunocraft;',
+         'import java.util.concurrent.ConcurrentHashMap;',
+         'import java.util.concurrent.ConcurrentMap;',
+         'final class ShapeCatalog {',
+         '    private static final ConcurrentMap<String, ModelShapeBlock.ShapeSpec> EXTERNAL = new ConcurrentHashMap<>();',
+         '    private ShapeCatalog() {}',
+         '    static void registerExternal(String id, ModelShapeBlock.ShapeSpec spec) {',
+         '        if (find(id) != null) throw new IllegalArgumentException("Shape ID already exists: " + id);',
+         '        if (EXTERNAL.putIfAbsent(id, spec) != null) throw new IllegalArgumentException("Shape ID already registered: " + id);',
+         '    }',
+         '    static ModelShapeBlock.ShapeSpec find(String id) {',
+         '        ModelShapeBlock.ShapeSpec external = EXTERNAL.get(id);',
+         '        if (external != null) return external;',
          '        return switch (id.hashCode() & 255) {']
 lines += [f'            case {i} -> ShapeBucket{i}.find(id);' for i in range(256)]
 lines += ['            default -> null;', '        };', '    }', '}']

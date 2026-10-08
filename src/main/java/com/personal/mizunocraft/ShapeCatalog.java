@@ -6,9 +6,7 @@ final class ShapeCatalog {
     private ShapeCatalog() {}
     static void registerExternal(String id, ModelShapeBlock.ShapeSpec spec) {
         if (find(id) != null) throw new IllegalArgumentException("Shape ID already exists: " + id);
-        if (EXTERNAL.putIfAbsent(id, spec) != null) {
-            throw new IllegalArgumentException("Shape ID already registered: " + id);
-        }
+        if (EXTERNAL.putIfAbsent(id, spec) != null) throw new IllegalArgumentException("Shape ID already registered: " + id);
     }
     static ModelShapeBlock.ShapeSpec find(String id) {
         ModelShapeBlock.ShapeSpec external = EXTERNAL.get(id);
