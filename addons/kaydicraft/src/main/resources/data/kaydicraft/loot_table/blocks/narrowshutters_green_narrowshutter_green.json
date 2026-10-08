@@ -1,0 +1,1 @@
+{"type":"minecraft:block","pools":[{"rolls":1,"entries":[{"type":"minecraft:item","name":"kaydicraft:narrowshutters_green_narrowshutter_green"}],"conditions":[{"condition":"minecraft:survives_explosion"}]}]}

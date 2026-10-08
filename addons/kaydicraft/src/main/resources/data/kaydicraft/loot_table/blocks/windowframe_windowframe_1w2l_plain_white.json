@@ -1,0 +1,1 @@
+{"type":"minecraft:block","pools":[{"rolls":1,"entries":[{"type":"minecraft:item","name":"kaydicraft:windowframe_windowframe_1w2l_plain_white"}],"conditions":[{"condition":"minecraft:survives_explosion"}]}]}

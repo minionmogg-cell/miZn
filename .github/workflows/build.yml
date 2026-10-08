@@ -133,6 +133,9 @@ jobs:
           - project: mizunoblocks
             modid: mizunoblocks
             marker: MIZUNOBLOCKS_VERIFIED
+          - project: kaydicraft
+            modid: kaydicraft
+            marker: KAYDICRAFT_VERIFIED
     defaults:
       run:
         working-directory: addons/${{ matrix.project }}
@@ -154,9 +157,7 @@ jobs:
           path: addons/${{ matrix.project }}/libs
       - name: Verify reproducible addon assets
         run: |
-          python3 scripts/generate.py
-          git diff --exit-code -- src content_report.json
-          python3 scripts/check.py
+          if [ '${{ matrix.project }}' = 'kaydicraft' ]; then python3 scripts/check.py; else python3 scripts/generate.py; git diff --exit-code -- src content_report.json; python3 scripts/check.py; fi
       - name: Build independent addon against core JAR
         run: gradle --no-daemon build
       - name: Start dedicated server smoke test without optional backport

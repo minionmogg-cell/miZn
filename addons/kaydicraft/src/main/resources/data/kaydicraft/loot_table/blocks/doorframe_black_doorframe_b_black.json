@@ -1,0 +1,1 @@
+{"type":"minecraft:block","pools":[{"rolls":1,"entries":[{"type":"minecraft:item","name":"kaydicraft:doorframe_black_doorframe_b_black"}],"conditions":[{"condition":"minecraft:survives_explosion"}]}]}

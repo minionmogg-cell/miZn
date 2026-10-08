@@ -1,0 +1,1 @@
+{"type":"minecraft:block","pools":[{"rolls":1,"entries":[{"type":"minecraft:item","name":"kaydicraft:stair_railings_doak_stairrailingtop_left_doak"}],"conditions":[{"condition":"minecraft:survives_explosion"}]}]}

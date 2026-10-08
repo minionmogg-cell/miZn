@@ -1,0 +1,1 @@
+{"type":"minecraft:block","pools":[{"rolls":1,"entries":[{"type":"minecraft:item","name":"kaydicraft:banister_railings_spruce_cornerrailing_left_spruce"}],"conditions":[{"condition":"minecraft:survives_explosion"}]}]}

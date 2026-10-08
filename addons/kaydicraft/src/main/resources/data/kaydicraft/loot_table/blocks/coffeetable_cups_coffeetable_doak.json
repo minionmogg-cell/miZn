@@ -1,0 +1,1 @@
+{"type":"minecraft:block","pools":[{"rolls":1,"entries":[{"type":"minecraft:item","name":"kaydicraft:coffeetable_cups_coffeetable_doak"}],"conditions":[{"condition":"minecraft:survives_explosion"}]}]}

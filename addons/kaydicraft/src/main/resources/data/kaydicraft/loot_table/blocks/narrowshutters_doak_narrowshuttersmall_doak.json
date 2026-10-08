@@ -1,0 +1,1 @@
+{"type":"minecraft:block","pools":[{"rolls":1,"entries":[{"type":"minecraft:item","name":"kaydicraft:narrowshutters_doak_narrowshuttersmall_doak"}],"conditions":[{"condition":"minecraft:survives_explosion"}]}]}
