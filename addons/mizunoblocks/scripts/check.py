@@ -13,5 +13,5 @@ for i in ids:
     loot=json.loads((root/'src/main/resources/data/mizunoblocks/loot_tables/blocks'/f'{i}.json').read_text())
     if i.endswith('_door'): assert 'half' in str(loot) and 'lower' in str(loot)
     if i.endswith('_slab'): assert 'double' in str(loot) and 'count' in str(loot)
-assert '"stone",16' in java
+assert 'category(id)' in java and 'perfectparitypg' in java
 print('Mizuno Blocks checks passed: 261 blocks, 12964 states, decor-workbench-only output')
