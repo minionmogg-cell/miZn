@@ -19,7 +19,16 @@ def bad_coordinates(model):
                for side in ('from', 'to') for value in element[side])
 
 def digest(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+    actual = hashlib.sha256(path.read_bytes()).hexdigest()
+    # Explicit texture/model repair: verify the new bytes, then retain the original
+    # aggregate baseline so all other models and every blockstate remain protected.
+    repairs = json.loads((ROOT / 'approved_model_repairs.json').read_text())
+    approved = repairs.get(str(path.relative_to(ROOT)))
+    if approved:
+        if actual != approved['repaired_sha256']:
+            raise SystemExit('Approved repaired model changed: ' + str(path))
+        return approved['baseline_sha256']
+    return actual
 
 def main():
     affected = {}

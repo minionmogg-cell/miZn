@@ -77,6 +77,11 @@ for block_id in block_ids:
             errors.append(f'Bad item model: {block_id}')
 
 models = list((assets / 'models').rglob('*.json'))
+for model_path in models:
+    for element in json.loads(model_path.read_text()).get('elements', []):
+        if not 1 <= len(element.get('faces', {})) <= 6:
+            errors.append(f'Invalid Minecraft element face count: {model_path.relative_to(root)}')
+
 texture_cache = {}
 def inherited_textures(path, visiting=None):
     if path in texture_cache:

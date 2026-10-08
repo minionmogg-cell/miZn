@@ -27,19 +27,34 @@ public final class DecorWorkbenchScreen extends AbstractContainerScreen<DecorWor
         search.setHint(Component.translatable("gui.mizunocraft.search"));
         search.setResponder(s -> { row=0; refresh(); }); addRenderableWidget(search);
         String[] cats=DecorWorkbenchConfig.CATEGORIES;
+        int tabX = leftPos + 8;
         for (int i=0;i<cats.length;i++) {
             final String cat=cats[i];
-            addRenderableWidget(new Button(leftPos+8+(i%5)*51,topPos+27+(i/5)*25,50,24,
+            if (i % 5 == 0) tabX = leftPos + 8;
+            int start = (i / 5) * 5;
+            int preferred = 0;
+            for (int j = start; j < Math.min(start + 5, cats.length); j++)
+                preferred += font.width(Component.translatable("category.mizunocraft." + cats[j])) + 10;
+            int tabWidth = i % 5 == 4 ? leftPos + 262 - tabX
+                : Math.round(250f * (font.width(Component.translatable("category.mizunocraft." + cat)) + 10) / preferred);
+            addRenderableWidget(new Button(tabX,topPos+27+(i/5)*25,tabWidth,24,
                     Component.translatable("category.mizunocraft."+cat), b -> {category=cat;row=0;refresh();}, supplier -> supplier.get()) {
                 @Override protected void renderWidget(GuiGraphics g, int mx, int my, float partial) {
                     boolean active = category.equals(cat);
                     g.fill(getX(),getY(),getX()+width,getY()+height,active?0xff996a3d:0xff65452f);
                     g.renderOutline(getX(),getY(),width,height,active?0xffffd477:0xffb88b5b);
-                    var lines=font.split(getMessage(),width-6);
-                    int y=getY()+(height-lines.size()*9)/2;
-                    for(var line:lines) { g.drawString(font,line,getX()+(width-font.width(line))/2,y,0xffffebc6,false); y+=9; }
+                    g.fill(getX()+2,getY()+2,getX()+width-2,getY()+3,active?0xffd4a45f:0xff89613d);
+                    int textWidth = font.width(getMessage());
+                    float scale = Math.min(1f, (width - 6f) / Math.max(1, textWidth));
+                    g.pose().pushPose();
+                    g.pose().translate(getX()+width/2f,getY()+(height-9*scale)/2f,0);
+                    g.pose().scale(scale,scale,1);
+                    g.drawString(font,getMessage(),-textWidth/2,0,active?0xffffdf95:0xffffebc6,true);
+                    g.pose().popPose();
+                    if (active) g.fill(getX()+5,getY()+height-4,getX()+width-5,getY()+height-3,0xffffd477);
                 }
             });
+            tabX += tabWidth + 1;
         }
         addRenderableWidget(Button.builder(Component.literal("▲"), b -> scroll(-1)).bounds(leftPos+238,topPos+80,24,26).build());
         addRenderableWidget(Button.builder(Component.literal("▼"), b -> scroll(1)).bounds(leftPos+238,topPos+111,24,26).build());

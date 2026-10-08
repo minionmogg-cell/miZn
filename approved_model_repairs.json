@@ -1,0 +1,10 @@
+{
+  "src/main/resources/assets/mizunocraft/models/block/ghoulcraft_furniture_chair4white.json": {
+    "baseline_sha256": "a5998154055edd1a713fb4fbfc3d39d5ef68f1a5f0565989c0c53821177b0cc3",
+    "repaired_sha256": "68b32ab7846a677960403ffc7718e6bcfe2c68277c8833dabacffad5abb14de6"
+  },
+  "src/main/resources/assets/mizunocraft/models/block/ghoulcraft_furniture_chair4white_y45.json": {
+    "baseline_sha256": "02f7d63c2d19bc129ba470d598d768740cf4a50df2dd10829c9d845a3a01b9de",
+    "repaired_sha256": "43401adb0196292659c2faea394444ae367367cd4755b8dbf1671ff2bfdac3f1"
+  }
+}

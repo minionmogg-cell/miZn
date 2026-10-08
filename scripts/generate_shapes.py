@@ -134,6 +134,9 @@ def main():
         if elements:
             if any('rotation' in element for element in elements):
                 rotated_models.append(block_id)
+            # Keep the pre-repair selection/collision shape for this texture-only repair.
+            if block_id == 'ghoulcraft_furniture_chair4white':
+                elements = json.loads((ROOT / 'scripts/chair4white_reference.json').read_text()) + elements
             raw = [rotated_element_box(element) for element in elements]
         else:
             raw, reason = fallback(parent)

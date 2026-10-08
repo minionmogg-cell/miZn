@@ -1,0 +1,9 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/minecart",
+      "sprite": "minecraft:entity/minecart"
+    }
+  ]
+}
