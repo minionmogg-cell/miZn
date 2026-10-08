@@ -1,1 +1,20 @@
-{"variants":{"facing=north":{"model":"kaydicraft:block/windowframekit_bigwindowframe_windowframe_topl_black","y":0},"facing=east":{"model":"kaydicraft:block/windowframekit_bigwindowframe_windowframe_topl_black","y":90},"facing=south":{"model":"kaydicraft:block/windowframekit_bigwindowframe_windowframe_topl_black","y":180},"facing=west":{"model":"kaydicraft:block/windowframekit_bigwindowframe_windowframe_topl_black","y":270}}}
+{
+  "variants": {
+    "facing=north": {
+      "model": "kaydicraft:block/windowframekit_bigwindowframe_windowframe_topl_black",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "kaydicraft:block/windowframekit_bigwindowframe_windowframe_topl_black",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "kaydicraft:block/windowframekit_bigwindowframe_windowframe_topl_black",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "kaydicraft:block/windowframekit_bigwindowframe_windowframe_topl_black",
+      "y": 270
+    }
+  }
+}
