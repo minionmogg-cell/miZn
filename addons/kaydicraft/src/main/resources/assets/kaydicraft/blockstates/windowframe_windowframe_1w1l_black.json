@@ -2,7 +2,7 @@
   "variants": {
     "facing=north": {
       "model": "kaydicraft:block/windowframe_windowframe_1w1l_black",
-      "y": 0
+      "y": 180
     },
     "facing=east": {
       "model": "kaydicraft:block/windowframe_windowframe_1w1l_black",
@@ -10,7 +10,7 @@
     },
     "facing=south": {
       "model": "kaydicraft:block/windowframe_windowframe_1w1l_black",
-      "y": 180
+      "y": 0
     },
     "facing=west": {
       "model": "kaydicraft:block/windowframe_windowframe_1w1l_black",

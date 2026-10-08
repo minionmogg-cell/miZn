@@ -1,0 +1,12 @@
+{
+  "optional_namespace": "mizunoblocks",
+  "fallback_namespace": "minecraft",
+  "policy": "When Mizuno Blocks is installed, material names are resolved from its block texture namespace; otherwise the Kaydicraft-local fallback texture is used.",
+  "materials": {
+    "acacia": "acacia_planks",
+    "birch": "birch_planks",
+    "doak": "dark_oak_planks",
+    "oak": "oak_planks",
+    "spruce": "spruce_planks"
+  }
+}

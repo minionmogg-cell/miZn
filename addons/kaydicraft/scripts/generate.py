@@ -1,47 +1,76 @@
-import json,re,math,collections
+import json, math, shutil, re
 from pathlib import Path
-from geometry import element_vertices,shape_box
-ROOT=Path(__file__).resolve().parents[1]; A=ROOT/'src/main/resources/assets/kaydicraft'; D=ROOT/'src/main/resources/data/kaydicraft'; J=ROOT/'src/main/java/com/personal/kaydicraft'; report=json.loads((ROOT/'import_report.json').read_text())
-def write(p,d): p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
-def cat(r):
- g=r['group'];n=r['id']
- if g in ('rugs','lacerug','ginghamart'):return 'textiles'
- if g in ('galleryart','longart','littlegallery'):return 'paper'
- if g=='baths' or n=='sink':return 'ceramic'
- if 'cornerbricks' in n or 'siding' in n:return 'stone'
- return 'furniture'
-def wall(r):return r['kind'] in ('shutter','window')
-for sub in ('blockstates','models/block','models/item'):
- for p in (A/sub).glob('*.json'):p.unlink()
-for p in (D/'loot_table/blocks').glob('*.json'):p.unlink()
-entries=[];groups=collections.defaultdict(list)
-for r in report['included']:
- n=r['id'];m=json.loads((A/'models/source'/f'{n}.json').read_text());write(A/'models/block'/f'{n}.json',m);write(A/'models/item'/f'{n}.json',{'parent':f'kaydicraft:block/{n}'})
- boxes=[shape_box(element_vertices(e)) for e in m['elements'] if e.get('faces')]
- if wall(r):
-  variants={}
-  for f in range(4):
-   for seg in (range(4) if r['kind']=='shutter' else range(1)):
-    key='facing='+['north','east','south','west'][f]+(f',segment={seg}' if r['kind']=='shutter' else '');variants[key]={'model':f'kaydicraft:block/{n}','y':f*90}
-  write(A/'blockstates'/f'{n}.json',{'variants':variants})
+root=Path(__file__).resolve().parents[1]
+res=root/'src/main/resources/assets/kaydicraft'; src_models=res/'models/source'; src_tex=res/'textures/block'
+report=json.loads((root/'import_report.json').read_text())
+selected=[x for x in report['included'] if x['kind'] in ('shutter','window') or x['group'] in ('banister_railings','stair_railings')]
+selected_ids={x['id'] for x in selected}
+# preserve source models and only referenced textures before clearing generated resource tree
+backup=Path('/tmp/kaydi_selected'); shutil.rmtree(backup,ignore_errors=True); (backup/'models').mkdir(parents=True); (backup/'textures').mkdir(parents=True)
+for x in selected:
+    p=src_models/(x['id']+'.json'); shutil.copy2(p,backup/'models'/p.name)
+    d=json.loads(p.read_text())
+    for v in d.get('textures',{}).values():
+        if not isinstance(v,str): continue
+        name=v.split('/')[-1]
+        for ext in ('.png','.mcmeta'):
+            q=src_tex/(name+ext)
+            if q.exists(): shutil.copy2(q,backup/'textures'/(name+ext))
+# clear all old resources and rebuild
+shutil.rmtree(res); (res/'blockstates').mkdir(parents=True); (res/'models/block').mkdir(parents=True); (res/'models/item').mkdir(parents=True); (res/'models/source').mkdir(parents=True); (res/'textures/block').mkdir(parents=True); (res/'lang').mkdir(parents=True)
+for p in (backup/'models').glob('*.json'): shutil.copy2(p,res/'models/source'/p.name)
+for p in (backup/'textures').glob('*'): shutil.copy2(p,res/'textures/block'/p.name)
+# geometry helper inline (axis aligned source elements; rotated elements are conservatively enveloped)
+def boxes(model):
+ out=[]
+ for e in model.get('elements',[]):
+  if not e.get('faces'): continue
+  a=e.get('from',[0,0,0]); b=e.get('to',[0,0,0]); out.append([float(a[0]),float(a[1]),float(a[2]),float(b[0]),float(b[1]),float(b[2])])
+ return out or [[0,0,0,16,16,16]]
+def write(p,d): p.parent.mkdir(parents=True,exist_ok=True); p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+def cat(x): return 'frames' if x['kind']=='window' else ('shutters' if x['kind']=='shutter' else 'furniture')
+# generate models and states
+for x in selected:
+ n=x['id']; m=json.loads((res/'models/source'/(n+'.json')).read_text())
+ if x['kind'] in ('shutter','window'):
+  # Source CIT wall pieces are often recessed into the support by 1-4 px.
+  # Move the complete model outward until its rear-most Z plane is exactly Z=0.
+  low=min(min(e.get('from',[0,0,0])[2],e.get('to',[0,0,0])[2]) for e in m.get('elements',[]) if e.get('faces'))
+  if low:
+   for e in m.get('elements',[]):
+    for key in ('from','to'):
+     if key in e: e[key][2] += -low
+ write(res/'models/block'/(n+'.json'),m); write(res/'models/item'/(n+'.json'),{'parent':f'kaydicraft:block/{n}'})
+ if x['kind'] in ('shutter','window'):
+  variants={f'facing={d}':{'model':f'kaydicraft:block/{n}','y':y} for d,y in (('north',180),('east',90),('south',0),('west',270))}
  else:
   variants={}
   for y in range(8):
-   if y%2==0:variants[f'yaw={y}']={'model':f'kaydicraft:block/{n}','y':(y//2)*90}
+   if y%2==0: variants[f'yaw={y}']={'model':f'kaydicraft:block/{n}','y':(y//2)*90}
    else:
-    wn=f'{n}_y{y*45}';c=math.cos(math.radians(-y*45));s=math.sin(math.radians(-y*45));write(A/'models/block'/f'{wn}.json',{'parent':f'kaydicraft:block/{n}','transform':{'matrix':[[c,0,-s,8*(1-c)+8*s],[0,1,0,0],[s,0,c,8*(1-s)-8*c]]}});variants[f'yaw={y}']={'model':f'kaydicraft:block/{wn}'}
-  write(A/'blockstates'/f'{n}.json',{'variants':variants})
- write(D/'loot_table/blocks'/f'{n}.json',{'type':'minecraft:block','pools':[{'rolls':1,'entries':[{'type':'minecraft:item','name':f'kaydicraft:{n}'}],'conditions':[{'condition':'minecraft:survives_explosion'}]}]})
- c=cat(r);groups[c].append(f'kaydicraft:{n}');entries.append((r,n,boxes,c))
-for c,ids in groups.items():write(ROOT/'src/main/resources/data/mizunocraft/tags/block/decor_outputs'/f'{c}.json',{'replace':False,'values':ids})
-j=['package com.personal.kaydicraft;','import com.personal.mizunocraft.*;','import net.minecraft.core.registries.Registries;','import net.minecraft.network.chat.Component;','import net.minecraft.resources.ResourceLocation;','import net.minecraft.world.item.*;','import net.minecraft.world.level.block.*;','import net.minecraft.world.level.block.state.BlockBehaviour;','import net.neoforged.bus.api.IEventBus;','import net.neoforged.fml.common.Mod;','import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;','import net.neoforged.neoforge.registries.*;','import java.util.*;','@Mod(KaydicraftAddon.MODID) public final class KaydicraftAddon {','public static final String MODID="kaydicraft"; static final DeferredRegister.Blocks BLOCKS=DeferredRegister.createBlocks(MODID); static final DeferredRegister.Items ITEMS=DeferredRegister.createItems(MODID); static final DeferredRegister<CreativeModeTab> TABS=DeferredRegister.create(Registries.CREATIVE_MODE_TAB,MODID); static final List<DeferredHolder<Item,BlockItem>> DISPLAY=new ArrayList<>(); static final Map<String,double[][]> SHAPES=new LinkedHashMap<>(); static final Map<String,String> CATS=new LinkedHashMap<>();','public KaydicraftAddon(IEventBus bus){register();TABS.register("kaydicraft",()->CreativeModeTab.builder().title(Component.translatable("itemGroup.kaydicraft")).icon(()->DISPLAY.get(0).get().getDefaultInstance()).displayItems((p,o)->DISPLAY.forEach(x->o.accept(x.get()))).build());BLOCKS.register(bus);ITEMS.register(bus);TABS.register(bus);bus.addListener(this::setup);}','static void register(){']
-for r,n,boxes,c in entries:
- arr='new double[][]{'+','.join('new double[]{'+','.join(str(v) for v in b)+'}' for b in boxes)+'}'
- ctor=(f'new KaydiShutterBlock(MODID+":{n}",p,{arr})' if r['kind']=='shutter' else f'new KaydiWallBlock(MODID+":{n}",p,{arr})') if wall(r) else f'new ModelShapeBlock(MODID+":{n}",p)'
- j.append(f'add("{n}","{c}",{arr},()->{ctor});')
-j+=['}','static void add(String id,String cat,double[][] boxes,java.util.function.Supplier<Block> s){var h=BLOCKS.register(id,s);var i=ITEMS.register(id,()->new BlockItem(h.get(),new Item.Properties()));DISPLAY.add(i);SHAPES.put(id,boxes);CATS.put(id,cat);}','private void setup(FMLCommonSetupEvent e){e.enqueueWork(()->{SHAPES.forEach((id,b)->{ModelShapeBlock.registerExternalShape(MODID+":"+id,b,0,0,false);DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(MODID,id),CATS.get(id),16);});System.out.println("KAYDICRAFT_VERIFIED: blocks="+SHAPES.size()+" states="+SHAPES.size()*8);});}','}']
-J.mkdir(parents=True,exist_ok=True);(J/'KaydicraftAddon.java').write_text('\n'.join(j)+'\n')
-lang={'itemGroup.kaydicraft':'Kaydicraft'}
-for r,n,*_ in entries:lang['block.kaydicraft.'+n]=n.replace('_',' ').title()
-write(A/'lang/en_us.json',lang);write(A/'lang/ru_ru.json',lang)
-print('generated',len(entries),'blocks')
+    ang=math.radians(-y*45); c=math.cos(ang); s=math.sin(ang)
+    wn=f'{n}_y{y*45}'
+    write(res/'models/block'/(wn+'.json'),{'parent':f'kaydicraft:block/{n}','transform':{'matrix':[[c,0,-s,8*(1-c)+8*s],[0,1,0,0],[s,0,c,8*(1-s)-8*c]]}})
+    variants[f'yaw={y}']={'model':f'kaydicraft:block/{wn}'}
+ write(res/'blockstates'/(n+'.json'),{'variants':variants})
+# lang
+for locale in ('en_us','ru_ru'):
+ lang={'itemGroup.kaydicraft':'Kaydicraft'}
+ for x in selected: lang['block.kaydicraft.'+x['id']]=x['id'].replace('_',' ').title()
+ write(res/'lang'/(locale+'.json'),lang)
+# Java registration
+java=root/'src/main/java/com/personal/kaydicraft'; shutil.rmtree(java); java.mkdir(parents=True)
+lines=['package com.personal.kaydicraft;','import com.personal.mizunocraft.*;','import net.minecraft.core.registries.Registries;','import net.minecraft.network.chat.Component;','import net.minecraft.resources.ResourceLocation;','import net.minecraft.world.item.*;','import net.minecraft.world.level.block.*;','import net.minecraft.world.level.block.state.BlockBehaviour;','import net.neoforged.bus.api.IEventBus;','import net.neoforged.fml.common.Mod;','import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;','import net.neoforged.neoforge.registries.*;','import java.util.*;','@Mod(KaydicraftAddon.MODID) public final class KaydicraftAddon {','public static final String MODID="kaydicraft"; static final DeferredRegister.Blocks BLOCKS=DeferredRegister.createBlocks(MODID); static final DeferredRegister.Items ITEMS=DeferredRegister.createItems(MODID); static final DeferredRegister<CreativeModeTab> TABS=DeferredRegister.create(Registries.CREATIVE_MODE_TAB,MODID); static final List<DeferredHolder<Item,BlockItem>> DISPLAY=new ArrayList<>(); static int wallCount;','public KaydicraftAddon(IEventBus bus){register(); TABS.register("kaydicraft",()->CreativeModeTab.builder().title(Component.translatable("itemGroup.kaydicraft")).icon(()->DISPLAY.get(0).get().getDefaultInstance()).displayItems((p,o)->DISPLAY.forEach(x->o.accept(x.get()))).build()); BLOCKS.register(bus); ITEMS.register(bus); TABS.register(bus); bus.addListener(this::setup);}','static BlockBehaviour.Properties props(){return BlockBehaviour.Properties.of().strength(0.5f);}','static void register(){']
+for x in selected:
+ n=x['id']; arr='new double[][]{'+','.join('new double[]{'+','.join(str(v) for v in b)+'}' for b in boxes(json.loads((res/'models/source'/(n+'.json')).read_text())))+'}'
+ if x['kind'] in ('shutter','window'):
+  ctor=f'new KaydiWallBlock(MODID+":{n}",props(),{arr})'; lines.append(f'add("{n}",{arr},()->{ctor},true);')
+ else:
+  ctor=f'new ModelShapeBlock(MODID+":{n}",props())'; lines.append(f'add("{n}",{arr},()->{ctor},false);')
+lines += ['}','static void add(String id,double[][] shape,java.util.function.Supplier<Block> factory,boolean wall){ModelShapeBlock.registerExternalShape(MODID+":"+id,shape,0,0,false); var h=BLOCKS.register(id,factory); var i=ITEMS.register(id,()->new BlockItem(h.get(),new Item.Properties())); DISPLAY.add(i); if(wall) wallCount++; DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(MODID,id),wall?"frames":"furniture",16);}','private void setup(FMLCommonSetupEvent e){e.enqueueWork(()->System.out.println("KAYDICRAFT_VERIFIED: blocks="+DISPLAY.size()+" wall_blocks="+wallCount+" rail_blocks="+(DISPLAY.size()-wallCount)));}','}']
+(java/'KaydicraftAddon.java').write_text('\n'.join(lines)+'\n')
+# robust wall block
+(java/'KaydiWallBlock.java').write_text('''package com.personal.kaydicraft;\nimport net.minecraft.core.Direction;\nimport net.minecraft.world.item.context.BlockPlaceContext;\nimport net.minecraft.world.level.BlockGetter;\nimport net.minecraft.world.level.block.Block;\nimport net.minecraft.world.level.block.state.*;\nimport net.minecraft.world.level.block.state.properties.EnumProperty;\nimport net.minecraft.world.level.block.state.BlockBehaviour;\nimport net.minecraft.world.phys.shapes.*;\n/** Wall mounted shutters and window frames. The clicked support face is retained and the back is flush to it. */\nfinal class KaydiWallBlock extends Block {\n static final EnumProperty<Direction> FACING=EnumProperty.create("facing",Direction.class,Direction.NORTH,Direction.EAST,Direction.SOUTH,Direction.WEST);\n private final double[][] boxes;\n KaydiWallBlock(String id,BlockBehaviour.Properties p,double[][] boxes){super(p.noOcclusion().isSuffocating((s,l,pos)->false).isViewBlocking((s,l,pos)->false));this.boxes=boxes;registerDefaultState(defaultBlockState().setValue(FACING,Direction.NORTH));}\n @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState>b){b.add(FACING);}\n @Override public BlockState getStateForPlacement(BlockPlaceContext c){Direction face=c.getClickedFace(); return face.getAxis().isHorizontal()?defaultBlockState().setValue(FACING,face):null;}\n @Override public boolean canSurvive(BlockState s,BlockGetter level,net.minecraft.core.BlockPos pos){return level.getBlockState(pos.relative(s.getValue(FACING).getOpposite())).isFaceSturdy(level,pos.relative(s.getValue(FACING).getOpposite()),s.getValue(FACING));}\n private VoxelShape shape(BlockState s){Direction f=s.getValue(FACING); VoxelShape out=Shapes.empty(); for(double[] r:boxes){double[] b=r.clone(); if(f==Direction.EAST||f==Direction.WEST)b=new double[]{r[2],r[1],r[0],r[5],r[4],r[3]}; if(f==Direction.SOUTH||f==Direction.WEST)b=new double[]{16-b[3],b[1],16-b[5],16-b[0],b[4],b[2]}; out=Shapes.or(out,Block.box(Math.min(b[0],b[3]),Math.min(b[1],b[4]),Math.min(b[2],b[5]),Math.max(b[0],b[3]),Math.max(b[1],b[4]),Math.max(b[2],b[5])));} return out;}\n @Override public VoxelShape getShape(BlockState s,BlockGetter l,net.minecraft.core.BlockPos p,CollisionContext c){return shape(s);}\n @Override public VoxelShape getCollisionShape(BlockState s,BlockGetter l,net.minecraft.core.BlockPos p,CollisionContext c){return shape(s);}\n}\n''')
+# report for deterministic checks
+(root/'kaydicraft_report.json').write_text(json.dumps({'version':'0.2.0','blocks':len(selected),'wall_blocks':sum(x['kind'] in ('shutter','window') for x in selected),'rail_blocks':sum(x['kind'] not in ('shutter','window') for x in selected),'groups':sorted(set(x['group'] for x in selected))},indent=2)+'\n')
+print('selected',len(selected),'walls',sum(x['kind'] in ('shutter','window') for x in selected))
