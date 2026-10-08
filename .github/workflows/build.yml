@@ -157,7 +157,7 @@ jobs:
           path: addons/${{ matrix.project }}/libs
       - name: Verify reproducible addon assets
         run: |
-          if [ '${{ matrix.project }}' = 'kaydicraft' ]; then python3 scripts/check.py; python3 scripts/verify_geometry.py; else python3 scripts/generate.py; git diff --exit-code -- src content_report.json; python3 scripts/check.py; fi
+          if [ '${{ matrix.project }}' = 'kaydicraft' ]; then python3 scripts/check.py; python3 scripts/check_static.py; python3 scripts/verify_geometry.py; else python3 scripts/generate.py; git diff --exit-code -- src content_report.json; python3 scripts/check.py; fi
       - name: Build independent addon against core JAR
         run: gradle --no-daemon build
       - name: Start dedicated server smoke test without optional backport

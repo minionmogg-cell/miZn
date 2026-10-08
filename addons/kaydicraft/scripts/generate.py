@@ -32,17 +32,13 @@ def cat(x): return 'frames' if x['kind']=='window' else ('shutters' if x['kind']
 # generate models and states
 for x in selected:
  n=x['id']; m=json.loads((res/'models/source'/(n+'.json')).read_text())
- if x['kind'] in ('shutter','window'):
-  # Source CIT wall pieces are often recessed into the support by 1-4 px.
-  # Move the complete model outward until its rear-most Z plane is exactly Z=0.
-  low=min(min(e.get('from',[0,0,0])[2],e.get('to',[0,0,0])[2]) for e in m.get('elements',[]) if e.get('faces'))
-  if low:
-   for e in m.get('elements',[]):
-    for key in ('from','to'):
-     if key in e: e[key][2] += -low
  write(res/'models/block'/(n+'.json'),m); write(res/'models/item'/(n+'.json'),{'parent':f'kaydicraft:block/{n}'})
  if x['kind'] in ('shutter','window'):
-  variants={f'facing={d}':{'model':f'kaydicraft:block/{n}','y':y} for d,y in (('north',180),('east',90),('south',0),('west',270))}
+  variants={}
+  for d,y in (('north',180),('east',90),('south',0),('west',270)):
+   for seg in (range(4) if x['kind']=='shutter' else range(1)):
+    key=f'facing={d}'+(f',segment={seg}' if x['kind']=='shutter' else '')
+    variants[key]={'model':f'kaydicraft:block/{n}','y':y}
  else:
   variants={}
   for y in range(8):
@@ -64,7 +60,7 @@ lines=['package com.personal.kaydicraft;','import com.personal.mizunocraft.*;','
 for x in selected:
  n=x['id']; arr='new double[][]{'+','.join('new double[]{'+','.join(str(v) for v in b)+'}' for b in boxes(json.loads((res/'models/source'/(n+'.json')).read_text())))+'}'
  if x['kind'] in ('shutter','window'):
-  ctor=f'new KaydiWallBlock(MODID+":{n}",props(),{arr})'; lines.append(f'add("{n}",{arr},()->{ctor},true);')
+  ctor=(f'new KaydiShutterBlock(MODID+":{n}",props(),{arr})' if x['kind']=='shutter' else f'new KaydiWallBlock(MODID+":{n}",props(),{arr})'); lines.append(f'add("{n}",{arr},()->{ctor},true);')
  else:
   ctor=f'new ModelShapeBlock(MODID+":{n}",props())'; lines.append(f'add("{n}",{arr},()->{ctor},false);')
 lines += ['}','static void add(String id,double[][] shape,java.util.function.Supplier<Block> factory,boolean wall){ModelShapeBlock.registerExternalShape(MODID+":"+id,shape,0,0,false); var h=BLOCKS.register(id,factory); var i=ITEMS.register(id,()->new BlockItem(h.get(),new Item.Properties())); DISPLAY.add(i); if(wall) wallCount++; DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(MODID,id),wall?"frames":"furniture",16);}','private void setup(FMLCommonSetupEvent e){e.enqueueWork(()->System.out.println("KAYDICRAFT_VERIFIED: blocks="+DISPLAY.size()+" wall_blocks="+wallCount+" rail_blocks="+(DISPLAY.size()-wallCount)));}','}']

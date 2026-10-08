@@ -366,3 +366,14 @@ Previews: `preview/workbench_model_4view.png`, `preview/workbench_atlas_8x.png`,
 The final workbench is the accepted v3 stretched model: 27 exact cuboid elements, visual X range -9..24, and generated collision/selection shape clipped to X=0..16. Its custom atlas and GUI textures remain generated assets. The workbench accepts floor placement only, keeps all eight yaw states within -16..32, retains right-click menu opening, and uses a block-core collision shape so visual overhangs do not block neighboring placement.
 
 All 19 barrel IDs use the existing 24-state yaw/attachment schema. Recipe, ten creative categories, custom GUI, generated shapes, and protected SHA-256 checks passed. Final Actions run `37698935722` succeeded; dedicated server smoke test and workbench verification passed. Artifact: `build/v1.4.1/MizunoCraft-1.4.1.jar`; `unzip -t` reports no errors.
+
+## Известные ошибки аддонов
+
+Для Kaydicraft и следующих аддонов зафиксированы обязательные проверки:
+
+1. Регистрацию нельзя помещать в один большой Java-метод: использовать `KaydiReg0..N` или регистрацию из данных, максимум около 30 блоков на класс.
+2. Каждый класс регистрации должен иметь все нужные импорты, включая `com.personal.mizunocraft.*` для `ModelShapeBlock` и `DecorWorkbenchCatalog`.
+3. `ModelShapeBlock.registerExternalShape` вызывается внутри `add()` до `BLOCKS.register`; регистрация формы в `FMLCommonSetup` приводит к `No generated shape` на сервере.
+4. У ставней `SEGMENT` добавляется отдельным классом блока в `createBlockStateDefinition` и в default state.
+5. Настенные blockstate используют ключи `facing=north/east/south/west` с сегментом ставней, без `yaw`.
+6. Для каждого блока обязательны форма, blockstate, модель, loot table, запись в каталоге верстака и обе lang-записи.

@@ -1,18 +1,66 @@
 {
   "variants": {
-    "facing=north": {
+    "facing=north,segment=0": {
       "model": "kaydicraft:block/narrowshutters_blue_narrowshuttersmall_blue",
       "y": 180
     },
-    "facing=east": {
+    "facing=north,segment=1": {
+      "model": "kaydicraft:block/narrowshutters_blue_narrowshuttersmall_blue",
+      "y": 180
+    },
+    "facing=north,segment=2": {
+      "model": "kaydicraft:block/narrowshutters_blue_narrowshuttersmall_blue",
+      "y": 180
+    },
+    "facing=north,segment=3": {
+      "model": "kaydicraft:block/narrowshutters_blue_narrowshuttersmall_blue",
+      "y": 180
+    },
+    "facing=east,segment=0": {
       "model": "kaydicraft:block/narrowshutters_blue_narrowshuttersmall_blue",
       "y": 90
     },
-    "facing=south": {
+    "facing=east,segment=1": {
+      "model": "kaydicraft:block/narrowshutters_blue_narrowshuttersmall_blue",
+      "y": 90
+    },
+    "facing=east,segment=2": {
+      "model": "kaydicraft:block/narrowshutters_blue_narrowshuttersmall_blue",
+      "y": 90
+    },
+    "facing=east,segment=3": {
+      "model": "kaydicraft:block/narrowshutters_blue_narrowshuttersmall_blue",
+      "y": 90
+    },
+    "facing=south,segment=0": {
       "model": "kaydicraft:block/narrowshutters_blue_narrowshuttersmall_blue",
       "y": 0
     },
-    "facing=west": {
+    "facing=south,segment=1": {
+      "model": "kaydicraft:block/narrowshutters_blue_narrowshuttersmall_blue",
+      "y": 0
+    },
+    "facing=south,segment=2": {
+      "model": "kaydicraft:block/narrowshutters_blue_narrowshuttersmall_blue",
+      "y": 0
+    },
+    "facing=south,segment=3": {
+      "model": "kaydicraft:block/narrowshutters_blue_narrowshuttersmall_blue",
+      "y": 0
+    },
+    "facing=west,segment=0": {
+      "model": "kaydicraft:block/narrowshutters_blue_narrowshuttersmall_blue",
+      "y": 270
+    },
+    "facing=west,segment=1": {
+      "model": "kaydicraft:block/narrowshutters_blue_narrowshuttersmall_blue",
+      "y": 270
+    },
+    "facing=west,segment=2": {
+      "model": "kaydicraft:block/narrowshutters_blue_narrowshuttersmall_blue",
+      "y": 270
+    },
+    "facing=west,segment=3": {
       "model": "kaydicraft:block/narrowshutters_blue_narrowshuttersmall_blue",
       "y": 270
     }
