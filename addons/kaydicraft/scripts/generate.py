@@ -22,7 +22,7 @@ for r in report['included']:
   variants={}
   for f in range(4):
    for seg in (range(4) if r['kind']=='shutter' else range(1)):
-    key=f'facing={['north','east','south','west'][f]}' +(f',segment={seg}' if r['kind']=='shutter' else '');variants[key]={'model':f'kaydicraft:block/{n}','y':f*90}
+    key='facing='+['north','east','south','west'][f]+(f',segment={seg}' if r['kind']=='shutter' else '');variants[key]={'model':f'kaydicraft:block/{n}','y':f*90}
   write(A/'blockstates'/f'{n}.json',{'variants':variants})
  else:
   variants={}
