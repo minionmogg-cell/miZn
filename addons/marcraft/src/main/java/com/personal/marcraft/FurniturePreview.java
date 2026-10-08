@@ -59,7 +59,7 @@ public final class FurniturePreview {
             var mc=Minecraft.getInstance();
             for(int i=0;i<3;i++){
                 var pose=g.pose();pose.pushPose();pose.translate(width*(i+.5)/3,height-38,150);
-                pose.scale(57,-57,57);pose.mulPose(Axis.XP.rotationDegrees(18));pose.mulPose(Axis.YP.rotationDegrees(-25));pose.translate(-.5,0,-.5);
+                pose.scale(57,-57,57);pose.mulPose(Axis.XP.rotationDegrees(18));pose.mulPose(Axis.YP.rotationDegrees(-150));pose.translate(-.5,0,-.5);
                 var buffers=mc.renderBuffers().bufferSource();
                 mc.getBlockRenderer().renderSingleBlock(trays[i].getBlockState(),pose,buffers,LightTexture.FULL_BRIGHT,OverlayTexture.NO_OVERLAY);
                 FurnitureClient.TrayRenderer.renderItems(trays[i],pose,buffers,LightTexture.FULL_BRIGHT,OverlayTexture.NO_OVERLAY);

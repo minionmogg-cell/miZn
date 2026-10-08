@@ -6,9 +6,17 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.network.Connection;
+import net.minecraft.network.PacketListener;
+import net.minecraft.network.PacketSendListener;
+import net.minecraft.network.protocol.Packet;
+import net.minecraft.network.protocol.PacketFlow;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.server.level.ClientInformation;
+import net.minecraft.server.network.CommonListenerCookie;
+import net.minecraft.server.network.ServerGamePacketListenerImpl;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.item.ItemStack;
@@ -20,7 +28,6 @@ import net.minecraft.world.phys.Vec3;
 import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.neoforge.common.util.FakePlayerFactory;
 import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
 
 @EventBusSubscriber(modid=MarcraftAddon.MODID)
@@ -36,7 +43,12 @@ public final class FurnitureVerification {
         var before=level.getBlockState(pos);var area=new AABB(pos).inflate(4);
         var players=new ServerPlayer[3];
         for(int i=0;i<3;i++){
-            players[i]=FakePlayerFactory.get(level,new GameProfile(UUID.nameUUIDFromBytes(("marcraft_ci_"+i).getBytes(java.nio.charset.StandardCharsets.UTF_8)),"MarcraftCI"+i));
+            var profile=new GameProfile(UUID.nameUUIDFromBytes(("marcraft_ci_"+i).getBytes(java.nio.charset.StandardCharsets.UTF_8)),"MarcraftCI"+i);
+            players[i]=new ServerPlayer(level.getServer(),level,profile,ClientInformation.createDefault());
+            players[i].connection=new ServerGamePacketListenerImpl(level.getServer(),new OfflineConnection(),players[i],CommonListenerCookie.createInitial(profile,false)){
+                @Override public void send(Packet<?> packet){}
+                @Override public void send(Packet<?> packet,PacketSendListener listener){}
+            };
             players[i].gameMode.changeGameModeForPlayer(GameType.SURVIVAL);players[i].getInventory().clearContent();
         }
         try{
@@ -83,7 +95,9 @@ public final class FurnitureVerification {
                     for(int yaw=0;yaw<8;yaw++){
                         var state=block.defaultBlockState().setValue(ModelShapeBlock.YAW,yaw);level.setBlock(pos,state,3);
                         for(var player:players){player.setItemInHand(InteractionHand.MAIN_HAND,ItemStack.EMPTY);player.setPos(pos.getX(),200,pos.getZ()-2);}
+                        players[0].setPos(FurnitureLayout.world(layout.seats()[0],pos,state));
                         check(FurnitureInteraction.use(level,players[0],pos,layout.seats()[0]),"first passenger "+id);
+                        players[1].setPos(FurnitureLayout.world(layout.seats()[1],pos,state));
                         check(FurnitureInteraction.use(level,players[1],pos,layout.seats()[0]),"second passenger fallback "+id);
                         check(!FurnitureInteraction.use(level,players[2],pos,layout.seats()[1]),"third passenger occupied daybed");
                         var seats=level.getEntitiesOfClass(DaybedSeatEntity.class,area,s->s.anchor().equals(pos));
@@ -137,5 +151,10 @@ public final class FurnitureVerification {
         player.setPos(eye.x,eye.y-player.getEyeHeight(),eye.z);var delta=target.subtract(eye);
         player.setYRot((float)(Math.toDegrees(Math.atan2(delta.z,delta.x))-90));
         player.setXRot((float)-Math.toDegrees(Math.atan2(delta.y,Math.sqrt(delta.x*delta.x+delta.z*delta.z))));
+    }
+    /** Match NeoForge's dummy connection, but keep normal ServerPlayer riding/teleport behavior. */
+    private static final class OfflineConnection extends Connection {
+        OfflineConnection(){super(PacketFlow.SERVERBOUND);}
+        @Override public void setListenerForServerboundHandshake(PacketListener listener){}
     }
 }
