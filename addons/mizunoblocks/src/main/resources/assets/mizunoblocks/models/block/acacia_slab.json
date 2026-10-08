@@ -1,8 +1,8 @@
 {
-    "parent": "block/slab_bottom",
-    "textures": {
-        "bottom": "block/acacia_planks",
-        "top": "block/acacia_planks",
-        "side": "block/acacia_planks"
-    }
+  "parent": "block/slab_bottom",
+  "textures": {
+    "bottom": "mizunoblocks:block/acacia_planks",
+    "top": "mizunoblocks:block/acacia_planks",
+    "side": "mizunoblocks:block/acacia_planks"
+  }
 }

@@ -1,7 +1,7 @@
 {
-    "parent": "block/cube_column",
-    "textures": {
-        "end": "block/dark_prismarine_top",
-        "side": "block/dark_prismarine"
-    }
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "mizunoblocks:block/dark_prismarine_top",
+    "side": "mizunoblocks:block/dark_prismarine"
+  }
 }

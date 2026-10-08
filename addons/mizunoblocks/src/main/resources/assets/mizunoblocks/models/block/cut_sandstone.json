@@ -1,6 +1,6 @@
 {
-    "parent": "block/cube_all",
-    "textures": {
-        "all": "block/cut_sandstone"
-    }
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "mizunoblocks:block/cut_sandstone"
+  }
 }

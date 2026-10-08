@@ -1,8 +1,7 @@
 {
-    "parent": "block/cube_column",
-    "textures": {
-        "end": "block/brown_stained_glass_top",
-        "side": "block/brown_stained_glass"
-
-    }
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "mizunoblocks:block/brown_stained_glass_top",
+    "side": "mizunoblocks:block/brown_stained_glass"
+  }
 }
