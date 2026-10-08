@@ -17,6 +17,7 @@ public KaydicraftAddon(IEventBus bus){register();TABS.register("kaydicraft",()->
 static void register(){
 KaydiPart0.register(); KaydiPart1.register(); KaydiPart2.register(); KaydiPart3.register(); KaydiPart4.register(); KaydiPart5.register(); KaydiPart6.register(); KaydiPart7.register();
 }
+static BlockBehaviour.Properties props(){return BlockBehaviour.Properties.of().strength(0.5f);}
 static void add(String id,String cat,double[][] boxes,java.util.function.Supplier<Block> s){var h=BLOCKS.register(id,s);var i=ITEMS.register(id,()->new BlockItem(h.get(),new Item.Properties()));DISPLAY.add(i);SHAPES.put(id,boxes);CATS.put(id,cat);}
 private void setup(FMLCommonSetupEvent e){e.enqueueWork(()->{SHAPES.forEach((id,b)->{ModelShapeBlock.registerExternalShape(MODID+":"+id,b,0,0,false);DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(MODID,id),CATS.get(id),16);});int states=0; for(var h:BLOCKS.getEntries()) states+=h.get().getStateDefinition().getPossibleStates().size(); System.out.println("KAYDICRAFT_VERIFIED: blocks="+SHAPES.size()+" states="+states);});}
 }
