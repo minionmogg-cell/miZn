@@ -130,6 +130,9 @@ jobs:
           - project: vanispans
             modid: vanispansaddon
             marker: VANISPANS_VERIFIED
+          - project: mizunoblocks
+            modid: mizunoblocks
+            marker: MIZUNOBLOCKS_VERIFIED
     defaults:
       run:
         working-directory: addons/${{ matrix.project }}
@@ -156,7 +159,7 @@ jobs:
           python3 scripts/check.py
       - name: Build independent addon against core JAR
         run: gradle --no-daemon build
-      - name: Start server with both mods
+      - name: Start dedicated server smoke test without optional backport
         env:
           JAVA_TOOL_OPTIONS: "-Dmizunocraft.verifyWorkbench=true -D${{ matrix.modid }}.verify=true"
         run: |
@@ -176,6 +179,12 @@ jobs:
             kill "$server_pid" 2>/dev/null || true
             wait "$server_pid" || true
             exit 1
+          fi
+          if [ "${{ matrix.project }}" = "mizunoblocks" ]; then
+            summary=$(grep 'MIZUNOBLOCKS_VERIFIED:' run/latest.log | tail -1)
+            actual_blocks=$(printf '%s\n' "$summary" | sed -n 's/.*blocks=\([0-9][0-9]*\).*/\1/p')
+            actual_states=$(printf '%s\n' "$summary" | sed -n 's/.*states=\([0-9][0-9]*\).*/\1/p')
+            [ "$actual_blocks" = "261" ] && [ "$actual_states" = "12988" ] || { echo "unexpected Mizuno Blocks registry: $summary"; exit 1; }
           fi
           kill "$server_pid" 2>/dev/null || true
           wait "$server_pid" || true

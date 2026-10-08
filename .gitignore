@@ -6,6 +6,7 @@ run/
 *.iws
 *.iml
 latest.log
+crash-*.txt
 
 __pycache__/
 
