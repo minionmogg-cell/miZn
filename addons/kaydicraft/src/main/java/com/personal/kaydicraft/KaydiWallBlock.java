@@ -29,5 +29,5 @@ class KaydiWallBlock extends Block {
 final class KaydiShutterBlock extends KaydiWallBlock {
  static final IntegerProperty SEGMENT=IntegerProperty.create("segment",0,3);
  KaydiShutterBlock(String id,BlockBehaviour.Properties p,double[][] boxes){super(id,p,boxes);registerDefaultState(defaultBlockState().setValue(FACING,Direction.NORTH).setValue(SEGMENT,0));}
- @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState>b){b.add(FACING);b.add(SEGMENT);}
+ @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState>b){super.createBlockStateDefinition(b);b.add(SEGMENT);}
 }

@@ -28,6 +28,7 @@ for p in JAVA.glob('Kaydi*.java'):
  if re.search(r'\bcanSurvive\s*\(',s): errors.append(f'{p.name}: canSurvive support check is forbidden')
  if re.search(r'\bupdateShape\s*\(',s): errors.append(f'{p.name}: updateShape neighbor removal is forbidden')
 if 'b.add(SEGMENT)' not in wall_java: errors.append('shutter SEGMENT is not added in subclass state definition')
+if 'super.createBlockStateDefinition(b)' not in wall_java: errors.append('shutter state definition does not retain FACING')
 if 'facing=\"' in wall_java: errors.append('bad Java blockstate key')
 # Every registered ID has the complete generated asset set.
 for n in expected:
