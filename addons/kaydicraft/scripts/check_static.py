@@ -23,6 +23,10 @@ if add_body.index('ModelShapeBlock.registerExternalShape') > add_body.index('BLO
 if 'DecorWorkbenchCatalog.registerExternal' not in add_body: errors.append('workbench catalog registration missing from add()')
 if 'class KaydiShutterBlock' not in (JAVA/'KaydiWallBlock.java').read_text(): errors.append('missing dedicated shutter subclass')
 wall_java=(JAVA/'KaydiWallBlock.java').read_text()
+for p in JAVA.glob('Kaydi*.java'):
+ s=p.read_text()
+ if re.search(r'\bcanSurvive\s*\(',s): errors.append(f'{p.name}: canSurvive support check is forbidden')
+ if re.search(r'\bupdateShape\s*\(',s): errors.append(f'{p.name}: updateShape neighbor removal is forbidden')
 if 'b.add(SEGMENT)' not in wall_java: errors.append('shutter SEGMENT is not added in subclass state definition')
 if 'facing=\"' in wall_java: errors.append('bad Java blockstate key')
 # Every registered ID has the complete generated asset set.
