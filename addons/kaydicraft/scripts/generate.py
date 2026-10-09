@@ -179,9 +179,10 @@ import com.personal.mizunocraft.RotatableBlock;
    case DOWN: b=new double[]{x1,z1,16-y2,x2,z2,16-y1}; break;
    default: b=r;
   }
-  out=Shapes.or(out,Block.box(b[0],b[1],b[2],b[3],b[4],b[5]));
+  double bx1=Math.max(0,Math.min(16,b[0])),by1=Math.max(0,Math.min(16,b[1])),bz1=Math.max(0,Math.min(16,b[2]));
+  double bx2=Math.max(0,Math.min(16,b[3])),by2=Math.max(0,Math.min(16,b[4])),bz2=Math.max(0,Math.min(16,b[5]));
+  if(bx1<bx2&&by1<by2&&bz1<bz2) out=Shapes.or(out,Block.box(bx1,by1,bz1,bx2,by2,bz2));
  }
-  // Optimize shape for better performance
   return out.optimize();
  }
  
@@ -189,7 +190,9 @@ import com.personal.mizunocraft.RotatableBlock;
   return shapeCache.get(s.getValue(FACING));
  }
  
- @Override public VoxelShape getCollisionShape(BlockState s,BlockGetter l,net.minecraft.core.BlockPos p,CollisionContext c){ return Shapes.empty(); }
+ @Override public VoxelShape getCollisionShape(BlockState s,BlockGetter l,net.minecraft.core.BlockPos p,CollisionContext c){
+  // Shutters are solid: reuse the cached facing shape instead of empty.
+  return shapeCache.get(s.getValue(FACING)); }
  @Override public BlockState rotateForKey(BlockState state, boolean diagonal){
   Direction current=state.getValue(FACING);
   Direction[] order={Direction.NORTH,Direction.EAST,Direction.SOUTH,Direction.WEST,Direction.UP,Direction.DOWN};
