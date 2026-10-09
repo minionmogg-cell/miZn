@@ -39,17 +39,27 @@ import com.personal.mizunocraft.RotatableBlock;
   for(double[] r:boxes){
    double x1=r[0], y1=r[1], z1=r[2], x2=r[3], y2=r[4], z2=r[5];
   double[] b;
+  // SOUTH is default (facing +Z), models face outward from clicked surface
   switch(f){
-   case NORTH: b=new double[]{16-x2,y1,16-z2,16-x1,y2,16-z1}; break;
-   case EAST: b=new double[]{16-z2,y1,x1,16-z1,y2,x2}; break;
-   case WEST: b=new double[]{z1,y1,16-x2,z2,y2,16-x1}; break;
-   case UP: b=new double[]{x1,16-z2,y1,x2,16-z1,y2}; break;
-   case DOWN: b=new double[]{x1,z1,16-y2,x2,z2,16-y1}; break;
-   default: b=r;
+   case NORTH: b=new double[]{16-x2,y1,16-z2,16-x1,y2,16-z1}; break; // Flip X and Z
+   case EAST: b=new double[]{z1,y1,16-x2,z2,y2,16-x1}; break;  // Rotate 90° CW
+   case WEST: b=new double[]{16-z2,y1,x1,16-z1,y2,x2}; break;  // Rotate 90° CCW
+   case UP: b=new double[]{x1,z1,y1,x2,z2,y2}; break;          // Rotate up: Y→Z
+   case DOWN: b=new double[]{x1,16-z2,16-y2,x2,16-z1,16-y1}; break; // Rotate down: Y→-Z
+   default: b=r; // SOUTH
   }
-  out=Shapes.or(out,Block.box(b[0],b[1],b[2],b[3],b[4],b[5]));
+  // Clamp coordinates to valid range [0, 16] to fix out-of-bounds boxes
+  double bx1 = Math.max(0, Math.min(16, b[0]));
+  double by1 = Math.max(0, Math.min(16, b[1]));
+  double bz1 = Math.max(0, Math.min(16, b[2]));
+  double bx2 = Math.max(0, Math.min(16, b[3]));
+  double by2 = Math.max(0, Math.min(16, b[4]));
+  double bz2 = Math.max(0, Math.min(16, b[5]));
+  // Skip degenerate boxes (where min >= max)
+  if(bx1 < bx2 && by1 < by2 && bz1 < bz2) {
+   out=Shapes.or(out,Block.box(bx1,by1,bz1,bx2,by2,bz2));
+  }
  }
-  // Optimize shape for better performance
   return out.optimize();
  }
  
@@ -57,7 +67,10 @@ import com.personal.mizunocraft.RotatableBlock;
   return shapeCache.get(s.getValue(FACING));
  }
  
- @Override public VoxelShape getCollisionShape(BlockState s,BlockGetter l,net.minecraft.core.BlockPos p,CollisionContext c){ return Shapes.empty(); }
+ @Override public VoxelShape getCollisionShape(BlockState s,BlockGetter l,net.minecraft.core.BlockPos p,CollisionContext c){ 
+  // Use same shape for collision so shutters are solid
+  return shapeCache.get(s.getValue(FACING)); 
+ }
  @Override public BlockState rotateForKey(BlockState state, boolean diagonal){
   Direction current=state.getValue(FACING);
   Direction[] order={Direction.NORTH,Direction.EAST,Direction.SOUTH,Direction.WEST,Direction.UP,Direction.DOWN};
