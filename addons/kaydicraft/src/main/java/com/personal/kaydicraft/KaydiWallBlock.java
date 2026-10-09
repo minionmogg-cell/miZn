@@ -62,8 +62,8 @@ import java.util.EnumMap;
   return shapeCache.get(s.getValue(FACING)); }
  @Override public net.minecraft.world.ItemInteractionResult useItemOn(net.minecraft.world.item.ItemStack stack,BlockState state,net.minecraft.world.level.Level level,net.minecraft.core.BlockPos pos,net.minecraft.world.entity.player.Player player,net.minecraft.world.InteractionHand hand,net.minecraft.world.phys.BlockHitResult hit){
   // Rotate with the core rotation key; the key PASSes blocks it does not
-  // know, so vanilla reaches this block hook. Other items do nothing.
-  if(!(stack.getItem() instanceof com.personal.mizunocraft.RotationKeyItem)) return net.minecraft.world.ItemInteractionResult.PASS;
+  // know, so vanilla reaches this block hook. Other items behave as usual.
+  if(!(stack.getItem() instanceof com.personal.mizunocraft.RotationKeyItem)) return super.useItemOn(stack,state,level,pos,player,hand,hit);
   if(level.isClientSide()) return net.minecraft.world.ItemInteractionResult.SUCCESS;
   Direction current=state.getValue(FACING);
   Direction[] order={Direction.NORTH,Direction.EAST,Direction.SOUTH,Direction.WEST,Direction.UP,Direction.DOWN};
@@ -71,7 +71,7 @@ import java.util.EnumMap;
    level.setBlock(pos,state.setValue(FACING,order[(i+1)%order.length]),3);
    return net.minecraft.world.ItemInteractionResult.CONSUME;
   }
-  return net.minecraft.world.ItemInteractionResult.PASS;
+  return super.useItemOn(stack,state,level,pos,player,hand,hit);
  }
 }
 
