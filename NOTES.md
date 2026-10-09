@@ -423,3 +423,20 @@ kaydicraft:narrowshutters_spruce_narrowshutterbot_spruce`: при удалени
 аддона скачан в `build/v0.2.1-kaydicraft/Kaydicraft-Addon-0.2.0.jar`,
 `unzip -t` без ошибок. В логе сервера: `KAYDICRAFT_VERIFIED: blocks=55
 wall_blocks=55` и `WORKBENCH_VERIFIED: 2281 outputs, 30 recipes`.
+
+## Kaydicraft: совместимость со старым ядром (финал)
+
+Пользовательский краш `NoClassDefFoundError: RotatableBlock`: установленный
+ MizunoCraft-1.4.2.jar старее, чем этот класс в исходниках ядра. Ядро
+осталось без изменений (по решению пользователя), из аддона убрана сама
+зависимость: KaydiWallBlock больше не реализует RotatableBlock. Поворот
+гаечным ключом сохранён через хук блока useItemOn (vanilla 1.21.1
+ItemInteractionResult): ключ ядра PASSает незнакомые блоки, блок
+распознаёт RotationKeyItem и циклит шесть направлений, прочие предметы
+обрабатываются super.useItemOn. Генератор generate.py содержит шаблон
+Java, поэтому фикс живёт в нём и переживает регенерацию в CI.
+
+Итоговые сборки: `37971871772` полностью зелёная (build, пять аддонов,
+combined-addons). JAR: `build/v0.2.1-kaydicraft/Kaydicraft-Addon-0.2.0.jar`,
+unzip -t без ошибок, ссылок на RotatableBlock нет. Лог сервера:
+KAYDICRAFT_VERIFIED: blocks=55, WORKBENCH_VERIFIED: 2281 outputs, 30 recipes.
