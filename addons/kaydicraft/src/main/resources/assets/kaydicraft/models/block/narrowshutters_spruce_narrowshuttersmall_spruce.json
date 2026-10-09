@@ -4,25 +4,29 @@
     16,
     32
   ],
+  "textures": {
+    "9": "block/sprucesmallnarrowshutters",
+    "particle": "block/acaciasmallnarrowshutters"
+  },
   "elements": [
     {
       "from": [
-        0.0,
         0,
-        0
+        0,
+        1
       ],
       "to": [
-        7.0,
+        7,
         16,
-        1
+        2
       ],
       "rotation": {
         "angle": 0,
         "axis": "y",
         "origin": [
-          5.0,
+          5,
           16,
-          0
+          1
         ]
       },
       "faces": {
@@ -83,9 +87,76 @@
       }
     }
   ],
-  "textures": {
-    "9": "kaydicraft:block/sprucesmallnarrowshutters",
-    "particle": "kaydicraft:block/acaciasmallnarrowshutters"
+  "display": {
+    "thirdperson_righthand": {
+      "translation": [
+        2.25,
+        0,
+        2.25
+      ],
+      "scale": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    "thirdperson_lefthand": {
+      "translation": [
+        0,
+        0,
+        3
+      ],
+      "scale": [
+        0.29,
+        0.29,
+        0.29
+      ]
+    },
+    "firstperson_righthand": {
+      "translation": [
+        6.25,
+        0,
+        0
+      ]
+    },
+    "firstperson_lefthand": {
+      "translation": [
+        8,
+        0,
+        0
+      ]
+    },
+    "ground": {
+      "scale": [
+        0.32,
+        0.32,
+        0.32
+      ]
+    },
+    "gui": {
+      "translation": [
+        0.25,
+        -6.5,
+        0
+      ],
+      "scale": [
+        0.42,
+        0.42,
+        0.42
+      ]
+    },
+    "fixed": {
+      "translation": [
+        0,
+        -32,
+        16
+      ],
+      "scale": [
+        2,
+        2,
+        2
+      ]
+    }
   },
   "render_type": "minecraft:cutout"
 }

@@ -1,4 +1,4 @@
-import json, math, shutil, re
+import json, math, shutil, re, zipfile
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 res=root/'src/main/resources/assets/kaydicraft'; src_models=res/'models/source'; src_tex=res/'textures/block'
@@ -10,19 +10,27 @@ backup=Path('/tmp/kaydi_selected'); shutil.rmtree(backup,ignore_errors=True); (b
 for x in selected:
     p=src_models/(x['id']+'.json'); shutil.copy2(p,backup/'models'/p.name)
     d=json.loads(p.read_text())
-    # Narrow shutters ship as a mirrored pair hugging the block edges
-    # (x -7..0 and 16..23), which leaves no placeable collision inside the
-    # cell. Keep only the left panel and anchor it absolutely to the block's
-    # left edge (0..7); the key rotation then walks it around the block, so
-    # on the opposite facing it shows on the right side. Idempotent.
+    # Narrow shutters: rebuild from the pristine CIT model every run. The
+    # source folder is regenerated output; re-reading it compounds previous
+    # transforms and has already eaten the right-side trim elements of the
+    # long narrow panels (original CIT has 26 elements, we were left with 9).
+    # The CIT original is a mirrored pair (x -7..0 and 16..23): keep the left
+    # panel, anchor it to the block's left edge (x+7), shift z+1 into the
+    # cell; the key rotation flips to the mirrored copy (x -> 16-x).
     if x['id'].startswith('narrowshutters_'):
-        keep=[e for e in d.get('elements',[]) if e['from'][0]<8]
-        xmin=min(e['from'][0] for e in keep)
-        dx=0-xmin
+        _cit=zipfile.ZipFile(Path(__file__).resolve().parent.parent/'source-packs'/'Kaydicraft.zip')
+        wood=x['id'].split('_')[1]
+        cit_name=x['id'][len('narrowshutters_'+wood+'_'):]
+        cit='assets/minecraft/optifine/cit/narrowshutters/%s/%s.json'%(wood,cit_name)
+        d=json.loads(_cit.read(cit))
+        d['render_type']='minecraft:cutout'
+        keep=[e for e in d['elements'] if e['from'][0]<8]
         for e in keep:
-            e['from'][0]+=dx; e['to'][0]+=dx
+            e['from'][0]+=7; e['to'][0]+=7
+            e['from'][2]+=1; e['to'][2]+=1
             rot=e.get('rotation')
-            if rot and 'origin' in rot: rot['origin'][0]+=dx
+            if rot and 'origin' in rot:
+                rot['origin'][0]+=7; rot['origin'][2]+=1
         d['elements']=keep
         (backup/'models'/p.name).write_text(json.dumps(d))
     for v in d.get('textures',{}).values():
