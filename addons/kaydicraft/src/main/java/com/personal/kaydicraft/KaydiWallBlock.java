@@ -42,8 +42,8 @@ import java.util.EnumMap;
    case NORTH: b=new double[]{16-x2,y1,16-z2,16-x1,y2,16-z1}; break;
    case EAST: b=new double[]{16-z2,y1,x1,16-z1,y2,x2}; break;
    case WEST: b=new double[]{z1,y1,16-x2,z2,y2,16-x1}; break;
-   case UP: b=new double[]{x1,16-z2,y1,x2,16-z1,y2}; break;
-   case DOWN: b=new double[]{x1,z1,16-y2,x2,z2,16-y1}; break;
+   case UP: b=new double[]{x1,z1,y1,x2,z2,y2}; break; // x=90 visual: panel lies on the cell floor
+   case DOWN: b=new double[]{x1,16-z2,y1,x2,16-z1,y2}; break; // x=270 visual: panel lies flat against the ceiling
    default: b=r;
   }
   double bx1=Math.max(0,Math.min(16,b[0])),by1=Math.max(0,Math.min(16,b[1])),bz1=Math.max(0,Math.min(16,b[2]));

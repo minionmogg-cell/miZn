@@ -12,14 +12,17 @@ for x in selected:
     d=json.loads(p.read_text())
     # Narrow shutters ship as a mirrored pair hugging the block edges
     # (x -7..0 and 16..23), which leaves no placeable collision inside the
-    # cell. Keep only the left panel and center it (shift +11.5, so the
-    # 7px panel spans 4.5..11.5); players then place extra panels freely.
+    # cell. Keep only the left panel and anchor it absolutely to the block's
+    # left edge (0..7); the key rotation then walks it around the block, so
+    # on the opposite facing it shows on the right side. Idempotent.
     if x['id'].startswith('narrowshutters_'):
         keep=[e for e in d.get('elements',[]) if e['from'][0]<8]
+        xmin=min(e['from'][0] for e in keep)
+        dx=0-xmin
         for e in keep:
-            e['from'][0]+=11.5; e['to'][0]+=11.5
+            e['from'][0]+=dx; e['to'][0]+=dx
             rot=e.get('rotation')
-            if rot and 'origin' in rot: rot['origin'][0]+=11.5
+            if rot and 'origin' in rot: rot['origin'][0]+=dx
         d['elements']=keep
         (backup/'models'/p.name).write_text(json.dumps(d))
     for v in d.get('textures',{}).values():
@@ -186,8 +189,8 @@ import java.util.EnumMap;
    case NORTH: b=new double[]{16-x2,y1,16-z2,16-x1,y2,16-z1}; break;
    case EAST: b=new double[]{16-z2,y1,x1,16-z1,y2,x2}; break;
    case WEST: b=new double[]{z1,y1,16-x2,z2,y2,16-x1}; break;
-   case UP: b=new double[]{x1,16-z2,y1,x2,16-z1,y2}; break;
-   case DOWN: b=new double[]{x1,z1,16-y2,x2,z2,16-y1}; break;
+   case UP: b=new double[]{x1,z1,y1,x2,z2,y2}; break; // x=90 visual: panel lies on the cell floor
+   case DOWN: b=new double[]{x1,16-z2,y1,x2,16-z1,y2}; break; // x=270 visual: panel lies flat against the ceiling
    default: b=r;
   }
   double bx1=Math.max(0,Math.min(16,b[0])),by1=Math.max(0,Math.min(16,b[1])),bz1=Math.max(0,Math.min(16,b[2]));
