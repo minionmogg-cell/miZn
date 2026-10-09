@@ -32,7 +32,7 @@ def cat(x): return 'frames' if x['kind']=='window' else ('shutters' if x['kind']
 # generate models and states
 for x in selected:
  n=x['id']; m=json.loads((res/'models/source'/(n+'.json')).read_text())
- if 'narrowshuttersmall' in n:
+ if 'narrowshuttersmall' in n and min((v for e in m.get('elements',[]) for v in (e['from'][1],e['to'][1])), default=0) >= 16:
   for e in m.get('elements',[]):
    e['from'][1] -= 16; e['to'][1] -= 16
   (res/'models/source'/(n+'.json')).write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')
@@ -67,7 +67,7 @@ for x in selected:
   ctor=(f'new KaydiShutterBlock(MODID+":{n}",props(),{arr})' if x['kind']=='shutter' else f'new KaydiWallBlock(MODID+":{n}",props(),{arr})'); lines.append(f'add("{n}",{arr},()->{ctor},true);')
  else:
   ctor=f'new ModelShapeBlock(MODID+":{n}",props())'; lines.append(f'add("{n}",{arr},()->{ctor},false);')
-lines += ['}','static void add(String id,double[][] shape,java.util.function.Supplier<Block> factory,boolean wall){ModelShapeBlock.registerExternalShape(MODID+":"+id,shape,0,0,false); var h=BLOCKS.register(id,factory); var i=ITEMS.register(id,()->new BlockItem(h.get(),new Item.Properties())); DISPLAY.add(i); if(wall) wallCount++; DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(MODID,id),wall?"frames":"furniture",16);}','private void setup(FMLCommonSetupEvent e){e.enqueueWork(()->System.out.println("KAYDICRAFT_VERIFIED: blocks="+DISPLAY.size()+" wall_blocks="+wallCount+" rail_blocks="+(DISPLAY.size()-wallCount)));}','}']
+lines += ['}','static void add(String id,double[][] shape,java.util.function.Supplier<Block> factory,boolean wall){ModelShapeBlock.registerExternalShape(MODID+":"+id,shape,0,0,false); var h=BLOCKS.register(id,factory); var i=ITEMS.register(id,()->new BlockItem(h.get(),new Item.Properties())); DISPLAY.add(i); if(wall) wallCount++; DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(MODID,id),"furniture",16);}','private void setup(FMLCommonSetupEvent e){e.enqueueWork(()->System.out.println("KAYDICRAFT_VERIFIED: blocks="+DISPLAY.size()+" wall_blocks="+wallCount+" rail_blocks="+(DISPLAY.size()-wallCount)));}','}']
 (java/'KaydicraftAddon.java').write_text('\n'.join(lines)+'\n')
 # Keep registration bytecode below Java's 64 KiB method limit.
 main=(java/'KaydicraftAddon.java').read_text().splitlines()
