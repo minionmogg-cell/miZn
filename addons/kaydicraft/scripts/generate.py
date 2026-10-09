@@ -20,6 +20,12 @@ for x in selected:
 shutil.rmtree(res); (res/'blockstates').mkdir(parents=True); (res/'models/block').mkdir(parents=True); (res/'models/item').mkdir(parents=True); (res/'models/source').mkdir(parents=True); (res/'textures/block').mkdir(parents=True); (res/'lang').mkdir(parents=True)
 for p in (backup/'models').glob('*.json'): shutil.copy2(p,res/'models/source'/p.name)
 for p in (backup/'textures').glob('*'): shutil.copy2(p,res/'textures/block'/p.name)
+# Remove stale data files for excluded frames and recreate only addon-owned data roots.
+data_root=root/'src/main/resources/data'
+shutil.rmtree(data_root/'kaydicraft',ignore_errors=True)
+shutil.rmtree(data_root/'mizunocraft/tags/block/decor_outputs',ignore_errors=True)
+(data_root/'kaydicraft/loot_table/blocks').mkdir(parents=True,exist_ok=True)
+(data_root/'mizunocraft/tags/block/decor_outputs').mkdir(parents=True,exist_ok=True)
 
 # geometry helper with validation (axis aligned source elements; rotated elements are conservatively enveloped)
 def validate_coords(coords, model_name, elem_idx):
@@ -87,6 +93,8 @@ for x in selected:
     write(res/'models/block'/(wn+'.json'),{'parent':f'kaydicraft:block/{n}','transform':{'matrix':[[c,0,-s,8*(1-c)+8*s],[0,1,0,0],[s,0,c,8*(1-s)-8*c]]}})
     variants[f'yaw={y}']={'model':f'kaydicraft:block/{wn}'}
  write(res/'blockstates'/(n+'.json'),{'variants':variants})
+ write(root/'src/main/resources/data/kaydicraft/loot_table/blocks'/(n+'.json'),{'type':'minecraft:block','pools':[{'rolls':1,'entries':[{'type':'minecraft:item','name':'kaydicraft:'+n}],'conditions':[{'condition':'minecraft:survives_explosion'}]}]})
+write(root/'src/main/resources/data/mizunocraft/tags/block/decor_outputs/shutters.json',{'replace':False,'values':['kaydicraft:'+x['id'] for x in selected]})
 
 # lang
 for locale in ('en_us','ru_ru'):
