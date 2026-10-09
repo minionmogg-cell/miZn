@@ -3,7 +3,7 @@ from pathlib import Path
 r=Path('src/main/resources'); A=r/'assets/kaydicraft'; models=A/'models'; tex=A/'textures/block'; bs=A/'blockstates'; errors=[]
 report=json.loads(Path('kaydicraft_report.json').read_text()); expected=set()
 for x in json.loads(Path('import_report.json').read_text())['included']:
-    if x['kind'] in ('shutter','window'): expected.add(x['id'])
+    if x['kind'] in ('shutter','window') or x['group']=='doorframe': expected.add(x['id'])
 actual={p.stem for p in bs.glob('*.json')}
 if actual != expected: errors.append(f'block ID set mismatch expected={len(expected)} actual={len(actual)}')
 for p in models.joinpath('block').glob('*.json'):

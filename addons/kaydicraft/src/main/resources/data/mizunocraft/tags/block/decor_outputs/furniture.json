@@ -1,4 +1,9 @@
 {
   "replace": false,
-  "values": []
+  "values": [
+    "kaydicraft:doorframe_black_doorframe_a_black",
+    "kaydicraft:doorframe_black_doorframe_b_black",
+    "kaydicraft:doorframe_doorframe_a_white",
+    "kaydicraft:doorframe_doorframe_b_white"
+  ]
 }

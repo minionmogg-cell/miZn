@@ -1,9 +1,10 @@
 {
   "version": "0.2.0",
-  "blocks": 87,
+  "blocks": 91,
   "wall_blocks": 87,
-  "rail_blocks": 0,
+  "rail_blocks": 4,
   "groups": [
+    "doorframe",
     "narrowshutters",
     "shutters",
     "windowframe",

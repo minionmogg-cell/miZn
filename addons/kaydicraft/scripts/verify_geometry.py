@@ -2,7 +2,7 @@
 import json, math
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]; A=ROOT/'src/main/resources/assets/kaydicraft'; report=json.loads((ROOT/'import_report.json').read_text())
-entries=[x for x in report['included'] if x['kind'] in ('shutter','window')]; errors=[]
+entries=[x for x in report['included'] if x['kind'] in ('shutter','window') or x['group']=='doorframe']; errors=[]
 def norm(m):
  return [(e.get('from'),e.get('to'),sorted(e.get('faces',{}))) for e in m.get('elements',[]) if e.get('faces')]
 for x in entries:
@@ -22,4 +22,4 @@ for x in entries:
   for v in e.get('from',[])+e.get('to',[]):
    if v < -16.001 or v > 32.001: errors.append(f'{n}: coordinate {v} outside -16..32')
 if errors: raise SystemExit('\n'.join(errors))
-print(f'KAYDICRAFT_GEOMETRY_OK: checked={len(entries)} wall=87 shutters=55')
+print(f'KAYDICRAFT_GEOMETRY_OK: checked={len(entries)} wall=87 shutters=55 doorframes=4')

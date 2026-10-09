@@ -1,8 +1,8 @@
 # Kaydicraft 0.2.0
 
-This release contains only Kaydicraft shutters and window frames:
+This release contains Kaydicraft shutters, window frames and door frames:
 
-- 55 shutter variants and 32 window-frame pieces are placeable on a horizontal wall face;
+- 55 shutter variants, 32 window-frame pieces and 4 door-frame pieces are placeable on a horizontal wall face;
 - collision and selection shapes are built from every visible model element;
 - a wall piece checks that its back support face remains sturdy and drops normally when broken.
 

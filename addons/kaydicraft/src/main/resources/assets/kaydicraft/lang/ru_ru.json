@@ -86,5 +86,9 @@
   "block.kaydicraft.windowframekit_windowframe_mid_1w_black": "Windowframekit Windowframe Mid 1W Black",
   "block.kaydicraft.windowframekit_windowframe_mid_1w_white": "Windowframekit Windowframe Mid 1W White",
   "block.kaydicraft.windowframekit_windowframe_top_1w_black": "Windowframekit Windowframe Top 1W Black",
-  "block.kaydicraft.windowframekit_windowframe_top_1w_white": "Windowframekit Windowframe Top 1W White"
+  "block.kaydicraft.windowframekit_windowframe_top_1w_white": "Windowframekit Windowframe Top 1W White",
+  "block.kaydicraft.doorframe_black_doorframe_a_black": "Doorframe Black Doorframe A Black",
+  "block.kaydicraft.doorframe_black_doorframe_b_black": "Doorframe Black Doorframe B Black",
+  "block.kaydicraft.doorframe_doorframe_a_white": "Doorframe Doorframe A White",
+  "block.kaydicraft.doorframe_doorframe_b_white": "Doorframe Doorframe B White"
 }

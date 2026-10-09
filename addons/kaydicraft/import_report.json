@@ -523,6 +523,30 @@
       "source": "windowframekit/windowframe_top_1w_white.json",
       "group": "windowframekit",
       "kind": "window"
+    },
+    {
+      "id": "doorframe_black_doorframe_a_black",
+      "source": "doorframe/black/doorframe_a_black.json",
+      "group": "doorframe",
+      "kind": "decor"
+    },
+    {
+      "id": "doorframe_black_doorframe_b_black",
+      "source": "doorframe/black/doorframe_b_black.json",
+      "group": "doorframe",
+      "kind": "decor"
+    },
+    {
+      "id": "doorframe_doorframe_a_white",
+      "source": "doorframe/doorframe_a_white.json",
+      "group": "doorframe",
+      "kind": "decor"
+    },
+    {
+      "id": "doorframe_doorframe_b_white",
+      "source": "doorframe/doorframe_b_white.json",
+      "group": "doorframe",
+      "kind": "decor"
     }
   ],
   "excluded": [

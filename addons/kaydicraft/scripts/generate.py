@@ -3,7 +3,7 @@ from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 res=root/'src/main/resources/assets/kaydicraft'; src_models=res/'models/source'; src_tex=res/'textures/block'
 report=json.loads((root/'import_report.json').read_text())
-selected=[x for x in report['included'] if x['kind'] in ('shutter','window')]
+selected=[x for x in report['included'] if x['kind'] in ('shutter','window') or x['group']=='doorframe']
 selected_ids={x['id'] for x in selected}
 # preserve source models and only referenced textures before clearing generated resource tree
 backup=Path('/tmp/kaydi_selected'); shutil.rmtree(backup,ignore_errors=True); (backup/'models').mkdir(parents=True); (backup/'textures').mkdir(parents=True)
