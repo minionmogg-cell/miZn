@@ -5,8 +5,8 @@
     32
   ],
   "textures": {
-    "10": "block/yellowsmallnarrowshutters",
-    "particle": "block/acaciasmallnarrowshutters"
+    "10": "kaydicraft:block/yellowsmallnarrowshutters",
+    "particle": "kaydicraft:block/acaciasmallnarrowshutters"
   },
   "elements": [
     {

@@ -24,6 +24,9 @@ for x in selected:
         cit='assets/minecraft/optifine/cit/narrowshutters/%s/%s.json'%(wood,cit_name)
         d=json.loads(_cit.read(cit))
         d['render_type']='minecraft:cutout'
+        # CIT textures are pack-relative (assets/minecraft/textures/...);
+        # retarget them into the addon namespace like the import did.
+        d['textures']={k:('kaydicraft:'+v if ':' not in v else v) for k,v in d.get('textures',{}).items()}
         keep=[e for e in d['elements'] if e['from'][0]<8]
         for e in keep:
             e['from'][0]+=7; e['to'][0]+=7

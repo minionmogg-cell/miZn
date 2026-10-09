@@ -5,8 +5,8 @@
     32
   ],
   "textures": {
-    "1": "block/birchnarrowshutters",
-    "particle": "block/acacianarrowshutters"
+    "1": "kaydicraft:block/birchnarrowshutters",
+    "particle": "kaydicraft:block/acacianarrowshutters"
   },
   "elements": [
     {
