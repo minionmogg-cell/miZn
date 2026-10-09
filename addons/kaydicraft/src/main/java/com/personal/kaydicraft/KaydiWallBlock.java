@@ -11,8 +11,7 @@ import net.minecraft.world.phys.shapes.*;
 import java.util.EnumMap;
 
 /** Wall mounted shutters and window inserts with cached visual bounds. */
-import com.personal.mizunocraft.RotatableBlock;
- class KaydiWallBlock extends Block implements RotatableBlock {
+ class KaydiWallBlock extends Block {
  static final EnumProperty<Direction> FACING=EnumProperty.create("facing",Direction.class,Direction.values());
  private final double[][] boxes;
  private final EnumMap<Direction, VoxelShape> shapeCache = new EnumMap<>(Direction.class);
@@ -61,11 +60,18 @@ import com.personal.mizunocraft.RotatableBlock;
  @Override public VoxelShape getCollisionShape(BlockState s,BlockGetter l,net.minecraft.core.BlockPos p,CollisionContext c){
   // Shutters are solid: reuse the cached facing shape instead of empty.
   return shapeCache.get(s.getValue(FACING)); }
- @Override public BlockState rotateForKey(BlockState state, boolean diagonal){
+ @Override public net.minecraft.world.InteractionResult useItemOn(net.minecraft.world.item.ItemStack stack,BlockState state,net.minecraft.world.level.Level level,net.minecraft.core.BlockPos pos,net.minecraft.world.entity.player.Player player,net.minecraft.world.InteractionHand hand,net.minecraft.world.phys.BlockHitResult hit){
+  // Rotate with the core rotation key; the key PASSes blocks it does not
+  // know, so vanilla reaches this block hook. Other items do nothing.
+  if(!(stack.getItem() instanceof com.personal.mizunocraft.RotationKeyItem)) return net.minecraft.world.InteractionResult.PASS;
+  if(level.isClientSide()) return net.minecraft.world.InteractionResult.SUCCESS;
   Direction current=state.getValue(FACING);
   Direction[] order={Direction.NORTH,Direction.EAST,Direction.SOUTH,Direction.WEST,Direction.UP,Direction.DOWN};
-  for(int i=0;i<order.length;i++) if(order[i]==current) return state.setValue(FACING,order[(i+1)%order.length]);
-  return state;
+  for(int i=0;i<order.length;i++) if(order[i]==current){
+   level.setBlock(pos,state.setValue(FACING,order[(i+1)%order.length]),3);
+   return net.minecraft.world.InteractionResult.CONSUME;
+  }
+  return net.minecraft.world.InteractionResult.PASS;
  }
 }
 
