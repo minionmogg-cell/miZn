@@ -377,3 +377,20 @@ All 19 barrel IDs use the existing 24-state yaw/attachment schema. Recipe, ten c
 4. У ставней `SEGMENT` добавляется отдельным классом блока в `createBlockStateDefinition` и в default state.
 5. Настенные blockstate используют ключи `facing=north/east/south/west` с сегментом ставней, без `yaw`.
 6. Для каждого блока обязательны форма, blockstate, модель, loot table, запись в каталоге верстака и обе lang-записи.
+
+## Kaydicraft: состояние
+
+Основой текущей новой версии является локальный коммит `38e88d5`. Он проходит
+`KAYDICRAFT_CHECK_OK`, `KAYDICRAFT_STATIC_OK` и `KAYDICRAFT_GEOMETRY_OK`, а
+регистрация разбита на восемь классов. Старую версию и тег `kaydicraft-v1-bad`
+использовать нельзя.
+
+Решение пользователя по составу аддона: убрать перила (`stair_railings`,
+`banister_railings`, 60 блоков) и оставить только ставни и оконные рамы.
+Ставни включают `narrowshutters` (bot, small и полная форма), `heartshutters`,
+обычные `shutters` и модели пака 1.4.5 из `source-packs/`; оконных рам — 32.
+Превью пользователь одобрил. Push ещё не выполнен: ожидается сборка.
+
+Текстуры Mizuno копируются в сам аддон; ссылок на `mizunoblocks` нет. Запись
+в каталог выполняется только для декоративного верстака. Шесть обязательных
+известных ошибок аддонов описаны в разделе выше и уже учтены в проверках.
