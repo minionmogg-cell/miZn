@@ -234,7 +234,7 @@ import java.util.EnumMap;
  }
 }
 
-final class KaydiShutterBlock extends KaydiWallBlock {
+class KaydiShutterBlock extends KaydiWallBlock {
  static final IntegerProperty SEGMENT=IntegerProperty.create("segment",0,3);
  KaydiShutterBlock(String id,BlockBehaviour.Properties p,double[][] boxes){
   super(id,p,boxes);
