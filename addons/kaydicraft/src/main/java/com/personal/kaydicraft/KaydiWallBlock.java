@@ -60,18 +60,18 @@ import java.util.EnumMap;
  @Override public VoxelShape getCollisionShape(BlockState s,BlockGetter l,net.minecraft.core.BlockPos p,CollisionContext c){
   // Shutters are solid: reuse the cached facing shape instead of empty.
   return shapeCache.get(s.getValue(FACING)); }
- @Override public net.minecraft.world.InteractionResult useItemOn(net.minecraft.world.item.ItemStack stack,BlockState state,net.minecraft.world.level.Level level,net.minecraft.core.BlockPos pos,net.minecraft.world.entity.player.Player player,net.minecraft.world.InteractionHand hand,net.minecraft.world.phys.BlockHitResult hit){
+ @Override public net.neoforged.neoforge.common.ItemInteractionResult useItemOn(net.minecraft.world.item.ItemStack stack,BlockState state,net.minecraft.world.level.Level level,net.minecraft.core.BlockPos pos,net.minecraft.world.entity.player.Player player,net.minecraft.world.InteractionHand hand,net.minecraft.world.phys.BlockHitResult hit){
   // Rotate with the core rotation key; the key PASSes blocks it does not
   // know, so vanilla reaches this block hook. Other items do nothing.
-  if(!(stack.getItem() instanceof com.personal.mizunocraft.RotationKeyItem)) return net.minecraft.world.InteractionResult.PASS;
-  if(level.isClientSide()) return net.minecraft.world.InteractionResult.SUCCESS;
+  if(!(stack.getItem() instanceof com.personal.mizunocraft.RotationKeyItem)) return net.neoforged.neoforge.common.ItemInteractionResult.PASS;
+  if(level.isClientSide()) return net.neoforged.neoforge.common.ItemInteractionResult.SUCCESS;
   Direction current=state.getValue(FACING);
   Direction[] order={Direction.NORTH,Direction.EAST,Direction.SOUTH,Direction.WEST,Direction.UP,Direction.DOWN};
   for(int i=0;i<order.length;i++) if(order[i]==current){
    level.setBlock(pos,state.setValue(FACING,order[(i+1)%order.length]),3);
-   return net.minecraft.world.InteractionResult.CONSUME;
+   return net.neoforged.neoforge.common.ItemInteractionResult.CONSUME;
   }
-  return net.minecraft.world.InteractionResult.PASS;
+  return net.neoforged.neoforge.common.ItemInteractionResult.PASS;
  }
 }
 
