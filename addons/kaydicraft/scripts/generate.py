@@ -10,6 +10,18 @@ backup=Path('/tmp/kaydi_selected'); shutil.rmtree(backup,ignore_errors=True); (b
 for x in selected:
     p=src_models/(x['id']+'.json'); shutil.copy2(p,backup/'models'/p.name)
     d=json.loads(p.read_text())
+    # Narrow shutters ship as a mirrored pair hugging the block edges
+    # (x -7..0 and 16..23), which leaves no placeable collision inside the
+    # cell. Keep only the left panel and center it (shift +11.5, so the
+    # 7px panel spans 4.5..11.5); players then place extra panels freely.
+    if x['id'].startswith('narrowshutters_'):
+        keep=[e for e in d.get('elements',[]) if e['from'][0]<8]
+        for e in keep:
+            e['from'][0]+=11.5; e['to'][0]+=11.5
+            rot=e.get('rotation')
+            if rot and 'origin' in rot: rot['origin'][0]+=11.5
+        d['elements']=keep
+        (backup/'models'/p.name).write_text(json.dumps(d))
     for v in d.get('textures',{}).values():
         if not isinstance(v,str): continue
         name=v.split('/')[-1]
