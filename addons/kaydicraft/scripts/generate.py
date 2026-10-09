@@ -94,7 +94,7 @@ for x in selected:
     variants[f'yaw={y}']={'model':f'kaydicraft:block/{wn}'}
  write(res/'blockstates'/(n+'.json'),{'variants':variants})
  write(root/'src/main/resources/data/kaydicraft/loot_table/blocks'/(n+'.json'),{'type':'minecraft:block','pools':[{'rolls':1,'entries':[{'type':'minecraft:item','name':'kaydicraft:'+n}],'conditions':[{'condition':'minecraft:survives_explosion'}]}]})
-write(root/'src/main/resources/data/mizunocraft/tags/block/decor_outputs/shutters.json',{'replace':False,'values':['kaydicraft:'+x['id'] for x in selected]})
+ write(root/'src/main/resources/data/mizunocraft/tags/block/decor_outputs/furniture.json',{'replace':False,'values':['kaydicraft:'+x['id'] for x in selected]})
 
 # lang
 for locale in ('en_us','ru_ru'):
