@@ -9,18 +9,20 @@ for x in entries:
  n=x['id']; src=json.loads((A/'models/source'/(n+'.json')).read_text()); out=json.loads((A/'models/block'/(n+'.json')).read_text()); st=json.loads((A/'blockstates'/(n+'.json')).read_text())['variants']; wall=x['kind']=='shutter'
  if norm(src)!=norm(out): errors.append(f'{n}: block model geometry differs from source')
  # Updated: 6 directions (N,E,S,W,UP,DOWN) * segments = 24 for shutters, 6 for windows
- want=24 if x['kind']=='shutter' else 6 if wall else 8
+ want=(48 if n.startswith('narrowshutters_') else 24) if x['kind']=='shutter' else 6 if wall else 8
  if len(st)!=want: errors.append(f'{n}: expected {want} states, got {len(st)}')
  if wall:
   for d,y in (('north',180),('east',90),('south',0),('west',270)):
    keys=[k for k in st if k.startswith(f'facing={d}')]
-   if len(keys)!=(4 if x['kind']=='shutter' else 1): errors.append(f'{n}: wrong {d} state count')
-   for k in keys:
+   want=(8 if n.startswith('narrowshutters_') else 4) if x['kind']=='shutter' else 1
+   if len(keys)!=want: errors.append(f'{n}: wrong {d} state count')
+   for k in [k for k in keys if 'mirror=true' not in k]:
     if st[k].get('y')!=y: errors.append(f'{n}: wrong rotation for {k}')
   # Check UP and DOWN directions
   for d in ('up','down'):
    keys=[k for k in st if k.startswith(f'facing={d}')]
-   if len(keys)!=(4 if x['kind']=='shutter' else 1): errors.append(f'{n}: wrong {d} state count')
+   want=(8 if n.startswith('narrowshutters_') else 4) if x['kind']=='shutter' else 1
+   if len(keys)!=want: errors.append(f'{n}: wrong {d} state count')
  # Source kits intentionally extend outside a single block, but stay in core's legal envelope.
  for e in src.get('elements',[]):
   if not e.get('faces'): continue

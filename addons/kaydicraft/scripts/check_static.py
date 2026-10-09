@@ -38,7 +38,7 @@ for n in expected:
   if not p.exists(): errors.append(f'{n}: missing {p.relative_to(ROOT)}')
  if st.exists():
   # Updated: 6 directions (N,E,S,W,UP,DOWN) * segments
-  v=json.loads(st.read_text()).get('variants',{}); want=24 if n in shutter else 6 if n in walls else 8
+  v=json.loads(st.read_text()).get('variants',{}); want=(48 if n.startswith('narrowshutters_') else 24) if n in shutter else 6 if n in walls else 8
   if len(v)!=want: errors.append(f'{n}: state count {len(v)} != {want}')
   if n in walls and any(not k.startswith('facing=') for k in v): errors.append(f'{n}: non-facing blockstate key')
  # exact language entries in both shipped locales

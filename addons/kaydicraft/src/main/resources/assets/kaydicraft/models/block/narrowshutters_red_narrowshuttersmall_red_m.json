@@ -1,0 +1,25 @@
+{
+  "parent": "kaydicraft:block/narrowshutters_red_narrowshuttersmall_red",
+  "transform": {
+    "matrix": [
+      [
+        -1,
+        0,
+        0,
+        16
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ]
+    ]
+  }
+}

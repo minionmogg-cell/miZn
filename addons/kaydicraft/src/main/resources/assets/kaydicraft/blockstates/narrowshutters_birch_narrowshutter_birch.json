@@ -1,99 +1,195 @@
 {
   "variants": {
-    "facing=north,segment=0": {
+    "facing=north,segment=0,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
       "y": 180
     },
-    "facing=north,segment=1": {
+    "facing=north,segment=1,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
       "y": 180
     },
-    "facing=north,segment=2": {
+    "facing=north,segment=2,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
       "y": 180
     },
-    "facing=north,segment=3": {
+    "facing=north,segment=3,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
       "y": 180
     },
-    "facing=east,segment=0": {
+    "facing=east,segment=0,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
       "y": 90
     },
-    "facing=east,segment=1": {
+    "facing=east,segment=1,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
       "y": 90
     },
-    "facing=east,segment=2": {
+    "facing=east,segment=2,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
       "y": 90
     },
-    "facing=east,segment=3": {
+    "facing=east,segment=3,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
       "y": 90
     },
-    "facing=south,segment=0": {
+    "facing=south,segment=0,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
       "y": 0
     },
-    "facing=south,segment=1": {
+    "facing=south,segment=1,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
       "y": 0
     },
-    "facing=south,segment=2": {
+    "facing=south,segment=2,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
       "y": 0
     },
-    "facing=south,segment=3": {
+    "facing=south,segment=3,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
       "y": 0
     },
-    "facing=west,segment=0": {
+    "facing=west,segment=0,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
       "y": 270
     },
-    "facing=west,segment=1": {
+    "facing=west,segment=1,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
       "y": 270
     },
-    "facing=west,segment=2": {
+    "facing=west,segment=2,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
       "y": 270
     },
-    "facing=west,segment=3": {
+    "facing=west,segment=3,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
       "y": 270
     },
-    "facing=up,segment=0": {
+    "facing=up,segment=0,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
       "x": 90
     },
-    "facing=up,segment=1": {
+    "facing=up,segment=1,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
       "x": 90
     },
-    "facing=up,segment=2": {
+    "facing=up,segment=2,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
       "x": 90
     },
-    "facing=up,segment=3": {
+    "facing=up,segment=3,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
       "x": 90
     },
-    "facing=down,segment=0": {
+    "facing=down,segment=0,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
       "x": 270
     },
-    "facing=down,segment=1": {
+    "facing=down,segment=1,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
       "x": 270
     },
-    "facing=down,segment=2": {
+    "facing=down,segment=2,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
       "x": 270
     },
-    "facing=down,segment=3": {
+    "facing=down,segment=3,mirror=false": {
       "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch",
+      "x": 270
+    },
+    "facing=north,segment=0,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
+      "y": 180
+    },
+    "facing=north,segment=1,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
+      "y": 180
+    },
+    "facing=north,segment=2,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
+      "y": 180
+    },
+    "facing=north,segment=3,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
+      "y": 180
+    },
+    "facing=east,segment=0,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
+      "y": 90
+    },
+    "facing=east,segment=1,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
+      "y": 90
+    },
+    "facing=east,segment=2,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
+      "y": 90
+    },
+    "facing=east,segment=3,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
+      "y": 90
+    },
+    "facing=south,segment=0,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
+      "y": 0
+    },
+    "facing=south,segment=1,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
+      "y": 0
+    },
+    "facing=south,segment=2,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
+      "y": 0
+    },
+    "facing=south,segment=3,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
+      "y": 0
+    },
+    "facing=west,segment=0,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
+      "y": 270
+    },
+    "facing=west,segment=1,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
+      "y": 270
+    },
+    "facing=west,segment=2,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
+      "y": 270
+    },
+    "facing=west,segment=3,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
+      "y": 270
+    },
+    "facing=up,segment=0,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
+      "x": 90
+    },
+    "facing=up,segment=1,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
+      "x": 90
+    },
+    "facing=up,segment=2,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
+      "x": 90
+    },
+    "facing=up,segment=3,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
+      "x": 90
+    },
+    "facing=down,segment=0,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
+      "x": 270
+    },
+    "facing=down,segment=1,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
+      "x": 270
+    },
+    "facing=down,segment=2,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
+      "x": 270
+    },
+    "facing=down,segment=3,mirror=true": {
+      "model": "kaydicraft:block/narrowshutters_birch_narrowshutter_birch_m",
       "x": 270
     }
   }

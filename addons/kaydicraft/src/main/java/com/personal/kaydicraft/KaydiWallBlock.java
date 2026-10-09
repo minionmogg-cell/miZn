@@ -13,8 +13,8 @@ import java.util.EnumMap;
 /** Wall mounted shutters and window inserts with cached visual bounds. */
  class KaydiWallBlock extends Block {
  static final EnumProperty<Direction> FACING=EnumProperty.create("facing",Direction.class,Direction.values());
- private final double[][] boxes;
- private final EnumMap<Direction, VoxelShape> shapeCache = new EnumMap<>(Direction.class);
+ final double[][] boxes;
+ final EnumMap<Direction, VoxelShape> shapeCache = new EnumMap<>(Direction.class);
  
  KaydiWallBlock(String id,BlockBehaviour.Properties p,double[][] boxes){
   super(p.noOcclusion().isSuffocating((s,l,pos)->false).isViewBlocking((s,l,pos)->false));
@@ -22,7 +22,7 @@ import java.util.EnumMap;
   registerDefaultState(defaultBlockState().setValue(FACING,Direction.NORTH));
   // Pre-compute and cache shapes for all 6 directions
   for(Direction dir : Direction.values()) {
-   shapeCache.put(dir, computeShape(dir));
+   shapeCache.put(dir, computeShape(dir,boxes));
   }
  }
  
@@ -72,6 +72,37 @@ import java.util.EnumMap;
    return net.minecraft.world.ItemInteractionResult.CONSUME;
   }
   return super.useItemOn(stack,state,level,pos,player,hand,hit);
+ }
+}
+
+/** Narrow panels sit on the block's left edge; the key flips them left<->right. */
+final class KaydiNarrowBlock extends KaydiShutterBlock {
+ static final net.minecraft.world.level.block.state.properties.BooleanProperty MIRROR=net.minecraft.world.level.block.state.properties.BooleanProperty.create("mirror");
+ private final EnumMap<Direction, VoxelShape> mirrorCache = new EnumMap<>(Direction.class);
+ KaydiNarrowBlock(String id,BlockBehaviour.Properties p,double[][] boxes){
+  super(id,p,boxes);
+  registerDefaultState(defaultBlockState().setValue(FACING,Direction.NORTH).setValue(SEGMENT,0).setValue(MIRROR,false));
+  for(Direction dir : Direction.values()) mirrorCache.put(dir,computeShape(dir,flipped()));
+ }
+ @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState>b){
+  super.createBlockStateDefinition(b);
+  b.add(MIRROR);
+ }
+ private double[][] flipped(){
+  double[][] out=new double[boxes.length][];
+  for(int i=0;i<boxes.length;i++){double[] r=boxes[i];out[i]=new double[]{16-r[3],r[1],r[2],16-r[0],r[4],r[5]};}
+  return out;
+ }
+ private VoxelShape shapeFor(BlockState s){
+  return s.getValue(MIRROR)?mirrorCache.get(s.getValue(FACING)):shapeCache.get(s.getValue(FACING));
+ }
+ @Override public VoxelShape getShape(BlockState s,BlockGetter l,net.minecraft.core.BlockPos p,CollisionContext c){ return shapeFor(s); }
+ @Override public VoxelShape getCollisionShape(BlockState s,BlockGetter l,net.minecraft.core.BlockPos p,CollisionContext c){ return shapeFor(s); }
+ @Override public net.minecraft.world.ItemInteractionResult useItemOn(net.minecraft.world.item.ItemStack stack,BlockState state,net.minecraft.world.level.Level level,net.minecraft.core.BlockPos pos,net.minecraft.world.entity.player.Player player,net.minecraft.world.InteractionHand hand,net.minecraft.world.phys.BlockHitResult hit){
+  if(!(stack.getItem() instanceof com.personal.mizunocraft.RotationKeyItem)) return super.useItemOn(stack,state,level,pos,player,hand,hit);
+  if(level.isClientSide()) return net.minecraft.world.ItemInteractionResult.SUCCESS;
+  level.setBlock(pos,state.cycle(MIRROR),3);
+  return net.minecraft.world.ItemInteractionResult.CONSUME;
  }
 }
 
