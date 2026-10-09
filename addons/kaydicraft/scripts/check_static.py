@@ -3,8 +3,8 @@ import json, re
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]; RES=ROOT/'src/main/resources'; A=RES/'assets/kaydicraft'; JAVA=ROOT/'src/main/java/com/personal/kaydicraft'; errors=[]
 report=json.loads((ROOT/'import_report.json').read_text())
-items=[x for x in report['included'] if x['kind'] in ('shutter','window') or x['group']=='doorframe']
-expected={x['id'] for x in items}; shutter={x['id'] for x in items if x['kind']=='shutter'}; walls={x['id'] for x in items if x['kind'] in ('shutter','window')}
+items=[x for x in report['included'] if x['kind']=='shutter']
+expected={x['id'] for x in items}; shutter={x['id'] for x in items if x['kind']=='shutter'}; walls={x['id'] for x in items if x['kind']=='shutter'}
 # Each split registrar is independently compilable and remains small.
 registrars=sorted(JAVA.glob('KaydiReg*.java'))
 if not registrars: errors.append('no KaydiReg*.java files')

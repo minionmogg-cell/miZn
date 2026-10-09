@@ -1,5 +1,6 @@
 package com.personal.mizunocraft;
 
+import net.minecraft.core.Direction;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.InteractionHand;
@@ -34,13 +35,15 @@ public final class RotationKeyItem extends Item {
     @Override
     public InteractionResult useOn(UseOnContext context) {
         BlockState state = context.getLevel().getBlockState(context.getClickedPos());
-        if (!(state.getBlock() instanceof ModelShapeBlock)) return InteractionResult.PASS;
+        if (!(state.getBlock() instanceof ModelShapeBlock) && !(state.getBlock() instanceof RotatableBlock)) return InteractionResult.PASS;
         Player player = context.getPlayer();
         if (player == null) return InteractionResult.PASS;
         if (!(context.getLevel() instanceof ServerLevel level)) return InteractionResult.SUCCESS;
 
         BlockState rotated;
-        if (state.getBlock() instanceof AttachmentGeometryBlock) {
+        if (state.getBlock() instanceof RotatableBlock rotatable) {
+            rotated = rotatable.rotateForKey(state, player.getPersistentData().getBoolean(MODE_TAG));
+        } else if (state.getBlock() instanceof AttachmentGeometryBlock) {
             if (player.isShiftKeyDown()) {
                 var current = state.getValue(AttachmentModelShapeBlock.ATTACHMENT);
                 var values = AttachmentModelShapeBlock.Attachment.values();

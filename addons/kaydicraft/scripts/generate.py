@@ -3,7 +3,7 @@ from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 res=root/'src/main/resources/assets/kaydicraft'; src_models=res/'models/source'; src_tex=res/'textures/block'
 report=json.loads((root/'import_report.json').read_text())
-selected=[x for x in report['included'] if x['kind'] in ('shutter','window') or x['group']=='doorframe']
+selected=[x for x in report['included'] if x['kind']=='shutter']
 selected_ids={x['id'] for x in selected}
 # preserve source models and only referenced textures before clearing generated resource tree
 backup=Path('/tmp/kaydi_selected'); shutil.rmtree(backup,ignore_errors=True); (backup/'models').mkdir(parents=True); (backup/'textures').mkdir(parents=True)
@@ -59,6 +59,11 @@ for x in selected:
   for e in m.get('elements',[]):
    e['from'][1] -= 16; e['to'][1] -= 16
   (res/'models/source'/(n+'.json')).write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')
+ if min(e['from'][2] for e in m['elements']) < 0:
+  for e in m['elements']:
+   e['from'][2] += 1; e['to'][2] += 1
+   if 'rotation' in e: e['rotation']['origin'][2] += 1
+  write(res/'models/source'/(n+'.json'),m)
  write(res/'models/block'/(n+'.json'),m); write(res/'models/item'/(n+'.json'),{'parent':f'kaydicraft:block/{n}'})
  if x['kind'] in ('shutter','window'):
   variants={}
@@ -129,8 +134,9 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.phys.shapes.*;
 import java.util.EnumMap;
 
-/** Wall mounted shutters and window frames with 6-directional placement and optimized shape caching. */
-class KaydiWallBlock extends Block {
+/** Wall mounted shutters and window inserts with cached visual bounds. */
+import com.personal.mizunocraft.RotatableBlock;
+ class KaydiWallBlock extends Block implements RotatableBlock {
  static final EnumProperty<Direction> FACING=EnumProperty.create("facing",Direction.class,Direction.values());
  private final double[][] boxes;
  private final EnumMap<Direction, VoxelShape> shapeCache = new EnumMap<>(Direction.class);
@@ -155,51 +161,18 @@ class KaydiWallBlock extends Block {
  private VoxelShape computeShape(Direction f){
   VoxelShape out=Shapes.empty();
   for(double[] r:boxes){
-   // Clamp coordinates to valid Minecraft range [0, 16]
-   double x1 = Math.max(0, Math.min(16, r[0]));
-   double y1 = Math.max(0, Math.min(16, r[1]));
-   double z1 = Math.max(0, Math.min(16, r[2]));
-   double x2 = Math.max(0, Math.min(16, r[3]));
-   double y2 = Math.max(0, Math.min(16, r[4]));
-   double z2 = Math.max(0, Math.min(16, r[5]));
-   
-   double[] b = new double[]{x1, y1, z1, x2, y2, z2};
-   
-   // Transform coordinates based on facing direction (6 directions)
-   // Original model faces NORTH (negative Z)
-   switch(f) {
-    case NORTH:  // No transformation
-     break;
-    case SOUTH:  // Rotate 180° around Y
-     b = new double[]{16-x2, y1, 16-z2, 16-x1, y2, 16-z1};
-     break;
-    case EAST:   // Rotate 90° CW around Y
-     b = new double[]{16-z2, y1, x1, 16-z1, y2, x2};
-     break;
-    case WEST:   // Rotate 90° CCW around Y
-     b = new double[]{z1, y1, 16-x2, z2, y2, 16-x1};
-     break;
-    case UP:     // Rotate 90° around X (ceiling mount)
-     b = new double[]{x1, 16-z2, y1, x2, 16-z1, y2};
-     break;
-    case DOWN:   // Rotate -90° around X (floor mount)
-     b = new double[]{x1, z1, y1, x2, z2, y2};
-     break;
-   }
-   
-   // Ensure min < max and clamp again after transformation
-   double bx1 = Math.max(0, Math.min(16, Math.min(b[0], b[3])));
-   double by1 = Math.max(0, Math.min(16, Math.min(b[1], b[4])));
-   double bz1 = Math.max(0, Math.min(16, Math.min(b[2], b[5])));
-   double bx2 = Math.max(0, Math.min(16, Math.max(b[0], b[3])));
-   double by2 = Math.max(0, Math.min(16, Math.max(b[1], b[4])));
-   double bz2 = Math.max(0, Math.min(16, Math.max(b[2], b[5])));
-   
-   // Skip degenerate boxes
-   if(bx2 - bx1 < 0.001 || by2 - by1 < 0.001 || bz2 - bz1 < 0.001) continue;
-   
-   out = Shapes.or(out, Block.box(bx1, by1, bz1, bx2, by2, bz2));
+   double x1=r[0], y1=r[1], z1=r[2], x2=r[3], y2=r[4], z2=r[5];
+  double[] b;
+  switch(f){
+   case NORTH: b=new double[]{16-x2,y1,16-z2,16-x1,y2,16-z1}; break;
+   case EAST: b=new double[]{16-z2,y1,x1,16-z1,y2,x2}; break;
+   case WEST: b=new double[]{z1,y1,16-x2,z2,y2,16-x1}; break;
+   case UP: b=new double[]{x1,16-z2,y1,x2,16-z1,y2}; break;
+   case DOWN: b=new double[]{x1,z1,16-y2,x2,z2,16-y1}; break;
+   default: b=r;
   }
+  out=Shapes.or(out,Block.box(b[0],b[1],b[2],b[3],b[4],b[5]));
+ }
   // Optimize shape for better performance
   return out.optimize();
  }
@@ -208,8 +181,12 @@ class KaydiWallBlock extends Block {
   return shapeCache.get(s.getValue(FACING));
  }
  
- @Override public VoxelShape getCollisionShape(BlockState s,BlockGetter l,net.minecraft.core.BlockPos p,CollisionContext c){
-  return shapeCache.get(s.getValue(FACING));
+ @Override public VoxelShape getCollisionShape(BlockState s,BlockGetter l,net.minecraft.core.BlockPos p,CollisionContext c){ return Shapes.empty(); }
+ @Override public BlockState rotateForKey(BlockState state, boolean diagonal){
+  Direction current=state.getValue(FACING);
+  Direction[] order={Direction.NORTH,Direction.EAST,Direction.SOUTH,Direction.WEST,Direction.UP,Direction.DOWN};
+  for(int i=0;i<order.length;i++) if(order[i]==current) return state.setValue(FACING,order[(i+1)%order.length]);
+  return state;
  }
 }
 
