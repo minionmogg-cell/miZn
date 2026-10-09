@@ -77,7 +77,7 @@ for old in java.glob('KaydiReg*.java'): old.unlink()
 chunk=20; names=[]
 for i in range(0,len(adds),chunk):
     name=f'KaydiReg{i//chunk}'; names.append(name)
-    (java/(name+'.java')).write_text('package com.personal.kaydicraft;\nimport com.personal.mizunocraft.*;\nfinal class '+name+' { static void register(){\n'+'\n'.join(adds[i:i+chunk])+'\n}}\n')
+    (java/(name+'.java')).write_text('package com.personal.kaydicraft;\nimport com.personal.mizunocraft.*;\nimport static com.personal.kaydicraft.KaydicraftAddon.*;\nfinal class '+name+' { static void register(){\n'+'\n'.join(adds[i:i+chunk])+'\n}}\n')
 needle_idx=main.index('static void register(){')+1
 main[needle_idx:needle_idx]=[f'{name}.register();' for name in names]
 (java/'KaydicraftAddon.java').write_text('\n'.join(main)+'\n')

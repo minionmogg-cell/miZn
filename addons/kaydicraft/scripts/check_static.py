@@ -13,6 +13,7 @@ for p in registrars:
  s=p.read_text(); n=len(re.findall(r'^add\("',s,re.M))
  if n>30: errors.append(f'{p.name}: {n} registrations (limit 30)')
  if 'import com.personal.mizunocraft.*;' not in s: errors.append(f'{p.name}: missing core helper import')
+ if 'import static com.personal.kaydicraft.KaydicraftAddon.*;' not in s: errors.append(f'{p.name}: missing add/props/MODID static import')
  registered.update(re.findall(r'^add\("([^"]+)"',s,re.M))
 
 main=(JAVA/'KaydicraftAddon.java').read_text()
