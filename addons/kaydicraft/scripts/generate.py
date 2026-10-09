@@ -18,7 +18,7 @@ for x in selected:
     if x['id'].startswith('narrowshutters_'):
         keep=[e for e in d.get('elements',[]) if e['from'][0]<8]
         xmin=min(e['from'][0] for e in keep)
-        dx=0.01-xmin  # keep faces off the section boundary planes (1.21 assigns them to the neighbor section, which may never build)
+        dx=0-xmin
         for e in keep:
             e['from'][0]+=dx; e['to'][0]+=dx
             rot=e.get('rotation')
