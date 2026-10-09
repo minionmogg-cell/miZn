@@ -13,12 +13,6 @@ versionRange="[1.4.2,1.5)"
 ordering="AFTER"
 side="BOTH"
 [[dependencies.kaydicraft]]
-modId="mizunoblocks"
-type="optional"
-versionRange="[0.1.0,0.2)"
-ordering="AFTER"
-side="BOTH"
-[[dependencies.kaydicraft]]
 modId="neoforge"
 type="required"
 versionRange="[21.1.233,)"

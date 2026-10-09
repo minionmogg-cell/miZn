@@ -1,13 +1,11 @@
 {
   "version": "0.2.0",
-  "blocks": 147,
+  "blocks": 87,
   "wall_blocks": 87,
-  "rail_blocks": 60,
+  "rail_blocks": 0,
   "groups": [
-    "banister_railings",
     "narrowshutters",
     "shutters",
-    "stair_railings",
     "windowframe",
     "windowframekit"
   ]
