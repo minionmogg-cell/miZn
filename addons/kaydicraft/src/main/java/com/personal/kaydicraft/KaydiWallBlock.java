@@ -33,9 +33,9 @@ import java.util.EnumMap;
   return defaultBlockState().setValue(FACING,c.getClickedFace());
  }
  
- private VoxelShape computeShape(Direction f){
+ VoxelShape computeShape(Direction f,double[][] src){
   VoxelShape out=Shapes.empty();
-  for(double[] r:boxes){
+  for(double[] r:src){
    double x1=r[0], y1=r[1], z1=r[2], x2=r[3], y2=r[4], z2=r[5];
   double[] b;
   switch(f){
@@ -75,6 +75,19 @@ import java.util.EnumMap;
  }
 }
 
+final class KaydiShutterBlock extends KaydiWallBlock {
+ static final IntegerProperty SEGMENT=IntegerProperty.create("segment",0,3);
+ KaydiShutterBlock(String id,BlockBehaviour.Properties p,double[][] boxes){
+  super(id,p,boxes);
+  registerDefaultState(defaultBlockState().setValue(FACING,Direction.NORTH).setValue(SEGMENT,0));
+ }
+ @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState>b){
+  super.createBlockStateDefinition(b);
+  b.add(SEGMENT);
+ }
+}
+
+
 /** Narrow panels sit on the block's left edge; the key flips them left<->right. */
 final class KaydiNarrowBlock extends KaydiShutterBlock {
  static final net.minecraft.world.level.block.state.properties.BooleanProperty MIRROR=net.minecraft.world.level.block.state.properties.BooleanProperty.create("mirror");
@@ -103,17 +116,5 @@ final class KaydiNarrowBlock extends KaydiShutterBlock {
   if(level.isClientSide()) return net.minecraft.world.ItemInteractionResult.SUCCESS;
   level.setBlock(pos,state.cycle(MIRROR),3);
   return net.minecraft.world.ItemInteractionResult.CONSUME;
- }
-}
-
-final class KaydiShutterBlock extends KaydiWallBlock {
- static final IntegerProperty SEGMENT=IntegerProperty.create("segment",0,3);
- KaydiShutterBlock(String id,BlockBehaviour.Properties p,double[][] boxes){
-  super(id,p,boxes);
-  registerDefaultState(defaultBlockState().setValue(FACING,Direction.NORTH).setValue(SEGMENT,0));
- }
- @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState>b){
-  super.createBlockStateDefinition(b);
-  b.add(SEGMENT);
  }
 }

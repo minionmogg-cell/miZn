@@ -192,9 +192,9 @@ import java.util.EnumMap;
   return defaultBlockState().setValue(FACING,c.getClickedFace());
  }
  
- private VoxelShape computeShape(Direction f){
+ VoxelShape computeShape(Direction f,double[][] src){
   VoxelShape out=Shapes.empty();
-  for(double[] r:boxes){
+  for(double[] r:src){
    double x1=r[0], y1=r[1], z1=r[2], x2=r[3], y2=r[4], z2=r[5];
   double[] b;
   switch(f){
@@ -234,6 +234,19 @@ import java.util.EnumMap;
  }
 }
 
+final class KaydiShutterBlock extends KaydiWallBlock {
+ static final IntegerProperty SEGMENT=IntegerProperty.create("segment",0,3);
+ KaydiShutterBlock(String id,BlockBehaviour.Properties p,double[][] boxes){
+  super(id,p,boxes);
+  registerDefaultState(defaultBlockState().setValue(FACING,Direction.NORTH).setValue(SEGMENT,0));
+ }
+ @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState>b){
+  super.createBlockStateDefinition(b);
+  b.add(SEGMENT);
+ }
+}
+
+
 /** Narrow panels sit on the block's left edge; the key flips them left<->right. */
 final class KaydiNarrowBlock extends KaydiShutterBlock {
  static final net.minecraft.world.level.block.state.properties.BooleanProperty MIRROR=net.minecraft.world.level.block.state.properties.BooleanProperty.create("mirror");
@@ -264,20 +277,7 @@ final class KaydiNarrowBlock extends KaydiShutterBlock {
   return net.minecraft.world.ItemInteractionResult.CONSUME;
  }
 }
-
-final class KaydiShutterBlock extends KaydiWallBlock {
- static final IntegerProperty SEGMENT=IntegerProperty.create("segment",0,3);
- KaydiShutterBlock(String id,BlockBehaviour.Properties p,double[][] boxes){
-  super(id,p,boxes);
-  registerDefaultState(defaultBlockState().setValue(FACING,Direction.NORTH).setValue(SEGMENT,0));
- }
- @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState>b){
-  super.createBlockStateDefinition(b);
-  b.add(SEGMENT);
- }
-}
 ''')
-
 # report for deterministic checks
 (root/'kaydicraft_report.json').write_text(json.dumps({'version':'0.2.0','blocks':len(selected),'wall_blocks':sum(x['kind'] in ('shutter','window') for x in selected),'rail_blocks':sum(x['kind'] not in ('shutter','window') for x in selected),'groups':sorted(set(x['group'] for x in selected))},indent=2)+'\n')
 print('selected',len(selected),'walls',sum(x['kind'] in ('shutter','window') for x in selected))
