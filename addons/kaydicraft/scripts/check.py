@@ -16,7 +16,9 @@ for p in bs.glob('*.json'):
  d=json.loads(p.read_text()); n=len(d.get('variants',{})); total+=n
  is_shutter=p.stem in {x['id'] for x in json.loads(Path('import_report.json').read_text())['included'] if x['kind']=='shutter'}
  is_wall=p.stem in {x['id'] for x in json.loads(Path('import_report.json').read_text())['included'] if x['kind'] in ('shutter','window')}
- wanted=16 if is_shutter else 4 if is_wall else 8
+ # Updated: 6 directions (N,E,S,W,UP,DOWN) * 4 segments = 24 for shutters
+ # 6 directions * 1 = 6 for windows and doorframes
+ wanted=24 if is_shutter else 6 if is_wall else 8
  if n != wanted: errors.append(f'bad state count {p}:{n} expected={wanted}')
 for p in (r/'data/kaydicraft/loot_table/blocks').glob('*.json'):
  if json.loads(p.read_text())['pools'][0]['entries'][0]['name']!='kaydicraft:'+p.stem: errors.append('bad loot '+str(p))

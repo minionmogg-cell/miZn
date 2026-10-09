@@ -63,6 +63,38 @@
     "facing=west,segment=3": {
       "model": "kaydicraft:block/narrowshutters_red_narrowshuttersmall_red",
       "y": 270
+    },
+    "facing=up,segment=0": {
+      "model": "kaydicraft:block/narrowshutters_red_narrowshuttersmall_red",
+      "x": 90
+    },
+    "facing=up,segment=1": {
+      "model": "kaydicraft:block/narrowshutters_red_narrowshuttersmall_red",
+      "x": 90
+    },
+    "facing=up,segment=2": {
+      "model": "kaydicraft:block/narrowshutters_red_narrowshuttersmall_red",
+      "x": 90
+    },
+    "facing=up,segment=3": {
+      "model": "kaydicraft:block/narrowshutters_red_narrowshuttersmall_red",
+      "x": 90
+    },
+    "facing=down,segment=0": {
+      "model": "kaydicraft:block/narrowshutters_red_narrowshuttersmall_red",
+      "x": 270
+    },
+    "facing=down,segment=1": {
+      "model": "kaydicraft:block/narrowshutters_red_narrowshuttersmall_red",
+      "x": 270
+    },
+    "facing=down,segment=2": {
+      "model": "kaydicraft:block/narrowshutters_red_narrowshuttersmall_red",
+      "x": 270
+    },
+    "facing=down,segment=3": {
+      "model": "kaydicraft:block/narrowshutters_red_narrowshuttersmall_red",
+      "x": 270
     }
   }
 }

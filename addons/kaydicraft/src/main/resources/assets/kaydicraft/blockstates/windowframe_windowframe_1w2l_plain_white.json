@@ -15,6 +15,14 @@
     "facing=west": {
       "model": "kaydicraft:block/windowframe_windowframe_1w2l_plain_white",
       "y": 270
+    },
+    "facing=up": {
+      "model": "kaydicraft:block/windowframe_windowframe_1w2l_plain_white",
+      "x": 90
+    },
+    "facing=down": {
+      "model": "kaydicraft:block/windowframe_windowframe_1w2l_plain_white",
+      "x": 270
     }
   }
 }

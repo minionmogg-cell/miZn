@@ -20,15 +20,38 @@ for x in selected:
 shutil.rmtree(res); (res/'blockstates').mkdir(parents=True); (res/'models/block').mkdir(parents=True); (res/'models/item').mkdir(parents=True); (res/'models/source').mkdir(parents=True); (res/'textures/block').mkdir(parents=True); (res/'lang').mkdir(parents=True)
 for p in (backup/'models').glob('*.json'): shutil.copy2(p,res/'models/source'/p.name)
 for p in (backup/'textures').glob('*'): shutil.copy2(p,res/'textures/block'/p.name)
-# geometry helper inline (axis aligned source elements; rotated elements are conservatively enveloped)
-def boxes(model):
- out=[]
- for e in model.get('elements',[]):
-  if not e.get('faces'): continue
-  a=e.get('from',[0,0,0]); b=e.get('to',[0,0,0]); out.append([float(a[0]),float(a[1]),float(a[2]),float(b[0]),float(b[1]),float(b[2])])
- return out or [[0,0,0,16,16,16]]
+
+# geometry helper with validation (axis aligned source elements; rotated elements are conservatively enveloped)
+def validate_coords(coords, model_name, elem_idx):
+    """Validate and clamp coordinates to Minecraft's valid range"""
+    for i, c in enumerate(coords):
+        if c < -16 or c > 32:
+            print(f"WARNING: {model_name} element {elem_idx} axis {i}: coordinate {c} outside [-16,32], clamping")
+            coords[i] = max(-16, min(32, c))
+    return coords
+
+def boxes(model, model_name='unknown'):
+    out=[]
+    for idx, e in enumerate(model.get('elements',[])):
+        if not e.get('faces'): continue
+        a=e.get('from',[0,0,0]); b=e.get('to',[16,16,16])
+        # Validate coordinates
+        a = validate_coords([float(a[0]), float(a[1]), float(a[2])], model_name, idx)
+        b = validate_coords([float(b[0]), float(b[1]), float(b[2])], model_name, idx)
+        # Ensure min < max for each axis
+        box = [min(a[0],b[0]), min(a[1],b[1]), min(a[2],b[2]), max(a[0],b[0]), max(a[1],b[1]), max(a[2],b[2])]
+        # Ensure minimum thickness of 0.125 pixels
+        for i in range(3):
+            if box[i+3] - box[i] < 0.125:
+                mid = (box[i] + box[i+3]) / 2
+                box[i] = mid - 0.0625
+                box[i+3] = mid + 0.0625
+        out.append(box)
+    return out or [[0,0,0,16,16,16]]
+
 def write(p,d): p.parent.mkdir(parents=True,exist_ok=True); p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
 def cat(x): return 'frames' if x['kind']=='window' else ('shutters' if x['kind']=='shutter' else 'furniture')
+
 # generate models and states
 for x in selected:
  n=x['id']; m=json.loads((res/'models/source'/(n+'.json')).read_text())
@@ -39,10 +62,16 @@ for x in selected:
  write(res/'models/block'/(n+'.json'),m); write(res/'models/item'/(n+'.json'),{'parent':f'kaydicraft:block/{n}'})
  if x['kind'] in ('shutter','window'):
   variants={}
+  # Horizontal directions (4 sides)
   for d,y in (('north',180),('east',90),('south',0),('west',270)):
    for seg in (range(4) if x['kind']=='shutter' else range(1)):
     key=f'facing={d}'+(f',segment={seg}' if x['kind']=='shutter' else '')
     variants[key]={'model':f'kaydicraft:block/{n}','y':y}
+  # Vertical directions (up/down)
+  for d,x_rot in (('up',90),('down',270)):
+   for seg in (range(4) if x['kind']=='shutter' else range(1)):
+    key=f'facing={d}'+(f',segment={seg}' if x['kind']=='shutter' else '')
+    variants[key]={'model':f'kaydicraft:block/{n}','x':x_rot}
  else:
   variants={}
   for y in range(8):
@@ -53,22 +82,27 @@ for x in selected:
     write(res/'models/block'/(wn+'.json'),{'parent':f'kaydicraft:block/{n}','transform':{'matrix':[[c,0,-s,8*(1-c)+8*s],[0,1,0,0],[s,0,c,8*(1-s)-8*c]]}})
     variants[f'yaw={y}']={'model':f'kaydicraft:block/{wn}'}
  write(res/'blockstates'/(n+'.json'),{'variants':variants})
+
 # lang
 for locale in ('en_us','ru_ru'):
  lang={'itemGroup.kaydicraft':'Kaydicraft'}
  for x in selected: lang['block.kaydicraft.'+x['id']]=x['id'].replace('_',' ').title()
  write(res/'lang'/(locale+'.json'),lang)
+
 # Java registration
 java=root/'src/main/java/com/personal/kaydicraft'; shutil.rmtree(java); java.mkdir(parents=True)
 lines=['package com.personal.kaydicraft;','import com.personal.mizunocraft.*;','import net.minecraft.core.registries.Registries;','import net.minecraft.network.chat.Component;','import net.minecraft.resources.ResourceLocation;','import net.minecraft.world.item.*;','import net.minecraft.world.level.block.*;','import net.minecraft.world.level.block.state.BlockBehaviour;','import net.neoforged.bus.api.IEventBus;','import net.neoforged.fml.common.Mod;','import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;','import net.neoforged.neoforge.registries.*;','import java.util.*;','@Mod(KaydicraftAddon.MODID) public final class KaydicraftAddon {','public static final String MODID="kaydicraft"; static final DeferredRegister.Blocks BLOCKS=DeferredRegister.createBlocks(MODID); static final DeferredRegister.Items ITEMS=DeferredRegister.createItems(MODID); static final DeferredRegister<CreativeModeTab> TABS=DeferredRegister.create(Registries.CREATIVE_MODE_TAB,MODID); static final List<DeferredHolder<Item,BlockItem>> DISPLAY=new ArrayList<>(); static int wallCount;','public KaydicraftAddon(IEventBus bus){register(); TABS.register("kaydicraft",()->CreativeModeTab.builder().title(Component.translatable("itemGroup.kaydicraft")).icon(()->DISPLAY.get(0).get().getDefaultInstance()).displayItems((p,o)->DISPLAY.forEach(x->o.accept(x.get()))).build()); BLOCKS.register(bus); ITEMS.register(bus); TABS.register(bus); bus.addListener(this::setup);}','static BlockBehaviour.Properties props(){return BlockBehaviour.Properties.of().strength(0.5f);}','static void register(){']
 for x in selected:
- n=x['id']; arr='new double[][]{'+','.join('new double[]{'+','.join(str(v) for v in b)+'}' for b in boxes(json.loads((res/'models/source'/(n+'.json')).read_text())))+'}'
+ n=x['id']; model_data = json.loads((res/'models/source'/(n+'.json')).read_text())
+ box_data = boxes(model_data, n)
+ arr='new double[][]{'+','.join('new double[]{'+','.join(str(v) for v in b)+'}' for b in box_data)+'}'
  if x['kind'] in ('shutter','window'):
   ctor=(f'new KaydiShutterBlock(MODID+":{n}",props(),{arr})' if x['kind']=='shutter' else f'new KaydiWallBlock(MODID+":{n}",props(),{arr})'); lines.append(f'add("{n}",{arr},()->{ctor},true);')
  else:
   ctor=f'new ModelShapeBlock(MODID+":{n}",props())'; lines.append(f'add("{n}",{arr},()->{ctor},false);')
 lines += ['}','static void add(String id,double[][] shape,java.util.function.Supplier<Block> factory,boolean wall){ModelShapeBlock.registerExternalShape(MODID+":"+id,shape,0,0,false); var h=BLOCKS.register(id,factory); var i=ITEMS.register(id,()->new BlockItem(h.get(),new Item.Properties())); DISPLAY.add(i); if(wall) wallCount++; DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(MODID,id),"furniture",16);}','private void setup(FMLCommonSetupEvent e){e.enqueueWork(()->System.out.println("KAYDICRAFT_VERIFIED: blocks="+DISPLAY.size()+" wall_blocks="+wallCount+" rail_blocks="+(DISPLAY.size()-wallCount)));}','}']
 (java/'KaydicraftAddon.java').write_text('\n'.join(lines)+'\n')
+
 # Keep registration bytecode below Java's 64 KiB method limit.
 main=(java/'KaydicraftAddon.java').read_text().splitlines()
 adds=[line for line in main if line.startswith('add("')]
@@ -81,8 +115,117 @@ for i in range(0,len(adds),chunk):
 needle_idx=main.index('static void register(){')+1
 main[needle_idx:needle_idx]=[f'{name}.register();' for name in names]
 (java/'KaydicraftAddon.java').write_text('\n'.join(main)+'\n')
-# robust wall block
-(java/'KaydiWallBlock.java').write_text('''package com.personal.kaydicraft;\nimport net.minecraft.core.Direction;\nimport net.minecraft.world.item.context.BlockPlaceContext;\nimport net.minecraft.world.level.BlockGetter;\nimport net.minecraft.world.level.block.Block;\nimport net.minecraft.world.level.block.state.*;\nimport net.minecraft.world.level.block.state.properties.EnumProperty;\nimport net.minecraft.world.level.block.state.properties.IntegerProperty;\nimport net.minecraft.world.level.block.state.BlockBehaviour;\nimport net.minecraft.world.phys.shapes.*;\n/** Wall mounted shutters and window frames. The clicked support face is retained and the back is flush to it. */\nfinal class KaydiWallBlock extends Block {\n static final EnumProperty<Direction> FACING=EnumProperty.create("facing",Direction.class,Direction.NORTH,Direction.EAST,Direction.SOUTH,Direction.WEST);\n private final double[][] boxes;\n KaydiWallBlock(String id,BlockBehaviour.Properties p,double[][] boxes){super(p.noOcclusion().isSuffocating((s,l,pos)->false).isViewBlocking((s,l,pos)->false));this.boxes=boxes;registerDefaultState(defaultBlockState().setValue(FACING,Direction.NORTH));}\n @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState>b){b.add(FACING);}\n @Override public BlockState getStateForPlacement(BlockPlaceContext c){Direction face=c.getClickedFace();Direction facing=face.getAxis().isHorizontal()?face:c.getHorizontalDirection();return defaultBlockState().setValue(FACING,facing);}\n private VoxelShape shape(BlockState s){Direction f=s.getValue(FACING); VoxelShape out=Shapes.empty(); for(double[] r:boxes){double[] b=r.clone(); if(f==Direction.EAST||f==Direction.WEST)b=new double[]{r[2],r[1],r[0],r[5],r[4],r[3]}; if(f==Direction.SOUTH||f==Direction.WEST)b=new double[]{16-b[3],b[1],16-b[5],16-b[0],b[4],b[2]}; out=Shapes.or(out,Block.box(Math.min(b[0],b[3]),Math.min(b[1],b[4]),Math.min(b[2],b[5]),Math.max(b[0],b[3]),Math.max(b[1],b[4]),Math.max(b[2],b[5])));} return out;}\n @Override public VoxelShape getShape(BlockState s,BlockGetter l,net.minecraft.core.BlockPos p,CollisionContext c){return shape(s);}\n @Override public VoxelShape getCollisionShape(BlockState s,BlockGetter l,net.minecraft.core.BlockPos p,CollisionContext c){return shape(s);}\n}\nfinal class KaydiShutterBlock extends KaydiWallBlock {\n static final IntegerProperty SEGMENT=IntegerProperty.create("segment",0,3);\n KaydiShutterBlock(String id,BlockBehaviour.Properties p,double[][] boxes){super(id,p,boxes);registerDefaultState(defaultBlockState().setValue(FACING,Direction.NORTH).setValue(SEGMENT,0));}\n @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState>b){super.createBlockStateDefinition(b);b.add(SEGMENT);}\n}\n''')
+
+# Optimized wall block with shape caching and 6-directional placement
+(java/'KaydiWallBlock.java').write_text('''package com.personal.kaydicraft;
+import net.minecraft.core.Direction;
+import net.minecraft.world.item.context.BlockPlaceContext;
+import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.state.*;
+import net.minecraft.world.level.block.state.properties.EnumProperty;
+import net.minecraft.world.level.block.state.properties.IntegerProperty;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.phys.shapes.*;
+import java.util.EnumMap;
+
+/** Wall mounted shutters and window frames with 6-directional placement and optimized shape caching. */
+class KaydiWallBlock extends Block {
+ static final EnumProperty<Direction> FACING=EnumProperty.create("facing",Direction.class,Direction.values());
+ private final double[][] boxes;
+ private final EnumMap<Direction, VoxelShape> shapeCache = new EnumMap<>(Direction.class);
+ 
+ KaydiWallBlock(String id,BlockBehaviour.Properties p,double[][] boxes){
+  super(p.noOcclusion().isSuffocating((s,l,pos)->false).isViewBlocking((s,l,pos)->false));
+  this.boxes=boxes;
+  registerDefaultState(defaultBlockState().setValue(FACING,Direction.NORTH));
+  // Pre-compute and cache shapes for all 6 directions
+  for(Direction dir : Direction.values()) {
+   shapeCache.put(dir, computeShape(dir));
+  }
+ }
+ 
+ @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState>b){b.add(FACING);}
+ 
+ @Override public BlockState getStateForPlacement(BlockPlaceContext c){
+  // Use the clicked face as the attachment direction
+  return defaultBlockState().setValue(FACING,c.getClickedFace());
+ }
+ 
+ private VoxelShape computeShape(Direction f){
+  VoxelShape out=Shapes.empty();
+  for(double[] r:boxes){
+   // Clamp coordinates to valid Minecraft range [0, 16]
+   double x1 = Math.max(0, Math.min(16, r[0]));
+   double y1 = Math.max(0, Math.min(16, r[1]));
+   double z1 = Math.max(0, Math.min(16, r[2]));
+   double x2 = Math.max(0, Math.min(16, r[3]));
+   double y2 = Math.max(0, Math.min(16, r[4]));
+   double z2 = Math.max(0, Math.min(16, r[5]));
+   
+   double[] b = new double[]{x1, y1, z1, x2, y2, z2};
+   
+   // Transform coordinates based on facing direction (6 directions)
+   // Original model faces NORTH (negative Z)
+   switch(f) {
+    case NORTH:  // No transformation
+     break;
+    case SOUTH:  // Rotate 180° around Y
+     b = new double[]{16-x2, y1, 16-z2, 16-x1, y2, 16-z1};
+     break;
+    case EAST:   // Rotate 90° CW around Y
+     b = new double[]{16-z2, y1, x1, 16-z1, y2, x2};
+     break;
+    case WEST:   // Rotate 90° CCW around Y
+     b = new double[]{z1, y1, 16-x2, z2, y2, 16-x1};
+     break;
+    case UP:     // Rotate 90° around X (ceiling mount)
+     b = new double[]{x1, 16-z2, y1, x2, 16-z1, y2};
+     break;
+    case DOWN:   // Rotate -90° around X (floor mount)
+     b = new double[]{x1, z1, y1, x2, z2, y2};
+     break;
+   }
+   
+   // Ensure min < max and clamp again after transformation
+   double bx1 = Math.max(0, Math.min(16, Math.min(b[0], b[3])));
+   double by1 = Math.max(0, Math.min(16, Math.min(b[1], b[4])));
+   double bz1 = Math.max(0, Math.min(16, Math.min(b[2], b[5])));
+   double bx2 = Math.max(0, Math.min(16, Math.max(b[0], b[3])));
+   double by2 = Math.max(0, Math.min(16, Math.max(b[1], b[4])));
+   double bz2 = Math.max(0, Math.min(16, Math.max(b[2], b[5])));
+   
+   // Skip degenerate boxes
+   if(bx2 - bx1 < 0.001 || by2 - by1 < 0.001 || bz2 - bz1 < 0.001) continue;
+   
+   out = Shapes.or(out, Block.box(bx1, by1, bz1, bx2, by2, bz2));
+  }
+  // Optimize shape for better performance
+  return out.optimize();
+ }
+ 
+ @Override public VoxelShape getShape(BlockState s,BlockGetter l,net.minecraft.core.BlockPos p,CollisionContext c){
+  return shapeCache.get(s.getValue(FACING));
+ }
+ 
+ @Override public VoxelShape getCollisionShape(BlockState s,BlockGetter l,net.minecraft.core.BlockPos p,CollisionContext c){
+  return shapeCache.get(s.getValue(FACING));
+ }
+}
+
+final class KaydiShutterBlock extends KaydiWallBlock {
+ static final IntegerProperty SEGMENT=IntegerProperty.create("segment",0,3);
+ KaydiShutterBlock(String id,BlockBehaviour.Properties p,double[][] boxes){
+  super(id,p,boxes);
+  registerDefaultState(defaultBlockState().setValue(FACING,Direction.NORTH).setValue(SEGMENT,0));
+ }
+ @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState>b){
+  super.createBlockStateDefinition(b);
+  b.add(SEGMENT);
+ }
+}
+''')
+
 # report for deterministic checks
 (root/'kaydicraft_report.json').write_text(json.dumps({'version':'0.2.0','blocks':len(selected),'wall_blocks':sum(x['kind'] in ('shutter','window') for x in selected),'rail_blocks':sum(x['kind'] not in ('shutter','window') for x in selected),'groups':sorted(set(x['group'] for x in selected))},indent=2)+'\n')
 print('selected',len(selected),'walls',sum(x['kind'] in ('shutter','window') for x in selected))

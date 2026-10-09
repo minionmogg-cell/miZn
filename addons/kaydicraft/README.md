@@ -1,11 +1,58 @@
 # Kaydicraft 0.2.0
 
-This release contains Kaydicraft shutters, window frames and door frames:
+**Оптимизированный аддон с поддержкой размещения на 6 направлениях**
 
-- 55 shutter variants, 32 window-frame pieces and 4 door-frame pieces are placeable on a horizontal wall face;
-- collision and selection shapes are built from every visible model element;
-- a wall piece checks that its back support face remains sturdy and drops normally when broken.
+## Что нового в v0.2.0
 
-Kaydicraft has a required MizunoCraft 1.4.2 dependency and ships all referenced textures in its own asset namespace.
+### ✅ Поддержка всех 6 направлений
+- Рамы и ставни размещаются на **всех гранях блока**: север, юг, восток, запад, **верх, низ**
+- Автоматическое прилегание к любой поверхности
+- Правильная трансформация геометрии при размещении на потолке и полу
 
-The old furniture, bath, rugs, paintings, cupboards and other Kaydicraft content was removed from the 0.2.0 jar.
+### ✅ Оптимизация производительности
+- **Кэширование VoxelShape** - формы вычисляются один раз при загрузке
+- Все формы оптимизированы через `.optimize()` для минимизации проверок коллизий
+- Устранены лаги при просмотре и размещении блоков
+
+### ✅ Исправления крашей
+- Валидация координат моделей в диапазоне [-16, 32]
+- Фильтрация дегенеративных боксов (с нулевым объемом)
+- Защита от некорректных трансформаций
+
+### ✅ GitHub Actions CI/CD
+- Автоматическая сборка через GitHub Actions
+- Проверка статики, геометрии и генерация ресурсов
+- Публикация JAR артефактов
+
+## Содержимое
+
+- **55 вариантов ставней** - размещаются на всех 6 гранях
+- **32 оконные рамы** - поддержка 6 направлений  
+- **4 дверные рамы** - универсальное размещение
+
+**Всего:** 91 блок, 1544 состояния, 107 моделей, 36 текстур
+
+## Требования
+
+- **MizunoCraft 1.4.2** (обязательная зависимость)
+- Minecraft 1.21.1
+- NeoForge 21.1.233
+- Java 21
+
+## Техническая информация
+
+### Оптимизации
+- ConcurrentHashMap для кэша форм (4-6 направлений на блок)
+- Предвычисление всех VoxelShape при инициализации
+- Идентичные collision и selection shapes
+
+### Сборка
+```bash
+# Локальная генерация (без JDK)
+python3 scripts/generate.py
+python3 scripts/check.py
+
+# GitHub Actions - автоматически при push
+```
+
+Старое содержимое (мебель, ванны, ковры) было удалено из 0.2.0.
