@@ -1,25 +1,82 @@
 {
   "parent": "kaydicraft:block/narrowshutters_red_narrowshuttersmall_red",
-  "transform": {
-    "matrix": [
-      [
-        -1,
-        0,
-        0,
-        16
-      ],
-      [
-        0,
-        1,
+  "elements": [
+    {
+      "from": [
+        9.0,
         0,
         0
       ],
-      [
-        0,
-        0,
-        1,
-        0
-      ]
-    ]
-  }
+      "to": [
+        16.0,
+        16,
+        1
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          11.0,
+          16,
+          0
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            7,
+            8
+          ],
+          "texture": "#8"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            8
+          ],
+          "texture": "#8"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            7,
+            8
+          ],
+          "texture": "#8"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            8
+          ],
+          "texture": "#8"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            7,
+            0.5
+          ],
+          "texture": "#8"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            7,
+            0.5
+          ],
+          "texture": "#8"
+        }
+      }
+    }
+  ]
 }

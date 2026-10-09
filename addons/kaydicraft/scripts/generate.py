@@ -89,8 +89,19 @@ for x in selected:
  if x['kind'] in ('shutter','window'):
   narrow=n.startswith('narrowshutters_')
   if narrow:
-   # Mirrored copy: the rotation key flips the panel left<->right.
-   write(res/'models/block'/(n+'_m.json'),{'parent':f'kaydicraft:block/{n}','transform':{'matrix':[[-1,0,0,16],[0,1,0,0],[0,0,1,0]]}})
+   # Mirrored copy with real flipped geometry: the rotation key flips the
+   # panel left<->right. A negative-scale transform matrix would invert
+   # face winding and the model would be backface-culled to nothing.
+   src_m=json.loads((res/'models/source'/(n+'.json')).read_text())
+   mel=[]
+   for e in src_m.get('elements',[]):
+    e=json.loads(json.dumps(e))
+    e['from'][0]=16-e['from'][0]; e['to'][0]=16-e['to'][0]
+    if e['from'][0]>e['to'][0]: e['from'][0],e['to'][0]=e['to'][0],e['from'][0]
+    rot=e.get('rotation')
+    if rot and 'origin' in rot: rot['origin'][0]=16-rot['origin'][0]
+    mel.append(e)
+   write(res/'models/block'/(n+'_m.json'),{'parent':f'kaydicraft:block/{n}','elements':mel})
   variants={}
   for d,y in (('north',180),('east',90),('south',0),('west',270)):
    for seg in (range(4) if x['kind']=='shutter' else range(1)):
