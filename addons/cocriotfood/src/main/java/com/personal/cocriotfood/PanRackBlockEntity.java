@@ -68,16 +68,25 @@ public final class PanRackBlockEntity extends BlockEntity {
     protected void saveAdditional(CompoundTag tag, HolderLookup.Provider provider) {
         super.saveAdditional(tag, provider);
         ListTag list = new ListTag();
-        for (var stack : items) list.add(stack.save(provider));
+        for (int i = 0; i < items.length; i++) {
+            if (!items[i].isEmpty()) {
+                var entry = new CompoundTag();
+                entry.putInt("Slot", i);
+                entry.put("Item", items[i].save(provider));
+                list.add(entry);
+            }
+        }
         tag.put("Items", list);
     }
 
     @Override
     protected void loadAdditional(CompoundTag tag, HolderLookup.Provider provider) {
         super.loadAdditional(tag, provider);
-        ListTag list = tag.getList("Items").orElse(new ListTag());
-        for (int i = 0; i < items.length && i < list.size(); i++) {
-            items[i] = ItemStack.parseOptional(provider, list.getCompound(i));
+        Arrays.fill(items, ItemStack.EMPTY);
+        for (Tag raw : tag.getList("Items", Tag.TAG_COMPOUND)) {
+            var entry = (CompoundTag) raw;
+            int slot = entry.getInt("Slot");
+            if (valid(slot)) items[slot] = ItemStack.parseOptional(provider, entry.getCompound("Item")).copyWithCount(1);
         }
     }
 
