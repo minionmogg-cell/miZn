@@ -27,6 +27,21 @@ jobs:
         run: |
           test -z "$(find src/main/java -type f \( -iname '*block*' -o -iname '*cabinet*' \))"
           test -z "$(find src/main/resources/assets/hearthwild/blockstates src/main/resources/assets/hearthwild/models/block src/main/resources/data/hearthwild/loot/blocks -type f 2>/dev/null)"
+      - name: Validate Hearthwild resources
+        run: |
+          python3 - <<'PY'
+          import json, pathlib
+          root = pathlib.Path('src/main/resources')
+          for p in root.rglob('*.json'):
+              json.loads(p.read_text())
+          base = root / 'assets/hearthwild'
+          items = ['chocolate_cake','strawberry_cake','vanilla_cake','donut','chocolate_donut','strawberry_donut','chocolate_ice_cream','strawberry_ice_cream','vanilla_ice_cream','sushi','cotton_candy','cooked_rice','milk_tea','coffee','boba_tea','lemonade','matcha_drink','strawberry_milk','taro_drink','peach']
+          for item in items:
+              assert (base / 'models/item' / f'{item}.json').exists(), item
+              assert (base / 'textures/item' / f'{item}.png').exists(), item
+          assert len(list((root / 'data/hearthwild/recipes').glob('*.json'))) == 20
+          print('HEARTHWILD_RESOURCES_OK: food=20 recipes=20')
+          PY
   server-smoke:
     needs: verify
     runs-on: ubuntu-latest
