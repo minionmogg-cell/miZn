@@ -1,16 +1,10 @@
 {
  "blocks": 44,
  "items": 44,
- "states": 384,
- "top_blocks": [
-  "panrack_top",
-  "panrack_empty_top"
- ],
+ "states": 352,
  "categories": {
   "food": 44
  },
- "content_frames": [
-  "panrack_empty"
- ],
- "shape_policy": "Rack halves use exact per-element boxes clipped to the own cell; other models at most 12 envelopes; 8 yaw states; panrack_empty accepts any item on its four shelves"
+ "content_frames": [],
+ "shape_policy": "Pan racks keep exact per-element boxes clipped to their own cell; other models at most 12 envelopes; 8 yaw states; racks are pure decoration"
 }

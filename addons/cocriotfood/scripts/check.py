@@ -15,20 +15,7 @@ total = 0
 for bid, entry in entries.items():
     model = json.loads((A / 'models/block' / f'{bid}.json').read_text())
     original = json.loads((A / 'models/source' / f'{bid}.json').read_text())
-    if bid in ('panrack', 'panrack_empty'):
-        top_model = json.loads((A / 'models/block' / f'{bid}_top.json').read_text())  # racks only
-        upper_src = [e for e in original['elements'] if e['from'][1] >= 16]
-        lower_src = [e for e in original['elements'] if e['from'][1] < 16]
-        assert len(model['elements']) == len(lower_src), bid
-        assert len(top_model.get('elements', [])) == len(upper_src), bid
-        assert max(e['to'][1] for e in model['elements']) <= 16.001, bid
-        assert max(e['to'][1] for e in top_model['elements']) <= 16.001, bid
-    else:
-        assert len(model['elements']) == len(original['elements']), bid
-    if bid in ('panrack', 'panrack_empty'):
-        top_bs = json.loads((A / 'blockstates' / f'{bid}_top.json').read_text())['variants']
-        assert set(top_bs) == {'yaw=' + str(y) for y in range(8)}, bid
-        assert json.loads((D / 'loot_table/blocks' / f'{bid}_top.json').read_text())['pools'] == []
+    assert len(model['elements']) == len(original['elements']), bid
     raw = [v for e in model['elements'] for side in ('from', 'to') for v in e[side]]
     assert all(-16.000001 <= v <= 32.000001 for v in raw), bid
     for ref in model['textures'].values():
@@ -53,9 +40,7 @@ java = (ROOT / 'src/main/java/com/personal/cocriotfood/GeneratedContent.java').r
 assert len(re.findall(r'CocriotFoodAddon\.register\(', java)) + len(re.findall(r'CocriotFoodAddon\.registerFrame\(', java)) == len(entries)
 assert len(re.findall(r'ContentFrameBlock\.class', java)) == 0
 # panrack_empty must be the content frame
-assert 'registerFrame("panrack_empty"' in java
-assert 'registerTop("panrack_empty_top"' in java and 'registerTop("panrack_top"' in java
-assert 'registerPair("panrack_empty", "panrack_empty_top")' in java
+assert 'registerFrame' not in java and 'PanRack' not in java and '_top' not in java
 print(f'KAYDICRAFT_CHECK_STYLE_OK: {len(entries)} blocks/items, {total} states, loot, langs, tags, catalog')
 print('COCRIOTFOOD_CHECK_OK: blocks=%d states=%d content_frames=1' % (len(entries), total))
 

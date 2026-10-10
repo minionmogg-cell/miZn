@@ -17,14 +17,11 @@ public final class AddonVerification {
         for (var id : BuiltInRegistries.BLOCK.keySet()) {
             if (!id.getNamespace().equals(CocriotFoodAddon.MODID)) continue;
             var block = BuiltInRegistries.BLOCK.get(id);
-            if (!id.getPath().endsWith("_top")) {
-                var entry = DecorWorkbenchCatalog.get(id);
-                if (entry == null || entry.stack().isEmpty() || DecorWorkbenchCatalog.recipe(level, id) == null)
-                    throw new IllegalStateException("Addon catalog/recipe missing: " + id);
-            }
-            int count = block.getStateDefinition().getPossibleStates().size();
-            if (count != 8 && count != 16)
-                throw new IllegalStateException("Unexpected state count " + count + ": " + id);
+            var entry = DecorWorkbenchCatalog.get(id);
+            if (entry == null || entry.stack().isEmpty() || DecorWorkbenchCatalog.recipe(level, id) == null)
+                throw new IllegalStateException("Addon catalog/recipe missing: " + id);
+            if (block.getStateDefinition().getPossibleStates().size() != 8)
+                throw new IllegalStateException("Wrong state count: " + id);
             for (var state : block.getStateDefinition().getPossibleStates()) {
                 if (state.getShape(level, BlockPos.ZERO, CollisionContext.empty()).isEmpty())
                     throw new IllegalStateException("Empty addon selection shape: " + id);
@@ -32,7 +29,7 @@ public final class AddonVerification {
             }
             blocks++;
         }
-        if (blocks != 46 || states != 400) throw new IllegalStateException("Addon registry incomplete: blocks=" + blocks + " states=" + states);
+        if (blocks != 44 || states != 352) throw new IllegalStateException("Addon registry incomplete: blocks=" + blocks + " states=" + states);
         org.slf4j.LoggerFactory.getLogger(CocriotFoodAddon.MODID).info("COCRIOTFOOD_VERIFIED: {} blocks, {} states; catalog, recipes and runtime shapes pass", blocks, states);
     }
 }
