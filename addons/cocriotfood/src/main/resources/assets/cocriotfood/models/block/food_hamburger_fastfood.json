@@ -585,5 +585,24 @@
   "particle": "cocriotfood:block/stone_color_red",
   "texture": "cocriotfood:block/food_hamburger"
  },
- "render_type": "minecraft:cutout"
+ "render_type": "minecraft:cutout",
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    225,
+    0
+   ],
+   "translation": [
+    -0.85,
+    3,
+    0
+   ],
+   "scale": [
+    0.9,
+    0.9,
+    0.9
+   ]
+  }
+ }
 }

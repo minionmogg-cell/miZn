@@ -155,5 +155,19 @@
   "0": "cocriotfood:block/menu_standframe",
   "particle": "cocriotfood:block/stone_color_brown"
  },
- "render_type": "minecraft:cutout"
+ "render_type": "minecraft:cutout",
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    135,
+    0
+   ],
+   "translation": [
+    -0.25,
+    1,
+    0
+   ]
+  }
+ }
 }

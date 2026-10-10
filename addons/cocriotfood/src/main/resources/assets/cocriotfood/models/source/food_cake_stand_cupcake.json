@@ -547,5 +547,24 @@
   "1": "cocriotfood:block/translucent",
   "2": "cocriotfood:block/food_cake_stand_cupcake"
  },
- "render_type": "minecraft:translucent"
+ "render_type": "minecraft:translucent",
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    45,
+    0
+   ],
+   "translation": [
+    0,
+    1.4,
+    0
+   ],
+   "scale": [
+    0.9,
+    0.9,
+    0.9
+   ]
+  }
+ }
 }

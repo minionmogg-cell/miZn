@@ -183,5 +183,24 @@
   "1": "cocriotfood:block/food_cake_whole_natural1",
   "particle": "cocriotfood:block/planks_dark"
  },
- "render_type": "minecraft:cutout"
+ "render_type": "minecraft:cutout",
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    -45,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    0
+   ],
+   "scale": [
+    0.95,
+    0.95,
+    0.95
+   ]
+  }
+ }
 }

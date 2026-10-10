@@ -1,6 +1,6 @@
 package com.personal.cocriotfood;
 import com.personal.mizunocraft.ModelShapeBlock;
-import com.personal.mizunocraft.ContentFrameBlock;
+import com.personal.cocriotfood.PanRackBlock;
 import com.personal.mizunocraft.DecorWorkbenchCatalog;
 import net.minecraft.resources.ResourceLocation;
 final class GeneratedContent {
@@ -11,6 +11,10 @@ final class GeneratedContent {
         register_food_bread_shelf_baguette();
         register_food_bread_shelf_empty();
         register_food_bread_woodtray();
+        register_food_bread_woodtray1();
+        register_food_bread_woodtray2();
+        register_food_bread_woodtray3();
+        register_food_bread_woodtray4();
         register_food_bread_woodtray_big();
         register_food_bread_woodtray_empty();
         register_food_breakfast_croissant();
@@ -53,6 +57,10 @@ final class GeneratedContent {
         DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(CocriotFoodAddon.MODID, "food_bread_shelf_baguette"), "food", 16);
         DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(CocriotFoodAddon.MODID, "food_bread_shelf_empty"), "food", 16);
         DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(CocriotFoodAddon.MODID, "food_bread_woodtray"), "food", 14.5);
+        DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(CocriotFoodAddon.MODID, "food_bread_woodtray1"), "food", 14.5);
+        DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(CocriotFoodAddon.MODID, "food_bread_woodtray2"), "food", 14.5);
+        DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(CocriotFoodAddon.MODID, "food_bread_woodtray3"), "food", 14.643859659213112);
+        DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(CocriotFoodAddon.MODID, "food_bread_woodtray4"), "food", 14.5);
         DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(CocriotFoodAddon.MODID, "food_bread_woodtray_big"), "food", 14.5);
         DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(CocriotFoodAddon.MODID, "food_bread_woodtray_empty"), "food", 14.5);
         DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(CocriotFoodAddon.MODID, "food_breakfast_croissant"), "food", 10.5);
@@ -111,6 +119,22 @@ final class GeneratedContent {
     private static void register_food_bread_woodtray() {
         ModelShapeBlock.registerExternalShape("cocriotfood:food_bread_woodtray", new double[][]{{3.1486,1,4.85802,8.6486,3.5,7.85802},{1,0.0,1,15,2,15},{8.7448,1,0.96893,12.2448,3.5,11.04},{7.7448,1,1.94893,13.2448,2.5,11.02},{6.7448,1,2.92893,14.2448,2,11},{10.28033,1,5.48447,16.0,2.5,7.48447},{12.28033,1,4.50447,15.78033,3.5,7.50447}}, 0, 0, false);
         CocriotFoodAddon.register("food_bread_woodtray", 0);
+    }
+    private static void register_food_bread_woodtray1() {
+        ModelShapeBlock.registerExternalShape("cocriotfood:food_bread_woodtray1", new double[][]{{2,1,2.5,6.5,3,7},{9,1,3,13.5,3,7.5},{2.5,1,8,7,3,12.5},{8.5,1,8.5,13,3,13},{1,0.0,1,15,1,15}}, 0, 0, false);
+        CocriotFoodAddon.register("food_bread_woodtray1", 0);
+    }
+    private static void register_food_bread_woodtray2() {
+        ModelShapeBlock.registerExternalShape("cocriotfood:food_bread_woodtray2", new double[][]{{2.5,1,2,7.5,2.5,7},{8.5,1,9.5,13.5,2.5,14.5},{10,1,3,15,2.5,8},{2,1,7,7,2.5,12},{3.5,2.5,3,6.5,3.5,6},{9.5,2.5,10.5,12.5,3.5,13.5},{11,2.5,4,14,3.5,7},{3,2.5,8,6,3.5,11},{1,0.0,1,15,1,15}}, 0, 0, false);
+        CocriotFoodAddon.register("food_bread_woodtray2", 0);
+    }
+    private static void register_food_bread_woodtray3() {
+        ModelShapeBlock.registerExternalShape("cocriotfood:food_bread_woodtray3", new double[][]{{9,1,2,14.5,3.5,7.5},{1.5,1,4,7,3.5,9.5},{7,1,7.5,12.5,4,13},{1,0.0,1,15,1,15}}, 0, 0, false);
+        CocriotFoodAddon.register("food_bread_woodtray3", 0);
+    }
+    private static void register_food_bread_woodtray4() {
+        ModelShapeBlock.registerExternalShape("cocriotfood:food_bread_woodtray4", new double[][]{{5,1,3,8,3,13},{10,1,2.5,13,3,12.5},{7.5,3,3,10.5,5,13},{1,0.0,1,15,1,15}}, 0, 0, false);
+        CocriotFoodAddon.register("food_bread_woodtray4", 0);
     }
     private static void register_food_bread_woodtray_big() {
         ModelShapeBlock.registerExternalShape("cocriotfood:food_bread_woodtray_big", new double[][]{{1,0.0,1,15,1,15},{1.5,1,1.5,7.5,7,14.5},{8.5,1,1.5,14.5,7,14.5}}, 0, 0, false);

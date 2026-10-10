@@ -150,5 +150,19 @@
   "0": "cocriotfood:block/food_pizza_cheese",
   "particle": "cocriotfood:block/planks_dark"
  },
- "render_type": "minecraft:cutout"
+ "render_type": "minecraft:cutout",
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    157.5,
+    0
+   ],
+   "translation": [
+    0,
+    3.5,
+    0
+   ]
+  }
+ }
 }

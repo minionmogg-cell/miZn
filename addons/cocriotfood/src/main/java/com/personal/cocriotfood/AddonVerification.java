@@ -29,7 +29,7 @@ public final class AddonVerification {
             }
             blocks++;
         }
-        if (blocks != 40 || states != 320) throw new IllegalStateException("Addon registry incomplete");
+        if (blocks != 44 || states != 352) throw new IllegalStateException("Addon registry incomplete");
         org.slf4j.LoggerFactory.getLogger(CocriotFoodAddon.MODID).info("COCRIOTFOOD_VERIFIED: {} blocks, {} states; catalog, recipes and runtime shapes pass", blocks, states);
     }
 }

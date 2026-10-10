@@ -11,7 +11,7 @@ D = ROOT / 'src/main/resources/data' / NS
 J = ROOT / 'src/main/java/com/personal/cocriotfood'
 
 # Blocks registered as content frames: right-click swaps any held item into
-# the block (core ContentFrameEvents handles placement and rendering).
+# our own RightClickBlock handler and renderer (own block entity type).
 CONTENT_FRAMES = {'panrack_empty'}
 
 
@@ -37,7 +37,7 @@ def main():
     entries = {}
     java = ['package com.personal.cocriotfood;',
             'import com.personal.mizunocraft.ModelShapeBlock;',
-            'import com.personal.mizunocraft.ContentFrameBlock;',
+            'import com.personal.cocriotfood.PanRackBlock;',
             'import com.personal.mizunocraft.DecorWorkbenchCatalog;',
             'import net.minecraft.resources.ResourceLocation;',
             'final class GeneratedContent {',

@@ -9,7 +9,7 @@ NS = 'cocriotfood'
 A = ROOT / 'src/main/resources/assets' / NS
 D = ROOT / 'src/main/resources/data' / NS
 entries = json.loads((A / 'catalog.json').read_text())
-assert len(entries) == 40, len(entries)
+assert len(entries) == 44, len(entries)
 assert set(entries) == {p.stem for p in (A / 'models/source').glob('*.json')}
 total = 0
 for bid, entry in entries.items():

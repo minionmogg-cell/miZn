@@ -1,9 +1,9 @@
 {
- "blocks": 40,
- "items": 40,
- "states": 320,
+ "blocks": 44,
+ "items": 44,
+ "states": 352,
  "categories": {
-  "food": 40
+  "food": 44
  },
  "content_frames": [
   "panrack_empty"

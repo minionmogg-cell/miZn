@@ -152,5 +152,24 @@
   "texture": "cocriotfood:block/food_steak",
   "particle": "cocriotfood:block/food_steak"
  },
- "render_type": "minecraft:cutout"
+ "render_type": "minecraft:cutout",
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    -145,
+    0
+   ],
+   "translation": [
+    -1.29,
+    4.5,
+    0
+   ],
+   "scale": [
+    1.1,
+    1.1,
+    1.1
+   ]
+  }
+ }
 }

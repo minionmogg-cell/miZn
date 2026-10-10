@@ -3580,5 +3580,24 @@
   "2": "cocriotfood:block/food_bread_woodtray1",
   "particle": "cocriotfood:block/metal_stainless"
  },
- "render_type": "minecraft:cutout"
+ "render_type": "minecraft:cutout",
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    -135,
+    0
+   ],
+   "translation": [
+    0,
+    -3,
+    0
+   ],
+   "scale": [
+    0.43,
+    0.43,
+    0.43
+   ]
+  }
+ }
 }

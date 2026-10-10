@@ -27,11 +27,24 @@ ids = sorted(p[len('assets/cocricot/blockstates/'):-5] for p in zp.namelist()
 def model(ref):
     return json.loads(zp.read('assets/cocricot/models/block/%s.json' % ref.split('/')[-1]))
 
+# Vanilla block/block display: applied when the cocricot chain has none, so
+# item forms (creative tab, hands) render at a sane size instead of raw cubes.
+VANILLA_DISPLAY = {
+    'thirdperson_righthand': {'rotation': [75, 45, 0], 'translation': [0, 2.5, 0], 'scale': [0.375, 0.375, 0.375]},
+    'thirdperson_lefthand': {'rotation': [75, 45, 0], 'translation': [0, 2.5, 0], 'scale': [0.375, 0.375, 0.375]},
+    'firstperson_righthand': {'rotation': [0, 45, 0], 'scale': [0.4, 0.4, 0.4]},
+    'firstperson_lefthand': {'rotation': [0, 225, 0], 'scale': [0.4, 0.4, 0.4]},
+    'ground': {'translation': [0, 3, 0], 'scale': [0.25, 0.25, 0.25]},
+    'gui': {'rotation': [30, 225, 0], 'scale': [0.625, 0.625, 0.625]},
+    'fixed': {'scale': [0.5, 0.5, 0.5]},
+}
+
 def flatten(ref):
     m = model(ref)
     elements = list(m.get('elements', []))
     textures = dict(m.get('textures', {}))
     render = m.get('render_type')
+    display = m.get('display')
     par = m.get('parent')
     while par and par.startswith(SRC + ':'):
         try:
@@ -42,9 +55,11 @@ def flatten(ref):
             elements = pm['elements']
         textures = {**pm.get('textures', {}), **textures}
         render = render or pm.get('render_type')
+        display = display or pm.get('display')
         par = pm.get('parent')
     return {'elements': elements, 'textures': textures,
-            'render_type': render or 'minecraft:cutout'}
+            'render_type': render or 'minecraft:cutout',
+            'display': display or VANILLA_DISPLAY}
 
 def canonical(bid):
     """First variant model of the blockstate, flattened over parents."""
@@ -99,6 +114,18 @@ for bid in ids:
         print('skip (no geometry):', bid)
         continue
     imported[bid] = m
+
+# The original food_bread_woodtray picks one of five models at random on
+# placement. Ship each variant as its own standalone block instead.
+for suffix in ('1', '2', '3', '4'):
+    bid = 'food_bread_woodtray' + suffix
+    try:
+        m = retarget(flatten(SRC + ':block/' + bid))
+    except KeyError:
+        print('no variant model:', bid)
+        continue
+    if m['elements']:
+        imported[bid] = m
 
 src_dir = ROOT / 'src/main/resources/assets' / NS / 'models/source'
 src_dir.mkdir(parents=True, exist_ok=True)

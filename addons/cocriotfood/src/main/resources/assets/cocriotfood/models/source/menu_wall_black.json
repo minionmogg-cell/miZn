@@ -88,5 +88,24 @@
   "particle": "cocriotfood:block/menu_wall_black",
   "texture": "cocriotfood:block/menu_wall_black"
  },
- "render_type": "minecraft:cutout"
+ "render_type": "minecraft:cutout",
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    45,
+    0
+   ],
+   "translation": [
+    -4.25,
+    2,
+    0
+   ],
+   "scale": [
+    0.8,
+    0.8,
+    0.8
+   ]
+  }
+ }
 }

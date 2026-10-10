@@ -325,5 +325,19 @@
   "0": "cocriotfood:block/food_dish_set_red",
   "particle": "cocriotfood:block/stone_color_white"
  },
- "render_type": "minecraft:cutout"
+ "render_type": "minecraft:cutout",
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    45,
+    0
+   ],
+   "translation": [
+    -1.5,
+    2.75,
+    0
+   ]
+  }
+ }
 }

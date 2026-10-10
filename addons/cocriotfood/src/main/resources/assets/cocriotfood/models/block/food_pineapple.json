@@ -166,5 +166,24 @@
   "0": "cocriotfood:block/food_basket_baguette",
   "particle": "cocriotfood:block/stone_color_yellow"
  },
- "render_type": "minecraft:cutout"
+ "render_type": "minecraft:cutout",
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    0,
+    0
+   ],
+   "translation": [
+    0.25,
+    2.35,
+    0
+   ],
+   "scale": [
+    1.2,
+    1.2,
+    1.2
+   ]
+  }
+ }
 }

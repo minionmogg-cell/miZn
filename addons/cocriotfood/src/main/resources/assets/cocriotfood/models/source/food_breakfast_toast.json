@@ -143,5 +143,24 @@
   "texture": "cocriotfood:block/food_breakfast_toast",
   "particle": "cocriotfood:block/stone_color_white"
  },
- "render_type": "minecraft:cutout"
+ "render_type": "minecraft:cutout",
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    225,
+    0
+   ],
+   "translation": [
+    -1.1,
+    5,
+    0
+   ],
+   "scale": [
+    1.05,
+    1.05,
+    1.05
+   ]
+  }
+ }
 }
