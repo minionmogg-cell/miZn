@@ -1,7 +1,7 @@
 {
  "blocks": 44,
  "items": 44,
- "states": 352,
+ "states": 384,
  "top_blocks": [
   "panrack_top",
   "panrack_empty_top"

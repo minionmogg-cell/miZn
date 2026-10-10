@@ -177,7 +177,7 @@ def main():
     write(A / 'catalog.json', entries)
     write(ROOT / 'content_report.json',
           {'blocks': len(entries), 'items': len(entries),
-           'states': len(entries) * 8,
+           'states': len(entries) * 8 + 4 * 8,
            'top_blocks': [bid + '_top' for bid in TWO_BLOCK],
            'categories': {k: len(v) for k, v in groups.items()},
            'content_frames': sorted(CONTENT_FRAMES),

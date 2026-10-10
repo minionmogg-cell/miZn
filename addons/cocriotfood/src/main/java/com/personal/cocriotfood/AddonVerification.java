@@ -20,7 +20,8 @@ public final class AddonVerification {
             var entry = DecorWorkbenchCatalog.get(id);
             if (entry == null || entry.stack().isEmpty() || DecorWorkbenchCatalog.recipe(level, id) == null)
                 throw new IllegalStateException("Addon catalog/recipe missing: " + id);
-            if (block.getStateDefinition().getPossibleStates().size() != 8)
+            int expected = id.getPath().startsWith("panrack") ? 16 : 8;
+            if (block.getStateDefinition().getPossibleStates().size() != expected)
                 throw new IllegalStateException("Wrong state count: " + id);
             for (var state : block.getStateDefinition().getPossibleStates()) {
                 if (state.getShape(level, BlockPos.ZERO, CollisionContext.empty()).isEmpty())
@@ -29,7 +30,7 @@ public final class AddonVerification {
             }
             blocks++;
         }
-        if (blocks != 44 || states != 352) throw new IllegalStateException("Addon registry incomplete");
+        if (blocks != 44 || states != 384) throw new IllegalStateException("Addon registry incomplete");
         org.slf4j.LoggerFactory.getLogger(CocriotFoodAddon.MODID).info("COCRIOTFOOD_VERIFIED: {} blocks, {} states; catalog, recipes and runtime shapes pass", blocks, states);
     }
 }
