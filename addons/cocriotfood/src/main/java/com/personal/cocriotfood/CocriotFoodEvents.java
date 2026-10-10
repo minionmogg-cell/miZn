@@ -34,7 +34,7 @@ public final class CocriotFoodEvents {
         Player player = event.getEntity();
         if (player.distanceToSqr(Vec3.atCenterOf(event.getPos())) > 36.0
             || !player.mayBuild() || !server.mayInteract(player, event.getPos())) return;
-        Vec3 localHit = RackLayout.local(event.getHitVec(), event.getPos(), state);
+        Vec3 localHit = RackLayout.local(event.getHitVec().getLocation(), event.getPos(), state);
         int slot = RackLayout.slot(state, localHit);
         if (slot < 0) return;
         if (!held.isEmpty()) {

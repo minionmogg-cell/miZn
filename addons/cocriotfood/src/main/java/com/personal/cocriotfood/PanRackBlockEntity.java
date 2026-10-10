@@ -75,9 +75,9 @@ public final class PanRackBlockEntity extends BlockEntity {
     @Override
     protected void loadAdditional(CompoundTag tag, HolderLookup.Provider provider) {
         super.loadAdditional(tag, provider);
-        ListTag list = tag.getListOrEmpty("Items");
+        ListTag list = tag.getList("Items").orElse(new ListTag());
         for (int i = 0; i < items.length && i < list.size(); i++) {
-            items[i] = ItemStack.parseOptional(provider, list.getCompoundOrEmpty(i));
+            items[i] = ItemStack.parseOptional(provider, list.getCompound(i));
         }
     }
 
