@@ -12,4 +12,4 @@
 
 Стоп после этапа 1. Следующий этап — Shiba Inu sample — только после пользовательского ОК.
 
-Этап 1 завершён: Actions run 38076822590 в Rewombed/addons-to-mod прошёл compile, scope verify, dedicated server smoke и artifact upload. JAR `Hearthwild-0.1.0.jar` скачан локально в `build/hearthwild/`; `unzip -t` прошёл. Этап 2 не начинать без отдельного ОК.
+Этап полной реализации: Actions run 38081292946 прошёл compile, verify, dedicated server smoke и artifact upload. JAR `Hearthwild-0.1.0.jar` скачан в `build/hearthwild-complete/`; `unzip -t` прошёл. В репозитории запушены сущности, GeckoLib resources/renderers, 20 food/drink registrations, models/recipes, creative tab, spawn data и spawn eggs. Требуется дальнейший игровой review поведения и визуала.
