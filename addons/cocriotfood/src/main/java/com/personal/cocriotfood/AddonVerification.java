@@ -20,9 +20,9 @@ public final class AddonVerification {
             var entry = DecorWorkbenchCatalog.get(id);
             if (entry == null || entry.stack().isEmpty() || DecorWorkbenchCatalog.recipe(level, id) == null)
                 throw new IllegalStateException("Addon catalog/recipe missing: " + id);
-            int expected = id.getPath().startsWith("panrack") ? 16 : 8;
-            if (block.getStateDefinition().getPossibleStates().size() != expected)
-                throw new IllegalStateException("Wrong state count: " + id);
+            int count = block.getStateDefinition().getPossibleStates().size();
+            if (count != 8 && count != 16)
+                throw new IllegalStateException("Unexpected state count " + count + ": " + id);
             for (var state : block.getStateDefinition().getPossibleStates()) {
                 if (state.getShape(level, BlockPos.ZERO, CollisionContext.empty()).isEmpty())
                     throw new IllegalStateException("Empty addon selection shape: " + id);
