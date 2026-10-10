@@ -81,12 +81,12 @@ public final class CocriotFoodAddon {
     }
     /** Item rack base: right-click with any item stores it on a shelf. */
     static void registerFrame(String id, int light) {
-        var block = BLOCKS.register(id, () -> new PanRackBlock(MODID + ":" + id, properties(light), false));
+        var block = BLOCKS.register(id, () -> new PanRackBlock(MODID + ":" + id, properties(light)));
         DISPLAY.add(ITEMS.register(id, () -> new BlockItem(block.get(), new Item.Properties())));
     }
     /** Rack top half: no item form, placed and removed together with the base. */
     static void registerTop(String id, int light) {
-        BLOCKS.register(id, () -> new PanRackBlock(MODID + ":" + id, properties(light), true));
+        BLOCKS.register(id, () -> new PanRackBlock(MODID + ":" + id, properties(light)));
     }
     private static BlockBehaviour.Properties properties(int light) {
         return BlockBehaviour.Properties.of().strength(0.5f).noOcclusion()
