@@ -49,6 +49,10 @@ final class GeneratedContent {
         register_menu_wall_white();
         register_panrack();
         register_panrack_empty();
+        registerRacks();
+    }
+    static void registerRacks() {
+        CocriotFoodAddon.registerRack("panrack_empty", new double[]{8, 6, 8, 8, 11.5, 8, 8, 17.5, 8, 8, 24, 8});
     }
     static void registerCatalog() {
         DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(CocriotFoodAddon.MODID, "food_bread_baguette"), "food", 16.2862773820823);
@@ -265,11 +269,11 @@ final class GeneratedContent {
         CocriotFoodAddon.register("menu_wall_white", 0);
     }
     private static void register_panrack() {
-        ModelShapeBlock.registerExternalShape("cocriotfood:panrack", new double[][]{{1,2.5,1,2.5,16.0,15},{0.5,0.0,1,3,2.5,15.5},{1.1992,6,4,7,14.5,10.38948},{1.5,5,1.5,14.5,11.5,14.5},{6.30692,6,1.03387,12.5,14,13},{7.2362,6,2,14.5,14,13.68977},{13.5,2.5,1,15,16.0,15},{13,0.0,13.5,15.5,2.5,15}}, 0, 0, false);
+        ModelShapeBlock.registerExternalShape("cocriotfood:panrack", new double[][]{{1,2.5,1,2.5,16.0,2.5},{13.5,2.5,13.5,15,16.0,15},{13.5,2.5,1,15,16.0,2.5},{1,2.5,13.5,2.5,16.0,15},{1,0.0,13,2.5,2.5,15.5},{0.5,0.0,1,3,2.5,2.5},{13,0.0,13.5,15.5,2.5,15},{1.5,5,1.5,14.5,6,14.5},{1.5,10.5,1.5,14.5,11.5,14.5},{9,6,2,14.5,8.5,7.5},{1.5,6,4,7,8.5,9.5},{7,6,7.5,12.5,9,13},{7.2362,11.5,8.18977,12.7362,14,13.68977},{6.30692,11.5,1.03387,11.80692,14,6.53387},{1.1992,11.5,4.88948,6.6992,14.5,10.38948}}, 0, 0, false);
         CocriotFoodAddon.register("panrack", 0);
     }
     private static void register_panrack_empty() {
-        ModelShapeBlock.registerExternalShape("cocriotfood:panrack_empty", new double[][]{{1,2.5,1,2.5,16.0,15},{0.5,0.0,1,3,2.5,15.5},{1.1992,6,4,7,14.5,10.38948},{1.5,5,1.5,14.5,11.5,14.5},{6.30692,6,1.03387,12.5,14,13},{7.2362,6,2,14.5,14,13.68977},{13.5,2.5,1,15,16.0,15},{13,0.0,13.5,15.5,2.5,15}}, 0, 0, false);
+        ModelShapeBlock.registerExternalShape("cocriotfood:panrack_empty", new double[][]{{1,2.5,1,2.5,16.0,2.5},{13.5,2.5,13.5,15,16.0,15},{13.5,2.5,1,15,16.0,2.5},{1,2.5,13.5,2.5,16.0,15},{1,0.0,13,2.5,2.5,15.5},{0.5,0.0,1,3,2.5,2.5},{13,0.0,13.5,15.5,2.5,15},{1.5,5,1.5,14.5,6,14.5},{1.5,10.5,1.5,14.5,11.5,14.5},{9,6,2,14.5,8.5,7.5},{1.5,6,4,7,8.5,9.5},{7,6,7.5,12.5,9,13},{7.2362,11.5,8.18977,12.7362,14,13.68977},{6.30692,11.5,1.03387,11.80692,14,6.53387},{1.1992,11.5,4.88948,6.6992,14.5,10.38948}}, 0, 0, false);
         CocriotFoodAddon.registerFrame("panrack_empty", 0);
     }
 }

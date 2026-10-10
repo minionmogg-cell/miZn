@@ -11,7 +11,7 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
 
-/** Right-click handling: swap any held item onto the rack, empty hand removes. */
+/** Right-click handling: place any item on the clicked shelf, empty hand removes. */
 @EventBusSubscriber(modid = CocriotFoodAddon.MODID)
 public final class CocriotFoodEvents {
     private CocriotFoodEvents() {
@@ -20,30 +20,41 @@ public final class CocriotFoodEvents {
     @SubscribeEvent
     public static void interact(PlayerInteractEvent.RightClickBlock event) {
         if (event.getHand() != InteractionHand.MAIN_HAND) return;
-        if (!(event.getLevel().getBlockState(event.getPos()).getBlock() instanceof PanRackBlock)) return;
+        var level = event.getLevel();
+        var state = level.getBlockState(event.getPos());
+        if (!(state.getBlock() instanceof PanRackBlock)) return;
+        if (RackLayout.capacity(state) == 0) return;
         if (event.getEntity().getMainHandItem().getItem() instanceof RotationKeyItem) return;
-        if (!(event.getLevel().getBlockEntity(event.getPos()) instanceof PanRackBlockEntity rack)) return;
+        if (!(level.getBlockEntity(event.getPos()) instanceof PanRackBlockEntity rack)) return;
         ItemStack held = event.getEntity().getItemInHand(event.getHand());
-        if (held.isEmpty() && rack.content().isEmpty()) return;
-        if (!held.isEmpty() && !rack.content().isEmpty()) return;
+        if (held.isEmpty() && rack.size() > 0 && allEmpty(rack)) return;
         event.setCanceled(true);
-        event.setCancellationResult(InteractionResult.sidedSuccess(event.getLevel().isClientSide()));
-        if (event.getLevel() instanceof ServerLevel level) {
-            Player player = event.getEntity();
-            if (player.distanceToSqr(Vec3.atCenterOf(event.getPos())) > 36.0
-                || !player.mayBuild() || !level.mayInteract(player, event.getPos())) return;
-            if (held.isEmpty()) {
-                ItemStack removed = rack.content().copy();
-                rack.setContent(ItemStack.EMPTY);
-                if (!player.getInventory().add(removed)) {
-                    player.drop(removed, false);
-                }
-            } else {
-                rack.setContent(held);
-                if (!player.getAbilities().instabuild) {
-                    held.shrink(1);
-                }
+        event.setCancellationResult(InteractionResult.sidedSuccess(level.isClientSide()));
+        if (!(level instanceof ServerLevel server)) return;
+        Player player = event.getEntity();
+        if (player.distanceToSqr(Vec3.atCenterOf(event.getPos())) > 36.0
+            || !player.mayBuild() || !server.mayInteract(player, event.getPos())) return;
+        Vec3 localHit = RackLayout.local(event.getHitVec(), event.getPos(), state);
+        int slot = RackLayout.slot(state, localHit);
+        if (slot < 0) return;
+        if (!held.isEmpty()) {
+            if (!rack.insert(slot, held, player.getAbilities().instabuild)) {
+                event.setCancellationResult(InteractionResult.FAIL);
+            }
+        } else {
+            ItemStack taken = rack.extract(slot);
+            if (taken.isEmpty()) {
+                event.setCancellationResult(InteractionResult.FAIL);
+            } else if (!player.getInventory().add(taken)) {
+                player.drop(taken, false);
             }
         }
+    }
+
+    private static boolean allEmpty(PanRackBlockEntity rack) {
+        for (int i = 0; i < rack.size(); i++) {
+            if (!rack.item(i).isEmpty()) return false;
+        }
+        return true;
     }
 }

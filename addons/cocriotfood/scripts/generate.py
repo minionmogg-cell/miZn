@@ -66,14 +66,17 @@ def main():
                                     [lo[0], hi[1], hi[2]], [hi[0], lo[1], lo[2]],
                                     [hi[0], lo[1], hi[2]], [hi[0], hi[1], lo[2]],
                                     [hi[0], hi[1], hi[2]]])
-        boxes = compact(clipped)
+        if bid.startswith('panrack'):
+            boxes = [shape_box(ps) for ps in clipped]
+        else:
+            boxes = compact(clipped)
         write(A / 'models/block' / f'{bid}.json', m)
         mat = rotation('y', -45)
         translation = [.5 - sum(row) * .5 for row in mat]
         write(A / 'models/block' / f'{bid}_y45.json',
               {'parent': NS + ':block/' + bid,
                'transform': {'matrix': [row + [t] for row, t in zip(mat, translation)]},
-               'render_type': 'minecraft:cutout'})
+               'render_type': m.get('render_type', 'minecraft:cutout')})
         write(A / 'models/item' / f'{bid}.json', {'parent': NS + ':block/' + bid})
         write(A / 'blockstates' / f'{bid}.json',
               {'variants': {'yaw=' + str(y): {'model': NS + ':block/' + bid + ('_y45' if y % 2 else ''),
@@ -91,7 +94,12 @@ def main():
                         'boxes': boxes, 'source_elements': len(ps),
                         'light': light,
                         'content_frame': bid in CONTENT_FRAMES}
-    java += ['    }', '    static void registerCatalog() {']
+    java += ['        registerRacks();',
+             '    }',
+             '    static void registerRacks() {',
+             '        CocriotFoodAddon.registerRack("panrack_empty", new double[]{8, 6, 8, 8, 11.5, 8, 8, 17.5, 8, 8, 24, 8});',
+             '    }',
+             '    static void registerCatalog() {']
     for _, bid, _, _, extent in registermeta:
         java.append(f'        DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(CocriotFoodAddon.MODID, "{bid}"), "{category(bid)}", {extent});')
     java += ['    }']

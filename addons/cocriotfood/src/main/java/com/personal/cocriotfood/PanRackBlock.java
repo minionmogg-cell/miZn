@@ -2,7 +2,6 @@ package com.personal.cocriotfood;
 
 import com.personal.mizunocraft.ModelShapeBlock;
 import net.minecraft.core.BlockPos;
-import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.EntityBlock;
 import net.minecraft.world.level.block.entity.BlockEntity;
@@ -25,10 +24,8 @@ public final class PanRackBlock extends ModelShapeBlock implements EntityBlock {
     protected void onRemove(BlockState state, net.minecraft.world.level.Level level,
                             BlockPos pos, BlockState replacement, boolean moved) {
         if (state.getBlock() != replacement.getBlock() && !level.isClientSide()
-            && level.getBlockEntity(pos) instanceof PanRackBlockEntity rack
-            && !rack.content().isEmpty()) {
-            popResource(level, pos, rack.content().copy());
-            rack.setContent(ItemStack.EMPTY);
+            && level.getBlockEntity(pos) instanceof PanRackBlockEntity rack) {
+            rack.dropAll();
         }
         super.onRemove(state, level, pos, replacement, moved);
     }

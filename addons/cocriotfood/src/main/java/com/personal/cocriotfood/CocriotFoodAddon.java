@@ -3,6 +3,8 @@ package com.personal.cocriotfood;
 import com.personal.mizunocraft.ModelShapeBlock;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -35,6 +37,17 @@ public final class CocriotFoodAddon {
         BE_TYPES.register("panrack_rack", () -> BlockEntityType.Builder
             .of(PanRackBlockEntity::new, rackBlock())
             .build(null));
+
+    private static final Map<String, double[]> RACK_SHELVES = new ConcurrentHashMap<>();
+
+    /** Shelf anchor points in unrotated model pixels (x,y,z per shelf). */
+    public static void registerRack(String id, double[] points) {
+        RACK_SHELVES.put(MODID + ":" + id, points);
+    }
+
+    public static double[] rackShelves(String id) {
+        return RACK_SHELVES.get(id);
+    }
 
     private static Block rackBlock() {
         return BuiltInRegistries.BLOCK.get(ResourceLocation.fromNamespaceAndPath(MODID, "panrack_empty"));
