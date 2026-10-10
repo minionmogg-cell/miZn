@@ -15,10 +15,17 @@ total = 0
 for bid, entry in entries.items():
     model = json.loads((A / 'models/block' / f'{bid}.json').read_text())
     original = json.loads((A / 'models/source' / f'{bid}.json').read_text())
-    assert len(model['elements']) == len(original['elements']), bid
     if bid in ('panrack', 'panrack_empty'):
-        top_model = json.loads((A / 'models/block' / f'{bid}_top.json').read_text())
-        assert not top_model.get('elements'), bid
+        top_model = json.loads((A / 'models/block' / f'{bid}_top.json').read_text())  # racks only
+        upper_src = [e for e in original['elements'] if e['from'][1] >= 16]
+        lower_src = [e for e in original['elements'] if e['from'][1] < 16]
+        assert len(model['elements']) == len(lower_src), bid
+        assert len(top_model.get('elements', [])) == len(upper_src), bid
+        assert max(e['to'][1] for e in model['elements']) <= 16.001, bid
+        assert max(e['to'][1] for e in top_model['elements']) <= 16.001, bid
+    else:
+        assert len(model['elements']) == len(original['elements']), bid
+    if bid in ('panrack', 'panrack_empty'):
         top_bs = json.loads((A / 'blockstates' / f'{bid}_top.json').read_text())['variants']
         assert set(top_bs) == {'yaw=' + str(y) for y in range(8)}, bid
         assert json.loads((D / 'loot_table/blocks' / f'{bid}_top.json').read_text())['pools'] == []

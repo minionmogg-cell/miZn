@@ -106,8 +106,8 @@ final class GeneratedContent {
         DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(CocriotFoodAddon.MODID, "menu_wall_black"), "food", 16.0);
         DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(CocriotFoodAddon.MODID, "menu_wall_green"), "food", 16.0);
         DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(CocriotFoodAddon.MODID, "menu_wall_white"), "food", 16.0);
-        DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(CocriotFoodAddon.MODID, "panrack"), "food", 31.5);
-        DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(CocriotFoodAddon.MODID, "panrack_empty"), "food", 31.5);
+        DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(CocriotFoodAddon.MODID, "panrack"), "food", 16.0);
+        DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(CocriotFoodAddon.MODID, "panrack_empty"), "food", 16.0);
     }
     private static void register_food_bread_baguette() {
         ModelShapeBlock.registerExternalShape("cocriotfood:food_bread_baguette", new double[][]{{2,0.0,2,14,8.0,3},{2,0.0,13,14,12.5,14},{2.01,0.0,2,3.01,11.5,14},{1.99,9.0,7,3.02,10.5,16.0},{13,9.0,7,14.01,10.5,16.0},{12.99,0.0,2,13.99,11.5,14},{10.5,3.0,3.5,13,16.0,7},{9,3.0,9.2,12.5,16.0,11.7},{4,3.0,9.2,7.5,16.0,11.7},{6,2.5,6,9.5,16.0,8.5},{2,0.0,2,14,0.5,14}}, 0, 0, false);

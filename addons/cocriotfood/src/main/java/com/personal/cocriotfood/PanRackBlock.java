@@ -34,7 +34,9 @@ public final class PanRackBlock extends ModelShapeBlock implements EntityBlock {
         var level = context.getLevel();
         if (pos.getY() >= level.getMaxBuildHeight() - 1) return null;
         if (!level.getBlockState(pos.above()).canBeReplaced()) return null;
-        return this.defaultBlockState().setValue(HALF, DoubleBlockHalf.LOWER);
+        return this.defaultBlockState()
+            .setValue(HALF, DoubleBlockHalf.LOWER)
+            .setValue(ModelShapeBlock.YAW, viewYaw(context));
     }
 
     @Override
