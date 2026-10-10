@@ -1,0 +1,4091 @@
+{
+  "rotation_file_count": 60,
+  "rows": [
+    {
+      "id": "awning",
+      "file": "Slice of Life Add-On RP/models/blocks/awning.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "bb_main[1]",
+          "kind": "cube",
+          "rotation": [
+            -67.5,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bathtub",
+      "file": "Slice of Life Add-On RP/models/blocks/bathtub.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "bone",
+          "kind": "bone",
+          "rotation": [
+            -17.5,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "bone2",
+          "kind": "bone",
+          "rotation": [
+            17.5,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bookworm_desk",
+      "file": "Slice of Life Add-On RP/models/blocks/bookworm_desk.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "globe",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -27.25,
+            0
+          ]
+        },
+        {
+          "part": "paper",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -12,
+            0
+          ]
+        },
+        {
+          "part": "candles[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "candles[3]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "candles[4]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "candles[5]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "page_left[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            -7.75
+          ]
+        },
+        {
+          "part": "page_right[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            7.75
+          ]
+        }
+      ]
+    },
+    {
+      "id": "candle",
+      "file": "Slice of Life Add-On RP/models/blocks/candle.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "candle_1_candle_1[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "candle_2_candle_2[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "candle_3_candle_2[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "candle_3_candle_3[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "candle_4_candle_3[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "candle_4_candle_4[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ceiling_fan",
+      "file": "Slice of Life Add-On RP/models/blocks/ceiling_fan.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": true,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "lamp",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -120,
+            0
+          ]
+        },
+        {
+          "part": "lamp[0]",
+          "kind": "cube",
+          "rotation": [
+            45,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "lamp[1]",
+          "kind": "cube",
+          "rotation": [
+            45,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "lamp[2]",
+          "kind": "cube",
+          "rotation": [
+            45,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "lamp2",
+          "kind": "bone",
+          "rotation": [
+            0,
+            120,
+            0
+          ]
+        },
+        {
+          "part": "lamp2[0]",
+          "kind": "cube",
+          "rotation": [
+            45,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "lamp2[1]",
+          "kind": "cube",
+          "rotation": [
+            45,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "lamp2[2]",
+          "kind": "cube",
+          "rotation": [
+            45,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "lamp3[0]",
+          "kind": "cube",
+          "rotation": [
+            45,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "lamp3[1]",
+          "kind": "cube",
+          "rotation": [
+            45,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "lamp3[2]",
+          "kind": "cube",
+          "rotation": [
+            45,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "blade[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "blade[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "blade2",
+          "kind": "bone",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "blade2[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "blade2[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "blade3",
+          "kind": "bone",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "blade3[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "blade3[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "blade4",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "blade4[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "blade4[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chandlier_large",
+      "file": "Slice of Life Add-On RP/models/blocks/chandlier_large.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "bb_main[3]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "arm[4]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "arm2",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "arm2[4]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "arm3",
+          "kind": "bone",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "arm3[4]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "arm4",
+          "kind": "bone",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "arm4[5]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chandlier_small",
+      "file": "Slice of Life Add-On RP/models/blocks/chandlier_small.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": false,
+      "unsupported_static_rotation": false,
+      "rotations": [
+        {
+          "part": "bb_main[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "bb_main[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "bone[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "bone[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "bone2[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "bone2[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "bone3[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "bone3[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "bone4[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "bone4[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cherries",
+      "file": "Slice of Life Add-On RP/models/blocks/cherries.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "root",
+          "kind": "bone",
+          "rotation": [
+            90,
+            0,
+            180
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coquette_desk",
+      "file": "Slice of Life Add-On RP/models/blocks/coquette_desk.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": false,
+      "unsupported_static_rotation": false,
+      "rotations": [
+        {
+          "part": "desk_left[5]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "desk_left[6]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "desk_right[4]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "desk_right[6]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dial_phone",
+      "file": "Slice of Life Add-On RP/models/blocks/dial_phone.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "bone",
+          "kind": "bone",
+          "rotation": [
+            42.5,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "file": "Slice of Life Add-On RP/models/blocks/door.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "opened",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "door_hing_closed",
+          "kind": "bone",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "door_hing_opened",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drawer",
+      "file": "Slice of Life Add-On RP/models/blocks/drawer.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "left_legs[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fancy_painting_inventory",
+      "file": "Slice of Life Add-On RP/models/blocks/fancy_painting_inventory.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "framed_painting_5[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fancy_portrait_inventory",
+      "file": "Slice of Life Add-On RP/models/blocks/fancy_portrait_inventory.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "root",
+          "kind": "bone",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "floor_lamp",
+      "file": "Slice of Life Add-On RP/models/blocks/floor_lamp.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": true,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "root[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "root[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "root[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "bone",
+          "kind": "bone",
+          "rotation": [
+            0,
+            0,
+            37.5
+          ]
+        },
+        {
+          "part": "bone[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "bone[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "bone[3]",
+          "kind": "cube",
+          "rotation": [
+            -90,
+            0,
+            45
+          ]
+        },
+        {
+          "part": "bone[4]",
+          "kind": "cube",
+          "rotation": [
+            90,
+            0,
+            -45
+          ]
+        },
+        {
+          "part": "bone3",
+          "kind": "bone",
+          "rotation": [
+            0,
+            0,
+            10
+          ]
+        },
+        {
+          "part": "bone3[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "bone3[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "bone3[3]",
+          "kind": "cube",
+          "rotation": [
+            -90,
+            0,
+            45
+          ]
+        },
+        {
+          "part": "bone3[4]",
+          "kind": "cube",
+          "rotation": [
+            90,
+            0,
+            -45
+          ]
+        },
+        {
+          "part": "bone4",
+          "kind": "bone",
+          "rotation": [
+            0,
+            0,
+            -10
+          ]
+        },
+        {
+          "part": "bone4[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "bone4[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "bone4[3]",
+          "kind": "cube",
+          "rotation": [
+            -90,
+            0,
+            -45
+          ]
+        },
+        {
+          "part": "bone4[4]",
+          "kind": "cube",
+          "rotation": [
+            90,
+            0,
+            45
+          ]
+        },
+        {
+          "part": "bone2",
+          "kind": "bone",
+          "rotation": [
+            0,
+            0,
+            -37.5
+          ]
+        },
+        {
+          "part": "bone2[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "bone2[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "bone2[3]",
+          "kind": "cube",
+          "rotation": [
+            -90,
+            0,
+            -45
+          ]
+        },
+        {
+          "part": "bone2[4]",
+          "kind": "cube",
+          "rotation": [
+            90,
+            0,
+            45
+          ]
+        },
+        {
+          "part": "bone6",
+          "kind": "bone",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "bone7",
+          "kind": "bone",
+          "rotation": [
+            0,
+            0,
+            37.5
+          ]
+        },
+        {
+          "part": "bone7[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "bone7[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "bone7[3]",
+          "kind": "cube",
+          "rotation": [
+            -90,
+            0,
+            45
+          ]
+        },
+        {
+          "part": "bone7[4]",
+          "kind": "cube",
+          "rotation": [
+            90,
+            0,
+            -45
+          ]
+        },
+        {
+          "part": "bone8",
+          "kind": "bone",
+          "rotation": [
+            0,
+            0,
+            10
+          ]
+        },
+        {
+          "part": "bone8[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "bone8[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "bone8[3]",
+          "kind": "cube",
+          "rotation": [
+            -90,
+            0,
+            45
+          ]
+        },
+        {
+          "part": "bone8[4]",
+          "kind": "cube",
+          "rotation": [
+            90,
+            0,
+            -45
+          ]
+        },
+        {
+          "part": "bone9",
+          "kind": "bone",
+          "rotation": [
+            0,
+            0,
+            -10
+          ]
+        },
+        {
+          "part": "bone9[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "bone9[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "bone9[3]",
+          "kind": "cube",
+          "rotation": [
+            -90,
+            0,
+            -45
+          ]
+        },
+        {
+          "part": "bone9[4]",
+          "kind": "cube",
+          "rotation": [
+            90,
+            0,
+            45
+          ]
+        },
+        {
+          "part": "bone10",
+          "kind": "bone",
+          "rotation": [
+            0,
+            0,
+            -37.5
+          ]
+        },
+        {
+          "part": "bone10[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "bone10[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "bone10[3]",
+          "kind": "cube",
+          "rotation": [
+            -90,
+            0,
+            -45
+          ]
+        },
+        {
+          "part": "bone10[4]",
+          "kind": "cube",
+          "rotation": [
+            90,
+            0,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flower_hedge",
+      "file": "Slice of Life Add-On RP/models/blocks/flower_hedge.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": false,
+      "unsupported_static_rotation": false,
+      "rotations": [
+        {
+          "part": "bottom[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "bottom[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "top[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "top[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fountain_large",
+      "file": "Slice of Life Add-On RP/models/blocks/fountain_large.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": true,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "middle[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "north[3]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "south[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "south[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "south[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "east[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "lily_flower_big_2",
+          "kind": "bone",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "west[3]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "west[4]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "north_east[3]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "north_west[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "north_west[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "south_east[3]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "south_west[3]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "south_west[4]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "top[4]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "top[5]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "top[6]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "top[8]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "top[9]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "top[10]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "top[12]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "top[13]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "top[14]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fountain_large_inventory",
+      "file": "Slice of Life Add-On RP/models/blocks/fountain_large_inventory.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "fountain[3]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "fountain[4]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "fountain[5]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "fountain[7]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "fountain[8]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "fountain[9]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "top[4]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "top[5]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "top[6]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "top[8]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "top[9]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "top[10]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fountain_small",
+      "file": "Slice of Life Add-On RP/models/blocks/fountain_small.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "fountain[5]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "fountain[6]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "fountain[7]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "fountain[9]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "fountain[10]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "fountain[11]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "fountain[13]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "fountain[14]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "fountain[15]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "lilly_flower_small_1",
+          "kind": "bone",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "lilly_flower_small_2",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "lilly_1[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fridge_inventory",
+      "file": "Slice of Life Add-On RP/models/blocks/fridge_inventory.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "fridge",
+          "kind": "bone",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gachapon",
+      "file": "Slice of Life Add-On RP/models/blocks/gachapon.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "prizeball",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -25,
+            30
+          ]
+        },
+        {
+          "part": "prizeball10",
+          "kind": "bone",
+          "rotation": [
+            60,
+            50,
+            5
+          ]
+        },
+        {
+          "part": "prizeball2",
+          "kind": "bone",
+          "rotation": [
+            -30,
+            -2.5,
+            47.5
+          ]
+        },
+        {
+          "part": "prizeball7",
+          "kind": "bone",
+          "rotation": [
+            20,
+            67.5,
+            125
+          ]
+        },
+        {
+          "part": "prizeball3",
+          "kind": "bone",
+          "rotation": [
+            0,
+            25,
+            -20
+          ]
+        },
+        {
+          "part": "prizeball8",
+          "kind": "bone",
+          "rotation": [
+            -85,
+            145,
+            -17.5
+          ]
+        },
+        {
+          "part": "prizeball4",
+          "kind": "bone",
+          "rotation": [
+            -25,
+            -30,
+            0
+          ]
+        },
+        {
+          "part": "prizeball6",
+          "kind": "bone",
+          "rotation": [
+            55,
+            47.5,
+            0
+          ]
+        },
+        {
+          "part": "prizeball5",
+          "kind": "bone",
+          "rotation": [
+            20,
+            32.5,
+            0
+          ]
+        },
+        {
+          "part": "prizeball9",
+          "kind": "bone",
+          "rotation": [
+            42.5,
+            140,
+            95
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gaming_chair",
+      "file": "Slice of Life Add-On RP/models/blocks/gaming_chair.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "rear",
+          "kind": "bone",
+          "rotation": [
+            -2.5,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "leg1",
+          "kind": "bone",
+          "rotation": [
+            0,
+            72,
+            0
+          ]
+        },
+        {
+          "part": "leg2",
+          "kind": "bone",
+          "rotation": [
+            0,
+            144,
+            0
+          ]
+        },
+        {
+          "part": "leg3",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -144,
+            0
+          ]
+        },
+        {
+          "part": "leg4",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -72,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "globe",
+      "file": "Slice of Life Add-On RP/models/blocks/globe.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "bone",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "bone2",
+          "kind": "bone",
+          "rotation": [
+            0,
+            0,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hanging_plant_basket",
+      "file": "Slice of Life Add-On RP/models/blocks/hanging_plant_basket.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "bb_main[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ivy",
+      "file": "Slice of Life Add-On RP/models/blocks/ivy.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "root[1]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[2]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[3]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[4]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[5]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[6]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[7]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[8]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[9]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[10]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[11]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[12]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[13]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ivy_ceiling",
+      "file": "Slice of Life Add-On RP/models/blocks/ivy_ceiling.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "bone[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "bone[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -135,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ivy_manual_place",
+      "file": "Slice of Life Add-On RP/models/blocks/ivy_manual_place.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "root",
+          "kind": "bone",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "root[1]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[2]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[3]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[4]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[5]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[6]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[7]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[8]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[9]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[10]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[11]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[12]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[13]",
+          "kind": "cube",
+          "rotation": [
+            50,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lamp",
+      "file": "Slice of Life Add-On RP/models/blocks/lamp.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "root[3]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mailbox",
+      "file": "Slice of Life Add-On RP/models/blocks/mailbox.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": false,
+      "rotations": [
+        {
+          "part": "root[4]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            -45
+          ]
+        },
+        {
+          "part": "root[7]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            45
+          ]
+        },
+        {
+          "part": "root[8]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mirror_inventory",
+      "file": "Slice of Life Add-On RP/models/blocks/mirror_inventory.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "all",
+          "kind": "bone",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mixed_rack",
+      "file": "Slice of Life Add-On RP/models/blocks/mixed_rack.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "bone3",
+          "kind": "bone",
+          "rotation": [
+            0,
+            0,
+            -67.5
+          ]
+        },
+        {
+          "part": "bone4",
+          "kind": "bone",
+          "rotation": [
+            0,
+            0,
+            -67.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peach",
+      "file": "Slice of Life Add-On RP/models/blocks/peach.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "side[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -135,
+            0
+          ]
+        },
+        {
+          "part": "side[3]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "bottom[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -135,
+            0
+          ]
+        },
+        {
+          "part": "bottom[3]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peach_door_inventory",
+      "file": "Slice of Life Add-On RP/models/blocks/peach_door_inventory.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "peach_door",
+          "kind": "bone",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "peach_door[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "peach_door[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "peach_door[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "peach_door[3]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "peach_door[4]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "peach_door[5]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "peach_door[6]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "peach_door[7]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "peach_door[8]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "peach_door[9]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "picket_fence",
+      "file": "Slice of Life Add-On RP/models/blocks/picket_fence.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "root",
+          "kind": "bone",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "post_north_south[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "north",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "north[4]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "south",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "south[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "picket_fence_item",
+      "file": "Slice of Life Add-On RP/models/blocks/picket_fence_item.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "root",
+          "kind": "bone",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "post_north_south[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "north",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "north[4]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "south",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "south[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plate",
+      "file": "Slice of Life Add-On RP/models/blocks/plate.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "bowl[3]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            -45
+          ]
+        },
+        {
+          "part": "chocolate_ice_cream",
+          "kind": "bone",
+          "rotation": [
+            160,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "vanilla_ice_cream",
+          "kind": "bone",
+          "rotation": [
+            160,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "strawberry_ice_cream",
+          "kind": "bone",
+          "rotation": [
+            160,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "strawberry_donut",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -22.5,
+            0
+          ]
+        },
+        {
+          "part": "chocolate_donut",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -22.5,
+            0
+          ]
+        },
+        {
+          "part": "vanilla_donut",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -22.5,
+            0
+          ]
+        },
+        {
+          "part": "carrot[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "part": "golden_carrot[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "part": "bone2",
+          "kind": "bone",
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "part": "bone3",
+          "kind": "bone",
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "part": "bone4",
+          "kind": "bone",
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "part": "bone5",
+          "kind": "bone",
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "part": "slice2",
+          "kind": "bone",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "spikes_front_top",
+          "kind": "bone",
+          "rotation": [
+            45,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "spikes_back_top",
+          "kind": "bone",
+          "rotation": [
+            -45,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "spikes_front_left",
+          "kind": "bone",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "spikes_front_right",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "spikes_back_left",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "spikes_back_right",
+          "kind": "bone",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "spikes_front_bottom",
+          "kind": "bone",
+          "rotation": [
+            -45,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "spikes_back_bottom",
+          "kind": "bone",
+          "rotation": [
+            45,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "cod",
+          "kind": "bone",
+          "rotation": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "part": "right_fin",
+          "kind": "bone",
+          "rotation": [
+            0,
+            0,
+            -45
+          ]
+        },
+        {
+          "part": "left_fin",
+          "kind": "bone",
+          "rotation": [
+            0,
+            0,
+            45
+          ]
+        },
+        {
+          "part": "tropical_fish",
+          "kind": "bone",
+          "rotation": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "part": "right_fin2",
+          "kind": "bone",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "left_fin2",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "peach",
+          "kind": "bone",
+          "rotation": [
+            -90,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "peach[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -135,
+            0
+          ]
+        },
+        {
+          "part": "peach[3]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "berry",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "berry2",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "potted_plant_large",
+      "file": "Slice of Life Add-On RP/models/blocks/potted_plant_large.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "leaves[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "leaves[3]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "leaves[4]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "leaves[5]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "leaves[6]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "leaves[7]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "trunk[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "trunk[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "pot[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "pot[3]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "pot[4]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "potted_plant_medium",
+      "file": "Slice of Life Add-On RP/models/blocks/potted_plant_medium.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": false,
+      "rotations": [
+        {
+          "part": "plant[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "plant[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "potted_plant_small",
+      "file": "Slice of Life Add-On RP/models/blocks/potted_plant_small.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": false,
+      "rotations": [
+        {
+          "part": "plant[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "plant[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rgb_desk",
+      "file": "Slice of Life Add-On RP/models/blocks/rgb_desk.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "laptop",
+          "kind": "bone",
+          "rotation": [
+            0,
+            3.75,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rice_cooker_cute",
+      "file": "Slice of Life Add-On RP/models/blocks/rice_cooker_cute.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "lid_up",
+          "kind": "bone",
+          "rotation": [
+            -82.5,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shingles",
+      "file": "Slice of Life Add-On RP/models/blocks/shingles.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": true,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "root",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "shingles",
+          "kind": "bone",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "shingles[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "shingles[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "shingles[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "corner_bottom[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "right_siding",
+          "kind": "bone",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "right_siding[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            45
+          ]
+        },
+        {
+          "part": "left_siding",
+          "kind": "bone",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "left_siding[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shingles_inner",
+      "file": "Slice of Life Add-On RP/models/blocks/shingles_inner.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": true,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "shingles_1",
+          "kind": "bone",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "shingles_1[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "shingles_1[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "shingles_1[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "corner_Bottom2[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "shingles_2[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "shingles_2[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "shingles_2[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "corner_Bottom[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "left_siding[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            45
+          ]
+        },
+        {
+          "part": "right",
+          "kind": "bone",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "right_siding[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shingles_outer",
+      "file": "Slice of Life Add-On RP/models/blocks/shingles_outer.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": true,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "shingles[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "shingles[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "shingles[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "shingles[3]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "spine",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "spine[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            -22.5
+          ]
+        },
+        {
+          "part": "spine[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            -22.5
+          ]
+        },
+        {
+          "part": "spine[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            -22.5
+          ]
+        },
+        {
+          "part": "spine[3]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            -22.5
+          ]
+        },
+        {
+          "part": "sandstone_spine",
+          "kind": "bone",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "sandstone_spine[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            35.292
+          ]
+        },
+        {
+          "part": "right_siding",
+          "kind": "bone",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "right_siding[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            45
+          ]
+        },
+        {
+          "part": "left_siding[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            45
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shutters_open",
+      "file": "Slice of Life Add-On RP/models/blocks/shutters_open.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "base",
+          "kind": "bone",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sink",
+      "file": "Slice of Life Add-On RP/models/blocks/sink.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "root[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "root[3]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sofa",
+      "file": "Slice of Life Add-On RP/models/blocks/sofa.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "left_small",
+          "kind": "bone",
+          "rotation": [
+            0,
+            0,
+            14.25
+          ]
+        },
+        {
+          "part": "right_small",
+          "kind": "bone",
+          "rotation": [
+            0,
+            0,
+            -14.25
+          ]
+        },
+        {
+          "part": "pillow[0]",
+          "kind": "cube",
+          "rotation": [
+            -10.25,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sofa_left",
+      "file": "Slice of Life Add-On RP/models/blocks/sofa_left.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "right_side",
+          "kind": "bone",
+          "rotation": [
+            0,
+            0,
+            14.25
+          ]
+        },
+        {
+          "part": "right_if_middle[0]",
+          "kind": "cube",
+          "rotation": [
+            -10.25,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "pillow_if_right[0]",
+          "kind": "cube",
+          "rotation": [
+            -10.25,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sofa_right",
+      "file": "Slice of Life Add-On RP/models/blocks/sofa_right.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "left_side",
+          "kind": "bone",
+          "rotation": [
+            0,
+            0,
+            -14.25
+          ]
+        },
+        {
+          "part": "left_if_middle[0]",
+          "kind": "cube",
+          "rotation": [
+            -10.25,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "pillow_if_left[0]",
+          "kind": "cube",
+          "rotation": [
+            -10.25,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spice_rack",
+      "file": "Slice of Life Add-On RP/models/blocks/spice_rack.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "bone",
+          "kind": "bone",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stove_hood",
+      "file": "Slice of Life Add-On RP/models/blocks/stove_hood.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": false,
+      "rotations": [
+        {
+          "part": "root[1]",
+          "kind": "cube",
+          "rotation": [
+            22.5,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "root[2]",
+          "kind": "cube",
+          "rotation": [
+            22.5,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "street_lamp",
+      "file": "Slice of Life Add-On RP/models/blocks/street_lamp.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "lamp[3]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "lamp[4]",
+          "kind": "cube",
+          "rotation": [
+            -180,
+            -45,
+            180
+          ]
+        },
+        {
+          "part": "under_lamp[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "under_lamp[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "street_lamp_inventory",
+      "file": "Slice of Life Add-On RP/models/blocks/street_lamp_inventory.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "lamp[3]",
+          "kind": "cube",
+          "rotation": [
+            -180,
+            -45,
+            180
+          ]
+        },
+        {
+          "part": "lamp[4]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "under_lamp[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "under_lamp[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tea_crop",
+      "file": "Slice of Life Add-On RP/models/blocks/tea_crop.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "root[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "root[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "root[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "bone",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "teapot",
+      "file": "Slice of Life Add-On RP/models/blocks/teapot.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "root",
+          "kind": "bone",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "teapot[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "teapot[3]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "teapot[4]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "teapot[5]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "teapot[6]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "teapot[7]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "teapot[8]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            22.5
+          ]
+        },
+        {
+          "part": "lid[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            -45
+          ]
+        }
+      ]
+    },
+    {
+      "id": "utensil_rack",
+      "file": "Slice of Life Add-On RP/models/blocks/utensil_rack.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": false,
+      "rotations": [
+        {
+          "part": "bone3[2]",
+          "kind": "cube",
+          "rotation": [
+            -22.5,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "bone4[2]",
+          "kind": "cube",
+          "rotation": [
+            -45,
+            0,
+            0
+          ]
+        },
+        {
+          "part": "bone5[2]",
+          "kind": "cube",
+          "rotation": [
+            -22.5,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vanilla_flower_pot",
+      "file": "Slice of Life Add-On RP/models/blocks/vanilla_flower_pot.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "east[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "east[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "up[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "north[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "part": "north[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "north[3]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "part": "down[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            180
+          ]
+        }
+      ]
+    },
+    {
+      "id": "washing_machine",
+      "file": "Slice of Life Add-On RP/models/blocks/washing_machine.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "drum[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            45
+          ]
+        },
+        {
+          "part": "drum[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "part": "drum[2]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            135
+          ]
+        },
+        {
+          "part": "drum[3]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "part": "drum[4]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            -135
+          ]
+        },
+        {
+          "part": "drum[5]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "part": "drum[6]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            -45
+          ]
+        },
+        {
+          "part": "drum[7]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "part": "rightItem",
+          "kind": "bone",
+          "rotation": [
+            -95.17544,
+            -14.94159,
+            -3.6622
+          ]
+        }
+      ]
+    },
+    {
+      "id": "window_planter",
+      "file": "Slice of Life Add-On RP/models/blocks/window_planter.geo.json",
+      "format_version": "1.21.20",
+      "outside_bounds": false,
+      "unsupported_static_rotation": true,
+      "rotations": [
+        {
+          "part": "body[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "part": "body[7]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            180,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "window_planter_overlay",
+      "file": "Slice of Life Add-On RP/models/blocks/window_planter_overlay.geo.json",
+      "format_version": "1.12.0",
+      "outside_bounds": false,
+      "unsupported_static_rotation": false,
+      "rotations": [
+        {
+          "part": "flower_right[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "flower_right[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "part": "flower_left[0]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            -45,
+            0
+          ]
+        },
+        {
+          "part": "flower_left[1]",
+          "kind": "cube",
+          "rotation": [
+            0,
+            45,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

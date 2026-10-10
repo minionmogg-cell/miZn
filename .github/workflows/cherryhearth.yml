@@ -1,0 +1,65 @@
+name: Cherry Hearth
+on:
+  push:
+    paths: ['standalone/cherryhearth/**', '.github/workflows/cherryhearth.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: standalone/cherryhearth
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+      - run: gradle --no-daemon compileJava
+  verify:
+    needs: compile
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: standalone/cherryhearth
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Check source archive is excluded
+        run: test ! -e '../../source-packs/Slice of Life Add-On BY MARKETPLACE TRADER.zip'
+      - name: Run committed geo audit
+        run: python3 scripts/audit_geo_rotations.py
+      - name: Validate JSON resources
+        run: |
+          python3 - <<'PY'
+          import json, pathlib
+          for p in pathlib.Path('src/main/resources').rglob('*.json'):
+              json.loads(p.read_text())
+          print('CHERRY_HEARTH_RESOURCES_OK')
+          PY
+  server-smoke:
+    needs: verify
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: standalone/cherryhearth
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+      - run: gradle --no-daemon runServer --args='--nogui'
+        timeout-minutes: 8
+      - name: Build jar
+        run: gradle --no-daemon jar
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cherryhearth-neoforge-1.21.1
+          path: standalone/cherryhearth/build/libs/*.jar

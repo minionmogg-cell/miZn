@@ -440,3 +440,20 @@ Java, поэтому фикс живёт в нём и переживает ре�
 combined-addons). JAR: `build/v0.2.1-kaydicraft/Kaydicraft-Addon-0.2.0.jar`,
 unzip -t без ошибок, ссылок на RotatableBlock нет. Лог сервера:
 KAYDICRAFT_VERIFIED: blocks=55, WORKBENCH_VERIFIED: 2281 outputs, 30 recipes.
+
+
+## Cherry Hearth stage 1 (prepared)
+
+Stage 0 уточнён: пересчёт даёт 29 block IDs с GeckoLib, но 28 уникальных animation mappings (cabinet, counter_cabinet и glass_cabinet используют cabinet.rp_anim.json). Исходная формулировка 28 относилась к mappings, а не IDs.
+
+Создан независимый проект standalone/cherryhearth для Minecraft 1.21.1 / NeoForge 21.1.233. GeckoLib 4.7.7 подтверждён через официальный Cloudsmith Maven: https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/.
+
+Добавлен cabinet sample: server-side Open state, BlockEntity update packet, GeckoLib GeoBlockEntity/model/renderer и client-only renderer registration. Добавлены cabinet geo и open/close animation timeline.
+
+Скрипт standalone/cherryhearth/scripts/audit_geo_rotations.py проверяет исходный архив без его копирования. Фактический аудит обнаружил 60 geo-файлов с rotation (первичная оценка 58 была неполной), 51 кандидат требует ручного решения из-за многокоординатных/неразрешённых углов или выхода за -16..32. Полный отчёт: standalone/cherryhearth/scripts/geo_rotation_audit.json. Замены не придумывались.
+
+Molang-анимации ceiling_fan, fairy_lights_line, gachapon, plate, rice_cooker, teapot и washing_machine требуют адаптации query/variable к серверным BlockEntity state и GeckoLib controllers. Торты оставлены в очереди этапа 2в; кусты, рис и вишни отложены.
+
+Отдельный workflow .github/workflows/cherryhearth.yml: compileJava первым, затем ресурсный аудит, dedicated smoke и JAR artifact. build.yml, ядро и существующие аддоны не изменялись.
+
+Этап 1 остановлен до Actions/JAR и пользовательского теста cabinet. Этап 2 не начинать без отдельного ОК.
