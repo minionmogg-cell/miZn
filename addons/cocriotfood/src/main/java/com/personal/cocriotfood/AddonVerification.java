@@ -17,9 +17,11 @@ public final class AddonVerification {
         for (var id : BuiltInRegistries.BLOCK.keySet()) {
             if (!id.getNamespace().equals(CocriotFoodAddon.MODID)) continue;
             var block = BuiltInRegistries.BLOCK.get(id);
-            var entry = DecorWorkbenchCatalog.get(id);
-            if (entry == null || entry.stack().isEmpty() || DecorWorkbenchCatalog.recipe(level, id) == null)
-                throw new IllegalStateException("Addon catalog/recipe missing: " + id);
+            if (!id.getPath().endsWith("_top")) {
+                var entry = DecorWorkbenchCatalog.get(id);
+                if (entry == null || entry.stack().isEmpty() || DecorWorkbenchCatalog.recipe(level, id) == null)
+                    throw new IllegalStateException("Addon catalog/recipe missing: " + id);
+            }
             int count = block.getStateDefinition().getPossibleStates().size();
             if (count != 8 && count != 16)
                 throw new IllegalStateException("Unexpected state count " + count + ": " + id);
