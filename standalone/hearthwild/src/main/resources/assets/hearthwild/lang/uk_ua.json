@@ -1,1 +1,7 @@
-{"entity.hearthwild.shiba_inu":"Сіба-іну","entity.hearthwild.hearth_cow":"Корова Hearthwild","entity.hearthwild.fat_cat":"Товстий кіт"}
+{
+  "entity.hearthwild.shiba_inu": "Сіба-іну",
+  "entity.hearthwild.hearth_cow": "Корова Hearthwild",
+  "entity.hearthwild.fat_cat": "Товстий кіт",
+  "itemGroup.hearthwild.main": "Hearthwild",
+  "item.hearthwild.peach": "Персик"
+}
