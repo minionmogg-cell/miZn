@@ -2,11 +2,15 @@
  "blocks": 44,
  "items": 44,
  "states": 352,
+ "top_blocks": [
+  "panrack_top",
+  "panrack_empty_top"
+ ],
  "categories": {
   "food": 44
  },
  "content_frames": [
   "panrack_empty"
  ],
- "shape_policy": "At most 12 spatial envelopes per model, clipped to the own cell; 8 yaw states; panrack_empty is a content frame accepting any item"
+ "shape_policy": "Rack halves use exact per-element boxes clipped to the own cell; other models at most 12 envelopes; 8 yaw states; panrack_empty accepts any item on its four shelves"
 }

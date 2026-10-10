@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Generate independent addon assets and Java from committed Cocricot sources."""
-import json, re, math
+import json, math
 from pathlib import Path
 from geometry import element_vertices, bounds, shape_box, rotation
 
@@ -10,9 +10,12 @@ A = ROOT / 'src/main/resources/assets' / NS
 D = ROOT / 'src/main/resources/data' / NS
 J = ROOT / 'src/main/java/com/personal/cocriotfood'
 
-# Blocks registered as content frames: right-click swaps any held item into
-# our own RightClickBlock handler and renderer (own block entity type).
+# Blocks registered as item racks: right-click swaps any held item onto a
+# shelf via our own RightClickBlock handler, BE type and renderer.
 CONTENT_FRAMES = {'panrack_empty'}
+# Two-block racks: the original cocricot rack is a double block; the upper
+# half ships as a paired top block so clicks and collision reach both shelves.
+TWO_BLOCK = ('panrack', 'panrack_empty')
 
 
 def write(p, d):
@@ -33,11 +36,30 @@ def compact(points, maxboxes=12):
             for i in range(0, len(ordered), size)]
 
 
+def corners(lo, hi):
+    return [[lo[0], lo[1], lo[2]], [lo[0], lo[1], hi[2]], [lo[0], hi[1], lo[2]],
+            [lo[0], hi[1], hi[2]], [hi[0], lo[1], lo[2]], [hi[0], lo[1], hi[2]],
+            [hi[0], hi[1], lo[2]], [hi[0], hi[1], hi[2]]]
+
+
+def clip(elements, shift=0.0):
+    """Collision boxes clipped into the own 0..16 cell."""
+    out = []
+    for e in elements:
+        if not e.get('faces'):
+            continue
+        lo = [max(0.0, min(e['from'][i], e['to'][i]) - (shift if i == 1 else 0)) for i in range(3)]
+        hi = [min(16.0, max(e['from'][i], e['to'][i]) - (shift if i == 1 else 0)) for i in range(3)]
+        if all(hi[i] - lo[i] > 0.05 for i in range(3)):
+            out.append(corners(lo, hi))
+    return out
+
+
 def main():
     entries = {}
+    tops = {}
     java = ['package com.personal.cocriotfood;',
             'import com.personal.mizunocraft.ModelShapeBlock;',
-            'import com.personal.cocriotfood.PanRackBlock;',
             'import com.personal.mizunocraft.DecorWorkbenchCatalog;',
             'import net.minecraft.resources.ResourceLocation;',
             'final class GeneratedContent {',
@@ -49,34 +71,48 @@ def main():
         for e in m['elements']:
             for f in e.get('faces', {}).values():
                 f.pop('cullface', None)
-        ps = [element_vertices(e) for e in m['elements'] if e.get('faces')]
+        model = dict(m)
+        upper = None
+        if bid in TWO_BLOCK:
+            lower = [e for e in m['elements'] if e['from'][1] < 16]
+            upper = [dict(e) for e in m['elements'] if e['from'][1] >= 16]
+            for e in upper:
+                e['from'] = [e['from'][0], e['from'][1] - 16, e['from'][2]]
+                e['to'] = [e['to'][0], e['to'][1] - 16, e['to'][2]]
+                if 'rotation' in e:
+                    e['rotation'] = dict(e['rotation'])
+                    e['rotation']['origin'] = [e['rotation']['origin'][0],
+                                               e['rotation']['origin'][1] - 16,
+                                               e['rotation']['origin'][2]]
+            model = dict(m, elements=lower)
+        ps = [element_vertices(e) for e in model['elements'] if e.get('faces')]
         flat = [p for es in ps for p in es]
         bb = bounds(flat)
         extent = max(bb[i + 3] - bb[i] for i in range(3))
-        # Keep collision inside the block's own cell; the visual may exceed it
-        # (panrack spans two blocks) but shapes must stay within 0..16.
-        clipped = []
-        for e in m['elements']:
-            if e.get('faces'):
-                lo = [max(0.0, min(e['from'][i], e['to'][i])) for i in range(3)]
-                hi = [min(16.0, max(e['from'][i], e['to'][i])) for i in range(3)]
-                if all(hi[i] - lo[i] > 0.05 for i in range(3)):
-                    clipped.append([[lo[0], lo[1], lo[2]],
-                                    [lo[0], lo[1], hi[2]], [lo[0], hi[1], lo[2]],
-                                    [lo[0], hi[1], hi[2]], [hi[0], lo[1], lo[2]],
-                                    [hi[0], lo[1], hi[2]], [hi[0], hi[1], lo[2]],
-                                    [hi[0], hi[1], hi[2]]])
-        if bid.startswith('panrack'):
-            boxes = [shape_box(ps) for ps in clipped]
-        else:
-            boxes = compact(clipped)
-        write(A / 'models/block' / f'{bid}.json', m)
+        boxes = ([shape_box(cps) for cps in clip(model['elements'])]
+                 if bid in TWO_BLOCK else compact(clip(model['elements'])))
+        write(A / 'models/block' / f'{bid}.json', model)
         mat = rotation('y', -45)
         translation = [.5 - sum(row) * .5 for row in mat]
         write(A / 'models/block' / f'{bid}_y45.json',
               {'parent': NS + ':block/' + bid,
                'transform': {'matrix': [row + [t] for row, t in zip(mat, translation)]},
                'render_type': m.get('render_type', 'minecraft:cutout')})
+        if upper is not None:
+            tm = dict(m, elements=upper)
+            write(A / 'models/block' / f'{bid}_top.json', tm)
+            write(A / 'models/block' / f'{bid}_top_y45.json',
+                  {'parent': NS + ':block/' + bid + '_top',
+                   'transform': {'matrix': [row + [t] for row, t in zip(mat, translation)]},
+                   'render_type': m.get('render_type', 'minecraft:cutout')})
+            write(A / 'blockstates' / f'{bid}_top.json',
+                  {'variants': {'yaw=' + str(y): {'model': NS + ':block/' + bid + '_top' + ('_y45' if y % 2 else ''),
+                                                  **({'y': y // 2 * 90} if y // 2 else {})} for y in range(8)}})
+            write(D / 'loot_table/blocks' / f'{bid}_top.json', {'type': 'minecraft:block', 'pools': []})
+            tops[bid] = ','.join('{' + ','.join(str(v) for v in b) + '}'
+                                 for b in [shape_box(cps) for cps in clip(upper, shift=0.0)]
+                                 ) if False else None
+            tops[bid] = []
         write(A / 'models/item' / f'{bid}.json', {'parent': NS + ':block/' + bid})
         write(A / 'blockstates' / f'{bid}.json',
               {'variants': {'yaw=' + str(y): {'model': NS + ':block/' + bid + ('_y45' if y % 2 else ''),
@@ -93,11 +129,24 @@ def main():
         entries[bid] = {'category': category(bid), 'extent': round(extent, 6),
                         'boxes': boxes, 'source_elements': len(ps),
                         'light': light,
-                        'content_frame': bid in CONTENT_FRAMES}
-    java += ['        registerRacks();',
+                        'content_frame': bid in CONTENT_FRAMES,
+                        'top_block': bid in TWO_BLOCK}
+    java += ['        registerTops();',
+             '        registerRacks();',
              '    }',
+             '    static void registerTops() {']
+    for bid in TWO_BLOCK:
+        tm = json.loads((A / 'models/block' / f'{bid}_top.json').read_text())
+        top_boxes = [shape_box(cps) for cps in clip(tm['elements'])]
+        arr = ','.join('{' + ','.join(str(v) for v in b) + '}' for b in top_boxes)
+        tops[bid] = arr
+        java += [f'        ModelShapeBlock.registerExternalShape("{NS}:{bid}_top", new double[][]{{{arr}}}, 0, 0, false);',
+                 f'        CocriotFoodAddon.registerTop("{bid}_top", 0);',
+                 f'        CocriotFoodAddon.registerPair("{bid}", "{bid}_top");']
+    java += ['    }',
              '    static void registerRacks() {',
-             '        CocriotFoodAddon.registerRack("panrack_empty", new double[]{8, 6, 8, 8, 11.5, 8, 8, 17.5, 8, 8, 24, 8});',
+             '        CocriotFoodAddon.registerRack("panrack_empty", new double[]{8, 6, 8, 8, 11.5, 8});',
+             '        CocriotFoodAddon.registerRack("panrack_empty_top", new double[]{8, 1.5, 8, 8, 8, 8});',
              '    }',
              '    static void registerCatalog() {']
     for _, bid, _, _, extent in registermeta:
@@ -129,10 +178,11 @@ def main():
     write(ROOT / 'content_report.json',
           {'blocks': len(entries), 'items': len(entries),
            'states': len(entries) * 8,
+           'top_blocks': [bid + '_top' for bid in TWO_BLOCK],
            'categories': {k: len(v) for k, v in groups.items()},
            'content_frames': sorted(CONTENT_FRAMES),
-           'shape_policy': 'At most 12 spatial envelopes per model, clipped to the own cell; 8 yaw states; panrack_empty is a content frame accepting any item'})
-    print('Generated', len(entries), 'blocks /', len(entries) * 8, 'states')
+           'shape_policy': 'Rack halves use exact per-element boxes clipped to the own cell; other models at most 12 envelopes; 8 yaw states; panrack_empty accepts any item on its four shelves'})
+    print('Generated', len(entries), 'blocks /', len(entries) * 8, 'states +', len(tops), 'rack tops')
 
 
 if __name__ == '__main__':

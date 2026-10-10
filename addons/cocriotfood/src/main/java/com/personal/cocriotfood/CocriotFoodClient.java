@@ -44,8 +44,9 @@ public final class CocriotFoodClient {
         public void render(PanRackBlockEntity rack, float partial, PoseStack pose,
                            MultiBufferSource buffers, int light, int overlay) {
             var state = rack.getBlockState();
-            double[] shelves = CocriotFoodAddon.rackShelves(CocriotFoodAddon.MODID + ":panrack_empty");
-            if (shelves == null) return;
+            boolean upper = state.getValue(PanRackBlock.HALF)
+                == net.minecraft.world.level.block.state.properties.DoubleBlockHalf.UPPER;
+            double[] shelves = upper ? new double[]{8, 1.5, 8, 8, 8, 8} : new double[]{8, 6, 8, 8, 11.5, 8};
             var mc = Minecraft.getInstance();
             pose.pushPose();
             pose.translate(.5, .5, .5);

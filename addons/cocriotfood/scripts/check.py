@@ -15,13 +15,22 @@ total = 0
 for bid, entry in entries.items():
     model = json.loads((A / 'models/block' / f'{bid}.json').read_text())
     original = json.loads((A / 'models/source' / f'{bid}.json').read_text())
-    assert len(model['elements']) == len(original['elements']), bid
+    expected = ([e for e in original['elements'] if e['from'][1] < 16]
+                if bid in ('panrack', 'panrack_empty') else original['elements'])
+    assert len(model['elements']) == len(expected), bid
+    if bid in ('panrack', 'panrack_empty'):
+        top_model = json.loads((A / 'models/block' / f'{bid}_top.json').read_text())
+        upper = [e for e in original['elements'] if e['from'][1] >= 16]
+        assert len(top_model['elements']) == len(upper), bid
+        top_bs = json.loads((A / 'blockstates' / f'{bid}_top.json').read_text())['variants']
+        assert set(top_bs) == {'yaw=' + str(y) for y in range(8)}, bid
+        assert json.loads((D / 'loot_table/blocks' / f'{bid}_top.json').read_text())['pools'] == []
     raw = [v for e in model['elements'] for side in ('from', 'to') for v in e[side]]
     assert all(-16.000001 <= v <= 32.000001 for v in raw), bid
     for ref in model['textures'].values():
         if ref.startswith(NS + ':'):
             assert (A / 'textures' / (ref.split(':', 1)[1] + '.png')).is_file(), (bid, ref)
-    pts = [p for e in original['elements'] if e.get('faces') for p in element_vertices(e)]
+    pts = [p for e in model['elements'] if e.get('faces') for p in element_vertices(e)]
     bb = bounds(pts)
     assert abs(max(bb[i + 3] - bb[i] for i in range(3)) - entry['extent']) < .00001, bid
     variants = json.loads((A / 'blockstates' / f'{bid}.json').read_text())['variants']
@@ -41,6 +50,8 @@ assert len(re.findall(r'CocriotFoodAddon\.register\(', java)) + len(re.findall(r
 assert len(re.findall(r'ContentFrameBlock\.class', java)) == 0
 # panrack_empty must be the content frame
 assert 'registerFrame("panrack_empty"' in java
+assert 'registerTop("panrack_empty_top"' in java and 'registerTop("panrack_top"' in java
+assert 'registerPair("panrack_empty", "panrack_empty_top")' in java
 print(f'KAYDICRAFT_CHECK_STYLE_OK: {len(entries)} blocks/items, {total} states, loot, langs, tags, catalog')
 print('COCRIOTFOOD_CHECK_OK: blocks=%d states=%d content_frames=1' % (len(entries), total))
 
