@@ -9,5 +9,6 @@ public final class Hearthwild {
     public Hearthwild(IEventBus modBus) {
         HearthwildEntities.register(modBus);
         HearthwildItems.register(modBus);
+        HearthwildCreative.register(modBus);
     }
 }
