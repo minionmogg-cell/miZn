@@ -1,0 +1,12 @@
+{
+ "blocks": 40,
+ "items": 40,
+ "states": 320,
+ "categories": {
+  "food": 40
+ },
+ "content_frames": [
+  "panrack_empty"
+ ],
+ "shape_policy": "At most 12 spatial envelopes per model, clipped to the own cell; 8 yaw states; panrack_empty is a content frame accepting any item"
+}

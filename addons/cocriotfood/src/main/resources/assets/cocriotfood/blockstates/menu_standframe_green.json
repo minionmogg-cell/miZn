@@ -1,0 +1,34 @@
+{
+ "variants": {
+  "yaw=0": {
+   "model": "cocriotfood:block/menu_standframe_green"
+  },
+  "yaw=1": {
+   "model": "cocriotfood:block/menu_standframe_green_y45"
+  },
+  "yaw=2": {
+   "model": "cocriotfood:block/menu_standframe_green",
+   "y": 90
+  },
+  "yaw=3": {
+   "model": "cocriotfood:block/menu_standframe_green_y45",
+   "y": 90
+  },
+  "yaw=4": {
+   "model": "cocriotfood:block/menu_standframe_green",
+   "y": 180
+  },
+  "yaw=5": {
+   "model": "cocriotfood:block/menu_standframe_green_y45",
+   "y": 180
+  },
+  "yaw=6": {
+   "model": "cocriotfood:block/menu_standframe_green",
+   "y": 270
+  },
+  "yaw=7": {
+   "model": "cocriotfood:block/menu_standframe_green_y45",
+   "y": 270
+  }
+ }
+}

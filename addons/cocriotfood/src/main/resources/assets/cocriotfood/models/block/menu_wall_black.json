@@ -1,0 +1,87 @@
+{
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    15
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "rotation": {
+    "angle": 0,
+    "axis": "y",
+    "origin": [
+     8,
+     8,
+     23
+    ]
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#texture"
+    },
+    "east": {
+     "uv": [
+      15,
+      0,
+      16,
+      16
+     ],
+     "texture": "#texture"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#texture"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      1,
+      16
+     ],
+     "texture": "#texture"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      1
+     ],
+     "texture": "#texture"
+    },
+    "down": {
+     "uv": [
+      0,
+      15,
+      16,
+      16
+     ],
+     "rotation": 180,
+     "texture": "#texture"
+    }
+   }
+  }
+ ],
+ "textures": {
+  "particle": "cocriotfood:block/menu_wall_black",
+  "texture": "cocriotfood:block/menu_wall_black"
+ },
+ "render_type": "minecraft:cutout"
+}

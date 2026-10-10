@@ -1,0 +1,159 @@
+{
+ "elements": [
+  {
+   "from": [
+    6,
+    0,
+    5
+   ],
+   "to": [
+    7,
+    11,
+    13
+   ],
+   "rotation": {
+    "angle": -22.5,
+    "axis": "z",
+    "origin": [
+     7,
+     0,
+     5
+    ]
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      7,
+      5,
+      8,
+      16
+     ],
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      8,
+      5,
+      16,
+      16
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      0,
+      5,
+      1,
+      16
+     ],
+     "texture": "#0"
+    },
+    "west": {
+     "uv": [
+      0,
+      5,
+      8,
+      16
+     ],
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      0,
+      8,
+      1,
+      16
+     ],
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      7,
+      8,
+      8,
+      16
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "from": [
+    6.5,
+    0,
+    8.5
+   ],
+   "to": [
+    10.5,
+    1,
+    9.5
+   ],
+   "rotation": {
+    "angle": -22.5,
+    "axis": "z",
+    "origin": [
+     10.5,
+     0,
+     8.5
+    ]
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      13.5,
+      1,
+      16
+     ],
+     "rotation": 90,
+     "texture": "#0"
+    },
+    "east": {
+     "uv": [
+      0,
+      15,
+      1,
+      16
+     ],
+     "rotation": 90,
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      0,
+      13.5,
+      1,
+      16
+     ],
+     "rotation": 90,
+     "texture": "#0"
+    },
+    "up": {
+     "uv": [
+      0,
+      13.5,
+      1,
+      16
+     ],
+     "rotation": 90,
+     "texture": "#0"
+    },
+    "down": {
+     "uv": [
+      0,
+      13.5,
+      1,
+      16
+     ],
+     "rotation": 90,
+     "texture": "#0"
+    }
+   }
+  }
+ ],
+ "textures": {
+  "0": "cocriotfood:block/menu_standframe",
+  "particle": "cocriotfood:block/stone_color_brown"
+ },
+ "render_type": "minecraft:cutout"
+}

@@ -136,6 +136,9 @@ jobs:
           - project: kaydicraft
             modid: kaydicraft
             marker: KAYDICRAFT_VERIFIED
+          - project: cocriotfood
+            modid: cocriotfood
+            marker: COCRIOTFOOD_VERIFIED
     defaults:
       run:
         working-directory: addons/${{ matrix.project }}

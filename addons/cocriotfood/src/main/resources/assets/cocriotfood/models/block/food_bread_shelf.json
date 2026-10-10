@@ -1,0 +1,79 @@
+{
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#texture"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#texture"
+    },
+    "north": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#texture2"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#texture2"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#texture1"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#texture1"
+    }
+   }
+  }
+ ],
+ "textures": {
+  "particle": "cocriotfood:block/planks_brown",
+  "texture": "cocriotfood:block/planks_brown",
+  "texture1": "cocriotfood:block/shelf_normal_side",
+  "texture2": "cocriotfood:block/food_bread_shelf"
+ },
+ "render_type": "minecraft:cutout"
+}
