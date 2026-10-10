@@ -1,0 +1,56 @@
+name: Decompile Cocricot (Vineflower)
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'tools/Cocricot-Mod-Fabric-1.20.4.jar'
+      - '.github/workflows/decompile-cocricot.yml'
+permissions:
+  contents: read
+jobs:
+  decompile:
+    timeout-minutes: 20
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Set up Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Fetch Vineflower
+        run: |
+          curl -sSL -o vineflower.jar https://repo1.maven.org/maven2/org/vineflower/vineflower/1.11.1/vineflower-1.11.1.jar
+          ls -la vineflower.jar
+      - name: Decompile Cocricot mod
+        run: |
+          java -jar vineflower.jar --decompile-inner --remove-innerclass-refs \
+            tools/Cocricot-Mod-Fabric-1.20.4.jar decompiled-cocricot/ 2>&1 | tail -5
+      - name: Dump core ContentFrame API (javap)
+        run: |
+          mkdir -p core-api
+          javap -p -classpath tools/MizunoCraft-1.4.2.jar \
+            com.personal.mizunocraft.ContentFrameBlock \
+            com.personal.mizunocraft.ContentFrameBlockEntity \
+            com.personal.mizunocraft.ContentFrameRegistration \
+            com.personal.mizunocraft.ContentFrameIds \
+            com.personal.mizunocraft.ContentFrameEvents \
+            com.personal.mizunocraft.ContentFrameClient \
+            com.personal.mizunocraft.ContentFrameClient\$Renderer \
+            > core-api/ContentFrame-api.txt 2>&1 || true
+          cat core-api/ContentFrame-api.txt
+      - name: List decompiled food/panrack sources
+        run: |
+          find decompiled-cocricot -iname "*panrack*" -o -iname "*food*" -o -iname "*menu*" | head -40 || true
+      - name: Upload decompiled sources
+        uses: actions/upload-artifact@v4
+        with:
+          name: cocricot-decompiled
+          path: decompiled-cocricot/
+      - name: Upload core ContentFrame API
+        uses: actions/upload-artifact@v4
+        with:
+          name: core-contentframe-api
+          path: core-api/
