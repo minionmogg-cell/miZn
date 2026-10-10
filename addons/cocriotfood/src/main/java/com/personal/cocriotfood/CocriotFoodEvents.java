@@ -55,7 +55,7 @@ public final class CocriotFoodEvents {
     }
 
     /** Shelf anchors of this half in unrotated model pixels. */
-    private static double[] shelvesFor(var state) {
+    private static double[] shelvesFor(net.minecraft.world.level.block.state.BlockState state) {
         String id = BuiltInRegistries.BLOCK.getKey(state.getBlock()).getPath();
         boolean upper = state.getValue(PanRackBlock.HALF) == DoubleBlockHalf.UPPER;
         if (upper) {
