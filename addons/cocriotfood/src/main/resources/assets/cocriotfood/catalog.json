@@ -1994,7 +1994,7 @@
   ],
   "source_elements": 16,
   "light": 0,
-  "content_frame": false,
+  "content_frame": true,
   "top_block": true
  },
  "panrack_empty": {

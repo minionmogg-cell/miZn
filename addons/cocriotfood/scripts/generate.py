@@ -129,7 +129,7 @@ def main():
         entries[bid] = {'category': category(bid), 'extent': round(extent, 6),
                         'boxes': boxes, 'source_elements': len(ps),
                         'light': light,
-                        'content_frame': bid in CONTENT_FRAMES,
+                        'content_frame': bid in TWO_BLOCK,
                         'top_block': bid in TWO_BLOCK}
     java += ['        registerTops();',
              '        registerRacks();',
@@ -153,7 +153,7 @@ def main():
         java.append(f'        DecorWorkbenchCatalog.registerExternal(ResourceLocation.fromNamespaceAndPath(CocriotFoodAddon.MODID, "{bid}"), "{category(bid)}", {extent});')
     java += ['    }']
     for method, bid, arr, light, extent in registermeta:
-        frame = bid in CONTENT_FRAMES
+        frame = bid in TWO_BLOCK
         java += ['    private static void ' + method + '() {',
                  f'        ModelShapeBlock.registerExternalShape("{NS}:{bid}", new double[][]{{{arr}}}, 0, 0, false);']
         if frame:
