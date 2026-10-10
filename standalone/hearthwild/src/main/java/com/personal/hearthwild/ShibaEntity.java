@@ -11,6 +11,6 @@ import software.bernie.geckolib.util.GeckoLibUtil;
 public final class ShibaEntity extends Wolf implements GeoEntity {
  private final AnimatableInstanceCache cache=GeckoLibUtil.createInstanceCache(this);
  public ShibaEntity(EntityType<ShibaEntity> t,Level l){super(t,l);}
- public void registerControllers(AnimatableManager.ControllerRegistrar c){c.add(new AnimationController<>(this,"shiba",5,s->s.setAndContinue(RawAnimation.begin().thenLoop(isMovingSlowly()?"animation.sf_cba.shiba.walk":"animation.sf_cba.shiba.idle"))));}
+ public void registerControllers(AnimatableManager.ControllerRegistrar c){c.add(new AnimationController<>(this,"shiba",5,s->s.setAndContinue(RawAnimation.begin().thenLoop(getDeltaMovement().horizontalDistanceSqr()>0.0001?"animation.sf_cba.shiba.walk":"animation.sf_cba.shiba.idle"))));}
  public AnimatableInstanceCache getAnimatableInstanceCache(){return cache;}
 }
