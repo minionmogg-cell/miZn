@@ -1,0 +1,8 @@
+plugins { id 'net.neoforged.moddev' version '2.0.107' }
+version = '0.1.0'
+group = 'com.personal.hearthwild'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge { version = '21.1.233'; runs { client { client() }; server { server(); programArgument '--nogui' } }; mods { hearthwild { sourceSet sourceSets.main } } }
+repositories { maven { url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/' } }
+dependencies { implementation 'software.bernie.geckolib:geckolib-neoforge-1.21.1:4.7.7' }
+jar { manifest { attributes('Implementation-Title': 'Hearthwild', 'Implementation-Version': project.version) } }

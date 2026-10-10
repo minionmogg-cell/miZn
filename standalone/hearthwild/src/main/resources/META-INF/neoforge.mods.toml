@@ -2,23 +2,23 @@ modLoader="javafml"
 loaderVersion="[4,)"
 license="All Rights Reserved"
 [[mods]]
-modId="cherryhearth"
+modId="hearthwild"
 version="0.1.0"
-displayName="Cherry Hearth"
-description="A standalone cozy decoration mod."
-[[dependencies.cherryhearth]]
+displayName="Hearthwild"
+description="A standalone GeckoLib companion and food mod."
+[[dependencies.hearthwild]]
 modId="neoforge"
 type="required"
 versionRange="[21.1.233,21.2)"
 ordering="NONE"
 side="BOTH"
-[[dependencies.cherryhearth]]
+[[dependencies.hearthwild]]
 modId="minecraft"
 type="required"
 versionRange="[1.21.1]"
 ordering="NONE"
 side="BOTH"
-[[dependencies.cherryhearth]]
+[[dependencies.hearthwild]]
 modId="geckolib"
 type="required"
 versionRange="[4.7.7,4.8)"

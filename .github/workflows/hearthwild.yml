@@ -1,0 +1,46 @@
+name: Hearthwild
+on:
+  workflow_dispatch:
+  push:
+    paths: ['standalone/hearthwild/**', '.github/workflows/hearthwild.yml']
+permissions: { contents: read }
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: standalone/hearthwild } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: '21' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '8.10' }
+      - run: gradle --no-daemon compileJava
+  verify:
+    needs: compile
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: standalone/hearthwild } }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ensure private source is excluded
+        run: test ! -e '../../Slice of Life Add-On BY MARKETPLACE TRADER.zip' && test ! -e '../../source-packs/Slice of Life Add-On BY MARKETPLACE TRADER.zip'
+      - name: Ensure no block or cabinet implementation exists
+        run: |
+          test -z "$(find src/main/java -type f \( -iname '*block*' -o -iname '*cabinet*' \))"
+          test -z "$(find src/main/resources/assets/hearthwild/blockstates src/main/resources/assets/hearthwild/models/block src/main/resources/data/hearthwild/loot/blocks -type f 2>/dev/null)"
+  server-smoke:
+    needs: verify
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: standalone/hearthwild } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: '21' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '8.10' }
+      - run: gradle --no-daemon runServer --args='--nogui'
+        timeout-minutes: 8
+      - run: gradle --no-daemon jar
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hearthwild-neoforge-1.21.1
+          path: standalone/hearthwild/build/libs/*.jar
