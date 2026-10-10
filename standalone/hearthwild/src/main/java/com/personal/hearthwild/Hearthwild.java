@@ -10,5 +10,6 @@ public final class Hearthwild {
         HearthwildEntities.register(modBus);
         HearthwildItems.register(modBus);
         HearthwildCreative.register(modBus);
+        HearthwildSpawnEggs.register(modBus);
     }
 }
