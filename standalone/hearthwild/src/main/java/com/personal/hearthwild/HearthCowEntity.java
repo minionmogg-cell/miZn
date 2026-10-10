@@ -4,7 +4,7 @@ import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.entity.animal.Cow;
+import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.level.Level;
 public final class HearthCowEntity extends Cow {
  public enum Kind { BOBA, LEMONADE, MATCHA, STRAWBERRY, TARO }

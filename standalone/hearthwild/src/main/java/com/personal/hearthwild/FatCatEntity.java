@@ -4,7 +4,7 @@ import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.entity.animal.Cat;
+import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.level.Level;
 public final class FatCatEntity extends Cat {
  public FatCatEntity(EntityType<FatCatEntity> t,Level l){super(t,l);}
