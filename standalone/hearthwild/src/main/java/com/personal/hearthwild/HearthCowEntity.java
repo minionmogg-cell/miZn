@@ -14,15 +14,17 @@ import software.bernie.geckolib.util.GeckoLibUtil;
 public final class HearthCowEntity extends Cow implements GeoEntity {
  private final AnimatableInstanceCache cache=GeckoLibUtil.createInstanceCache(this);
  public enum Kind { BOBA, LEMONADE, MATCHA, STRAWBERRY, TARO }
- private Kind kind=Kind.BOBA;
+ private static final net.minecraft.network.syncher.EntityDataAccessor<Integer> KIND=net.minecraft.network.syncher.SynchedEntityData.defineId(HearthCowEntity.class,net.minecraft.network.syncher.EntityDataSerializers.INT);
+ @Override protected void defineSynchedData(net.minecraft.network.syncher.SynchedEntityData.Builder b){super.defineSynchedData(b);b.define(KIND,0);}
  public HearthCowEntity(EntityType<HearthCowEntity> t,Level l){super(t,l);}
  @Override public InteractionResult mobInteract(Player p,InteractionHand hand){if(p.getItemInHand(hand).is(Items.BUCKET)){if(!level().isClientSide){p.setItemInHand(hand,new net.minecraft.world.item.ItemStack(drink()));}return InteractionResult.sidedSuccess(level().isClientSide);}return super.mobInteract(p,hand);}
- private net.minecraft.world.item.Item drink(){return switch(kind){case BOBA->HearthwildItems.BOBA_TEA.get();case LEMONADE->HearthwildItems.LEMONADE.get();case MATCHA->HearthwildItems.MATCHA_DRINK.get();case STRAWBERRY->HearthwildItems.STRAWBERRY_MILK.get();case TARO->HearthwildItems.TARO_DRINK.get();};}
- public Kind kind(){return kind;}
- public void setKind(Kind value){kind=value;}
- @Override public void addAdditionalSaveData(CompoundTag tag){super.addAdditionalSaveData(tag);tag.putString("Kind",kind.name());}
- @Override public void readAdditionalSaveData(CompoundTag tag){super.readAdditionalSaveData(tag);try{kind=Kind.valueOf(tag.getString("Kind"));}catch(IllegalArgumentException ignored){kind=Kind.BOBA;}}
- @Override public HearthCowEntity getBreedOffspring(net.minecraft.server.level.ServerLevel l,net.minecraft.world.entity.AgeableMob o){HearthCowEntity c=HearthwildEntities.COW.get().create(l);if(c!=null)c.setKind(kind);return c;}
+ public String texture(){return switch(kind()){case BOBA->"boba_cow";case LEMONADE->"lemonade_cow";case MATCHA->"matcha_cow";case STRAWBERRY->"strawberry_cow";case TARO->"taro_cow";};}
+ private net.minecraft.world.item.Item drink(){return switch(kind()){case BOBA->HearthwildItems.BOBA_TEA.get();case LEMONADE->HearthwildItems.LEMONADE.get();case MATCHA->HearthwildItems.MATCHA_DRINK.get();case STRAWBERRY->HearthwildItems.STRAWBERRY_MILK.get();case TARO->HearthwildItems.TARO_DRINK.get();};}
+ public Kind kind(){return Kind.values()[Math.floorMod(entityData.get(KIND),Kind.values().length)];}
+ public void setKind(Kind value){entityData.set(KIND,value.ordinal());}
+  @Override public void addAdditionalSaveData(CompoundTag tag){super.addAdditionalSaveData(tag);tag.putString("Kind",kind().name());}
+  @Override public void readAdditionalSaveData(CompoundTag tag){super.readAdditionalSaveData(tag);try{setKind(Kind.valueOf(tag.getString("Kind")));}catch(IllegalArgumentException ignored){setKind(Kind.BOBA);}}
+  @Override public HearthCowEntity getBreedOffspring(net.minecraft.server.level.ServerLevel l,net.minecraft.world.entity.AgeableMob o){HearthCowEntity c=HearthwildEntities.COW.get().create(l);if(c!=null)c.setKind(kind());return c;}
  @Override public void registerControllers(AnimatableManager.ControllerRegistrar c){}
  @Override public AnimatableInstanceCache getAnimatableInstanceCache(){return cache;}
 }

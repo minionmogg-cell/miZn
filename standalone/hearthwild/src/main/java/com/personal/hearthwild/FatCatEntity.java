@@ -16,11 +16,14 @@ public final class FatCatEntity extends Cat implements GeoEntity {
  public FatCatEntity(EntityType<FatCatEntity> t,Level l){super(t,l);}
  public enum Breed{ALL_BLACK,BLACK,BRITISH_SHORTHAIR,CALICO,JELLIE,PERSIAN,RAGDOLL,RED,SIAMESE,TABBY,WHITE}
  private Breed breed=Breed.BLACK;
- public Breed breed(){return breed;}
- public void setBreed(Breed b){breed=b;}
- @Override public void addAdditionalSaveData(CompoundTag tag){super.addAdditionalSaveData(tag);tag.putString("Breed",breed.name());}
- @Override public void readAdditionalSaveData(CompoundTag tag){super.readAdditionalSaveData(tag);try{breed=Breed.valueOf(tag.getString("Breed"));}catch(IllegalArgumentException ignored){breed=Breed.BLACK;}}
- @Override public InteractionResult mobInteract(Player p,InteractionHand h){if(p.getItemInHand(h).is(Items.COD)||p.getItemInHand(h).is(Items.SALMON)){if(!level().isClientSide&&isTame()&&p.getUUID().equals(getOwnerUUID()))p.sendSystemMessage(net.minecraft.network.chat.Component.literal("Your cat enjoyed the treat!"));return InteractionResult.sidedSuccess(level().isClientSide);}return super.mobInteract(p,h);}
+ private static final net.minecraft.network.syncher.EntityDataAccessor<Integer> BREED=net.minecraft.network.syncher.SynchedEntityData.defineId(FatCatEntity.class,net.minecraft.network.syncher.EntityDataSerializers.INT);
+ private long nextGiftTick;
+ @Override protected void defineSynchedData(net.minecraft.network.syncher.SynchedEntityData.Builder b){super.defineSynchedData(b);b.define(BREED,1);}
+ public Breed breed(){return Breed.values()[Math.floorMod(entityData.get(BREED),Breed.values().length)];}
+ public void setBreed(Breed b){entityData.set(BREED,b.ordinal());}
+ @Override public void addAdditionalSaveData(CompoundTag tag){super.addAdditionalSaveData(tag);tag.putString("Breed",breed().name());}
+ @Override public void readAdditionalSaveData(CompoundTag tag){super.readAdditionalSaveData(tag);try{setBreed(Breed.valueOf(tag.getString("Breed")));}catch(IllegalArgumentException ignored){setBreed(Breed.BLACK);}}
+ @Override public InteractionResult mobInteract(Player p,InteractionHand h){if(p.getItemInHand(h).is(Items.COD)||p.getItemInHand(h).is(Items.SALMON)){if(!level().isClientSide&&isTame()&&p.getUUID().equals(getOwnerUUID())){if(level().getGameTime()>=nextGiftTick){nextGiftTick=level().getGameTime()+24000;p.sendSystemMessage(net.minecraft.network.chat.Component.literal("Your cat brought a gift!"));}}return InteractionResult.sidedSuccess(level().isClientSide);}return super.mobInteract(p,h);}
  @Override public FatCatEntity getBreedOffspring(net.minecraft.server.level.ServerLevel l,net.minecraft.world.entity.AgeableMob o){return HearthwildEntities.CAT.get().create(l);}
  @Override public void registerControllers(AnimatableManager.ControllerRegistrar c){}
  @Override public AnimatableInstanceCache getAnimatableInstanceCache(){return cache;}
