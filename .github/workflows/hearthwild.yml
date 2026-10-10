@@ -37,8 +37,23 @@ jobs:
         with: { distribution: temurin, java-version: '21' }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.10' }
-      - run: gradle --no-daemon runServer
-        timeout-minutes: 8
+      - name: Run dedicated server smoke
+        run: |
+          set -euo pipefail
+          mkdir -p run
+          printf 'eula=true\n' > run/eula.txt
+          gradle --no-daemon runServer > run/latest.log 2>&1 &
+          pid=$!
+          done=0
+          for attempt in $(seq 1 180); do
+            if grep -q 'Done (' run/latest.log; then done=1; break; fi
+            if ! kill -0 "$pid" 2>/dev/null; then break; fi
+            sleep 1
+          done
+          cat run/latest.log
+          kill "$pid" 2>/dev/null || true
+          wait "$pid" || true
+          test "$done" -eq 1
       - run: gradle --no-daemon jar
       - uses: actions/upload-artifact@v4
         with:
