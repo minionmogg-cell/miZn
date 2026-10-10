@@ -8,5 +8,6 @@ public final class Hearthwild {
     public static final String MOD_ID = "hearthwild";
     public Hearthwild(IEventBus modBus) {
         HearthwildEntities.register(modBus);
+        HearthwildItems.register(modBus);
     }
 }
