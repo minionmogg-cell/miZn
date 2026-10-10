@@ -37,7 +37,7 @@ jobs:
         with: { distribution: temurin, java-version: '21' }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.10' }
-      - run: gradle --no-daemon runServer --args='--nogui'
+      - run: gradle --no-daemon runServer
         timeout-minutes: 8
       - run: gradle --no-daemon jar
       - uses: actions/upload-artifact@v4
