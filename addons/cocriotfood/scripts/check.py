@@ -15,13 +15,10 @@ total = 0
 for bid, entry in entries.items():
     model = json.loads((A / 'models/block' / f'{bid}.json').read_text())
     original = json.loads((A / 'models/source' / f'{bid}.json').read_text())
-    expected = ([e for e in original['elements'] if e['from'][1] < 16]
-                if bid in ('panrack', 'panrack_empty') else original['elements'])
-    assert len(model['elements']) == len(expected), bid
+    assert len(model['elements']) == len(original['elements']), bid
     if bid in ('panrack', 'panrack_empty'):
         top_model = json.loads((A / 'models/block' / f'{bid}_top.json').read_text())
-        upper = [e for e in original['elements'] if e['from'][1] >= 16]
-        assert len(top_model['elements']) == len(upper), bid
+        assert not top_model.get('elements'), bid
         top_bs = json.loads((A / 'blockstates' / f'{bid}_top.json').read_text())['variants']
         assert set(top_bs) == {'yaw=' + str(y) for y in range(8)}, bid
         assert json.loads((D / 'loot_table/blocks' / f'{bid}_top.json').read_text())['pools'] == []

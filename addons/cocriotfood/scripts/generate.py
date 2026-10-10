@@ -74,17 +74,13 @@ def main():
         model = dict(m)
         upper = None
         if bid in TWO_BLOCK:
-            lower = [e for e in m['elements'] if e['from'][1] < 16]
+            # Full merged model stays on the base block (original look); the
+            # paired top block is an invisible click-catcher for the upper
+            # shelves, carrying only their collision and block entity.
             upper = [dict(e) for e in m['elements'] if e['from'][1] >= 16]
             for e in upper:
                 e['from'] = [e['from'][0], e['from'][1] - 16, e['from'][2]]
                 e['to'] = [e['to'][0], e['to'][1] - 16, e['to'][2]]
-                if 'rotation' in e:
-                    e['rotation'] = dict(e['rotation'])
-                    e['rotation']['origin'] = [e['rotation']['origin'][0],
-                                               e['rotation']['origin'][1] - 16,
-                                               e['rotation']['origin'][2]]
-            model = dict(m, elements=lower)
         ps = [element_vertices(e) for e in model['elements'] if e.get('faces')]
         flat = [p for es in ps for p in es]
         bb = bounds(flat)
@@ -99,12 +95,9 @@ def main():
                'transform': {'matrix': [row + [t] for row, t in zip(mat, translation)]},
                'render_type': m.get('render_type', 'minecraft:cutout')})
         if upper is not None:
-            tm = dict(m, elements=upper)
+            tm = {'textures': {'particle': NS + ':block/food_steak'}}
             write(A / 'models/block' / f'{bid}_top.json', tm)
-            write(A / 'models/block' / f'{bid}_top_y45.json',
-                  {'parent': NS + ':block/' + bid + '_top',
-                   'transform': {'matrix': [row + [t] for row, t in zip(mat, translation)]},
-                   'render_type': m.get('render_type', 'minecraft:cutout')})
+            write(A / 'models/block' / f'{bid}_top_y45.json', dict(tm))
             write(A / 'blockstates' / f'{bid}_top.json',
                   {'variants': {'yaw=' + str(y): {'model': NS + ':block/' + bid + '_top' + ('_y45' if y % 2 else ''),
                                                   **({'y': y // 2 * 90} if y // 2 else {})} for y in range(8)}})
@@ -136,10 +129,9 @@ def main():
              '    }',
              '    static void registerTops() {']
     for bid in TWO_BLOCK:
-        tm = json.loads((A / 'models/block' / f'{bid}_top.json').read_text())
-        top_boxes = [shape_box(cps) for cps in clip(tm['elements'])]
+        src = json.loads((A / 'models/source' / f'{bid}.json').read_text())
+        top_boxes = [shape_box(cps) for cps in clip([e for e in src['elements'] if e['from'][1] >= 16], shift=16.0)]
         arr = ','.join('{' + ','.join(str(v) for v in b) + '}' for b in top_boxes)
-        tops[bid] = arr
         java += [f'        ModelShapeBlock.registerExternalShape("{NS}:{bid}_top", new double[][]{{{arr}}}, 0, 0, false);',
                  f'        CocriotFoodAddon.registerTop("{bid}_top", 0);',
                  f'        CocriotFoodAddon.registerPair("{bid}", "{bid}_top");']

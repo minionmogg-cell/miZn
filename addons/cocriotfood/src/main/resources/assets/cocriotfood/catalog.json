@@ -1869,7 +1869,7 @@
  },
  "panrack": {
   "category": "food",
-  "extent": 16.0,
+  "extent": 31.5,
   "boxes": [
    [
     1,
@@ -1992,14 +1992,14 @@
     10.38948
    ]
   ],
-  "source_elements": 16,
+  "source_elements": 50,
   "light": 0,
   "content_frame": true,
   "top_block": true
  },
  "panrack_empty": {
   "category": "food",
-  "extent": 16.0,
+  "extent": 31.5,
   "boxes": [
    [
     1,
@@ -2122,7 +2122,7 @@
     10.38948
    ]
   ],
-  "source_elements": 16,
+  "source_elements": 50,
   "light": 0,
   "content_frame": true,
   "top_block": true
