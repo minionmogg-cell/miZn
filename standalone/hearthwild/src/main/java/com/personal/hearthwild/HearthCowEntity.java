@@ -1,5 +1,9 @@
 package com.personal.hearthwild;
 import net.minecraft.nbt.CompoundTag;
+import net.minecraft.server.level.ServerLevelAccessor;
+import net.minecraft.world.DifficultyInstance;
+import net.minecraft.world.entity.MobSpawnType;
+import net.minecraft.world.entity.SpawnGroupData;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
@@ -27,6 +31,7 @@ public final class HearthCowEntity extends Cow implements GeoEntity {
   @Override public void addAdditionalSaveData(CompoundTag tag){super.addAdditionalSaveData(tag);tag.putString("Kind",kind().name());}
   @Override public void readAdditionalSaveData(CompoundTag tag){super.readAdditionalSaveData(tag);try{setKind(Kind.valueOf(tag.getString("Kind")));}catch(IllegalArgumentException ignored){setKind(Kind.BOBA);}}
   @Override public HearthCowEntity getBreedOffspring(net.minecraft.server.level.ServerLevel l,net.minecraft.world.entity.AgeableMob o){HearthCowEntity c=HearthwildEntities.COW.get().create(l);if(c!=null)c.setKind(kind());return c;}
+  @Override public net.minecraft.world.entity.SpawnGroupData finalizeSpawn(net.minecraft.server.level.ServerLevelAccessor level,net.minecraft.world.DifficultyInstance difficulty,net.minecraft.world.entity.MobSpawnType reason,net.minecraft.world.entity.SpawnGroupData data,net.minecraft.nbt.CompoundTag tag){if(!isBaby())setKind(Kind.values()[random.nextInt(Kind.values().length)]);return super.finalizeSpawn(level,difficulty,reason,data,tag);}
  @Override public void registerControllers(AnimatableManager.ControllerRegistrar c){c.add(new AnimationController<>(this,"cow",5,s->s.setAndContinue(RawAnimation.begin().thenLoop(getDeltaMovement().horizontalDistanceSqr()>0.0001?"animation.sf_cba."+texture()+".walk":"animation.sf_cba."+texture()+".idle"))));}
  @Override public AnimatableInstanceCache getAnimatableInstanceCache(){return cache;}
 }
