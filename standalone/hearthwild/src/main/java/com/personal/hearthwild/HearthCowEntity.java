@@ -10,6 +10,8 @@ import net.minecraft.world.level.Level;
 import software.bernie.geckolib.animatable.GeoEntity;
 import software.bernie.geckolib.animatable.instance.AnimatableInstanceCache;
 import software.bernie.geckolib.animation.AnimatableManager;
+import software.bernie.geckolib.animation.AnimationController;
+import software.bernie.geckolib.animation.RawAnimation;
 import software.bernie.geckolib.util.GeckoLibUtil;
 public final class HearthCowEntity extends Cow implements GeoEntity {
  private final AnimatableInstanceCache cache=GeckoLibUtil.createInstanceCache(this);
@@ -25,6 +27,6 @@ public final class HearthCowEntity extends Cow implements GeoEntity {
   @Override public void addAdditionalSaveData(CompoundTag tag){super.addAdditionalSaveData(tag);tag.putString("Kind",kind().name());}
   @Override public void readAdditionalSaveData(CompoundTag tag){super.readAdditionalSaveData(tag);try{setKind(Kind.valueOf(tag.getString("Kind")));}catch(IllegalArgumentException ignored){setKind(Kind.BOBA);}}
   @Override public HearthCowEntity getBreedOffspring(net.minecraft.server.level.ServerLevel l,net.minecraft.world.entity.AgeableMob o){HearthCowEntity c=HearthwildEntities.COW.get().create(l);if(c!=null)c.setKind(kind());return c;}
- @Override public void registerControllers(AnimatableManager.ControllerRegistrar c){}
+ @Override public void registerControllers(AnimatableManager.ControllerRegistrar c){c.add(new AnimationController<>(this,"cow",5,s->s.setAndContinue(RawAnimation.begin().thenLoop(isMoving()?"animation.sf_cba."+texture()+".walk":"animation.sf_cba."+texture()+".idle"))));}
  @Override public AnimatableInstanceCache getAnimatableInstanceCache(){return cache;}
 }
