@@ -12,4 +12,4 @@
 
 Стоп после этапа 1. Следующий этап — Shiba Inu sample — только после пользовательского ОК.
 
-Этап полной реализации: Actions run 38081292946 прошёл compile, verify, dedicated server smoke и artifact upload. JAR `Hearthwild-0.1.0.jar` скачан в `build/hearthwild-complete/`; `unzip -t` прошёл. В репозитории запушены сущности, GeckoLib resources/renderers, 20 food/drink registrations, models/recipes, creative tab, spawn data и spawn eggs. Требуется дальнейший игровой review поведения и визуала.
+Последняя проверка после animation controllers и полного creative tab: Actions run 38086083864 прошёл compile, verify, dedicated smoke и artifact upload. JAR `Hearthwild-0.1.0.jar` скачан в `build/hearthwild-final2/`; `unzip -t` прошёл.
