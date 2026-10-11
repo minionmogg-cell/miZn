@@ -12,4 +12,4 @@
 
 Стоп после этапа 1. Следующий этап — Shiba Inu sample — только после пользовательского ОК.
 
-Финальный строгий прогон Actions run 38089041875 прошёл compile, JSON/resource audit (food=20, recipes=20, модели/текстуры), отсутствие block/cabinet, dedicated smoke и artifact upload. JAR `Hearthwild-0.1.0.jar` скачан в `build/hearthwild-final4/`; `unzip -t` прошёл.
+Последний успешный Actions run после spawn predicate: 38089935383. Compile, strict verify и dedicated smoke прошли; JAR `Hearthwild-0.1.0.jar` скачан в `build/hearthwild-final5/`, `unzip -t` прошёл. В рабочем коде также добавлены реальный Fat Cat item gifts, GeckoLib controllers, полный creative tab и строгий food/model/texture audit.
