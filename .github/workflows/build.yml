@@ -287,7 +287,7 @@ jobs:
           server_pid=$!
           reached_done=0
           for attempt in $(seq 1 180); do
-            if grep -q 'Done (' run/all-addons.log && grep -q 'WORKBENCH_VERIFIED: 2491 outputs, 30 recipes' run/all-addons.log && grep -q 'FRESHCIT_VERIFIED:' run/all-addons.log && grep -q 'MARCRAFT_VERIFIED:' run/all-addons.log && grep -q 'VANISPANS_VERIFIED:' run/all-addons.log; then reached_done=1; break; fi
+            if grep -q 'Done (' run/all-addons.log && grep -q 'WORKBENCH_VERIFIED: 2492 outputs, 30 recipes' run/all-addons.log && grep -q 'FRESHCIT_VERIFIED:' run/all-addons.log && grep -q 'MARCRAFT_VERIFIED:' run/all-addons.log && grep -q 'VANISPANS_VERIFIED:' run/all-addons.log; then reached_done=1; break; fi
             if ! kill -0 "$server_pid" 2>/dev/null; then break; fi
             sleep 1
           done

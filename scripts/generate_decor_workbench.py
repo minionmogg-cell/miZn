@@ -65,6 +65,8 @@ def main():
   disputed=category=='misc' or ('mushroom_stew' in n) or ('red_mushroom_mushstool' in n)
   if 'mushroom_stew' in n:category='food'
   if 'red_mushroom_mushstool' in n:category='furniture'
+  # A plant stand is wooden furniture built from planks, not foliage.
+  if n=='plantstand':category='furniture'
   if disputed:ambiguous.append({'id':n,'category':category,'source':source['source']})
   b=bounds(points('mizunocraft:block/'+n)); dims=[round(b[i+3]-b[i],6) for i in range(3)]
   entries[n]={'category':category,'extent':max(dims),'dimensions':dims,'pack':source['pack']}
