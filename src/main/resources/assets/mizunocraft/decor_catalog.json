@@ -20112,6 +20112,16 @@
       ],
       "pack": "mizuno"
     },
+    "plantstand": {
+      "category": "plants",
+      "extent": 14,
+      "dimensions": [
+        14,
+        14,
+        14
+      ],
+      "pack": "mizuno"
+    },
     "poppy_0": {
       "category": "plants",
       "extent": 18.75,

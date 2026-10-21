@@ -1,4 +1,4 @@
-Generated non-foliage shapes: 1842
+Generated non-foliage shapes: 1843
 Simplified models (> 12 elements): 774
   bed_1: 19 -> 12 boxes
   bed_2: 17 -> 12 boxes
