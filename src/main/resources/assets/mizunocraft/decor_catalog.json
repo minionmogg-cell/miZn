@@ -9902,6 +9902,66 @@
       ],
       "pack": "ghoulcraft_furniture"
     },
+    "ghoulcraft_furniture_plantstand1": {
+      "category": "plants",
+      "extent": 33.061154,
+      "dimensions": [
+        16,
+        33.061154,
+        15
+      ],
+      "pack": "mizuno"
+    },
+    "ghoulcraft_furniture_plantstand_acacia": {
+      "category": "plants",
+      "extent": 33.061154,
+      "dimensions": [
+        16,
+        33.061154,
+        15
+      ],
+      "pack": "mizuno"
+    },
+    "ghoulcraft_furniture_plantstand_birch": {
+      "category": "plants",
+      "extent": 33.061154,
+      "dimensions": [
+        16,
+        33.061154,
+        15
+      ],
+      "pack": "mizuno"
+    },
+    "ghoulcraft_furniture_plantstand_dark": {
+      "category": "plants",
+      "extent": 33.061154,
+      "dimensions": [
+        16,
+        33.061154,
+        15
+      ],
+      "pack": "mizuno"
+    },
+    "ghoulcraft_furniture_plantstand_jungle": {
+      "category": "plants",
+      "extent": 33.061154,
+      "dimensions": [
+        16,
+        33.061154,
+        15
+      ],
+      "pack": "mizuno"
+    },
+    "ghoulcraft_furniture_plantstand_spruce": {
+      "category": "plants",
+      "extent": 33.061154,
+      "dimensions": [
+        16,
+        33.061154,
+        15
+      ],
+      "pack": "mizuno"
+    },
     "ghoulcraft_furniture_spruce_fence_a02": {
       "category": "furniture",
       "extent": 15.5,
@@ -20109,16 +20169,6 @@
         12,
         12.5,
         13.25
-      ],
-      "pack": "mizuno"
-    },
-    "plantstand": {
-      "category": "furniture",
-      "extent": 14,
-      "dimensions": [
-        14,
-        14,
-        14
       ],
       "pack": "mizuno"
     },

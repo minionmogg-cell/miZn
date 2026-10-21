@@ -1,6 +1,4 @@
 {
-  "block.mizunocraft.plantstand": "Plant Stand",
-  "item.mizunocraft.plantstand": "Plant Stand",
   "block.mizunocraft.acacia_fence_0": "Acacia Fence 0",
   "block.mizunocraft.acacia_fence_1": "Acacia Fence 1",
   "block.mizunocraft.acacia_sign_armorer": "Acacia Sign Armorer",
@@ -4483,5 +4481,17 @@
   "itemGroup.mizunocraft.decor": "Decor",
   "itemGroup.mizunocraft.workbench_tools": "Workbench & Tools",
   "itemGroup.mizunocraft.stone_metal": "Stone & Metal",
-  "itemGroup.mizunocraft.misc": "Misc"
+  "itemGroup.mizunocraft.misc": "Misc",
+  "block.mizunocraft.ghoulcraft_furniture_plantstand1": "Plant Stand Oak",
+  "item.mizunocraft.ghoulcraft_furniture_plantstand1": "Plant Stand Oak",
+  "block.mizunocraft.ghoulcraft_furniture_plantstand_acacia": "Plant Stand Acacia",
+  "item.mizunocraft.ghoulcraft_furniture_plantstand_acacia": "Plant Stand Acacia",
+  "block.mizunocraft.ghoulcraft_furniture_plantstand_birch": "Plant Stand Birch",
+  "item.mizunocraft.ghoulcraft_furniture_plantstand_birch": "Plant Stand Birch",
+  "block.mizunocraft.ghoulcraft_furniture_plantstand_dark": "Plant Stand Dark Oak",
+  "item.mizunocraft.ghoulcraft_furniture_plantstand_dark": "Plant Stand Dark Oak",
+  "block.mizunocraft.ghoulcraft_furniture_plantstand_jungle": "Plant Stand Jungle",
+  "item.mizunocraft.ghoulcraft_furniture_plantstand_jungle": "Plant Stand Jungle",
+  "block.mizunocraft.ghoulcraft_furniture_plantstand_spruce": "Plant Stand Spruce",
+  "item.mizunocraft.ghoulcraft_furniture_plantstand_spruce": "Plant Stand Spruce"
 }

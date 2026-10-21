@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "mizunocraft:plantstand"
+          "name": "mizunocraft:ghoulcraft_furniture_plantstand_dark"
         }
       ],
       "conditions": [

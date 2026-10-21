@@ -1,5 +1,5 @@
-Generated non-foliage shapes: 1843
-Simplified models (> 12 elements): 774
+Generated non-foliage shapes: 1848
+Simplified models (> 12 elements): 780
   bed_1: 19 -> 12 boxes
   bed_2: 17 -> 12 boxes
   bed_3: 15 -> 12 boxes
@@ -773,6 +773,12 @@ Simplified models (> 12 elements): 774
   garden_breeze_birch_windowbox_rtulip: 30 -> 12 boxes
   garden_breeze_basket_hydrangea_white: 47 -> 12 boxes
   ghoulcraft_garden_pinkstripe_awning: 14 -> 12 boxes
+  ghoulcraft_furniture_plantstand1: 146 -> 12 boxes
+  ghoulcraft_furniture_plantstand_acacia: 146 -> 12 boxes
+  ghoulcraft_furniture_plantstand_birch: 146 -> 12 boxes
+  ghoulcraft_furniture_plantstand_dark: 146 -> 12 boxes
+  ghoulcraft_furniture_plantstand_jungle: 146 -> 12 boxes
+  ghoulcraft_furniture_plantstand_spruce: 146 -> 12 boxes
   decor_workbench: 27 -> 12 boxes
 Models without explicit elements (fallback): 21
   cookie_2: cross parent has no explicit elements
@@ -799,7 +805,7 @@ Models without explicit elements (fallback): 21
 Full-cube generated shapes: 2
   snow_block_1
   snow_block_1a
-Element rotations approximated by axis-aligned bounds: 1256
+Element rotations approximated by axis-aligned bounds: 1262
   acacia_fence_0
   acacia_fence_1
   bed_2
@@ -2056,3 +2062,9 @@ Element rotations approximated by axis-aligned bounds: 1256
   hananacraft_iron_ingot_3_silvertap
   garden_breeze_birch_planter_lilac
   ghoulcraft_garden_pinkstripe_awning
+  ghoulcraft_furniture_plantstand1
+  ghoulcraft_furniture_plantstand_acacia
+  ghoulcraft_furniture_plantstand_birch
+  ghoulcraft_furniture_plantstand_dark
+  ghoulcraft_furniture_plantstand_jungle
+  ghoulcraft_furniture_plantstand_spruce

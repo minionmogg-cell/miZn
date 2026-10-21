@@ -1817,7 +1817,6 @@ public final class MizunoCraft {
 
     private static final String[] IMPORTED_IDS = {
             // BEGIN GENERATED IMPORTED IDS
-            "plantstand",
             "ghoulcraft_furniture_jungle_fence_a12",
             "garden_breeze_lantern_white_wall",
             "ghoulcraft_furniture_darkoak_fence_a14",
@@ -3177,6 +3176,12 @@ public final class MizunoCraft {
             "garden_breeze_birch_planter_lilac",
             "hananacraft_darkoak_planks_bdrawer1",
             "ghoulcraft_garden_pinkstripe_awning",
+            "ghoulcraft_furniture_plantstand1",
+            "ghoulcraft_furniture_plantstand_acacia",
+            "ghoulcraft_furniture_plantstand_birch",
+            "ghoulcraft_furniture_plantstand_dark",
+            "ghoulcraft_furniture_plantstand_jungle",
+            "ghoulcraft_furniture_plantstand_spruce",
             // END GENERATED IMPORTED IDS
     };
 
