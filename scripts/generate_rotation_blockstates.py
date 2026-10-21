@@ -113,6 +113,10 @@ for block_id in IDS:
         matrix = [r[i] + [.5 - sum(r[i][j] * .5 for j in range(3))] for i in range(3)]
         diagonal = {'parent': f'mizunocraft:block/{block_id}',
                     'transform': {'matrix': matrix}, 'render_type': 'minecraft:cutout'}
+    # Imported models are validated as cutout blocks, including generated
+    # diagonal variants. Keep the derived file explicit even when the source
+    # model has no inclined elements and is copied above.
+    diagonal['render_type'] = 'minecraft:cutout'
     diagonal_path = model_path.with_name(f'{block_id}_y45.json')
     diagonal_path.write_text(json.dumps(diagonal, separators=(',', ':')) + '\n')
     variants = {}
